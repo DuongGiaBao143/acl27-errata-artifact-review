@@ -20,3 +20,7 @@
 /manuscript/.nn-pdf-recovery/
 /Overleaf.txt
 **/private_review/
+
+# Local builds and optional review reports
+/dist/
+/review-results.json

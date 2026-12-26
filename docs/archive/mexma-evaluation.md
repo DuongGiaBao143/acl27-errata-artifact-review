@@ -35,7 +35,7 @@ python -m pip install -r artifact/requirements-mexma.txt
 python -m pip check
 ```
 
-The first run downloads about 2.3 GB of [MEXMA weights](https://huggingface.co/facebook/MEXMA/tree/c23e4c68ecc94a32c483fed8e947ccd0caaa3e58). The PDF build requires `latexmk`, `pdflatex`, `bibtex`, and the manuscript's LaTeX packages and fonts. You can check the installation with the manuscript build command in the [README](README.md).
+The first run downloads about 2.3 GB of [MEXMA weights](https://huggingface.co/facebook/MEXMA/tree/c23e4c68ecc94a32c483fed8e947ccd0caaa3e58). The PDF build requires `latexmk`, `pdflatex`, `bibtex`, and the manuscript's LaTeX packages and fonts. You can check the installation with the manuscript build command in the [README](../../README.md#build-the-paper).
 
 ## 3. Run the smoke test, full evaluation, and PDF build
 
