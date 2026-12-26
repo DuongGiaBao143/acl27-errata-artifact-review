@@ -1,0 +1,16 @@
+# Review guide
+
+Read the [48-page review PDF](submission-snapshot/main.pdf) alongside the evidence below. The main text is eight pages and Limitations starts on page nine. Page references use the PDF page labels.
+
+| Review question | Where in the paper | What to inspect |
+| --- | --- | --- |
+| Can two graders load identical records and credit different answers? | §5.1, Table 3, Appendix B.1. On the 100 single replacements, Lighteval accepts the original answer and EvalScope the replacement. The English lm-eval task inherits an input that omits flagged questions. | [Native verdict masks](study/native_acceptance_masks.csv), [Redux alignment](study/redux_alignment.csv), [native grading instructions](NATIVE.md) |
+| How much do exclusion and changed keys affect the same predictions? | §§4–5, Tables 4–6. For 69 archived models, exclusion adds 1.37 percentage points on average. Revised acceptance adds 0.77 on 5,679 items with unchanged options. | [Stored grading changes](study/grading_changes.csv), [score reconstruction](SCORES.md), [subject and model checks](PANEL.md) |
+| How often could the inventory test competing keys? | Appendix B.4, Table 19. Among 124 cross-framework pairs, three expose both keys, with one identical-file pair. The mechanism-specific checks differ in eligibility and evidence. | [Task ledger](study/task_screen.csv), [opportunity screen](SECOND_CASE.md), [task verifier](reproduce/verify_tasks.py) |
+| What happened in independently built copies? | §6 and Appendix A.2. Five evaluation copies verifiably postdate a release with corrected answers. All five are GSM8K copies. | [Dated GSM8K records](study/dated_gsm8k.csv), [copy outcomes](study/post_outcomes.csv), [outcome verifier](reproduce/verify_outcomes.py) |
+| Can a separate answer file override corrected data? | §6 and Appendix B.13, Table 31. Swapping the MMMU answer file resolves the disagreement on the two tested replacements. | [MMMU probe verdicts](study/mmmu_probes.csv), [input reconstruction](MMMU.md) |
+| Do program tests change credit on fixed code? | §6 and Appendix B.12, Tables 29–30. The three-assertion control matches lm-eval. The later test conditions, extraction checks and timeouts have separate comparisons. | [MBPP+ instructions](MBPP.md), [paired programs](study/mbpp_paired.csv), [six additional archives](study/mbpp_extra.csv), [three Plus graders](study/plus_pairs.csv) |
+| How far does the translation tool's validation go? | Appendix B.8, Tables 25–26. The model-based checks estimate flag rates on proposed or written edits. The same source corrections were used during development. | [Copy tool experiments](COPIES.md), [candidate and write records](study/third_party_writes.json), [blinded checks](verification/translation-checks.json) |
+| Which parts can be rerun directly? | Appendix D, Tables 33–34. Separate stored-ledger verification from native replay with pinned public inputs. | [Reproduction guide](REPRODUCIBILITY.md), [CPU replay status](verification/README.md), [frozen archive hashes](submission-snapshot/SHA256SUMS.txt) |
+
+The central claims concern the grading rule and fixed predictions. Results on model agreement do not establish that proposed answer keys are correct. The inventory illustrates cases and eligible comparisons, with no prevalence estimate from the single identical-file case.

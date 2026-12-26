@@ -1,0 +1,55 @@
+{
+  "flagged_by_all": [
+    [
+      "okapi",
+      "es",
+      "virology/130"
+    ],
+    [
+      "okapi",
+      "kn",
+      "virology/64"
+    ]
+  ],
+  "flagged_reference_matches": 21,
+  "flagged_source_items": 15,
+  "pairs": {
+    "neardup": 150,
+    "option": 150,
+    "withheld": 1390,
+    "written": 2354
+  },
+  "table": {
+    "api": {
+      "missed_option": 0,
+      "missed_row": 0,
+      "withheld_flags": 41,
+      "withheld_pct": 2.95,
+      "written_flags": 6,
+      "written_pct": 0.25
+    },
+    "cli": {
+      "missed_option": 0,
+      "missed_row": 1,
+      "withheld_flags": 58,
+      "withheld_pct": 4.17,
+      "written_flags": 12,
+      "written_pct": 0.51
+    },
+    "gpt": {
+      "missed_option": 12,
+      "missed_row": 1,
+      "withheld_flags": 56,
+      "withheld_pct": 4.03,
+      "written_flags": 10,
+      "written_pct": 0.42
+    }
+  },
+  "written_by_number_of_flags": {
+    "0": 2333,
+    "1": 16,
+    "2": 3,
+    "3": 2
+  },
+  "written_flagged": 21
+}

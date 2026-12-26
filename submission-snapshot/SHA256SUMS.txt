@@ -1,0 +1,3 @@
+672e9a055bc7edb0f6b12cd7422c8b8535d96f8e796bedd8386739bd4a411afc  errata-lint-code.zip
+44ce8c3d790cecd640ce288c3009dd95b7b98d6b86ac95ba7d27086987ac05f7  errata-lint-data.zip
+fbfc96fabd299794adfdb146a508253ec1e881482baeb3b3b2ceae50c7b4f3a3  main.pdf
