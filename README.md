@@ -1,6 +1,6 @@
 # Do Benchmark Corrections Propagate? Tracing Published Fixes from Dataset Copies to Grading Decisions
 
-Read [CODEX.md](CODEX.md) for the two research questions, the paper structure and the numerical checks. The core analysis isolates filtering and answer acceptance on fixed model predictions.
+Read the [paper](manuscript/main.pdf) or start with the [reproduction guide](release/README.md). The audit traces which questions each evaluator includes and which answers it credits. It then measures how each decision affects scores on fixed predictions.
 
 The [MMMU check](release/MMMU.md) traces two corrected keys from a shared validation split to two graders. Updating only the separate answer file used by InternVL restores agreement with SGLang on both questions. The kit includes an offline check and an optional reconstruction from pinned public files.
 
@@ -24,7 +24,7 @@ python release/build_release.py --out dist/errata-lint-code.zip
 uv run --no-project --with-requirements release/requirements-lint.txt python -m pytest -q release artifact/code/test_errata_lint.py
 ```
 
-The manuscript submission file is `manuscript/main.pdf` alone. Keep the software ZIP separate. Do not upload a repository or manuscript folder dump. In particular, exclude suggestions.md, review folders, internal notes, local paths, TeX logs, .fls and .fdb_latexmk files. The private handover includes identifying metadata and licensed data. The public ZIP omits third-party benchmark text, pre-compiled third-party correction annotations, patched copies, API transcripts, model outputs and the personal-copy lookup; `reproduce/hydrate_records.py` reconstructs the canonical items and all 9,618 patch records locally from pinned public releases.
+For submission, use the [manuscript PDF](manuscript/main.pdf) and the separate software and data supplements. The ZIP in `dist/` is an earlier build. Use the command above to rebuild from the current manifest. The reproducibility kit omits third-party benchmark text, original annotations, patched copies, API transcripts, raw model responses and the personal-copy lookup. The [record reconstruction script](release/reproduce/hydrate_records.py) rebuilds the canonical items and all 9,618 patch records locally from pinned public releases.
 
 For the final local review, set `ERRATA_ARCHIVE` to the absolute path of the private `artifact/` containing `data/` and `results/`. When this variable is set, both number generators treat that directory as read-only. With a data-complete checkout, use the local `artifact/`. The number generator uses checked-in census, Lite and Swiss AI summaries when those follow-ups are absent from the old snapshot. The checked-in Appendix C macros can be regenerated with `python artifact/code/make_lineage_numbers.py` when the archive also contains the full Harrier and MEXMA runs. Local model template IDs `t1` and `t2` correspond to the subject heading and letter instruction, respectively.
 
@@ -120,7 +120,7 @@ Figure 1 includes modified OpenMoji 15.1 artwork (https://openmoji.org), CC BY-S
 
 ## Obtaining and verifying the complete snapshot
 
-The private Git repository contains the manuscript, scientific code, dependency specifications, this README, the exact root review, and the complete payload manifest. Bulk `artifact/data/` and `artifact/results/` are stored in the private GitHub release `handover-2026-11-29` and in the identical complete handover ZIP on the project's shared Drive. They are deliberately not ordinary Git blobs. A Git clone alone is not the data-complete snapshot.
+This review repository contains the manuscript, code, analysis records and reproduction materials. The original private archive also contains `artifact/data/` and `artifact/results/`. Access to that archive is separate. The checksums in `SHA256SUMS.txt` apply to the original archive only.
 
 Download all release assets with GitHub CLI authenticated to an account granted repository access:
 
@@ -145,7 +145,7 @@ Alternatively download the complete `.zip` from Drive and extract it directly. R
 
 The archived snapshot is distributed privately. The [code license](#code-license) applies only to the project software and its accompanying documentation. Preserve upstream license and attribution conditions. Dataset cards and upstream license/readme documents needed for attribution are retained as `.txt` where originally Markdown. Dataset/source metadata, pinned revisions and the manifest are the starting point for any later public release review.
 
-In the original snapshot, the Markdown files were the root README and review. Other reviews, audits, plans, internal notes, chat/revision records, Git histories, environments, machine logs, authentication/config files and build debris are excluded. Scientific measurements such as harness/key agreement analyses are retained: these are research evidence, not internal review reports. The root review is simulated AI feedback, not human peer review or a conference decision.
+The reproduction guide identifies which checks use the supplied records and which require separate inputs.
 
 Figure 1 is intentionally static: its final PDF and LaTeX inclusion remain, while its dedicated generators, raw artwork/fonts/icons, intermediate renders and figure-only data are excluded. Shared scientific data remain available for independent analysis. Updating results does not refresh Figure 1; verify the graphic against the regenerated results before reusing it.
 
@@ -161,7 +161,7 @@ All retained data/result files were inventoried (31,279 before the added runtime
 
 After using the saved aggregate runtime, every generated manuscript macro matched the original byte-for-byte.
 
-Final clean latexmk builds succeeded for both projects, and extracted text matched each original manuscript PDF. First-page rendering was visually checked. Root review.md was preserved byte-for-byte.
+Final clean latexmk builds succeeded for both projects, and extracted text matched each original manuscript PDF. First-page rendering was visually checked.
 
 ## Restore check in a clean CPU environment
 

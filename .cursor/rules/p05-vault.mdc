@@ -1,6 +1,0 @@
----
-description: P05 ERRATA shared vault startup and session handoff
-alwaysApply: true
----
-
-Read the repository-root AGENTS.md before substantive work and follow its shared vault startup and session handoff instructions. Load the P05-ERRATA context from D:/Obisidiant vault. Before the final answer after substantive work, save this session's handoff in the vault using its coordination protocol.
