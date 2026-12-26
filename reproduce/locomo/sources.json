@@ -1,0 +1,62 @@
+{
+  "flags_first": {
+    "url": "https://raw.githubusercontent.com/dial481/locomo-audit/ded8d0f08903d72b5a5eeda4fee5ced76126e7bc/errors.json",
+    "sha256": "f298ef46263fada20688a1d672be37d4f488c6da3b19343eea55ae5c1b5fe55e"
+  },
+  "original": {
+    "url": "https://raw.githubusercontent.com/snap-research/locomo/3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376/data/locomo10.json",
+    "sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4"
+  },
+  "narva": {
+    "url": "https://huggingface.co/datasets/Hagras87/narva-memory-bench-locomo/resolve/35528430c22c64c8bfc89034af5b0c2add2350d1/summary.json",
+    "sha256": "7443c427699dbcce5f8cd3564446cf92be9e5bcb226c8683e1310b5305a3dbb2"
+  },
+  "memanto": {
+    "url": "https://huggingface.co/datasets/moorcheh/memanto-locomo-results/resolve/f7981bfc7217f6b3a71148517493468f3dcfb497/README.md",
+    "sha256": "d37b60b5c02b1f0498f1c24586e979930e25a450c935d7f74b5a69c961aa2daa"
+  },
+  "caura0": {
+    "url": "https://raw.githubusercontent.com/caura-ai/caura-locomo/c55d3a3fe8df01533690c7f2e6874e6a0e67c9be/outputs/uniform/results.json",
+    "sha256": "003e342ed6c36f70bc8e53dccdc4b59bfe0a2a7427dc7e9ccadf46a409fd50d4"
+  },
+  "caura1": {
+    "url": "https://raw.githubusercontent.com/caura-ai/caura-locomo/c55d3a3fe8df01533690c7f2e6874e6a0e67c9be/outputs/uniform/results_judge_gpt-4o.json",
+    "sha256": "bb5e01f232f332fca9ce18a786875d0d2d52ba5eb00c93a1ebfd49b5e16c78d7"
+  },
+  "narva_baseline": {
+    "url": "https://huggingface.co/datasets/Hagras87/narva-memory-bench-locomo/resolve/35528430c22c64c8bfc89034af5b0c2add2350d1/answers_baseline.json",
+    "sha256": "6fed4db1a4414c192f1dd658b70e16e07dc79e1b70ff2a54f186abcb88df06b7"
+  },
+  "narva_fullcontext": {
+    "url": "https://huggingface.co/datasets/Hagras87/narva-memory-bench-locomo/resolve/35528430c22c64c8bfc89034af5b0c2add2350d1/answers_fullcontext.json",
+    "sha256": "60b9ad22a48fe03ed50f25cef66282feaa71ad0c0a435c9db1579ee3666a80c3"
+  },
+  "narva_graphiti": {
+    "url": "https://huggingface.co/datasets/Hagras87/narva-memory-bench-locomo/resolve/35528430c22c64c8bfc89034af5b0c2add2350d1/answers_graphiti.json",
+    "sha256": "90dd190667c4f9216c8285ee2ac9bce4f723d674c4c8fa727194ee89c849a0b9"
+  },
+  "narva_mem0": {
+    "url": "https://huggingface.co/datasets/Hagras87/narva-memory-bench-locomo/resolve/35528430c22c64c8bfc89034af5b0c2add2350d1/answers_mem0.json",
+    "sha256": "cff68af870a44fe08d23bcc622297b330e3db54520742f48bb85b2b89435c849"
+  },
+  "memanto_1": {
+    "url": "https://huggingface.co/datasets/moorcheh/memanto-locomo-results/resolve/f7981bfc7217f6b3a71148517493468f3dcfb497/data/ablation_1-00000-of-00001.parquet",
+    "sha256": "17639e69248a5f8a1e91cf179cc0752fa7ba4a6da71684c1343f2296773fcaa8"
+  },
+  "memanto_2": {
+    "url": "https://huggingface.co/datasets/moorcheh/memanto-locomo-results/resolve/f7981bfc7217f6b3a71148517493468f3dcfb497/data/ablation_2-00000-of-00001.parquet",
+    "sha256": "825560ef388d61c9f9807b6d01cbbbc7a0d197ac49b564bebe4f8380fcdcf162"
+  },
+  "memanto_3": {
+    "url": "https://huggingface.co/datasets/moorcheh/memanto-locomo-results/resolve/f7981bfc7217f6b3a71148517493468f3dcfb497/data/ablation_3-00000-of-00001.parquet",
+    "sha256": "6f4b75352626097af4e2ce5cbb29dc22fe068e80e89544aff79a85162c7de703"
+  },
+  "memanto_4": {
+    "url": "https://huggingface.co/datasets/moorcheh/memanto-locomo-results/resolve/f7981bfc7217f6b3a71148517493468f3dcfb497/data/ablation_4-00000-of-00001.parquet",
+    "sha256": "9d84265ffc512a12d0aa4992f82cf1529ca43915a0bedd15309acd951e51caff"
+  },
+  "memanto_5": {
+    "url": "https://huggingface.co/datasets/moorcheh/memanto-locomo-results/resolve/f7981bfc7217f6b3a71148517493468f3dcfb497/data/ablation_5-00000-of-00001.parquet",
+    "sha256": "54a098c2b5c4a90c4eff1fde9e692303ed64ab1cb2f4a912fab8e3e684243813"
+  }
+}

@@ -1,0 +1,9 @@
+demo,copy,edits,correct,incorrect,unresolved,skipped,precision,range_low,range_high
+MMLU-Pro --joint-only,TIGER-Lab/MMLU-Pro,31,31,0,0,1,1.0,1.0,1.0
+MMLU-Pro --upheld-after-tiebreak,TIGER-Lab/MMLU-Pro,36,36,0,0,3,1.0,1.0,1.0
+GSM8K gsm8kx DE,Eurolingua/gsm8kx DE,120,120,0,0,0,1.0,1.0,1.0
+TruthfulQA HF generation,truthfulqa/truthful_qa generation,31,30,1,0,0,0.9677,0.9677,0.9677
+HumanEval,openai/openai_humaneval,164,164,0,0,0,1.0,1.0,1.0
+MBPP,google-research-datasets/mbpp full/test,239,239,0,0,0,1.0,1.0,1.0
+HellaSwag,Rowan/hellaswag validation,8517,8517,0,0,0,1.0,1.0,1.0
+BBH object_counting,SaylorTwift/bbh object_counting,10,10,0,0,0,1.0,1.0,1.0

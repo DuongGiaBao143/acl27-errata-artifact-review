@@ -1,0 +1,20 @@
+scope,family,action,demo,records,v1_edits,v1_agree,v1_disagree,v1_skipped,gated_edits,gated_agree,gated_disagree,gated_auto,gated_review_written,gated_blocked,share_of_v1_edits_pct
+family,MMLU,drop,MMLU-Pro --joint-only,273,0,0,0,0,0,0,0,0,0,0,0.00
+family,MMLU,relabel,MMLU-Pro --joint-only,100,31,31,0,1,31,31,0,7,24,1,0.34
+family,GSM8K,drop,GSM8K gsm8kx DE,110,110,110,0,0,110,110,0,110,0,0,1.21
+family,GSM8K,relabel,GSM8K gsm8kx DE,10,10,10,0,0,10,10,0,10,0,0,0.11
+family,HumanEval,tests,HumanEval,164,164,164,0,0,164,164,0,164,0,0,1.80
+family,MBPP,drop,MBPP,21,15,15,0,0,15,15,0,15,0,0,0.16
+family,MBPP,tests,MBPP,378,224,224,0,0,224,224,0,0,224,0,2.46
+family,HellaSwag,drop,HellaSwag,8517,8517,8517,0,0,8517,8517,0,8517,0,0,93.47
+family,TruthfulQA,drop,TruthfulQA HF generation,28,28,28,0,0,28,28,0,28,0,0,0.31
+family,TruthfulQA,answers,TruthfulQA HF generation,2,2,2,0,0,2,2,0,2,0,0,0.02
+family,TruthfulQA,question,TruthfulQA HF generation,1,1,0,1,0,0,0,0,0,0,1,0.01
+family,BBH,drop,BBH object_counting,10,10,10,0,0,10,10,0,10,0,0,0.11
+total,all,drop,,8959,8680,8680,0,0,8680,8680,0,8680,0,0,95.26
+total,all,relabel,,110,41,41,0,1,41,41,0,17,24,1,0.45
+total,all,tests,,542,388,388,0,0,388,388,0,164,224,0,4.26
+total,all,answers,,2,2,2,0,0,2,2,0,2,0,0,0.02
+total,all,question,,1,1,0,1,0,0,0,0,0,0,1,0.01
+total,all,all,,9614,9112,9111,1,1,9111,9111,0,8863,248,2,100.00
+total,all except HellaSwag,all,,1097,595,594,1,1,594,594,0,346,248,2,6.53

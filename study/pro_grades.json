@@ -1,0 +1,4634 @@
+{
+  "items": {
+    "3011": {
+      "choices": 10,
+      "input_sha256": "357230d7173fa48b03470fd13dfbea87e76acd56890e0dae5337bacdc89733c8",
+      "multiplicity": 1,
+      "new": "I",
+      "old": "B",
+      "question_sha256": "f162815aaf9e5b3489ba9d91b95e9180f65367776f3d958b3b44f744d86bd8a0",
+      "source": "stemez-Genetics"
+    },
+    "6045": {
+      "choices": 8,
+      "input_sha256": "f8165b527af5d7569de3fd1f9e73d9bb1d4bca53137df476bb19758908e5fb1b",
+      "multiplicity": 1,
+      "new": "D",
+      "old": "E",
+      "question_sha256": "128392176cdd7f63e66b73e5179abb02b8c4fe12afd58084239284fd936acbb6",
+      "source": "ori_mmlu-professional_medicine"
+    },
+    "6248": {
+      "choices": 10,
+      "input_sha256": "8742850a0fa2f45bc59646cba205bc45113bcdc5f87cf68391f2bb1765ca69f5",
+      "multiplicity": 2,
+      "new": "I",
+      "old": "H",
+      "question_sha256": "a1dbae2123c5d7cb02f7a34bf9e1c3505120c5f6ce8d91eed855c5b28b7eb538",
+      "source": "ori_mmlu-professional_medicine"
+    },
+    "6252": {
+      "choices": 10,
+      "input_sha256": "5a1dd73a3bd59b30cb9e09b468fcd5aa3e20a55aad0a1d90e821764608cb1b13",
+      "multiplicity": 2,
+      "new": "D",
+      "old": "H",
+      "question_sha256": "145fe7a9bbc836fedfee2b237076868001815431be7c3bebafc02cb9f6adf2c2",
+      "source": "ori_mmlu-professional_medicine"
+    },
+    "6307": {
+      "choices": 10,
+      "input_sha256": "d01349d473b5aeb02575373f80ca84c6277791564a2ceaa0607032e9fdc21043",
+      "multiplicity": 1,
+      "new": "C",
+      "old": "J",
+      "question_sha256": "d568a242f72c3cf38440874971a4ee380c4122dbac98f6d2bc230c9bd7c9b9cc",
+      "source": "ori_mmlu-professional_medicine"
+    },
+    "6308": {
+      "choices": 10,
+      "input_sha256": "3b296af2871b6cc7ea73aa3a695f32d7223856bb8e93b50c5933b3f7b0b331fb",
+      "multiplicity": 1,
+      "new": "D",
+      "old": "I",
+      "question_sha256": "69ffd322b5e436322c7f7f5db762b7c51152382d3d9a1a78b265b22817ffe3bf",
+      "source": "ori_mmlu-professional_medicine"
+    },
+    "6432": {
+      "choices": 10,
+      "input_sha256": "d9589a412f649eb6102f5c9b5a801ab628ebcb4a289ecca3cc3e60c30228975a",
+      "multiplicity": 1,
+      "new": "F",
+      "old": "J",
+      "question_sha256": "812ab4e6e8ad29878bd8b6c10e7f7088fb65e68941bbd0e940380ff373292509",
+      "source": "ori_mmlu-professional_medicine"
+    },
+    "6491": {
+      "choices": 10,
+      "input_sha256": "a14152eb6221f8430e2ceb5c5b12083e2e9013c73013628ce894dbd05e3b6673",
+      "multiplicity": 1,
+      "new": "G",
+      "old": "F",
+      "question_sha256": "519f328362d2b8145c90f1087d1370ec1707fd7eb60512ff6b78e9a603ca82f3",
+      "source": "ori_mmlu-professional_medicine"
+    },
+    "6493": {
+      "choices": 10,
+      "input_sha256": "c390a9e2f04f64643069891de273875ea3f8d3b271e563ac39036529b85e12ca",
+      "multiplicity": 2,
+      "new": "D",
+      "old": "I",
+      "question_sha256": "823d9d96e461b3898f0c7c2c1322397e2e9cbeef43f7f28f8ee197fed23ecea5",
+      "source": "ori_mmlu-professional_medicine"
+    },
+    "6501": {
+      "choices": 10,
+      "input_sha256": "c9b1d07ad9159be79e974a4b347e98d2b76864b80505dbd76c736aa938218f79",
+      "multiplicity": 2,
+      "new": "B",
+      "old": "E",
+      "question_sha256": "21340def506a5afb43ae6d26c5cd1ea17acb029a06c0de01dd04008248c3d073",
+      "source": "ori_mmlu-professional_medicine"
+    },
+    "6503": {
+      "choices": 10,
+      "input_sha256": "4fca1298e9fa70256494d36b333563577a0319cca2be2f91b1fd96592f7c8736",
+      "multiplicity": 2,
+      "new": "C",
+      "old": "F",
+      "question_sha256": "08dffcf42f06e967ba647d3f67b1634340434c591e384c3ece0c138c8fae18df",
+      "source": "ori_mmlu-professional_medicine"
+    },
+    "6550": {
+      "choices": 10,
+      "input_sha256": "bd4a6344fca7358251f34bc72d4b1c4f1896b71dfd929438e62d762a299b04ac",
+      "multiplicity": 2,
+      "new": "C",
+      "old": "A",
+      "question_sha256": "0610c25c8c89ce96c6ce23b7aa84c409a02b869b88823260a3f0b7c27dbc6f11",
+      "source": "ori_mmlu-professional_medicine"
+    },
+    "6611": {
+      "choices": 10,
+      "input_sha256": "a1a4330b768fedaf5609352ed15b42124e79e6b7075dad4ead09c7c23a440a69",
+      "multiplicity": 1,
+      "new": "E",
+      "old": "B",
+      "question_sha256": "bb88b1b52b22bca254964ac53d7edbc5e14ba04a89f6ad2d8a5100c8ca8444fc",
+      "source": "ori_mmlu-professional_medicine"
+    },
+    "6672": {
+      "choices": 10,
+      "input_sha256": "92f8ecde89cb97cf02213d19bc29d74168dc1db07b3b9ecdc085ad84d920a973",
+      "multiplicity": 2,
+      "new": "D",
+      "old": "C",
+      "question_sha256": "051155fc051e2efddb0adc190792b920c9c6ef1be336d2ce3f534437bd8c6124",
+      "source": "ori_mmlu-professional_medicine"
+    }
+  },
+  "leaderboard": {
+    "GPT-4o (2024-08-06)": {
+      "counts": {
+        "biology": [
+          640,
+          717
+        ],
+        "business": [
+          632,
+          789
+        ],
+        "chemistry": [
+          823,
+          1132
+        ],
+        "computer science": [
+          321,
+          410
+        ],
+        "economics": [
+          689,
+          844
+        ],
+        "engineering": [
+          536,
+          969
+        ],
+        "health": [
+          622,
+          818
+        ],
+        "history": [
+          279,
+          381
+        ],
+        "law": [
+          649,
+          1101
+        ],
+        "math": [
+          1073,
+          1351
+        ],
+        "other": [
+          735,
+          924
+        ],
+        "philosophy": [
+          351,
+          499
+        ],
+        "physics": [
+          975,
+          1299
+        ],
+        "psychology": [
+          660,
+          798
+        ],
+        "total": [
+          8985,
+          12032
+        ]
+      },
+      "fallback_hits": [],
+      "missing_by_subject": {},
+      "missing_ids": [],
+      "new_correct": 8992,
+      "nulls": 66,
+      "old_correct": 8985
+    },
+    "Gemini-3.1-Pro": {
+      "counts": {
+        "biology": [
+          687,
+          717
+        ],
+        "business": [
+          736,
+          789
+        ],
+        "chemistry": [
+          1043,
+          1132
+        ],
+        "computer science": [
+          384,
+          410
+        ],
+        "economics": [
+          788,
+          844
+        ],
+        "engineering": [
+          841,
+          963
+        ],
+        "health": [
+          705,
+          818
+        ],
+        "history": [
+          326,
+          381
+        ],
+        "law": [
+          942,
+          1100
+        ],
+        "math": [
+          1290,
+          1351
+        ],
+        "other": [
+          825,
+          924
+        ],
+        "philosophy": [
+          451,
+          499
+        ],
+        "physics": [
+          1206,
+          1294
+        ],
+        "psychology": [
+          733,
+          798
+        ],
+        "total": [
+          10957,
+          12020
+        ]
+      },
+      "fallback_hits": [
+        1966
+      ],
+      "missing_by_subject": {
+        "engineering": 6,
+        "law": 1,
+        "physics": 5
+      },
+      "missing_ids": [
+        1504,
+        9622,
+        9723,
+        9773,
+        10203,
+        10284,
+        11539,
+        11639,
+        12056,
+        12118,
+        12190,
+        12237
+      ],
+      "new_correct": 10957,
+      "nulls": 17,
+      "old_correct": 10958
+    }
+  },
+  "native": {
+    "evalscope": {
+      "masks": {
+        "3373e0b": {
+          "3011": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6045": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "6248": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "6252": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "6307": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "6308": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "6432": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "6491": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6493": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "6501": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6503": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6550": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6611": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6672": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "b189ec7": {
+          "3011": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "6045": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6248": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "6252": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6307": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6308": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6432": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6491": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "6493": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6501": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6503": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6550": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6611": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6672": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "warm": {
+          "3011": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6045": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "6248": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "6252": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "6307": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "6308": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "6432": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "6491": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6493": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "6501": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6503": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6550": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6611": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6672": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "provenance": {
+        "environment": {
+          "datasets": "4.8.4",
+          "numpy": "2.5.5",
+          "pandas": "3.1.2",
+          "pyarrow": "26.0.1",
+          "transformers": "4.57.6"
+        },
+        "executed_source_sha256": {
+          "evalscope.api.benchmark.adapters.default_data_adapter": "1118c0037878eda1cd74066efeb6ea96a19520b7df45eadb477c7f83c86ef793",
+          "evalscope.api.benchmark.adapters.multi_choice_adapter": "5952c9e2141734b59ec985c1f61d86b3740401f1239079c3e647abe69a03d912",
+          "evalscope.api.dataset.hub": "c375906df85d85f3ea5e5ba227f825cb2ac9deec9e58909b23a17658361cfd9f",
+          "evalscope.api.dataset.loader": "50da8d06bfa0762694458b700a80d9eba53ccab3dd76f5ceb9c43ca36d4089bf",
+          "evalscope.benchmarks.mmlu_pro.mmlu_pro_adapter": "e182349823801c43455ef3b61da090a7fa527b04cbe353f12438f750b7816435",
+          "evalscope.metrics.nlp.metrics": "328a694bb4496619db6c75a82ed27647c234111bbf3c1dcc988877c7eaf45cf9"
+        },
+        "pinned_source_modules_verified": true,
+        "revision": "fb61a8ddb4127e56162873d3c3bf1a6293e68ea1",
+        "version": "0.0.0.dev0"
+      }
+    },
+    "lighteval": {
+      "masks": {
+        "3373e0b": {
+          "3011": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6045": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "6248": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "6252": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "6307": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "6308": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "6432": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "6491": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6493": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "6501": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6503": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6550": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6611": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6672": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "b189ec7": {
+          "3011": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "6045": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6248": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "6252": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6307": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6308": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6432": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6491": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "6493": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6501": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6503": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6550": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6611": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "6672": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "provenance": {
+        "environment": {
+          "datasets": "4.5.0",
+          "numpy": "2.5.5",
+          "pandas": "3.1.2",
+          "pyarrow": "26.0.1",
+          "torch": "2.8.0+cpu",
+          "transformers": "4.57.6"
+        },
+        "executed_source_sha256": {
+          "lighteval.metrics.dynamic_metrics": "41a10b9fe292a223c1a0c8f28ebe6c348a0f65981aa9bcbeb5a52edbfd3abca6",
+          "lighteval.metrics.utils.metric_utils": "d0c96e1537c59e52d39426b4ef7d7306c37e1d32a0fcccfa7e2fa1472bc622ac",
+          "lighteval.tasks.lighteval_task": "6268e843e28848050de11d264caa06fa1391dfd70ef6bfc7df764423969bd9c4",
+          "lighteval.tasks.tasks.mmlu_pro": "29cc82839af6a996260bc8bd6d99452f55babf32a1e920d7b15f206ef01a5cc9"
+        },
+        "pinned_source_modules_verified": true,
+        "revision": "b97a6533bec22c4184b88526366fdf5d73d502c9",
+        "version": "0.13.1.dev0"
+      }
+    }
+  },
+  "outputs": {
+    "model_outputs_DeepSeek-Coder-V2_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        -1,
+        false
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        -1,
+        true
+      ],
+      "6308": [
+        "old",
+        1,
+        false
+      ],
+      "6432": [
+        "old",
+        0,
+        false
+      ],
+      "6491": [
+        "old",
+        0,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        1,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_Llama-2-13b-hf_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        0,
+        false
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        -1,
+        false
+      ],
+      "6307": [
+        "old",
+        0,
+        false
+      ],
+      "6308": [
+        "old",
+        0,
+        false
+      ],
+      "6432": [
+        "old",
+        0,
+        false
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        0,
+        false
+      ],
+      "6503": [
+        "old",
+        null,
+        false
+      ],
+      "6550": [
+        "old",
+        0,
+        false
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_Llama-2-70b-hf_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        1,
+        true
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        0,
+        false
+      ],
+      "6308": [
+        "old",
+        0,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_Llama-2-7b-hf_5shots.zip": {
+      "3011": [
+        "old",
+        0,
+        false
+      ],
+      "6045": [
+        "old",
+        0,
+        false
+      ],
+      "6248": [
+        "old",
+        0,
+        false
+      ],
+      "6252": [
+        "old",
+        0,
+        false
+      ],
+      "6307": [
+        "old",
+        0,
+        false
+      ],
+      "6308": [
+        "old",
+        0,
+        false
+      ],
+      "6432": [
+        "old",
+        0,
+        false
+      ],
+      "6491": [
+        "old",
+        0,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        -1,
+        true
+      ],
+      "6503": [
+        "old",
+        1,
+        false
+      ],
+      "6550": [
+        "old",
+        0,
+        false
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_Meta-Llama-3-70B-Instruct_5shots.zip": {
+      "3011": "different_input",
+      "6045": "different_input",
+      "6248": "different_input",
+      "6252": "different_input",
+      "6307": "different_input",
+      "6308": "different_input",
+      "6432": "different_input",
+      "6491": "different_input",
+      "6493": "different_input",
+      "6501": "different_input",
+      "6503": "different_input",
+      "6550": "different_input",
+      "6611": "different_input",
+      "6672": "different_input"
+    },
+    "model_outputs_Meta-Llama-3-70B_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        -1,
+        false
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        1,
+        false
+      ],
+      "6308": [
+        "old",
+        0,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_Meta-Llama-3-8B-Instruct_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        null,
+        false
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        0,
+        false
+      ],
+      "6308": [
+        "old",
+        1,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        0,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        1,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_Meta-Llama-3-8B_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        0,
+        false
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        -1,
+        false
+      ],
+      "6307": [
+        "old",
+        0,
+        false
+      ],
+      "6308": [
+        "old",
+        0,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        0,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_Meta-Llama-3_1-70B-Instruct_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        1,
+        true
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        1,
+        false
+      ],
+      "6308": [
+        "old",
+        1,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        -1,
+        true
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        -1,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_Meta-Llama-3_1-70B_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        -1,
+        false
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        1,
+        false
+      ],
+      "6308": [
+        "old",
+        1,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        0,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_Meta-Llama-3_1-8B-Instruct_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        0,
+        false
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        -1,
+        false
+      ],
+      "6307": [
+        "old",
+        0,
+        false
+      ],
+      "6308": [
+        "old",
+        1,
+        false
+      ],
+      "6432": [
+        "old",
+        0,
+        false
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        0,
+        false
+      ],
+      "6503": [
+        "old",
+        1,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_Meta-Llama-3_1-8B_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        0,
+        false
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        0,
+        false
+      ],
+      "6307": [
+        "old",
+        0,
+        false
+      ],
+      "6308": [
+        "old",
+        0,
+        false
+      ],
+      "6432": [
+        "old",
+        0,
+        false
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        1,
+        false
+      ],
+      "6550": [
+        "old",
+        0,
+        false
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        0,
+        false
+      ]
+    },
+    "model_outputs_Mistral-7B-Instruct-v0.1_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        null,
+        false
+      ],
+      "6248": [
+        "old",
+        0,
+        false
+      ],
+      "6252": [
+        "old",
+        0,
+        false
+      ],
+      "6307": [
+        "old",
+        0,
+        false
+      ],
+      "6308": [
+        "old",
+        0,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        null,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        -1,
+        false
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        0,
+        true
+      ]
+    },
+    "model_outputs_Mistral-7B-Instruct-v0.2_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        0,
+        false
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        0,
+        false
+      ],
+      "6308": [
+        "old",
+        1,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        -1,
+        true
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        0,
+        true
+      ]
+    },
+    "model_outputs_Mistral-7B-v0.1_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        0,
+        false
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        0,
+        false
+      ],
+      "6307": [
+        "old",
+        0,
+        false
+      ],
+      "6308": [
+        "old",
+        0,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        0,
+        false
+      ],
+      "6503": [
+        "old",
+        null,
+        false
+      ],
+      "6550": [
+        "old",
+        0,
+        false
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_Mistral-7B-v0.2-hf_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        0,
+        false
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        0,
+        false
+      ],
+      "6307": [
+        "old",
+        0,
+        false
+      ],
+      "6308": [
+        "old",
+        0,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        0,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        null,
+        false
+      ],
+      "6550": [
+        "old",
+        0,
+        false
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        0,
+        true
+      ]
+    },
+    "model_outputs_Mixtral-8x7B-Instruct-v0.1_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        1,
+        true
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        0,
+        false
+      ],
+      "6307": [
+        "old",
+        1,
+        false
+      ],
+      "6308": [
+        "old",
+        -1,
+        true
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        null,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_Mixtral-8x7B-v0.1_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        1,
+        true
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        -1,
+        false
+      ],
+      "6307": [
+        "old",
+        1,
+        false
+      ],
+      "6308": [
+        "old",
+        0,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        0,
+        false
+      ],
+      "6503": [
+        "old",
+        1,
+        false
+      ],
+      "6550": [
+        "old",
+        0,
+        false
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_Phi-3-mini-4k-instruct_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        1,
+        true
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        -1,
+        false
+      ],
+      "6307": [
+        "old",
+        1,
+        false
+      ],
+      "6308": [
+        "old",
+        1,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        0,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        0,
+        false
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_Qwen1.5-110B_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        1,
+        true
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        0,
+        false
+      ],
+      "6308": [
+        "old",
+        1,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        -1,
+        true
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        0,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        0,
+        false
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_Qwen1.5-14B-Chat_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        0,
+        false
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        0,
+        false
+      ],
+      "6308": [
+        "old",
+        null,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        0,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        null,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        0,
+        false
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_Qwen1.5-72B-Chat_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        null,
+        false
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        -1,
+        false
+      ],
+      "6307": [
+        "old",
+        null,
+        false
+      ],
+      "6308": [
+        "old",
+        1,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        null,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        1,
+        false
+      ],
+      "6550": [
+        "old",
+        null,
+        false
+      ],
+      "6611": [
+        "old",
+        -1,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_Qwen1.5-7B-Chat_5shots.zip": {
+      "3011": [
+        "old",
+        0,
+        false
+      ],
+      "6045": [
+        "old",
+        null,
+        false
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        null,
+        false
+      ],
+      "6307": [
+        "old",
+        0,
+        false
+      ],
+      "6308": [
+        "old",
+        1,
+        false
+      ],
+      "6432": [
+        "old",
+        0,
+        false
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        null,
+        false
+      ],
+      "6501": [
+        "old",
+        null,
+        false
+      ],
+      "6503": [
+        "old",
+        1,
+        false
+      ],
+      "6550": [
+        "old",
+        0,
+        false
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        null,
+        false
+      ]
+    },
+    "model_outputs_Yi-34B_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        1,
+        true
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        -1,
+        false
+      ],
+      "6307": [
+        "old",
+        0,
+        false
+      ],
+      "6308": [
+        "old",
+        1,
+        false
+      ],
+      "6432": [
+        "old",
+        0,
+        false
+      ],
+      "6491": [
+        "old",
+        -1,
+        true
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        null,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        0,
+        false
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        0,
+        true
+      ]
+    },
+    "model_outputs_Yi-6B_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        0,
+        false
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        0,
+        false
+      ],
+      "6307": [
+        "old",
+        0,
+        false
+      ],
+      "6308": [
+        "old",
+        0,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        -1,
+        true
+      ],
+      "6503": [
+        "old",
+        1,
+        false
+      ],
+      "6550": [
+        "old",
+        0,
+        false
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_Yi-6b-Chat_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        0,
+        false
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        0,
+        false
+      ],
+      "6307": [
+        "old",
+        0,
+        false
+      ],
+      "6308": [
+        "old",
+        0,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        -1,
+        true
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        -1,
+        true
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        0,
+        false
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_arx_0314_5shots.json.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        1,
+        true
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        1,
+        false
+      ],
+      "6308": [
+        "old",
+        -1,
+        true
+      ],
+      "6432": [
+        "old",
+        0,
+        false
+      ],
+      "6491": [
+        "old",
+        -1,
+        true
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        -1,
+        true
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        -1,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_arx_3_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        1,
+        true
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        1,
+        false
+      ],
+      "6308": [
+        "old",
+        1,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        -1,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_c4ai-command-r-v01_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        0,
+        false
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        0,
+        false
+      ],
+      "6308": [
+        "old",
+        0,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        null,
+        false
+      ],
+      "6503": [
+        "old",
+        1,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        -1,
+        false
+      ],
+      "6672": [
+        "old",
+        0,
+        true
+      ]
+    },
+    "model_outputs_claude-3-5-haiku-20241022_5shots.json.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        1,
+        true
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        1,
+        false
+      ],
+      "6308": [
+        "old",
+        1,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        -1,
+        true
+      ],
+      "6493": [
+        "old",
+        -1,
+        true
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        1,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_claude-3-5-sonnet-20241022_5shots.json.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        1,
+        true
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        -1,
+        true
+      ],
+      "6308": [
+        "old",
+        1,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        -1,
+        true
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        -1,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_claude-3.5-sonnet_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        1,
+        true
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        1,
+        false
+      ],
+      "6308": [
+        "old",
+        -1,
+        true
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        -1,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_deepseek-chat-v2_5_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        -1,
+        false
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        1,
+        false
+      ],
+      "6308": [
+        "old",
+        1,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        0,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        1,
+        false
+      ],
+      "6550": [
+        "old",
+        0,
+        false
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_deepseek_5shots.zip": {
+      "3011": [
+        "old",
+        0,
+        false
+      ],
+      "6045": [
+        "old",
+        null,
+        false
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        null,
+        false
+      ],
+      "6307": [
+        "old",
+        null,
+        false
+      ],
+      "6308": [
+        "old",
+        1,
+        false
+      ],
+      "6432": [
+        "old",
+        null,
+        false
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        null,
+        false
+      ],
+      "6503": [
+        "old",
+        1,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        null,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_flash_0shots_00_35_03.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        1,
+        true
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        -1,
+        false
+      ],
+      "6307": [
+        "old",
+        1,
+        false
+      ],
+      "6308": [
+        "old",
+        0,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        -1,
+        true
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_gemini-1.5-flash-002_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        1,
+        true
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        -1,
+        false
+      ],
+      "6307": [
+        "old",
+        1,
+        false
+      ],
+      "6308": [
+        "old",
+        0,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        0,
+        false
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_gemini-1.5-pro-002_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        1,
+        true
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        0,
+        false
+      ],
+      "6308": [
+        "old",
+        -1,
+        true
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        -1,
+        true
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        1,
+        false
+      ],
+      "6550": [
+        "old",
+        0,
+        false
+      ],
+      "6611": [
+        "old",
+        -1,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_gemini-3.1-pro_5-shots.zip": {
+      "3011": [
+        "new",
+        1,
+        false
+      ],
+      "6045": [
+        "new",
+        1,
+        false
+      ],
+      "6248": [
+        "new",
+        0,
+        false
+      ],
+      "6252": [
+        "new",
+        1,
+        false
+      ],
+      "6307": [
+        "new",
+        -1,
+        false
+      ],
+      "6308": [
+        "new",
+        -1,
+        false
+      ],
+      "6432": [
+        "new",
+        1,
+        false
+      ],
+      "6491": [
+        "new",
+        -1,
+        false
+      ],
+      "6493": [
+        "new",
+        -1,
+        false
+      ],
+      "6501": [
+        "new",
+        -1,
+        false
+      ],
+      "6503": [
+        "new",
+        -1,
+        false
+      ],
+      "6550": [
+        "new",
+        1,
+        false
+      ],
+      "6611": [
+        "new",
+        0,
+        false
+      ],
+      "6672": [
+        "new",
+        0,
+        false
+      ]
+    },
+    "model_outputs_gemma-7b_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        0,
+        false
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        0,
+        false
+      ],
+      "6307": [
+        "old",
+        -1,
+        true
+      ],
+      "6308": [
+        "old",
+        0,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        0,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        0,
+        false
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        0,
+        true
+      ]
+    },
+    "model_outputs_gpt-4o-2024-08-06_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        1,
+        true
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        1,
+        false
+      ],
+      "6308": [
+        "old",
+        -1,
+        true
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        -1,
+        true
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        -1,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_gpt-4o-mini_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        1,
+        true
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        -1,
+        false
+      ],
+      "6307": [
+        "old",
+        1,
+        false
+      ],
+      "6308": [
+        "old",
+        1,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        -1,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_gpt4o(2024-05-13)_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        1,
+        true
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        1,
+        false
+      ],
+      "6308": [
+        "old",
+        1,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        -1,
+        true
+      ],
+      "6493": [
+        "old",
+        null,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        -1,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_iask_pro_5shots.json.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        1,
+        true
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        1,
+        false
+      ],
+      "6308": [
+        "old",
+        1,
+        false
+      ],
+      "6432": [
+        "old",
+        0,
+        false
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        -1,
+        true
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_jamba-1.5-large_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        1,
+        true
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        -1,
+        true
+      ],
+      "6308": [
+        "old",
+        1,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        -1,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_mathstral-7B_5shots.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        0,
+        false
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        0,
+        false
+      ],
+      "6307": [
+        "old",
+        0,
+        false
+      ],
+      "6308": [
+        "old",
+        0,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        0,
+        false
+      ],
+      "6611": [
+        "old",
+        0,
+        false
+      ],
+      "6672": [
+        "old",
+        0,
+        true
+      ]
+    },
+    "model_outputs_opus_2shots_00_37_14.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        1,
+        true
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        1,
+        false
+      ],
+      "6308": [
+        "old",
+        -1,
+        true
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        1,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        -1,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_sonnet-3.5_0shots_09_34_29.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        1,
+        true
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        1,
+        false
+      ],
+      "6308": [
+        "old",
+        1,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        0,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        -1,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    },
+    "model_outputs_sonnet_0shots_12_01_18.zip": {
+      "3011": [
+        "old",
+        1,
+        true
+      ],
+      "6045": [
+        "old",
+        1,
+        true
+      ],
+      "6248": [
+        "old",
+        1,
+        false
+      ],
+      "6252": [
+        "old",
+        1,
+        true
+      ],
+      "6307": [
+        "old",
+        1,
+        false
+      ],
+      "6308": [
+        "old",
+        1,
+        false
+      ],
+      "6432": [
+        "old",
+        1,
+        true
+      ],
+      "6491": [
+        "old",
+        1,
+        false
+      ],
+      "6493": [
+        "old",
+        1,
+        false
+      ],
+      "6501": [
+        "old",
+        1,
+        false
+      ],
+      "6503": [
+        "old",
+        1,
+        false
+      ],
+      "6550": [
+        "old",
+        1,
+        true
+      ],
+      "6611": [
+        "old",
+        -1,
+        false
+      ],
+      "6672": [
+        "old",
+        1,
+        false
+      ]
+    }
+  },
+  "summary": {
+    "archives_with_matches": 47,
+    "changes": {
+      "different_input": 14,
+      "gain": 391,
+      "genetics_gain": 44,
+      "genetics_unchanged": 3,
+      "linked": 658,
+      "loss": 64,
+      "null": 27,
+      "unchanged": 176,
+      "unique_gain": 173,
+      "unique_loss": 43,
+      "unique_unchanged": 103
+    },
+    "gemini": {
+      "gain": 5,
+      "loss": 6,
+      "unchanged": 3
+    },
+    "gpt4o": {
+      "gain": 10,
+      "loss": 3,
+      "unchanged": 1
+    },
+    "items": 14,
+    "options": 138,
+    "paired_with_gemini": {
+      "gain": 152,
+      "genetics_flips": 43,
+      "gpt4o_flips": 7,
+      "items": 10,
+      "loss": 28,
+      "old_files": 45,
+      "same": 187,
+      "unique_flips": 123
+    },
+    "published": {
+      "GPT-4o (2024-08-06)": [
+        8985,
+        12032
+      ],
+      "Gemini-3.1-Pro": [
+        10957,
+        12020
+      ]
+    },
+    "redux_overlap": {
+      "ok": 6
+    },
+    "unique": 7
+  }
+}

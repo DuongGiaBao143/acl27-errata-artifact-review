@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "kind": "offline_native_grader_contract_probe",
+  "base_revision": "6be9f94946cbd49cc62ac5436c9e609bd2bb6179",
+  "response_order": "ABCD",
+  "items": 5700,
+  "replacements": 100,
+  "multiple": 30,
+  "rewrites": 21,
+  "published_flagged": 219,
+  "ok": 5330,
+  "independent_mask_mismatches": 0,
+  "historical_mask_mismatches": 0,
+  "all_four_items": 5,
+  "fallback_items": 4,
+  "fallback_uids": [
+    "professional_law/1201",
+    "professional_law/625",
+    "professional_law/960",
+    "professional_law/562"
+  ],
+  "functions": {
+    "lighteval": {
+      "revision": "b97a6533bec22c4184b88526366fdf5d73d502c9",
+      "version": "0.13.1.dev0",
+      "executed_source_sha256": {
+        "lighteval.tasks.lighteval_task": "6268e843e28848050de11d264caa06fa1391dfd70ef6bfc7df764423969bd9c4",
+        "lighteval.tasks.tasks.mmlu_redux": "d1e5370f3ca3227f3a326d1fc8ca34753af54f2e9f59f8969d8dbd730dfac0b2",
+        "lighteval.metrics.utils.metric_utils": "d0c96e1537c59e52d39426b4ef7d7306c37e1d32a0fcccfa7e2fa1472bc622ac",
+        "lighteval.metrics.metrics_sample": "f3b087f13aa24da4ac61d468e823231153cc29acd20d6c155f22a6bdbe37fa75"
+      },
+      "environment": {
+        "datasets": "4.5.0",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "pyarrow": "26.0.1",
+        "torch": "2.8.0+cpu",
+        "transformers": "4.57.6"
+      },
+      "pinned_source_modules_verified": true,
+      "functions": [
+        "LightevalTask.download_dataset_worker",
+        "LightevalTask.eval_docs",
+        "mmlu_redux_2_prompt",
+        "Metric.compute_sample",
+        "LoglikelihoodAcc.compute",
+        "PassAtK.compute"
+      ],
+      "metrics": [
+        "acc",
+        "pass@k:k=1"
+      ]
+    },
+    "evalscope": {
+      "revision": "fb61a8ddb4127e56162873d3c3bf1a6293e68ea1",
+      "version": "0.0.0.dev0",
+      "executed_source_sha256": {
+        "evalscope.benchmarks.mmlu_redux.mmlu_redux_adapter": "0cb8bd7d43c891a9672ed6838b30aeda361c5e76e16361a30fcb2841b145d343",
+        "evalscope.api.benchmark.adapters.default_data_adapter": "1118c0037878eda1cd74066efeb6ea96a19520b7df45eadb477c7f83c86ef793",
+        "evalscope.api.benchmark.adapters.multi_choice_adapter": "5952c9e2141734b59ec985c1f61d86b3740401f1239079c3e647abe69a03d912",
+        "evalscope.api.dataset.hub": "c375906df85d85f3ea5e5ba227f825cb2ac9deec9e58909b23a17658361cfd9f",
+        "evalscope.metrics.nlp.metrics": "328a694bb4496619db6c75a82ed27647c234111bbf3c1dcc988877c7eaf45cf9"
+      },
+      "environment": {
+        "datasets": "4.8.4",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "pyarrow": "26.0.1",
+        "transformers": "4.57.6"
+      },
+      "functions": [
+        "get_benchmark",
+        "DefaultDataAdapter.load_dataset",
+        "DatasetHub.load",
+        "MMLUReduxAdapter.record_to_sample",
+        "DefaultDataAdapter.filter_prediction",
+        "MultiChoiceAdapter.extract_answer",
+        "MultiChoiceAdapter.match_score",
+        "DefaultDataAdapter.match_score",
+        "Accuracy.__call__"
+      ],
+      "verified_modelscope_files": 58,
+      "effective_metrics": [
+        {
+          "accuracy": {
+            "allow_inclusion": true
+          }
+        }
+      ],
+      "pinned_source_modules_verified": true
+    },
+    "lm_eval": {
+      "revision": "d6de81643928d653435c431bae19945d41d32520",
+      "version": "0.4.14.dev0",
+      "executed_source_sha256": {
+        "lm_eval.api.task": "4c25a4f1949488483b833ce4fcf91cfd3e066084a9ea00079c6879ae3ba95657",
+        "lm_eval.tasks._yaml_loader": "3ea637c454937df677ea662325a9f7cb08869fde29edfc26b44ff41be6127034",
+        "lm_eval.filters.extraction": "eb976bb36d5d3e93faafe6d065678e24b4474e78cd4fce1e730e2b8f49b9fda0",
+        "lm_eval.filters.selection": "5f8264dce91dd1282b84487d703e7e2bb11bef5fd6c93f91b4e51342a4fb76ab",
+        "lm_eval.api.metrics": "f4794761c3f53fc036336e79c65dca355ea26a8d4cb00b27155ea2ab4846dbb2"
+      },
+      "environment": {
+        "datasets": "4.5.0",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "pyarrow": "26.0.1",
+        "torch": "2.8.0+cpu",
+        "transformers": "4.57.6"
+      },
+      "functions": [
+        "load_yaml",
+        "ConfigurableTask.download",
+        "ConfigurableTask.test_docs",
+        "ConfigurableTask.doc_to_target",
+        "ConfigurableTask.apply_filters",
+        "RegexFilter.apply",
+        "TakeFirstFilter.apply",
+        "ConfigurableTask.process_results",
+        "exact_match_fn"
+      ],
+      "template_sha256": "d15bb38d898fd11fed7ccd00e300a0031ab65a6d69de4a77caef337a63db6866",
+      "subject_yaml_sha256": [
+        "b149ec4fad9e551a81a64c8081b39c1a9743b27fc929fdf323b2dc16e6bf9d4e",
+        "f7caccfa95746f0c3473dd1ac6082728e9cddeee9d9dedcab77c69193521da26",
+        "73a7f107db112556f1fc86cbad85618109448ee043ae9ea6f70b1e7fb5c34fac",
+        "7b2fced1749b818b6415bc139c8f5efbebe3a8a4a969abf9310c7a7044ff12ec",
+        "33601c6afecf8e30cbb50af5d7e64115b6fbce73346b971ffb5a4e0106b50bfc",
+        "1eccb8cf75779a50b0ed58577e0ce478da9eed6af78c3c2d649b73554371e50a",
+        "9b1335aef13225c97917356bd312d8bca27e7dde4874a1721cd10119297426fa",
+        "8d209df6ddc3571a7531efda7fa2e9c197d864fc70a40f374cfcfcfae251e4f7",
+        "9e3f7db5e7e1c3c9c9e1979f63ab87c76990a9f1bb8ce77c1f58d2ceb076f9d8",
+        "8bad6e968977cda59344b8ad739bc86f4e7640eb0eb9ad9931231a015af6dc56",
+        "9d96394462f5043a16a8d99db48e2e56fc49e28c6bbba97ee1c9e6f0f92ced73",
+        "a54e9f228d3568a41bb7bf2dcf8b92602718ddb9550a2327fbe4b31029ee9fa4",
+        "a031f3f695b6e018f1756ef5fcd07a12de941a39fd77dc59599bb4bb72037e05",
+        "c1ee9b9590bbabb03c707c4fd9880ff58de3dce0ed2028f8dcd3144eb946cdd7",
+        "c53264e283ea7c4eff9fb91ef672aca72919f4f4b38e08aa4daa6c4c830fecd8",
+        "cad272cf77fdc9cbb95943da107293a8d56217d0a5e1de141842893d39a357fe",
+        "fb6a1eb0bd5bdba4c313bfa0b5f5722768aee17ca25d121e6112600de345af1a",
+        "62ec483c5feb288b0fb8dd5b34ca3fce37cf384d9b182332d257cd151e6fee8f",
+        "d949ef601ac34378674033869f6503e86767dfcbf43980f1d96c25103806a2a5",
+        "540222158c17f5fddf268a4b91ead9b22da4e0e1f1edf411e570eede1bd825c3",
+        "b16ee8b80a4017fc6bee7741542f6c079381109619d5835aeb275fa8ff17e220",
+        "1d61fcd4d44817b272fd58aab0159bcfbb8ffd8aff4e56f3e81efd655178a31b",
+        "8da53ba3d8961e32453318f94407ff747467b1c8f401a324bb0d7087e62929a6",
+        "c32c2126eaeece7ca0b0262af5ad08ca03ea90e9c7e6194378ad1dd730dc50cf",
+        "d1d35d02869ec050e7dbbf13b44887031ea2b4084d9a74971f70449fb2379d85",
+        "2427ceda8c4eaafb3819dd9733cc290ddab202a3dad3e4405c7dbd5607321383",
+        "700320d5e9a5239968421648eccdf495ce61979b449af7a0a178d3e2b2f22e6f",
+        "8d23a3668bc4f46598dad3986d62c060503c4f944ac007909ade45d6eb57fc85",
+        "6e7220e218aa21b023dda518ccf1f189d1eea2ea74593c6084b5ea18915ac70a",
+        "b94f6b7b890f29096b46acfeab29990e9abea84516064cbe5a889fe001a1fe58",
+        "3b471cd8eedb1fca8922dd460b44343cd43670751c4f5c6fae4be6a1d0ba5f50",
+        "9bfdffb0e63a20388674eb8b00097b0f410b753ab92de227d8cd5fa4deb285db",
+        "59569435f9b168a0f87a72f02eb1a4b4c5456d63dd03c54e68b16623e2893e1f",
+        "825816eae70fd872025c8817fe850bd19b575e1e77c6c7ddd922fb3f1f566ff6",
+        "d6a5fe972ad47c7bbe0d5ef74443742df0ed66116079cbf3a42702ba963ea9b7",
+        "935949a7180c63c340861921003db69ff434ac6451f6cf10a93597d80855e9cc",
+        "98f4c9c4b81a211d3eb1d48e756bf859926aaf2ce1795a79c4e54939d82a8658",
+        "89e9d9effe57ab6b4312bfd37c9ace0d003bfa262f6fcbc742c0e9e9c03e487b",
+        "9f0fd461f15f9ab921c1e10fa89e577e579e59c266f72d8244f5d02ca494e78f",
+        "126e6f023163c03625226b4a7362905359aa303667a25868c890b00b38eea7f8",
+        "af5b260d9c61589d4479f723fa1bf87613e0507aabc7edadef325eafa7b39093",
+        "9655cb8c5a96df188f60d13708726fc82e696fffabcc3cb4633ca5763c162b20",
+        "f8900148a070067d37580315ad88ff123e8f166be7b35118a614e14f3c01574a",
+        "439c36d3d0c8e2928b78239f5382965267eb01a7bacc18e4c3d94323e752e305",
+        "441097ab5e0d8b71275fdccbafbe273832ca083fa877a603f1e3333607413f7a",
+        "b19f20d2d88fe9bcf1b4b54d07044b6df030834125f18fae8a96ef8f67bb4139",
+        "5b3767d2dfbd645c729a9f9c8edb40baea1fd1d09a62a598b7552ec38aa85d11",
+        "31d23a002636c428b222bdc690a227c928bf1cf8672941bf275ba70b232e250c",
+        "4715ed1dd21ddd7eaf53fd30ee468456b6d24cfdb6283621c77ec9f34c5eab45",
+        "d7fe9300b9a0fc6f73203150b926e2311d14846598b8c91b9494ba701abac2ef",
+        "747b16d0c37257b1407bd9ba553e45405b28937dce17089d9694696b8484c872",
+        "002ac2a29e355858126aebf62e1d260bf16b7319be7559e3cef2e111cee5b3c0",
+        "1410d71899ec72a3f24cd6ef33f3b951d24fee5b1415976b0ee61e7886c9645d",
+        "239c411544348ff0bf7f49be4d657dd82a2752ef4f520f1988842bb396cbb90d",
+        "763c532e974db34e3ae93e2dc4b2ca93de906bdf67d33111bdddd9d76fcb756d",
+        "d1ee465836d37d3a505d7ca2bf46380d3555baf3f7ee3676da150208ea15c767",
+        "b3646addd4fa685a8eee09e7d080e0d9df1afda8ade23b50983608943cb2a544"
+      ],
+      "dataset": "fxmarty/mmlu-redux-2.0-ok",
+      "transport": "verified_saved_arrow_at_datasets_load_dataset_boundary",
+      "dataset_arrow_sha256": {
+        "abstract_algebra": "ed3feea7128234dc5f95165d4252b96535cc0305c09979faab789f4bd43e630c",
+        "anatomy": "e06e3c6b274ddb325f94cfe893fdc1bfbf818ae2b851321166a3665386b00296",
+        "astronomy": "18f74d0725a348ec220bea4be7d2881131a871514e44f39b6d0e567a6f2d8437",
+        "business_ethics": "4a219c26b244090796f1b2fdf3a6e91e868b2cba5449546f6c2b85302c90a9bf",
+        "clinical_knowledge": "e21dc0257a9b51405d262bc9a8880a011991b045baf4ba9dab32ae5b5bcc7a21",
+        "college_biology": "3cc96cabd7081b51444a4c9af2a94ccea8524b515911e9918ed463a18f2357f7",
+        "college_chemistry": "a4bcfd5ec2e7aee722082834090ce6711a831f4029c112d31ac5cd39013377d8",
+        "college_computer_science": "58beb5d46c1143952a81815eba3f5b31ef530a988b5cda8b39c042fd05ba1d71",
+        "college_mathematics": "2152f3b4c13c9943ded014048f3d0d5f0f7f5f78af9a08d7b9ba3a4cecb7b0f2",
+        "college_medicine": "e1b85dea1b451ab54eaa2515a29728677761e515b1c493ba208202b2768888ea",
+        "college_physics": "888dda438d96828f187b231adb9c26cde94858f568bf8470af18128edccd68b1",
+        "computer_security": "b7f0c033fedad04ab100867df2e3737760215a5ceed175bba9e466d5530b6396",
+        "conceptual_physics": "2eebd97bc28050180f1c2a5c722c3e116fa27416fbd30fcbe0830af6fbbd29c6",
+        "econometrics": "1dfd6c25d2c47ad654943731e86e35ad195ddcce392ef35dd18978692b1e636f",
+        "electrical_engineering": "b6706bdef63d263a1ddfb60ec73f73ba560d25fa03de48f62fbad5f06fe81e91",
+        "elementary_mathematics": "e19d0d71029abb400e5c0ee96bf3e578ee97aec2e9b1b151c6e2ec190ea336eb",
+        "formal_logic": "5b9be7c918bdbfed44b8e850c1da37d26e1f9860685d25b3d59489768e2cfa14",
+        "global_facts": "0df098f85b2db6b6dab8bc5c08c2d2fbb6d159d34b12abc8935963969fdcb3e1",
+        "high_school_biology": "0db0a72d0e7adb20de4e9d49ae9ac0243dd3eae119ea9e7ea6d0aa107071bc04",
+        "high_school_chemistry": "07b60cdda2af1a3da088daaa4fcabfcd8049e791e6f001aa61303e123e925155",
+        "high_school_computer_science": "ab55e7a898c16a7a9891f55858fc98b520f16d71c67e27a3bb02d57f695f68e0",
+        "high_school_european_history": "7764cc4300f669ec5ddfe046fa9e259ac481516f7c1282374044fb9f80d8271a",
+        "high_school_geography": "b44ccc7cda13b09b35f2ec40b02add736023946aa262e0b10cfd9661d71b2831",
+        "high_school_government_and_politics": "c3de0c8068942e69e3560db0f05030d17aeb676065c5d1bde95872072592a8da",
+        "high_school_macroeconomics": "f01a68c494d9d61c9e176534bb02dbe9a46f82041fd5c74262ddeeeed5b51644",
+        "high_school_mathematics": "6cebc23913f3bb76587bdb1da4458fa632a2d3fcd20d21cc74369592d1d94952",
+        "high_school_microeconomics": "e951f33e457eb65cecc913fa09e2ac5ec79cdaaeca1f4f9d57f43db3cafc771a",
+        "high_school_physics": "503be9691d29878b458538bbb7c97e0d3a94c86be51fb1ab168c58b82bc15d47",
+        "high_school_psychology": "d0838cfad20fc68e8b3085b1f9199110b54a6ba2bd7f0029d47bc17f5ed74f65",
+        "high_school_statistics": "a1d920b874dfb4c2d8c787e98b465069456e0a9ba5c2b8b63d0d0e997ccbedaa",
+        "high_school_us_history": "1519053436c69a8cb07262133fe004559f463fbacab30587586745e0aae10526",
+        "high_school_world_history": "556191a5f9db0f8bf84732f5d2f343fc76a69c55182682b42a5aaf2606feef51",
+        "human_aging": "a478c21ed57336008d98be68c877a0504cd4e20baad954f53206d19ab62e84d3",
+        "human_sexuality": "39bf31f711c4ae8d4f0340ff2fd40839f725a95787c20864dc10dd63dc769ee0",
+        "international_law": "3e3428dcb87dc008dfefea1abab444d9fbfef411d90e00dc1870d6263072a66c",
+        "jurisprudence": "015a406b5964b66d1c0d1d87183904f5041a991c6db8bcbed94e12c627bfc4fa",
+        "logical_fallacies": "401ca21446744ac5e069e33fdab9ed340e0ac62612a81e281e2e6ac65177b0f3",
+        "machine_learning": "f8ed7aff4ecd8be28752085e1a14f346a270b152efa3ec812a1e3eb3eee20c76",
+        "management": "0d1146ea11bf17a34d6d462599a8cb00237a641091cabf4cc38187e0412ada2f",
+        "marketing": "0b8d6afb4d38d9fa32a5e430cb54c10c2607b3d50bba8421139a969cc6981f31",
+        "medical_genetics": "6d5fea7f42b37af5a66b883f974243b0da7c11cc470b639274aaebdcb29e35d5",
+        "miscellaneous": "a973f1098ca682f15096b00327184d3227cf0a5356d685bc030e604b5467ffd1",
+        "moral_disputes": "6e470cc6fe3542ddc015a4513b34adbf4eafca927a407afe0242ea6d8de912ab",
+        "moral_scenarios": "b339e2560c9227282b8cbefe5786df1bb5bb0eeaa7ae39b9178cb43b5079c03f",
+        "nutrition": "2cb687ebca1cd8fbba4cfaa5d5dff803ced00eed75a3b69342ba654551d1b2b6",
+        "philosophy": "9a6616181dc0bbdc158201c5b83a03031eaa3ca798cba9984ac0f32ffe4cce0f",
+        "prehistory": "a7946932d0648e8bc7f89b566955a925fbd70f7bc190139ecec4b314c9f069f4",
+        "professional_accounting": "75d6de7881e855561529326db2b4143a1a9ff918a7e4316c68faaf5a58943fba",
+        "professional_law": "8beebdfa2363c83f20c36d4980b4915a3a2c5e286e2d1331912a4e968176a11b",
+        "professional_medicine": "7cecb817b8a62a2bbcab7a72b781da4ed57f13126a7875f106b8b925790b0572",
+        "professional_psychology": "ea17b6486a00d607195deca8030726608811b30647835db243866fcd96bb2a5a",
+        "public_relations": "ba53207a7241a4c2fbcb854c1f30f60a23e970b1968af9751b2a7e519b18ddb6",
+        "security_studies": "30aa63e5a1c610f677a27c14e9fab7cace13c07bcc9e4a8cf3ce69b90beee80d",
+        "sociology": "871b96e56fcc750c19a91e4432edef68a031afc5ee3f6b0a3294adc1dcc0d86c",
+        "us_foreign_policy": "dfab7ef364d88fa2195c83a6591980353047f51919cbecfcc3214ca5f307c810",
+        "virology": "1698dbe6ebcb451299d2b27a1f06d59c2cde5e49f1043dd23ec565ec49da28de",
+        "world_religions": "d69a5c9641db389d693d329187cfa1e2e8e2fa0082f9764b26f1293eb946c7f1"
+      },
+      "pinned_source_modules_verified": true
+    }
+  },
+  "inputs_sha256": {
+    "redux2_all.parquet": "140c20e2b2b3bf9ee37690b62f464d0eb7c1ff7b005ea08c4b7764780e05e838",
+    "graded-targets.csv.gz": "39558a63ef318f4fec6617a02f1a680d61517dfccb05cfad4fddda20ac41a5d0",
+    "runtime_model_scores.csv": "6c2eeda2b3c7ba8751a7bd31a4c0d41f175916c7d6a014891101ac162f0b01aa"
+  },
+  "grading": {
+    "lighteval": {
+      "included": 5700,
+      "excluded": 0,
+      "graded_responses": 22800
+    },
+    "evalscope": {
+      "included": 5700,
+      "excluded": 0,
+      "graded_responses": 22800
+    },
+    "lm_eval": {
+      "included": 5330,
+      "excluded": 370,
+      "graded_responses": 21320
+    }
+  },
+  "saved_predictions": {
+    "models": 69,
+    "common_items": 5679,
+    "common_decisions": 391851,
+    "decision_flips": 5680,
+    "key_gains": 3721,
+    "key_losses": 1338,
+    "multi_gains": 621,
+    "multi_losses": 0,
+    "all_four_gains": 189,
+    "fallback_gains": 149,
+    "net_gain": 3004,
+    "historical_count_delta": 0,
+    "shared_ok_decision_mismatches": 0,
+    "six_score_columns_matched": true
+  },
+  "limits": [
+    "Canonical A-D responses and selected-choice likelihood stimuli only; no free-form model output or new inference.",
+    "Direct native loader/converter/filter/grader calls; not four new end-to-end model runs.",
+    "Saved five-shot predictions are reused across policies, not regenerated by these harnesses.",
+    "21 rewritten option lists are excluded from the 5679-item comparison.",
+    "Four prose interpretation annotations fall through to all-four acceptance, alongside one explicitly annotated all-four item; acceptance does not establish semantic correctness."
+  ]
+}

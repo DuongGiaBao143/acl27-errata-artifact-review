@@ -1,0 +1,1 @@
+{"schema":"errata-patch/3","id":"toy-rec-1","status":"active","benchmark":{"family":"toy"},"item":{"source_id":"toy/0001","content_hash":"6b4311c0b7433ece030176195af96d3b","anchors":{"answer":8}},"fix":{"type":"relabel","key":9}}

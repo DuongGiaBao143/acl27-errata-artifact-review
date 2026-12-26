@@ -1,0 +1,99 @@
+{
+  "snapshot": {
+    "id": "evalplus/mbppplus",
+    "revision": "b2d74c91837c3f2a20c1299ae98133cbe7cfa077",
+    "url": "https://huggingface.co/datasets/evalplus/mbppplus/resolve/b2d74c91837c3f2a20c1299ae98133cbe7cfa077/data/test-00000-of-00001-d5781c9c51e02795.parquet",
+    "sha256": "dc20030b3788fccf617444edcb34138ef13d7e4fafd17bfcb8c1279dbb12399b"
+  },
+  "graders": {
+    "lm_eval": {
+      "repository": "EleutherAI/lm-evaluation-harness",
+      "revision": "d6de81643928d653435c431bae19945d41d32520",
+      "files": {
+        "api/task.py": "4c25a4f1949488483b833ce4fcf91cfd3e066084a9ea00079c6879ae3ba95657",
+        "tasks/mbpp/mbpp_plus.yaml": "283486ba4a9a6760d02f16d5a4f5cdfad72aca26c3e828e9c1a3450335c9e638",
+        "tasks/mbpp/utils.py": "eecfcc264a63801d4ac478fac80b0f18c3faf16a107baf641a4fd498e81de7df",
+        "tasks/mbpp/mbpp.yaml": "e527105e271ab1c57d692dabbf35306e61d2ffdefa5c08785baa6c493ee2a078",
+        "utils.py": "2729d2dc6c822a0142707d9f81b92f5da85d962b58f760430bd362db8a1bb704",
+        "tasks/_yaml_loader.py": "3ea637c454937df677ea662325a9f7cb08869fde29edfc26b44ff41be6127034"
+      }
+    },
+    "evalscope": {
+      "repository": "modelscope/evalscope",
+      "revision": "fb61a8ddb4127e56162873d3c3bf1a6293e68ea1",
+      "adapter": "787cb3374c54158fef43950a94900c39edd57cedaaf2752e4f04fab70165527c"
+    },
+    "code_eval": {
+      "id": "evaluate-metric/code_eval",
+      "revision": "b9bbd07a81faa38c020f938c01bfdcbf035b7f9b",
+      "files": {
+        "code_eval.py": {
+          "url": "https://huggingface.co/spaces/evaluate-metric/code_eval/resolve/b9bbd07a81faa38c020f938c01bfdcbf035b7f9b/code_eval.py",
+          "bytes": 9178,
+          "sha256": "5bf43a92a8548f834396a3a2c0cfcd8b015d10e25bb3c1ed0ef93b6033d9e0a5"
+        },
+        "execute.py": {
+          "url": "https://huggingface.co/spaces/evaluate-metric/code_eval/resolve/b9bbd07a81faa38c020f938c01bfdcbf035b7f9b/execute.py",
+          "bytes": 6102,
+          "sha256": "1c905e8de742d67e73f9bf4cd217d8ccd5e327bfc0f8db9d89077d7551e9cdb6"
+        }
+      }
+    }
+  },
+  "responses": {
+    "q3": {
+      "id": "rasdani/mbppplus_Qwen3-1.7B",
+      "revision": "39389bf163f9a7e27b1dc87417cdf58560fa27a2",
+      "url": "https://huggingface.co/datasets/rasdani/mbppplus_Qwen3-1.7B/resolve/39389bf163f9a7e27b1dc87417cdf58560fa27a2/data/train-00000-of-00001.parquet",
+      "sha256": "5cdbff2674ad43ecb63a3e69c7e482bb91c7b8023036ec714bbf78d13135da47"
+    },
+    "q17": {
+      "id": "rasdani/mbppplus_git-diff-Qwen-1.7B",
+      "revision": "6bdafbcfff187c6b90fe19cd5a402f0ca1ceb848",
+      "url": "https://huggingface.co/datasets/rasdani/mbppplus_git-diff-Qwen-1.7B/resolve/6bdafbcfff187c6b90fe19cd5a402f0ca1ceb848/data/train-00000-of-00001.parquet",
+      "sha256": "23088a89d09f31c754988e077e5ae2453b61fe0815536a5ee6a207d19b20af9b"
+    },
+    "q4": {
+      "id": "rasdani/mbppplus_git-diff-Qwen-4B",
+      "revision": "cb53d91596027e7b358168b1ca4fbf282e3aadf8",
+      "url": "https://huggingface.co/datasets/rasdani/mbppplus_git-diff-Qwen-4B/resolve/cb53d91596027e7b358168b1ca4fbf282e3aadf8/data/train-00000-of-00001.parquet",
+      "sha256": "bfd33d08a9418b8d04e4229680c78d8602f9059b3795873e7dcae60c44e853ae"
+    },
+    "0.5": {
+      "id": "wentingzhao/mbpp_Qwen2.5-Coder-0.5B-Instruct_temp0.0_num1_generated_code",
+      "revision": "424ec9f3b19dfbee1b417a38c0c0df83ed5b4974",
+      "url": "https://huggingface.co/datasets/wentingzhao/mbpp_Qwen2.5-Coder-0.5B-Instruct_temp0.0_num1_generated_code/resolve/424ec9f3b19dfbee1b417a38c0c0df83ed5b4974/data/test-00000-of-00001.parquet",
+      "sha256": "a18362dc6be704c7de48bca5d64f605cdcc1c20d895e5e2b802735618aea5e0e"
+    },
+    "1.5": {
+      "id": "wentingzhao/mbpp_Qwen2.5-Coder-1.5B-Instruct_temp0.0_num1_generated_code",
+      "revision": "b092e03b7846da097e89319fc01b6858f4c0d585",
+      "url": "https://huggingface.co/datasets/wentingzhao/mbpp_Qwen2.5-Coder-1.5B-Instruct_temp0.0_num1_generated_code/resolve/b092e03b7846da097e89319fc01b6858f4c0d585/data/test-00000-of-00001.parquet",
+      "sha256": "32e3c953b515fba303a57ea867e24871fa2214ca5ab14dc9d6d4fc36725af1c0"
+    },
+    "3": {
+      "id": "wentingzhao/mbpp_Qwen2.5-Coder-3B-Instruct_temp0.0_num1_generated_code",
+      "revision": "73acf33079ec4b2de1cf98282acbd13fba5ebaf8",
+      "url": "https://huggingface.co/datasets/wentingzhao/mbpp_Qwen2.5-Coder-3B-Instruct_temp0.0_num1_generated_code/resolve/73acf33079ec4b2de1cf98282acbd13fba5ebaf8/data/test-00000-of-00001.parquet",
+      "sha256": "732ac0145ae8eebc9b03092462437e275b4ecdb8ecd605022037ca95def663f6"
+    },
+    "7": {
+      "id": "wentingzhao/mbpp_Qwen2.5-Coder-7B-Instruct_temp0.0_num1_generated_code",
+      "revision": "731fb636499c0c0deec58fc3089f16c62170fa6d",
+      "url": "https://huggingface.co/datasets/wentingzhao/mbpp_Qwen2.5-Coder-7B-Instruct_temp0.0_num1_generated_code/resolve/731fb636499c0c0deec58fc3089f16c62170fa6d/data/test-00000-of-00001.parquet",
+      "sha256": "c64fcb5903839c40df2b46429d24a33e6bfc7ea92de30cfaf96d05abd9a14e89"
+    },
+    "14": {
+      "id": "wentingzhao/mbpp_Qwen2.5-Coder-14B-Instruct_temp0.0_num1_generated_code",
+      "revision": "18f4f43dc1d48895614269f5241025a08caadb72",
+      "url": "https://huggingface.co/datasets/wentingzhao/mbpp_Qwen2.5-Coder-14B-Instruct_temp0.0_num1_generated_code/resolve/18f4f43dc1d48895614269f5241025a08caadb72/data/test-00000-of-00001.parquet",
+      "sha256": "456babd19da28514e728030b0432ebb499748eeeb56692ee5bf536e8f13f8afa"
+    },
+    "32": {
+      "id": "wentingzhao/mbpp_Qwen2.5-Coder-32B-Instruct_temp0.0_num1_generated_code",
+      "revision": "3c2f2aeff79190d45a519ff0f8f2e7c41b192721",
+      "url": "https://huggingface.co/datasets/wentingzhao/mbpp_Qwen2.5-Coder-32B-Instruct_temp0.0_num1_generated_code/resolve/3c2f2aeff79190d45a519ff0f8f2e7c41b192721/data/test-00000-of-00001.parquet",
+      "sha256": "76ffae0f2ffc88a114253057ca11618e7accea8c76cc9ab2a0169361e42c81ce"
+    }
+  }
+}
