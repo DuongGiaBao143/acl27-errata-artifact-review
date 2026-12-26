@@ -1,0 +1,53 @@
+{
+  "records": {
+    "a1": {
+      "OVERALL_MERIT": 3.0,
+      "REVIEWER_EXPERTISE": 4.0,
+      "NOVELTY": 3.0,
+      "TECHNICAL_SOUNDNESS": 4.0,
+      "EVALUATION": 4.0,
+      "PRESENTATION": 4.0,
+      "RELEVANCE_TO_ACL": 5.0,
+      "P_ACCEPT": 0.42
+    },
+    "a2": {
+      "OVERALL_MERIT": 3.0,
+      "REVIEWER_EXPERTISE": 4.0,
+      "NOVELTY": 3.0,
+      "TECHNICAL_SOUNDNESS": 4.0,
+      "EVALUATION": 4.0,
+      "PRESENTATION": 4.0,
+      "RELEVANCE_TO_ACL": 5.0,
+      "P_ACCEPT": 0.39
+    },
+    "a3": {
+      "OVERALL_MERIT": 3.0,
+      "REVIEWER_EXPERTISE": 4.0,
+      "NOVELTY": 3.0,
+      "TECHNICAL_SOUNDNESS": 4.0,
+      "EVALUATION": 3.0,
+      "PRESENTATION": 4.0,
+      "RELEVANCE_TO_ACL": 5.0,
+      "P_ACCEPT": 0.38
+    }
+  },
+  "panels": {
+    "GPT-6.3 Astra xhigh": {
+      "n": 3,
+      "means": {
+        "OVERALL_MERIT": 3.0,
+        "REVIEWER_EXPERTISE": 4.0,
+        "NOVELTY": 3.0,
+        "TECHNICAL_SOUNDNESS": 4.0,
+        "EVALUATION": 3.6666666666666665,
+        "PRESENTATION": 4.0,
+        "RELEVANCE_TO_ACL": 5.0,
+        "P_ACCEPT": 0.39666666666666667
+      },
+      "weighted": 3.0,
+      "spread": 0.0,
+      "champions": 0,
+      "rejects": 0
+    }
+  }
+}

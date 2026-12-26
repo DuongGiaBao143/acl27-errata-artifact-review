@@ -1,0 +1,32 @@
+[
+  {
+    "reviewer": 1,
+    "summary_sentences": 4,
+    "questions": 4,
+    "score_improvement_bullets": 3,
+    "quote_words": [
+      5,
+      4
+    ]
+  },
+  {
+    "reviewer": 2,
+    "summary_sentences": 4,
+    "questions": 4,
+    "score_improvement_bullets": 3,
+    "quote_words": [
+      6,
+      12
+    ]
+  },
+  {
+    "reviewer": 3,
+    "summary_sentences": 4,
+    "questions": 5,
+    "score_improvement_bullets": 3,
+    "quote_words": [
+      12,
+      9
+    ]
+  }
+]

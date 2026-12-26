@@ -1,0 +1,50 @@
+{
+  "freeze": "fa8fb8d4896690fcce1c29fdadc70439355d1540c26dc3d08221115dd8c88a0a",
+  "sources": {
+    "aqua": {
+      "file": "aqua.parquet",
+      "url": "https://huggingface.co/datasets/deepmind/aqua_rat/resolve/33301c6a050c96af81f63cad5562cb5363e88971/raw/validation-00000-of-00001.parquet",
+      "sha256": "99605f7d8e5b322445e6585cf6f1d0144f7e8e6f1e2f99672d40dc53fd3e61f5",
+      "fields": {
+        "question": "question",
+        "options": "options",
+        "key": "correct",
+        "labels": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ]
+      },
+      "counts": {
+        "total": 254,
+        "used": 254,
+        "beyond_cap": 0
+      }
+    },
+    "medmcqa": {
+      "file": "medmcqa.parquet",
+      "url": "https://huggingface.co/datasets/openlifescienceai/medmcqa/resolve/91c6572c454088bf71b679ad90aa8dffcd0d5868/data/validation-00000-of-00001.parquet",
+      "sha256": "b768a1ea34afc9f80d3106d9b21f80fa8a00ec450a1f6cd641af72ca9e591021",
+      "fields": {
+        "question": "question",
+        "options": [
+          "opa",
+          "opb",
+          "opc",
+          "opd"
+        ],
+        "key": "cop",
+        "base": 0
+      },
+      "counts": {
+        "total": 4183,
+        "overlap": 1,
+        "used": 500,
+        "beyond_cap": 3682
+      }
+    }
+  },
+  "test_sha256": "cce6708f8d37c5089c55fbcabac081d58401cb5715448d83055f1a0e2cd5a4e5"
+}

@@ -1,0 +1,102 @@
+{
+  "branch": "paper/p02-cross-benchmark",
+  "head": "c2f9f4f604013abf8b3cbac3c9f3d51a24b55870",
+  "dirty": [
+    " M CODEX.md",
+    " M PLAN-TO-4.md",
+    " M artifact/code/make_tables.py",
+    " M manuscript/main.pdf",
+    " M manuscript/main.tex",
+    " M manuscript/refs.bib",
+    " M manuscript/sections/00_abstract.tex",
+    " M manuscript/sections/01_introduction.tex",
+    " M manuscript/sections/04_method.tex",
+    " M manuscript/sections/06_results.tex",
+    " M manuscript/sections/07_census.tex",
+    " M manuscript/sections/08_discussion.tex",
+    " M manuscript/sections/10_limitations.tex",
+    " M manuscript/sections/appendix_a_copies.tex",
+    " M manuscript/sections/appendix_b_details.tex",
+    " M manuscript/sections/appendix_e_terms.tex",
+    " M manuscript/sections/tab_allcopies.tex",
+    " M manuscript/sections/tab_candidates.tex",
+    " M manuscript/sections/tab_harness.tex",
+    " M manuscript/sections/tab_harness_policies.tex",
+    " M manuscript/sections/tab_outcomes.tex",
+    " M release/PANEL.md",
+    " M release/PUBLIC.md",
+    " M release/QWEN14.md",
+    " M release/README.md",
+    " M release/SCORES.md",
+    " M release/manifest.json",
+    " M release/reproduce/verify_study.py",
+    " M release/test_public_redux.py",
+    " M release/test_reproduce.py",
+    "?? manuscript/sections/appendix_b_search.tex",
+    "?? release/HLE.md",
+    "?? release/reproduce/hle/",
+    "?? release/reproduce/public_lighteval.py",
+    "?? release/reproduce/public_lighteval_sources.json",
+    "?? release/reproduce/verify_hle.py",
+    "?? release/reproduce/verify_subjects.py",
+    "?? release/study/hle.csv",
+    "?? release/study/hle_graders.json",
+    "?? release/study/hle_loader.json",
+    "?? release/study/public_lighteval.json",
+    "?? release/test_hle.py"
+  ],
+  "date": "2026-12-20",
+  "worktree": "D:\\openresearch\\worktrees\\1c29bea9-5259-48a5-9df1-2f87247fa63a\\chat_648f1a03-d69d-4f22-836f-2d69e172de55",
+  "extraction": "pdftotext -enc UTF-8; split by form feed",
+  "baseline": "deliverables\\review-2026-12-17-1626-astra-f2563f0c",
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "adjustments": "Same profiles and rubric. Updated PDF page and line counts. Read-only text only. No internal score, no Claude. Temperature unspecified.",
+  "submitted": {
+    "sha256": "fc510afd08a74bec6b9c2ff200f19202659e88fd264d86f2a49e4924f19199e1",
+    "pages": 38
+  },
+  "rebuilt": {
+    "sha256": "fc510afd08a74bec6b9c2ff200f19202659e88fd264d86f2a49e4924f19199e1",
+    "pages": 38
+  },
+  "clean": {
+    "sha256": "c8e2929300f16f70b9decfb2124352c78c82c461a2c13ba29cf3eeebeffe8ed0",
+    "pages": 38
+  },
+  "rebuild_match": true,
+  "lines": 5290,
+  "files": {
+    "brief-r1.txt": "350ed84dbbc11edda55e7f68f593d30166539967aa54e69c01c5479467cef10f",
+    "brief-r2.txt": "338e4612f2a9fa715ff6a3f3211a887ae8bf8311ab23990148c92a3b7d1b2b99",
+    "brief-r3.txt": "241db9762b737b2575219c505362eb7bea25a65940b2b704e7a02943f88fc68b",
+    "initial-status.txt": "b822ef0657e6ffeafb07ea474fdad7c259d57e4d6bc87fdfc344a260ffaf578f",
+    "paper.txt": "618a547ca2d57fd33a144e1f347d0b29556b062660593889183e1622fff8328e"
+  },
+  "reviews": {
+    "a1.md": {
+      "source_ref": "msg_bc5e96d0",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "sha256": "8972ca168421629a0ba1bf145a5f7094cdc4bed3cae3ec867eecd4af90b0dcc7",
+      "major": 2,
+      "minor": 3
+    },
+    "a2.md": {
+      "source_ref": "msg_b96bcbdd",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "sha256": "0d2653ee6ab11f4339ed26f2543216c457df1c77f74e5fd7f4b7aea1685999c3",
+      "major": 1,
+      "minor": 4
+    },
+    "a3.md": {
+      "source_ref": "msg_43abcfe3",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "sha256": "5579b71a5303edf3e29876fc943f16f221b0412578e2c43096fd2650f2ee311d",
+      "major": 1,
+      "minor": 4
+    }
+  }
+}

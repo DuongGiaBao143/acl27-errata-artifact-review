@@ -1,0 +1,37 @@
+{
+  "checks": {
+    "pdf": {
+      "pages": 46,
+      "body_pages": 8,
+      "limitations": 9,
+      "refs": 10,
+      "build_from_same_source_matches_original": true,
+      "submission_command_exit": 0,
+      "pages_visually_checked": [
+        1,
+        8,
+        9
+      ]
+    },
+    "release": {
+      "manifest_exit": 0,
+      "study_verifier_exit": 0,
+      "archived_zip_files": 85,
+      "zip_sha256": "20ce89d473197ff8407967843080ae66c26cc1fde9dd55119e530db660fb5798",
+      "archive_vs_worktree": []
+    },
+    "lineage": {
+      "command_exit": 0,
+      "cells_macros": 261,
+      "changes_required": 0
+    },
+    "public_sources": {
+      "gsm8k_command_exit": 0,
+      "gsm8k_grade_records": 5276,
+      "redux_command_exit": 0,
+      "evalscope_grade_records": 684,
+      "full_helm_rescore_responses": 5700,
+      "matches_offline": true
+    }
+  }
+}

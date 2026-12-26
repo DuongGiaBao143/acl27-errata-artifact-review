@@ -1,0 +1,8 @@
+﻿copy,cfg,edge,lang,linked,n_rows,n_distinct,method,linkable,created,downloads_30d,sha
+INSAIT-Institute/rit-mmlu,el,translation,multi,14042,14042,13919,row position (key-validated),True,2026-06-22,345,54871dc46b161a1a78773d49f90d1e6365c483c0
+INSAIT-Institute/rit-mmlu,et,translation,multi,11249,14025,13923,row position (key-validated),False,2026-06-22,345,54871dc46b161a1a78773d49f90d1e6365c483c0
+INSAIT-Institute/rit-mmlu,lt,translation,multi,14042,14042,13950,row position (key-validated),True,2026-06-22,345,54871dc46b161a1a78773d49f90d1e6365c483c0
+INSAIT-Institute/rit-mmlu,ro,translation,multi,14042,14042,13924,row position (key-validated),True,2026-06-22,345,54871dc46b161a1a78773d49f90d1e6365c483c0
+INSAIT-Institute/rit-mmlu,sk,translation,multi,14042,14042,13934,row position (key-validated),True,2026-06-22,345,54871dc46b161a1a78773d49f90d1e6365c483c0
+INSAIT-Institute/rit-mmlu,tr,translation,multi,14042,14042,13930,row position (key-validated),True,2026-06-22,345,54871dc46b161a1a78773d49f90d1e6365c483c0
+INSAIT-Institute/rit-mmlu,ukr,translation,multi,14042,14042,13961,row position (key-validated),True,2026-06-22,345,54871dc46b161a1a78773d49f90d1e6365c483c0

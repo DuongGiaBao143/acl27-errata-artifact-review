@@ -1,0 +1,53 @@
+family,copy,group,configs,pairs,matched_ids,mmlu_parent_matches,mmlu_embedding_matches,match,preserved,changed,documented,inherited,unexplained,unlinked,undetermined
+mmlu,CohereForAI/Global-MMLU,Other,42,4200,0,0,0,0,4200,0,0,0,0,0,0
+mmlu,CohereForAI/Global-MMLU-Lite,Other,23,2300,0,0,0,0,0,0,0,0,2300,0,0
+mmlu,EC-DGT-AI/EU-MMLU,Other,17,1700,0,0,0,0,421,0,0,0,1055,224,0
+mmlu,personal copy 14,Built,1,100,0,0,0,0,100,0,0,0,0,0,0
+mmlu,HuggingFaceFW/MMLU-Redux-2.0-Generative,Built,1,100,0,0,0,0,100,0,0,0,0,0,0
+mmlu,MBZUAI/human_translated_arabic_mmlu,Other,1,100,1,0,1,1,76,0,0,0,0,23,0
+mmlu,OVHaiLLM/MMLU_ru,Other,1,100,0,0,0,0,98,1,0,0,0,1,0
+mmlu,amias-mx/mmlu-redux-2.0-spanish,Built,1,100,0,0,0,0,100,0,0,0,0,0,0
+mmlu,baber/multilingual_mmlu,Other,15,1500,0,0,0,0,1500,0,0,0,0,0,0
+mmlu,fxmarty/mmlu-redux-2.0-ok,Built,1,100,0,0,0,0,0,0,100,0,0,0,0
+mmlu,personal copy 20,Other,1,100,0,0,0,0,46,0,0,0,0,54,0
+mmlu,personal copy 22,Other,1,100,0,0,0,0,100,0,0,0,0,0,0
+mmlu,li-lab/MMLU-ProX,Other,29,2900,3,3,0,87,1421,0,0,0,29,1363,0
+mmlu,li-lab/MMLU-ProX-Lite,Other,29,2900,0,0,0,0,87,0,0,29,1421,1363,0
+mmlu,personal copy 25,Other,1,100,0,0,0,0,100,0,0,0,0,0,0
+mmlu,personal copy 29,Other,1,100,0,0,0,0,100,0,0,0,0,0,0
+mmlu,openai/MMMLU,Other,14,1400,0,0,0,0,1400,0,0,0,0,0,0
+mmlu,sarvamai/mmlu-indic (en),Other,1,100,0,0,0,0,100,0,0,0,0,0,0
+mmlu,personal copy 15,Other,1,100,0,0,0,0,100,0,0,0,0,0,0
+mmlu,INSAIT-Institute/rit-mmlu,Other,6,600,0,0,0,0,600,0,0,0,0,0,0
+mmlu,LumiOpen/opengpt-x_mmlux,Other,20,2000,0,0,0,0,2000,0,0,0,0,0,0
+mmlu,personal copy 16,Other,1,100,0,0,0,0,100,0,0,0,0,0,0
+mmlu,PromptEval/MMLU_multi_prompt_v0,Other,1,100,0,0,0,0,100,0,0,0,0,0,0
+mmlu,akanepajs/mmlux-research,Other,20,2000,0,0,0,0,78,0,0,0,1922,0,0
+mmlu,personal copy 19,Other,1,100,0,0,0,0,100,0,0,0,0,0,0
+mmlu,personal copy 23,Other,1,100,0,0,0,0,100,0,0,0,0,0,0
+mmlu,llamastack/mmlu_cot,Other,1,100,0,0,0,0,61,0,0,0,0,39,0
+mmlu,personal copy 26,Other,1,100,0,0,0,0,100,0,0,0,0,0,0
+mmlu,personal copy 27,Other,1,100,0,0,0,0,100,0,0,0,0,0,0
+mmlu,personal copy 28,Other,1,100,0,0,0,0,83,0,0,0,0,17,0
+mmlu,personal copy 30,Other,1,100,0,0,0,0,100,0,0,0,0,0,0
+gsm8k,ai4bharat/indic-gsm8k,Other,14,1680,0,0,0,0,1680,0,0,0,0,0,0
+gsm8k,cs-giung/clean-gsm8k-aug,Other,1,120,0,0,0,0,120,0,0,0,0,0,0
+gsm8k,personal copy 3,Other,1,120,0,0,0,0,120,0,0,0,0,0,0
+gsm8k,personal copy 5,Other,1,120,0,0,0,0,1,0,0,0,119,0,0
+gsm8k,ellamind/gsm8k-platinum-multilingual,Built,9,1080,10,0,0,40,0,0,0,990,50,0,0
+gsm8k,personal copy 6,Other,1,120,0,0,0,0,120,0,0,0,0,0,0
+gsm8k,sarvamai/gsm8k-indic,Other,21,2520,0,0,0,0,2516,0,0,0,4,0,0
+gsm8k,verl-team/gsm8k-v0.4.1,Other,1,120,0,0,0,0,120,0,0,0,0,0,0
+gsm8k,whynlp/gsm8k-aug,Other,1,120,0,0,0,0,120,0,0,0,0,0,0
+gsm8k,personal copy 9,Other,1,120,0,0,0,0,120,0,0,0,0,0,0
+gsm8k,zen-E/GSM8k-Aug,Other,1,120,0,0,0,0,120,0,0,0,0,0,0
+gsm8k,zhuzilin/gsm8k,Other,1,120,0,0,0,0,120,0,0,0,0,0,0
+hellaswag,allenai/hellaswag,Other,1,8517,0,0,0,0,8517,0,0,0,0,0,0
+humaneval,codeparrot/instructhumaneval,Other,1,164,0,0,0,0,164,0,0,0,0,0,0
+humaneval,ellamind/humaneval-multilingual,Other,2,328,0,0,0,0,284,0,0,0,44,0,0
+humaneval,personal copy 12,Other,23,1840,0,0,0,0,1840,0,0,0,0,0,0
+mbpp,JetBrains-Research/mbpp-c,Other,1,239,0,0,0,0,239,0,0,0,0,0,0
+mbpp,personal copy 13,Other,1,239,0,0,0,0,40,0,0,0,199,0,0
+mbpp,ellamind/mbpp-multilingual,Other,2,478,0,0,0,0,223,0,0,0,255,0,0
+mbpp,taufeeque/mbpp-hardcode,Other,1,239,0,0,0,0,239,0,0,0,0,0,0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,Other,40,1240,0,0,0,0,1120,0,0,0,0,0,120

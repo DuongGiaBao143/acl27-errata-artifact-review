@@ -1,0 +1,2789 @@
+{
+  "kind": "evalchemy_alphadiana_counts",
+  "sources": {
+    "evalchemy": "70ede69c0f132dfb31877357f5a1043a33abad8a",
+    "alphadiana": "1ae085fc2bbf0303608b7130ca55af0d48493d34",
+    "hle": "5a81a4c7271a2a2a312b9a690f0c2fde837e4c29",
+    "hle_verified": "0bc83643672d4f68a5f89998617a639d85e7318b",
+    "zenmux": "3caf28239dc9bbfdad3ead29bc21672ec3904752"
+  },
+  "configs": 42,
+  "shared_questions": 488,
+  "replaced_items": 89,
+  "unchanged_items": 394,
+  "other_key_changes": 5,
+  "items_with_disagreement": 89,
+  "shared_letters": {
+    "evalchemy_only": 283,
+    "alphadiana_only": 2177,
+    "both": 0,
+    "neither": 1278,
+    "unchanged_disagreements": 0,
+    "original_key_task_disagreements": 0
+  },
+  "raw_responses": {
+    "evalchemy_only": 286,
+    "alphadiana_only": 1053,
+    "both": 0,
+    "neither": 2399,
+    "unchanged_disagreements": 654,
+    "original_key_task_disagreements": 110
+  },
+  "extraction_by_key_pct": {
+    "evalchemy": [
+      7.65,
+      58.0
+    ],
+    "alphadiana": [
+      4.71,
+      28.17
+    ]
+  },
+  "revised_key_evalchemy_only": 1120,
+  "revised_key_long_alphadiana_candidate": 890,
+  "items_with_parsed_options": 483,
+  "valid_labels": {
+    "replaced": {
+      "both": 1865,
+      "same": 1859,
+      "disagreements": 1228
+    },
+    "unchanged": {
+      "both": 9022,
+      "same": 9004,
+      "disagreements": 9
+    }
+  },
+  "by_configuration": {
+    "anthropic/claude-3.5-haiku:amazon-bedrock": {
+      "verdicts": 13,
+      "evalchemy": [
+        13,
+        39
+      ],
+      "alphadiana": [
+        5,
+        8
+      ],
+      "valid_replaced": {
+        "evalchemy": 89,
+        "alphadiana": 23
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 29,
+        "letters": [
+          30,
+          30
+        ],
+        "evalchemy": [
+          30,
+          30
+        ],
+        "alphadiana": [
+          9,
+          9
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 23,
+          "verdicts": 5,
+          "letters": [
+            5,
+            8
+          ],
+          "evalchemy": [
+            5,
+            8
+          ],
+          "alphadiana": [
+            5,
+            8
+          ]
+        },
+        "unchanged": {
+          "n": 147,
+          "verdicts": 9,
+          "letters": [
+            9,
+            9
+          ],
+          "evalchemy": [
+            9,
+            9
+          ],
+          "alphadiana": [
+            9,
+            9
+          ]
+        }
+      }
+    },
+    "anthropic/claude-3.5-haiku:anthropic": {
+      "verdicts": 9,
+      "evalchemy": [
+        9,
+        44
+      ],
+      "alphadiana": [
+        3,
+        11
+      ],
+      "valid_replaced": {
+        "evalchemy": 89,
+        "alphadiana": 24
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 26,
+        "letters": [
+          26,
+          26
+        ],
+        "evalchemy": [
+          26,
+          26
+        ],
+        "alphadiana": [
+          5,
+          5
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 24,
+          "verdicts": 3,
+          "letters": [
+            3,
+            11
+          ],
+          "evalchemy": [
+            3,
+            11
+          ],
+          "alphadiana": [
+            3,
+            11
+          ]
+        },
+        "unchanged": {
+          "n": 155,
+          "verdicts": 5,
+          "letters": [
+            5,
+            5
+          ],
+          "evalchemy": [
+            5,
+            5
+          ],
+          "alphadiana": [
+            5,
+            5
+          ]
+        }
+      }
+    },
+    "anthropic/claude-3.5-haiku:google-vertex": {
+      "verdicts": 14,
+      "evalchemy": [
+        15,
+        40
+      ],
+      "alphadiana": [
+        4,
+        11
+      ],
+      "valid_replaced": {
+        "evalchemy": 89,
+        "alphadiana": 21
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 21,
+        "letters": [
+          21,
+          21
+        ],
+        "evalchemy": [
+          21,
+          21
+        ],
+        "alphadiana": [
+          6,
+          6
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 21,
+          "verdicts": 4,
+          "letters": [
+            4,
+            11
+          ],
+          "evalchemy": [
+            4,
+            11
+          ],
+          "alphadiana": [
+            4,
+            11
+          ]
+        },
+        "unchanged": {
+          "n": 162,
+          "verdicts": 6,
+          "letters": [
+            6,
+            6
+          ],
+          "evalchemy": [
+            6,
+            6
+          ],
+          "alphadiana": [
+            6,
+            6
+          ]
+        }
+      }
+    },
+    "anthropic/claude-3.5-sonnet:amazon-bedrock": {
+      "verdicts": 5,
+      "evalchemy": [
+        5,
+        53
+      ],
+      "alphadiana": [
+        3,
+        35
+      ],
+      "valid_replaced": {
+        "evalchemy": 89,
+        "alphadiana": 62
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 32,
+        "letters": [
+          32,
+          32
+        ],
+        "evalchemy": [
+          32,
+          32
+        ],
+        "alphadiana": [
+          25,
+          25
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 62,
+          "verdicts": 3,
+          "letters": [
+            3,
+            35
+          ],
+          "evalchemy": [
+            3,
+            35
+          ],
+          "alphadiana": [
+            3,
+            35
+          ]
+        },
+        "unchanged": {
+          "n": 282,
+          "verdicts": 25,
+          "letters": [
+            25,
+            25
+          ],
+          "evalchemy": [
+            25,
+            25
+          ],
+          "alphadiana": [
+            25,
+            25
+          ]
+        }
+      }
+    },
+    "anthropic/claude-3.5-sonnet:anthropic": {
+      "verdicts": 5,
+      "evalchemy": [
+        5,
+        59
+      ],
+      "alphadiana": [
+        3,
+        35
+      ],
+      "valid_replaced": {
+        "evalchemy": 89,
+        "alphadiana": 55
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 28,
+        "letters": [
+          28,
+          28
+        ],
+        "evalchemy": [
+          28,
+          28
+        ],
+        "alphadiana": [
+          24,
+          24
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 55,
+          "verdicts": 3,
+          "letters": [
+            3,
+            35
+          ],
+          "evalchemy": [
+            3,
+            35
+          ],
+          "alphadiana": [
+            3,
+            35
+          ]
+        },
+        "unchanged": {
+          "n": 276,
+          "verdicts": 24,
+          "letters": [
+            24,
+            24
+          ],
+          "evalchemy": [
+            24,
+            24
+          ],
+          "alphadiana": [
+            24,
+            24
+          ]
+        }
+      }
+    },
+    "anthropic/claude-3.5-sonnet:google-vertex": {
+      "verdicts": 3,
+      "evalchemy": [
+        3,
+        58
+      ],
+      "alphadiana": [
+        2,
+        31
+      ],
+      "valid_replaced": {
+        "evalchemy": 89,
+        "alphadiana": 54
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 26,
+        "letters": [
+          26,
+          26
+        ],
+        "evalchemy": [
+          26,
+          26
+        ],
+        "alphadiana": [
+          21,
+          21
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 54,
+          "verdicts": 2,
+          "letters": [
+            2,
+            31
+          ],
+          "evalchemy": [
+            2,
+            31
+          ],
+          "alphadiana": [
+            2,
+            31
+          ]
+        },
+        "unchanged": {
+          "n": 279,
+          "verdicts": 21,
+          "letters": [
+            21,
+            21
+          ],
+          "evalchemy": [
+            21,
+            21
+          ],
+          "alphadiana": [
+            21,
+            21
+          ]
+        }
+      }
+    },
+    "anthropic/claude-3.7-sonnet:amazon-bedrock": {
+      "verdicts": 8,
+      "evalchemy": [
+        8,
+        53
+      ],
+      "alphadiana": [
+        4,
+        17
+      ],
+      "valid_replaced": {
+        "evalchemy": 89,
+        "alphadiana": 31
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 33,
+        "letters": [
+          33,
+          33
+        ],
+        "evalchemy": [
+          33,
+          33
+        ],
+        "alphadiana": [
+          15,
+          15
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 31,
+          "verdicts": 4,
+          "letters": [
+            4,
+            17
+          ],
+          "evalchemy": [
+            4,
+            17
+          ],
+          "alphadiana": [
+            4,
+            17
+          ]
+        },
+        "unchanged": {
+          "n": 174,
+          "verdicts": 15,
+          "letters": [
+            15,
+            15
+          ],
+          "evalchemy": [
+            15,
+            15
+          ],
+          "alphadiana": [
+            15,
+            15
+          ]
+        }
+      }
+    },
+    "anthropic/claude-3.7-sonnet:anthropic": {
+      "verdicts": 9,
+      "evalchemy": [
+        9,
+        53
+      ],
+      "alphadiana": [
+        6,
+        18
+      ],
+      "valid_replaced": {
+        "evalchemy": 89,
+        "alphadiana": 34
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 31,
+        "letters": [
+          31,
+          31
+        ],
+        "evalchemy": [
+          31,
+          31
+        ],
+        "alphadiana": [
+          10,
+          10
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 34,
+          "verdicts": 6,
+          "letters": [
+            6,
+            18
+          ],
+          "evalchemy": [
+            6,
+            18
+          ],
+          "alphadiana": [
+            6,
+            18
+          ]
+        },
+        "unchanged": {
+          "n": 180,
+          "verdicts": 10,
+          "letters": [
+            10,
+            10
+          ],
+          "evalchemy": [
+            10,
+            10
+          ],
+          "alphadiana": [
+            10,
+            10
+          ]
+        }
+      }
+    },
+    "anthropic/claude-3.7-sonnet:google-vertex": {
+      "verdicts": 5,
+      "evalchemy": [
+        5,
+        57
+      ],
+      "alphadiana": [
+        3,
+        21
+      ],
+      "valid_replaced": {
+        "evalchemy": 89,
+        "alphadiana": 35
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 33,
+        "letters": [
+          33,
+          33
+        ],
+        "evalchemy": [
+          33,
+          33
+        ],
+        "alphadiana": [
+          17,
+          17
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 35,
+          "verdicts": 3,
+          "letters": [
+            3,
+            21
+          ],
+          "evalchemy": [
+            3,
+            21
+          ],
+          "alphadiana": [
+            3,
+            21
+          ]
+        },
+        "unchanged": {
+          "n": 193,
+          "verdicts": 17,
+          "letters": [
+            17,
+            17
+          ],
+          "evalchemy": [
+            17,
+            17
+          ],
+          "alphadiana": [
+            17,
+            17
+          ]
+        }
+      }
+    },
+    "anthropic/claude-sonnet-4:amazon-bedrock": {
+      "verdicts": 8,
+      "evalchemy": [
+        8,
+        55
+      ],
+      "alphadiana": [
+        8,
+        38
+      ],
+      "valid_replaced": {
+        "evalchemy": 89,
+        "alphadiana": 71
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 46,
+        "letters": [
+          46,
+          46
+        ],
+        "evalchemy": [
+          46,
+          46
+        ],
+        "alphadiana": [
+          41,
+          41
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 71,
+          "verdicts": 8,
+          "letters": [
+            8,
+            38
+          ],
+          "evalchemy": [
+            8,
+            38
+          ],
+          "alphadiana": [
+            8,
+            38
+          ]
+        },
+        "unchanged": {
+          "n": 356,
+          "verdicts": 41,
+          "letters": [
+            41,
+            41
+          ],
+          "evalchemy": [
+            41,
+            41
+          ],
+          "alphadiana": [
+            41,
+            41
+          ]
+        }
+      }
+    },
+    "anthropic/claude-sonnet-4:anthropic": {
+      "verdicts": 9,
+      "evalchemy": [
+        9,
+        55
+      ],
+      "alphadiana": [
+        9,
+        40
+      ],
+      "valid_replaced": {
+        "evalchemy": 89,
+        "alphadiana": 73
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 44,
+        "letters": [
+          44,
+          44
+        ],
+        "evalchemy": [
+          44,
+          44
+        ],
+        "alphadiana": [
+          41,
+          41
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 73,
+          "verdicts": 9,
+          "letters": [
+            9,
+            40
+          ],
+          "evalchemy": [
+            9,
+            40
+          ],
+          "alphadiana": [
+            9,
+            40
+          ]
+        },
+        "unchanged": {
+          "n": 359,
+          "verdicts": 41,
+          "letters": [
+            41,
+            41
+          ],
+          "evalchemy": [
+            41,
+            41
+          ],
+          "alphadiana": [
+            41,
+            41
+          ]
+        }
+      }
+    },
+    "anthropic/claude-sonnet-4:google-vertex": {
+      "verdicts": 8,
+      "evalchemy": [
+        8,
+        56
+      ],
+      "alphadiana": [
+        8,
+        40
+      ],
+      "valid_replaced": {
+        "evalchemy": 89,
+        "alphadiana": 73
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 36,
+        "letters": [
+          36,
+          36
+        ],
+        "evalchemy": [
+          36,
+          36
+        ],
+        "alphadiana": [
+          34,
+          34
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 73,
+          "verdicts": 8,
+          "letters": [
+            8,
+            40
+          ],
+          "evalchemy": [
+            8,
+            40
+          ],
+          "alphadiana": [
+            8,
+            40
+          ]
+        },
+        "unchanged": {
+          "n": 356,
+          "verdicts": 34,
+          "letters": [
+            34,
+            34
+          ],
+          "evalchemy": [
+            34,
+            34
+          ],
+          "alphadiana": [
+            34,
+            34
+          ]
+        }
+      }
+    },
+    "deepseek/deepseek-chat-v3.1:volcengine": {
+      "verdicts": 5,
+      "evalchemy": [
+        5,
+        53
+      ],
+      "alphadiana": [
+        5,
+        28
+      ],
+      "valid_replaced": {
+        "evalchemy": 88,
+        "alphadiana": 52
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 43,
+        "letters": [
+          43,
+          43
+        ],
+        "evalchemy": [
+          43,
+          43
+        ],
+        "alphadiana": [
+          30,
+          30
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 52,
+          "verdicts": 5,
+          "letters": [
+            5,
+            28
+          ],
+          "evalchemy": [
+            5,
+            28
+          ],
+          "alphadiana": [
+            5,
+            28
+          ]
+        },
+        "unchanged": {
+          "n": 270,
+          "verdicts": 30,
+          "letters": [
+            30,
+            30
+          ],
+          "evalchemy": [
+            30,
+            30
+          ],
+          "alphadiana": [
+            30,
+            30
+          ]
+        }
+      }
+    },
+    "deepseek/deepseek-chat:deepseek": {
+      "verdicts": 4,
+      "evalchemy": [
+        4,
+        54
+      ],
+      "alphadiana": [
+        4,
+        33
+      ],
+      "valid_replaced": {
+        "evalchemy": 88,
+        "alphadiana": 58
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 53,
+        "letters": [
+          53,
+          53
+        ],
+        "evalchemy": [
+          51,
+          51
+        ],
+        "alphadiana": [
+          42,
+          42
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 57,
+          "verdicts": 4,
+          "letters": [
+            4,
+            32
+          ],
+          "evalchemy": [
+            4,
+            32
+          ],
+          "alphadiana": [
+            4,
+            32
+          ]
+        },
+        "unchanged": {
+          "n": 264,
+          "verdicts": 41,
+          "letters": [
+            41,
+            41
+          ],
+          "evalchemy": [
+            40,
+            40
+          ],
+          "alphadiana": [
+            41,
+            41
+          ]
+        }
+      }
+    },
+    "google/gemini-2.0-flash-lite-001:google-vertex": {
+      "verdicts": 8,
+      "evalchemy": [
+        8,
+        45
+      ],
+      "alphadiana": [
+        8,
+        45
+      ],
+      "valid_replaced": {
+        "evalchemy": 89,
+        "alphadiana": 85
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 26,
+        "letters": [
+          25,
+          25
+        ],
+        "evalchemy": [
+          26,
+          26
+        ],
+        "alphadiana": [
+          25,
+          25
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 85,
+          "verdicts": 8,
+          "letters": [
+            8,
+            45
+          ],
+          "evalchemy": [
+            8,
+            44
+          ],
+          "alphadiana": [
+            8,
+            45
+          ]
+        },
+        "unchanged": {
+          "n": 379,
+          "verdicts": 25,
+          "letters": [
+            25,
+            25
+          ],
+          "evalchemy": [
+            25,
+            25
+          ],
+          "alphadiana": [
+            25,
+            25
+          ]
+        }
+      }
+    },
+    "google/gemini-2.0-flash:google-vertex": {
+      "verdicts": 4,
+      "evalchemy": [
+        4,
+        55
+      ],
+      "alphadiana": [
+        4,
+        52
+      ],
+      "valid_replaced": {
+        "evalchemy": 87,
+        "alphadiana": 81
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 33,
+        "letters": [
+          32,
+          32
+        ],
+        "evalchemy": [
+          32,
+          32
+        ],
+        "alphadiana": [
+          30,
+          30
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 81,
+          "verdicts": 4,
+          "letters": [
+            4,
+            52
+          ],
+          "evalchemy": [
+            4,
+            52
+          ],
+          "alphadiana": [
+            4,
+            52
+          ]
+        },
+        "unchanged": {
+          "n": 361,
+          "verdicts": 30,
+          "letters": [
+            30,
+            30
+          ],
+          "evalchemy": [
+            30,
+            30
+          ],
+          "alphadiana": [
+            30,
+            30
+          ]
+        }
+      }
+    },
+    "google/gemini-2.5-flash-lite:google-vertex": {
+      "verdicts": 8,
+      "evalchemy": [
+        8,
+        36
+      ],
+      "alphadiana": [
+        8,
+        37
+      ],
+      "valid_replaced": {
+        "evalchemy": 76,
+        "alphadiana": 76
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 42,
+        "letters": [
+          39,
+          39
+        ],
+        "evalchemy": [
+          42,
+          42
+        ],
+        "alphadiana": [
+          36,
+          36
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 75,
+          "verdicts": 8,
+          "letters": [
+            8,
+            36
+          ],
+          "evalchemy": [
+            8,
+            36
+          ],
+          "alphadiana": [
+            8,
+            36
+          ]
+        },
+        "unchanged": {
+          "n": 323,
+          "verdicts": 36,
+          "letters": [
+            36,
+            36
+          ],
+          "evalchemy": [
+            35,
+            35
+          ],
+          "alphadiana": [
+            36,
+            36
+          ]
+        }
+      }
+    },
+    "google/gemini-2.5-flash-lite:skyrouter": {
+      "verdicts": 8,
+      "evalchemy": [
+        8,
+        36
+      ],
+      "alphadiana": [
+        8,
+        37
+      ],
+      "valid_replaced": {
+        "evalchemy": 76,
+        "alphadiana": 76
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 42,
+        "letters": [
+          39,
+          39
+        ],
+        "evalchemy": [
+          42,
+          42
+        ],
+        "alphadiana": [
+          36,
+          36
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 75,
+          "verdicts": 8,
+          "letters": [
+            8,
+            36
+          ],
+          "evalchemy": [
+            8,
+            36
+          ],
+          "alphadiana": [
+            8,
+            36
+          ]
+        },
+        "unchanged": {
+          "n": 323,
+          "verdicts": 36,
+          "letters": [
+            36,
+            36
+          ],
+          "evalchemy": [
+            35,
+            35
+          ],
+          "alphadiana": [
+            36,
+            36
+          ]
+        }
+      }
+    },
+    "google/gemini-2.5-flash:skyrouter": {
+      "verdicts": 5,
+      "evalchemy": [
+        5,
+        56
+      ],
+      "alphadiana": [
+        5,
+        54
+      ],
+      "valid_replaced": {
+        "evalchemy": 88,
+        "alphadiana": 81
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 63,
+        "letters": [
+          62,
+          62
+        ],
+        "evalchemy": [
+          64,
+          64
+        ],
+        "alphadiana": [
+          58,
+          58
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 81,
+          "verdicts": 5,
+          "letters": [
+            5,
+            54
+          ],
+          "evalchemy": [
+            5,
+            54
+          ],
+          "alphadiana": [
+            5,
+            54
+          ]
+        },
+        "unchanged": {
+          "n": 342,
+          "verdicts": 58,
+          "letters": [
+            58,
+            58
+          ],
+          "evalchemy": [
+            58,
+            58
+          ],
+          "alphadiana": [
+            58,
+            58
+          ]
+        }
+      }
+    },
+    "google/gemini-2.5-pro:google-vertex": {
+      "verdicts": 8,
+      "evalchemy": [
+        8,
+        61
+      ],
+      "alphadiana": [
+        8,
+        52
+      ],
+      "valid_replaced": {
+        "evalchemy": 89,
+        "alphadiana": 78
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 111,
+        "letters": [
+          110,
+          110
+        ],
+        "evalchemy": [
+          111,
+          111
+        ],
+        "alphadiana": [
+          99,
+          99
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 78,
+          "verdicts": 8,
+          "letters": [
+            8,
+            52
+          ],
+          "evalchemy": [
+            8,
+            52
+          ],
+          "alphadiana": [
+            8,
+            52
+          ]
+        },
+        "unchanged": {
+          "n": 354,
+          "verdicts": 99,
+          "letters": [
+            99,
+            99
+          ],
+          "evalchemy": [
+            100,
+            100
+          ],
+          "alphadiana": [
+            99,
+            99
+          ]
+        }
+      }
+    },
+    "google/gemini-2.5-pro:skyrouter": {
+      "verdicts": 11,
+      "evalchemy": [
+        11,
+        53
+      ],
+      "alphadiana": [
+        11,
+        43
+      ],
+      "valid_replaced": {
+        "evalchemy": 89,
+        "alphadiana": 77
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 117,
+        "letters": [
+          115,
+          115
+        ],
+        "evalchemy": [
+          116,
+          116
+        ],
+        "alphadiana": [
+          103,
+          103
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 77,
+          "verdicts": 11,
+          "letters": [
+            11,
+            43
+          ],
+          "evalchemy": [
+            11,
+            43
+          ],
+          "alphadiana": [
+            11,
+            43
+          ]
+        },
+        "unchanged": {
+          "n": 355,
+          "verdicts": 101,
+          "letters": [
+            101,
+            101
+          ],
+          "evalchemy": [
+            102,
+            102
+          ],
+          "alphadiana": [
+            101,
+            101
+          ]
+        }
+      }
+    },
+    "moonshotai/kimi-k2-0711:volcengine": {
+      "verdicts": 4,
+      "evalchemy": [
+        4,
+        60
+      ],
+      "alphadiana": [
+        1,
+        35
+      ],
+      "valid_replaced": {
+        "evalchemy": 89,
+        "alphadiana": 53
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 46,
+        "letters": [
+          46,
+          46
+        ],
+        "evalchemy": [
+          50,
+          50
+        ],
+        "alphadiana": [
+          33,
+          33
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 53,
+          "verdicts": 1,
+          "letters": [
+            1,
+            35
+          ],
+          "evalchemy": [
+            1,
+            35
+          ],
+          "alphadiana": [
+            1,
+            35
+          ]
+        },
+        "unchanged": {
+          "n": 262,
+          "verdicts": 33,
+          "letters": [
+            33,
+            33
+          ],
+          "evalchemy": [
+            34,
+            34
+          ],
+          "alphadiana": [
+            33,
+            33
+          ]
+        }
+      }
+    },
+    "moonshotai/kimi-k2-0905:moonshotai": {
+      "verdicts": 9,
+      "evalchemy": [
+        9,
+        53
+      ],
+      "alphadiana": [
+        5,
+        31
+      ],
+      "valid_replaced": {
+        "evalchemy": 87,
+        "alphadiana": 55
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 45,
+        "letters": [
+          44,
+          44
+        ],
+        "evalchemy": [
+          46,
+          46
+        ],
+        "alphadiana": [
+          32,
+          32
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 55,
+          "verdicts": 5,
+          "letters": [
+            5,
+            31
+          ],
+          "evalchemy": [
+            5,
+            31
+          ],
+          "alphadiana": [
+            5,
+            31
+          ]
+        },
+        "unchanged": {
+          "n": 259,
+          "verdicts": 32,
+          "letters": [
+            32,
+            32
+          ],
+          "evalchemy": [
+            32,
+            32
+          ],
+          "alphadiana": [
+            32,
+            32
+          ]
+        }
+      }
+    },
+    "openai/gpt-4.1-mini:azure": {
+      "verdicts": 7,
+      "evalchemy": [
+        8,
+        48
+      ],
+      "alphadiana": [
+        1,
+        12
+      ],
+      "valid_replaced": {
+        "evalchemy": 88,
+        "alphadiana": 30
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 29,
+        "letters": [
+          29,
+          29
+        ],
+        "evalchemy": [
+          31,
+          31
+        ],
+        "alphadiana": [
+          8,
+          8
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 30,
+          "verdicts": 1,
+          "letters": [
+            1,
+            12
+          ],
+          "evalchemy": [
+            2,
+            12
+          ],
+          "alphadiana": [
+            1,
+            12
+          ]
+        },
+        "unchanged": {
+          "n": 130,
+          "verdicts": 8,
+          "letters": [
+            8,
+            8
+          ],
+          "evalchemy": [
+            8,
+            8
+          ],
+          "alphadiana": [
+            8,
+            8
+          ]
+        }
+      }
+    },
+    "openai/gpt-4.1-mini:openai": {
+      "verdicts": 6,
+      "evalchemy": [
+        7,
+        55
+      ],
+      "alphadiana": [
+        2,
+        13
+      ],
+      "valid_replaced": {
+        "evalchemy": 88,
+        "alphadiana": 28
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 23,
+        "letters": [
+          23,
+          23
+        ],
+        "evalchemy": [
+          24,
+          24
+        ],
+        "alphadiana": [
+          9,
+          9
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 27,
+          "verdicts": 2,
+          "letters": [
+            2,
+            13
+          ],
+          "evalchemy": [
+            3,
+            13
+          ],
+          "alphadiana": [
+            2,
+            13
+          ]
+        },
+        "unchanged": {
+          "n": 133,
+          "verdicts": 9,
+          "letters": [
+            9,
+            9
+          ],
+          "evalchemy": [
+            10,
+            10
+          ],
+          "alphadiana": [
+            9,
+            9
+          ]
+        }
+      }
+    },
+    "openai/gpt-4.1-nano:azure": {
+      "verdicts": 11,
+      "evalchemy": [
+        10,
+        41
+      ],
+      "alphadiana": [
+        0,
+        4
+      ],
+      "valid_replaced": {
+        "evalchemy": 88,
+        "alphadiana": 8
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 26,
+        "letters": [
+          26,
+          26
+        ],
+        "evalchemy": [
+          29,
+          29
+        ],
+        "alphadiana": [
+          2,
+          2
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 8,
+          "verdicts": 0,
+          "letters": [
+            0,
+            4
+          ],
+          "evalchemy": [
+            0,
+            4
+          ],
+          "alphadiana": [
+            0,
+            4
+          ]
+        },
+        "unchanged": {
+          "n": 56,
+          "verdicts": 2,
+          "letters": [
+            2,
+            2
+          ],
+          "evalchemy": [
+            2,
+            2
+          ],
+          "alphadiana": [
+            2,
+            2
+          ]
+        }
+      }
+    },
+    "openai/gpt-4.1-nano:openai": {
+      "verdicts": 10,
+      "evalchemy": [
+        9,
+        45
+      ],
+      "alphadiana": [
+        2,
+        3
+      ],
+      "valid_replaced": {
+        "evalchemy": 88,
+        "alphadiana": 12
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 33,
+        "letters": [
+          33,
+          33
+        ],
+        "evalchemy": [
+          34,
+          34
+        ],
+        "alphadiana": [
+          5,
+          5
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 12,
+          "verdicts": 2,
+          "letters": [
+            2,
+            3
+          ],
+          "evalchemy": [
+            2,
+            3
+          ],
+          "alphadiana": [
+            2,
+            3
+          ]
+        },
+        "unchanged": {
+          "n": 62,
+          "verdicts": 5,
+          "letters": [
+            5,
+            5
+          ],
+          "evalchemy": [
+            5,
+            5
+          ],
+          "alphadiana": [
+            5,
+            5
+          ]
+        }
+      }
+    },
+    "openai/gpt-4.1:azure": {
+      "verdicts": 3,
+      "evalchemy": [
+        3,
+        54
+      ],
+      "alphadiana": [
+        0,
+        1
+      ],
+      "valid_replaced": {
+        "evalchemy": 89,
+        "alphadiana": 3
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 29,
+        "letters": [
+          29,
+          29
+        ],
+        "evalchemy": [
+          30,
+          30
+        ],
+        "alphadiana": [
+          1,
+          1
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 3,
+          "verdicts": 0,
+          "letters": [
+            0,
+            1
+          ],
+          "evalchemy": [
+            0,
+            1
+          ],
+          "alphadiana": [
+            0,
+            1
+          ]
+        },
+        "unchanged": {
+          "n": 27,
+          "verdicts": 1,
+          "letters": [
+            1,
+            1
+          ],
+          "evalchemy": [
+            1,
+            1
+          ],
+          "alphadiana": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "openai/gpt-4.1:openai": {
+      "verdicts": 2,
+      "evalchemy": [
+        2,
+        58
+      ],
+      "alphadiana": [
+        0,
+        1
+      ],
+      "valid_replaced": {
+        "evalchemy": 87,
+        "alphadiana": 4
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 28,
+        "letters": [
+          28,
+          28
+        ],
+        "evalchemy": [
+          28,
+          28
+        ],
+        "alphadiana": [
+          2,
+          2
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 4,
+          "verdicts": 0,
+          "letters": [
+            0,
+            1
+          ],
+          "evalchemy": [
+            0,
+            1
+          ],
+          "alphadiana": [
+            0,
+            1
+          ]
+        },
+        "unchanged": {
+          "n": 28,
+          "verdicts": 2,
+          "letters": [
+            2,
+            2
+          ],
+          "evalchemy": [
+            2,
+            2
+          ],
+          "alphadiana": [
+            2,
+            2
+          ]
+        }
+      }
+    },
+    "openai/gpt-4o-mini:azure": {
+      "verdicts": 10,
+      "evalchemy": [
+        9,
+        41
+      ],
+      "alphadiana": [
+        0,
+        0
+      ],
+      "valid_replaced": {
+        "evalchemy": 85,
+        "alphadiana": 5
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 31,
+        "letters": [
+          28,
+          28
+        ],
+        "evalchemy": [
+          28,
+          28
+        ],
+        "alphadiana": [
+          1,
+          1
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 5,
+          "verdicts": 0,
+          "letters": [
+            0,
+            0
+          ],
+          "evalchemy": [
+            0,
+            0
+          ],
+          "alphadiana": [
+            0,
+            0
+          ]
+        },
+        "unchanged": {
+          "n": 25,
+          "verdicts": 1,
+          "letters": [
+            1,
+            1
+          ],
+          "evalchemy": [
+            1,
+            1
+          ],
+          "alphadiana": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "openai/gpt-4o-mini:openai": {
+      "verdicts": 5,
+      "evalchemy": [
+        5,
+        46
+      ],
+      "alphadiana": [
+        1,
+        0
+      ],
+      "valid_replaced": {
+        "evalchemy": 89,
+        "alphadiana": 6
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 27,
+        "letters": [
+          26,
+          26
+        ],
+        "evalchemy": [
+          26,
+          26
+        ],
+        "alphadiana": [
+          2,
+          2
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 6,
+          "verdicts": 1,
+          "letters": [
+            1,
+            0
+          ],
+          "evalchemy": [
+            1,
+            0
+          ],
+          "alphadiana": [
+            1,
+            0
+          ]
+        },
+        "unchanged": {
+          "n": 30,
+          "verdicts": 2,
+          "letters": [
+            2,
+            2
+          ],
+          "evalchemy": [
+            2,
+            2
+          ],
+          "alphadiana": [
+            2,
+            2
+          ]
+        }
+      }
+    },
+    "openai/gpt-4o:azure": {
+      "verdicts": 4,
+      "evalchemy": [
+        4,
+        48
+      ],
+      "alphadiana": [
+        0,
+        0
+      ],
+      "valid_replaced": {
+        "evalchemy": 87,
+        "alphadiana": 1
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 19,
+        "letters": [
+          20,
+          20
+        ],
+        "evalchemy": [
+          25,
+          25
+        ],
+        "alphadiana": [
+          0,
+          0
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 1,
+          "verdicts": 0,
+          "letters": [
+            0,
+            0
+          ],
+          "evalchemy": [
+            0,
+            0
+          ],
+          "alphadiana": [
+            0,
+            0
+          ]
+        },
+        "unchanged": {
+          "n": 11,
+          "verdicts": 0,
+          "letters": [
+            0,
+            0
+          ],
+          "evalchemy": [
+            0,
+            0
+          ],
+          "alphadiana": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "openai/gpt-4o:openai": {
+      "verdicts": 0,
+      "evalchemy": [
+        0,
+        50
+      ],
+      "alphadiana": [
+        0,
+        1
+      ],
+      "valid_replaced": {
+        "evalchemy": 88,
+        "alphadiana": 2
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 18,
+        "letters": [
+          18,
+          18
+        ],
+        "evalchemy": [
+          18,
+          18
+        ],
+        "alphadiana": [
+          1,
+          1
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 2,
+          "verdicts": 0,
+          "letters": [
+            0,
+            1
+          ],
+          "evalchemy": [
+            0,
+            1
+          ],
+          "alphadiana": [
+            0,
+            1
+          ]
+        },
+        "unchanged": {
+          "n": 13,
+          "verdicts": 1,
+          "letters": [
+            1,
+            1
+          ],
+          "evalchemy": [
+            1,
+            1
+          ],
+          "alphadiana": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "openai/gpt-5-chat:azure": {
+      "verdicts": 4,
+      "evalchemy": [
+        5,
+        53
+      ],
+      "alphadiana": [
+        2,
+        11
+      ],
+      "valid_replaced": {
+        "evalchemy": 87,
+        "alphadiana": 22
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 42,
+        "letters": [
+          42,
+          42
+        ],
+        "evalchemy": [
+          39,
+          39
+        ],
+        "alphadiana": [
+          7,
+          7
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 21,
+          "verdicts": 2,
+          "letters": [
+            2,
+            10
+          ],
+          "evalchemy": [
+            2,
+            10
+          ],
+          "alphadiana": [
+            2,
+            10
+          ]
+        },
+        "unchanged": {
+          "n": 88,
+          "verdicts": 7,
+          "letters": [
+            7,
+            7
+          ],
+          "evalchemy": [
+            7,
+            7
+          ],
+          "alphadiana": [
+            7,
+            7
+          ]
+        }
+      }
+    },
+    "openai/gpt-5-chat:openai": {
+      "verdicts": 4,
+      "evalchemy": [
+        5,
+        57
+      ],
+      "alphadiana": [
+        1,
+        5
+      ],
+      "valid_replaced": {
+        "evalchemy": 87,
+        "alphadiana": 10
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 36,
+        "letters": [
+          36,
+          36
+        ],
+        "evalchemy": [
+          35,
+          35
+        ],
+        "alphadiana": [
+          7,
+          7
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 10,
+          "verdicts": 1,
+          "letters": [
+            1,
+            5
+          ],
+          "evalchemy": [
+            2,
+            5
+          ],
+          "alphadiana": [
+            1,
+            5
+          ]
+        },
+        "unchanged": {
+          "n": 56,
+          "verdicts": 6,
+          "letters": [
+            6,
+            6
+          ],
+          "evalchemy": [
+            6,
+            6
+          ],
+          "alphadiana": [
+            6,
+            6
+          ]
+        }
+      }
+    },
+    "openai/gpt-5-mini:azure": {
+      "verdicts": 5,
+      "evalchemy": [
+        5,
+        63
+      ],
+      "alphadiana": [
+        3,
+        24
+      ],
+      "valid_replaced": {
+        "evalchemy": 86,
+        "alphadiana": 40
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 74,
+        "letters": [
+          75,
+          75
+        ],
+        "evalchemy": [
+          76,
+          76
+        ],
+        "alphadiana": [
+          47,
+          47
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 40,
+          "verdicts": 3,
+          "letters": [
+            3,
+            24
+          ],
+          "evalchemy": [
+            3,
+            24
+          ],
+          "alphadiana": [
+            3,
+            24
+          ]
+        },
+        "unchanged": {
+          "n": 205,
+          "verdicts": 47,
+          "letters": [
+            47,
+            47
+          ],
+          "evalchemy": [
+            47,
+            47
+          ],
+          "alphadiana": [
+            47,
+            47
+          ]
+        }
+      }
+    },
+    "openai/gpt-5-mini:openai": {
+      "verdicts": 8,
+      "evalchemy": [
+        8,
+        57
+      ],
+      "alphadiana": [
+        6,
+        29
+      ],
+      "valid_replaced": {
+        "evalchemy": 85,
+        "alphadiana": 45
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 86,
+        "letters": [
+          84,
+          84
+        ],
+        "evalchemy": [
+          85,
+          85
+        ],
+        "alphadiana": [
+          56,
+          56
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 45,
+          "verdicts": 6,
+          "letters": [
+            6,
+            29
+          ],
+          "evalchemy": [
+            6,
+            29
+          ],
+          "alphadiana": [
+            6,
+            29
+          ]
+        },
+        "unchanged": {
+          "n": 209,
+          "verdicts": 56,
+          "letters": [
+            56,
+            56
+          ],
+          "evalchemy": [
+            56,
+            56
+          ],
+          "alphadiana": [
+            56,
+            56
+          ]
+        }
+      }
+    },
+    "openai/gpt-5-nano:azure": {
+      "verdicts": 7,
+      "evalchemy": [
+        7,
+        58
+      ],
+      "alphadiana": [
+        7,
+        41
+      ],
+      "valid_replaced": {
+        "evalchemy": 89,
+        "alphadiana": 67
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 39,
+        "letters": [
+          39,
+          39
+        ],
+        "evalchemy": [
+          40,
+          40
+        ],
+        "alphadiana": [
+          31,
+          31
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 67,
+          "verdicts": 7,
+          "letters": [
+            7,
+            41
+          ],
+          "evalchemy": [
+            7,
+            41
+          ],
+          "alphadiana": [
+            7,
+            41
+          ]
+        },
+        "unchanged": {
+          "n": 312,
+          "verdicts": 31,
+          "letters": [
+            31,
+            31
+          ],
+          "evalchemy": [
+            31,
+            31
+          ],
+          "alphadiana": [
+            31,
+            31
+          ]
+        }
+      }
+    },
+    "openai/gpt-5-nano:openai": {
+      "verdicts": 6,
+      "evalchemy": [
+        6,
+        56
+      ],
+      "alphadiana": [
+        6,
+        38
+      ],
+      "valid_replaced": {
+        "evalchemy": 88,
+        "alphadiana": 65
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 44,
+        "letters": [
+          44,
+          44
+        ],
+        "evalchemy": [
+          44,
+          44
+        ],
+        "alphadiana": [
+          37,
+          37
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 65,
+          "verdicts": 6,
+          "letters": [
+            6,
+            38
+          ],
+          "evalchemy": [
+            6,
+            38
+          ],
+          "alphadiana": [
+            6,
+            38
+          ]
+        },
+        "unchanged": {
+          "n": 305,
+          "verdicts": 37,
+          "letters": [
+            37,
+            37
+          ],
+          "evalchemy": [
+            37,
+            37
+          ],
+          "alphadiana": [
+            37,
+            37
+          ]
+        }
+      }
+    },
+    "openai/o4-mini:azure": {
+      "verdicts": 9,
+      "evalchemy": [
+        8,
+        53
+      ],
+      "alphadiana": [
+        7,
+        47
+      ],
+      "valid_replaced": {
+        "evalchemy": 82,
+        "alphadiana": 68
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 69,
+        "letters": [
+          67,
+          67
+        ],
+        "evalchemy": [
+          69,
+          69
+        ],
+        "alphadiana": [
+          58,
+          58
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 68,
+          "verdicts": 7,
+          "letters": [
+            7,
+            47
+          ],
+          "evalchemy": [
+            7,
+            47
+          ],
+          "alphadiana": [
+            7,
+            47
+          ]
+        },
+        "unchanged": {
+          "n": 318,
+          "verdicts": 58,
+          "letters": [
+            58,
+            58
+          ],
+          "evalchemy": [
+            58,
+            58
+          ],
+          "alphadiana": [
+            58,
+            58
+          ]
+        }
+      }
+    },
+    "qwen/qwen3-coder-plus:alibaba": {
+      "verdicts": 7,
+      "evalchemy": [
+        7,
+        55
+      ],
+      "alphadiana": [
+        6,
+        28
+      ],
+      "valid_replaced": {
+        "evalchemy": 89,
+        "alphadiana": 45
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 31,
+        "letters": [
+          31,
+          31
+        ],
+        "evalchemy": [
+          30,
+          30
+        ],
+        "alphadiana": [
+          17,
+          17
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 45,
+          "verdicts": 6,
+          "letters": [
+            6,
+            28
+          ],
+          "evalchemy": [
+            6,
+            28
+          ],
+          "alphadiana": [
+            6,
+            28
+          ]
+        },
+        "unchanged": {
+          "n": 221,
+          "verdicts": 17,
+          "letters": [
+            17,
+            17
+          ],
+          "evalchemy": [
+            17,
+            17
+          ],
+          "alphadiana": [
+            17,
+            17
+          ]
+        }
+      }
+    },
+    "x-ai/grok-4-fast-non-reasoning:x-ai": {
+      "verdicts": 7,
+      "evalchemy": [
+        7,
+        46
+      ],
+      "alphadiana": [
+        7,
+        43
+      ],
+      "valid_replaced": {
+        "evalchemy": 88,
+        "alphadiana": 81
+      },
+      "unchanged": {
+        "n": 394,
+        "verdicts": 45,
+        "letters": [
+          45,
+          45
+        ],
+        "evalchemy": [
+          45,
+          45
+        ],
+        "alphadiana": [
+          44,
+          44
+        ]
+      },
+      "both_valid": {
+        "replaced": {
+          "n": 81,
+          "verdicts": 7,
+          "letters": [
+            7,
+            43
+          ],
+          "evalchemy": [
+            7,
+            43
+          ],
+          "alphadiana": [
+            7,
+            43
+          ]
+        },
+        "unchanged": {
+          "n": 382,
+          "verdicts": 44,
+          "letters": [
+            44,
+            44
+          ],
+          "evalchemy": [
+            44,
+            44
+          ],
+          "alphadiana": [
+            44,
+            44
+          ]
+        }
+      }
+    }
+  }
+}

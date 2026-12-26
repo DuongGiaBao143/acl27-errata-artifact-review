@@ -1,0 +1,10 @@
+scope,row,n,flagged_in_paper,retained,removed,expected_retained,wrongkey_n,wrongkey_retained,wrongkey_removed
+a,Shared uid: flagged by 1.0 and 2.0,274,274,1,273,10.178611632270169,77,0,77
+a,Shared uid: flagged only by 1.0 (withdrawn in 2.0),4,0,0,4,0.14859287054409007,0,0,0
+a,Shared uid: flagged only by 2.0,0,0,0,0,0.0,0,0,0
+a,Shared uid: ok in both,2702,0,99,2603,100.37448405253284,0,0,0
+b,"Redux-1.0 subject, no joined 1.0 row: flagged by 2.0",1,1,0,1,0.03714821763602252,0,0,0
+b,"Redux-1.0 subject, no joined 1.0 row: ok in 2.0",19,0,0,19,0.7058161350844279,0,0,0
+c,Redux-2.0-only subject: flagged,95,95,0,95,3.529080675422139,23,0,23
+c,Redux-2.0-only subject: ok,2605,0,99,2506,96.77110694183865,0,0,0
+d,Platinum reject (outside Redux),3,3,0,3,0.11144465290806754,0,0,0

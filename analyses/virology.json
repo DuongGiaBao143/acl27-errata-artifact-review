@@ -1,0 +1,18 @@
+{
+  "policy": "consensus",
+  "n_models": 69,
+  "n_items": 100,
+  "n_relabel": 22,
+  "n_drop": 28,
+  "n_retained": 72,
+  "mean_accuracy_pct": {
+    "orig": 47.333333333333336,
+    "relabel": 61.333333333333336,
+    "clean": 67.75362318840581
+  },
+  "mean_gain_points": {
+    "relabel_minus_orig": 14.0,
+    "clean_minus_relabel": 6.420289855072463,
+    "clean_minus_orig": 20.42028985507246
+  }
+}

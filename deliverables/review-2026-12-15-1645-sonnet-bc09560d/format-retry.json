@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": 1,
+    "reformatted_summary_only": true,
+    "format_retry_model_usage": [
+      "claude-sonnet-5-5"
+    ],
+    "format_retry_cost_usd": 0.0156529
+  },
+  {
+    "reviewer": 2,
+    "reformatted_summary_only": true,
+    "format_retry_model_usage": [
+      "claude-sonnet-5-5"
+    ],
+    "format_retry_cost_usd": 0.0149589
+  },
+  {
+    "reviewer": 3,
+    "reformatted_summary_only": true,
+    "format_retry_model_usage": [
+      "claude-sonnet-5-5"
+    ],
+    "format_retry_cost_usd": 0.015818899999999997
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "data_sha256": {
+    "copies/CohereForAI__Global-MMLU.parquet": "dd1feebf445aaef461c3f1fb319fba9ab346c5b5a7c0f2bdf125442dfd6d7411",
+    "copies/Eurolingua__mmlux.parquet": "54852f2af83b228ae15166d44d36032663377bc3daa4c7fe85ad62cc68256d65",
+    "copies/TIGER-Lab__MMLU-Pro.parquet": "e43010f36d8c73a63f0764bf3dca69230482a63066af228642f7912e3c991057",
+    "copies/alexandrainst__m_mmlu.parquet": "827bde365417fab17c05e02712a93cf355987a5e62ae31828deac49b084dff2f",
+    "copies/li-lab__MMLU-ProX.parquet": "052bec93438926a447985239c4b898b7b7e795176c9ae8dd20c6259a4acbdd74",
+    "copies/openai__MMMLU.parquet": "510a150d319d69a837dffdafe70c17d0a0ab2fd8a06ee8f083d572c7091006ae",
+    "errata/redux2_all.parquet": "140c20e2b2b3bf9ee37690b62f464d0eb7c1ff7b005ea08c4b7764780e05e838",
+    "items/canonical.parquet": "efd4c94f2052e6f584147982ade901958e186cfb87128c02caede0deeff84fb8"
+  },
+  "rows_sha256": {
+    "mexma_de.tex": "39baf6edda4b545f0bb588bd3e93d014550d604617014b94e444f022d2f63634",
+    "mexma_prox.tex": "43fd65c26058a9c06949a943720be649a25e3bed9b2cc254d4ac39720a22927f",
+    "mexma_random20.tex": "73ac9c95a8dfb3864f11b4309159882c4af2f260713a09cacbcae1f94450c553",
+    "mexma_random50.tex": "f2ed5d72cc9db2154ef8ef9c9686bd9a179d4add0bba8d9b514fff93b05e9b6e",
+    "mexma_random90.tex": "7df5044d8d46bfdc902d52dec3704895cb2b35f4f554a90aa160effc3f293196",
+    "mexma_row.tex": "9849cd351a96068b054a0a905ac9b334780b99d543e10781fa5fd3ab036a5eec",
+    "mexma_subject20.tex": "f34b16f7a4a99b2ad50eccb39afa79b75ff40941ffedc485f7d337652e2d733c",
+    "mexma_sw.tex": "1fd50241fbd4eeacf69a7a2da19d7ddf0d4f52fabdf81b3e350e06bedd44a73c",
+    "mexma_zh.tex": "870c0e20a922516dabfd7d64056d846d23931f07702e0d557e7852a00db6d12a"
+  }
+}

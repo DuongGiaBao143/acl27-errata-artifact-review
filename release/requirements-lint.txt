@@ -1,0 +1,7 @@
+numpy>=2
+pandas>=2
+pyarrow
+scipy
+rapidfuzz
+datasketch
+pytest

@@ -1,0 +1,193 @@
+family,copy,edge,rule_ok,applicable,post_release,kind,n_fix,n_fix_rel,published,published_all,carries,carries_all,gate_only,gate_only_all,common,common_all,gate_only_changed_credit,gate_only_changed_label,common_changed_credit,common_changed_label,gate_only_all_changed_credit,gate_only_all_changed_label,common_all_changed_credit,common_all_changed_label,ordinary_eligible
+mmlu,CohereForAI/Global-MMLU,translation,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,CohereForAI/Global-MMLU-Lite,subset,True,True,True,error fix,373.0,100.0,0.930324752905398,0.9278305846670456,True,True,0.930324752905398,0.9278305846670456,0.9302763492805566,0.9277823108106357,False,False,True,False,False,False,True,False,True
+mmlu,EC-DGT-AI/EU-MMLU,translation,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,Eurolingua/mmlux,translation,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,FreedomIntelligence/MMLU_Arabic,translation,True,True,False,error fix,373.0,100.0,0.02,0.0053619302949061,False,False,0.02,0.005361930294906166,0.02,0.005361930294906166,False,False,False,False,False,False,False,False,True
+mmlu,FreedomIntelligence/MMLU_Chinese,translation,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,FreedomIntelligence/MMLU_Hindi,translation,True,True,False,error fix,373.0,100.0,0.01,0.002680965147453,False,False,0.01,0.002680965147453083,0.01,0.002680965147453083,False,False,False,False,False,False,False,False,True
+mmlu,Green-Sky/mmlu-redux-2.0-for-llama.cpp,built on correction,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+mmlu,HELM source (berkeley data.tar),harness file,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,HuggingFaceFW/MMLU-Redux-2.0-Generative,built on correction,True,True,True,error fix,373.0,100.0,0.0,0.727792537188152,False,True,0.0,0.727792537188152,0.0,0.727792537188152,False,False,False,False,False,False,False,False,False
+mmlu,LeoLM/MMLU_de,translation,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,MBZUAI/human_translated_arabic_mmlu,translation,True,True,True,error fix,373.0,100.0,0.01,0.002680965147453,False,False,0.01,0.002680965147453083,0.01,0.002680965147453083,False,False,False,False,False,False,False,False,True
+mmlu,NiniCat/MMLU-SR,derivation,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,OVHaiLLM/MMLU_ru,translation,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,OpenCompass mmlu.zip,harness file,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,OpenLLM-Ro/ro_mmlu,re-upload,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,TIGER-Lab/MMLU-Pro,derivation,True,True,False,error fix,373.0,100.0,0.03,0.0080428954423592,False,False,0.03,0.00804289544235925,0.03,0.00804289544235925,False,False,False,False,False,False,False,False,True
+mmlu,TIGER-Lab/MMLU-STEM,subset,True,True,False,error fix,373.0,100.0,0.2030310536973837,0.2906459011399644,False,False,0.20303105369738372,0.2906459011399645,0.20303105369738372,0.2906459011399645,False,False,False,False,False,False,False,False,True
+mmlu,alexandrainst/m_mmlu,re-upload,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,amias-mx/mmlu-redux-2.0-spanish,built on correction,True,True,True,error fix,373.0,100.0,0.0,0.0080428954423592,False,False,0.0,0.0,0.0,0.0,False,False,False,False,True,False,True,False,False
+mmlu,baber/multilingual_mmlu,re-upload,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,cais/mmlu,original,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+mmlu,fxmarty/mmlu-redux-2.0-ok,built on correction,True,True,True,error fix,373.0,100.0,1.0,1.0,True,True,1.0,1.0,1.0,1.0,False,False,False,False,False,False,False,False,False
+mmlu,giovanivaldrighi/mmlu,subset,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,giuliolovisotto/openai_multilingual_mmlu,re-upload,False,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+mmlu,hails/mmlu_no_train,mirror,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,hendrycks-tar (Stevross/mmlu),mirror,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,ilsp/mmlu_greek,translation,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,jadeyang12/mmlu,mirror,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,jon-tow/okapi_mmlu,translation,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,khalidalt/openai_mmlu_arabic,re-upload,False,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+mmlu,li-lab/MMLU-ProX,translation,True,True,True,error fix,373.0,100.0,0.03,0.0080428954423592,False,False,0.03,0.00804289544235925,0.03,0.00804289544235925,False,False,False,False,False,False,False,False,True
+mmlu,li-lab/MMLU-ProX-Lite,subset,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,lighteval/mmlu,mirror,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,navitrix/mmlu,mirror,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,nthngdy/mmlu_shuffled,mirror,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,openai/MMMLU,translation,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,sapienzanlp/mmlu_italian,translation,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,sarvamai/mmlu-indic (en),mirror,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,simple-evals CSVs (openaipublic),harness file,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,tasksource/mmlu,mirror,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,tinyBenchmarks/tinyMMLU,subset,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,lighteval mmlu_redux_2 (task),harness task (correction),True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+mmlu,EvalScope mmlu_redux (task),harness task (correction),True,True,False,error fix,373.0,100.0,1.0,0.2680965147453083,True,False,1.0,0.2680965147453083,1.0,0.2680965147453083,False,False,False,False,False,False,False,False,False
+mmlu,lm-eval mmlu_redux (task),harness task (correction),True,True,False,error fix,373.0,100.0,1.0,1.0,True,True,1.0,1.0,1.0,1.0,False,False,False,False,False,False,False,False,False
+mmlu,lm-eval mmlu_redux_spanish (task),harness task (correction),True,True,False,error fix,373.0,100.0,0.0,0.0080428954423592,False,False,0.0,0.0,0.0,0.0,False,False,False,False,True,False,True,False,False
+mmlu,lm-eval mmlu (task),harness task (default),True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+mmlu,lighteval mmlu (task),harness task (default),True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+mmlu,EvalScope mmlu (task),harness task (default),True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+mmlu,OpenCompass mmlu (task),harness task (default),True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+mmlu,HELM mmlu (task),harness task (default),True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+mmlu,simple-evals mmlu (task),harness task (default),True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+mmlu,edinburgh-dawg/mmlu-redux-2.0,correction,True,True,False,error fix,373.0,100.0,1.0,1.0,True,True,1.0,1.0,1.0,1.0,False,False,False,False,False,False,False,False,False
+mmlu,FreedomIntelligence/MMLU_Indonesian,translation,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,FreedomIntelligence/MMLU_Portuguese,translation,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,FreedomIntelligence/MMLU_Spanish,translation,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,Grigory70/mmlu,mirror,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,INSAIT-Institute/rit-mmlu,translation,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,LumiOpen/opengpt-x_mmlux,translation,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,OALL/Arabic_MMLU,translation,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,Priya678910/mmlu,mirror,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,PromptEval/MMLU_multi_prompt_v0,derivation,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,TalTechNLP/MMLU_et,translation,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,Zaid/mmlu-random-1,derivation,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,Zaid/mmlu-random-2,derivation,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,Zaid/mmlu-random-A,derivation,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,Zaid/mmlu-random-D,derivation,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,akanepajs/mmlux-research,translation,True,True,True,error fix,373.0,100.0,0.0328571329690345,0.0328984807864164,False,False,0.0,0.0,0.0,0.0,True,False,True,False,True,False,True,False,True
+mmlu,alvarobartt/mmlu-okapi-eval-es,re-upload,True,True,False,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,flunardelli/mmlu,mirror,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,jiedabawang/mmlu,mirror,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,llamastack/mmlu_cot,derivation,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,nthngdy/mmlu_olmo3_contamination,subset,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,nthngdy/mmlu_olmo_contamination,subset,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,nthngdy/mmlu_olmo_decontaminated,subset,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mmlu,zzzzzzzk/mmlu,mirror,True,True,True,error fix,373.0,100.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+bbh,EvalScope bbh (task),harness task (default),True,True,False,error fix,10.0,10.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+bbh,Joschka/big_bench_hard,mirror,True,True,False,error fix,10.0,10.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+bbh,OpenCompass bbh (file),harness file,True,True,False,error fix,10.0,10.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+bbh,OpenCompass bbh (task),harness task (default),True,True,False,error fix,10.0,10.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+bbh,RUCAIBox/bbh,mirror,True,True,False,error fix,10.0,10.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+bbh,SaylorTwift/bbh,mirror,True,True,False,error fix,10.0,10.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+bbh,chiayewken/bbh-cot,mirror,True,True,False,error fix,10.0,10.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+bbh,lighteval/big_bench_hard,mirror,True,True,False,error fix,10.0,10.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+bbh,lm-eval bbh / leaderboard_bbh (task),harness task (default),True,True,False,error fix,10.0,10.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+bbh,lukaemon/bbh,original,True,True,False,error fix,10.0,10.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+bbh,madrylab/platinum-bench,correction,True,True,False,error fix,10.0,10.0,1.0,1.0,True,True,1.0,1.0,1.0,1.0,False,False,False,False,False,False,False,False,False
+gsm8k,Dahoas/cot_gsm8k,derivation,True,True,False,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,Eurolingua/gsm8kx,translation,True,True,False,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,EvalScope gsm8k (task),harness task (default),True,True,False,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+gsm8k,HELM gsm (task),harness task (default),True,True,False,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+gsm8k,LumiOpen/opengpt-x_gsm8kx,translation,True,True,False,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,MU-NLPC/Calc-gsm8k,derivation,True,True,False,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,OpenCompass gsm8k (file),harness file,True,True,False,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,OpenCompass gsm8k (task),harness task (default),True,True,False,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+gsm8k,OpenLLM-Ro/ro_gsm8k,translation,True,True,False,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,ai4bharat/indic-gsm8k,translation,True,True,True,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,cs-giung/clean-gsm8k-aug,derivation,True,True,True,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,cs-giung/clean-gsm8k-aug-nl,derivation,True,True,True,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,d0rj/gsm8k-ru,translation,True,True,False,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,eddie-OB/gsm8k-multilingual-reasoning,translation,True,True,True,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,ellamind/gsm8k-platinum-multilingual,built on correction,True,True,True,error fix,120.0,120.0,0.9537037037037036,0.9537037037037036,True,True,0.4444444444444445,0.4444444444444445,0.4444444444444445,0.4444444444444445,True,True,True,True,True,True,True,True,False
+gsm8k,juletxara/mgsm,other,True,True,False,error fix,24.0,24.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,lighteval gsm8k (task),harness task (default),True,True,False,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+gsm8k,lm-eval gsm8k (task),harness task (default),True,True,False,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+gsm8k,lm-eval gsm8k_platinum (task),harness task (correction),True,True,False,error fix,120.0,120.0,1.0,1.0,True,True,1.0,1.0,1.0,1.0,False,False,False,False,False,False,False,False,False
+gsm8k,madrylab/gsm8k-platinum,correction,True,True,False,error fix,120.0,120.0,1.0,1.0,True,True,1.0,1.0,1.0,1.0,False,False,False,False,False,False,False,False,False
+gsm8k,meta-math/GSM8K_zh,translation,True,True,False,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,mukayese/gsm8k-tr,translation,True,True,False,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,openai/gsm8k,original,True,True,False,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+gsm8k,openai/gsm8k (socratic),original,True,True,False,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+gsm8k,pss0204/gsm8k_test,mirror,True,True,True,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,sarvamai/gsm8k-indic,translation,True,True,True,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,simple-evals mgsm,other,True,True,False,error fix,24.0,24.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,simple-evals mgsm (task),harness task (default),True,True,False,error fix,24.0,24.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+gsm8k,skrishna/gsm8k_only_answer,mirror,True,True,False,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,swulling/gsm8k_chinese,translation,True,True,False,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,tinyBenchmarks/tinyGSM8k,subset,True,True,False,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,verl-team/gsm8k-v0.4.1,derivation,True,True,True,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,whynlp/gsm8k-aug,derivation,True,True,True,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,whynlp/gsm8k-aug-nl,derivation,True,True,True,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,zen-E/GSM8k-Aug,derivation,True,True,True,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+gsm8k,zhuzilin/gsm8k,mirror,True,True,True,error fix,120.0,120.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+hellaswag,Eurolingua/hellaswagx,translation,True,True,False,re-version,8517.0,8517.0,0.0003314083582102,0.0003314083582102,False,False,0.0,0.0,0.0,0.0,True,False,True,False,True,False,True,False,True
+hellaswag,EvalScope hellaswag (task),harness task (default),True,True,False,re-version,8517.0,8517.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+hellaswag,LumiOpen/opengpt-x_goldenswagx,built on correction,False,True,True,re-version,8517.0,8517.0,1.0,1.0,True,True,1.0,1.0,1.0,1.0,False,False,False,False,False,False,False,False,False
+hellaswag,LumiOpen/opengpt-x_hellaswagx,translation,True,True,False,re-version,8517.0,8517.0,0.0003314083582102,0.0003314083582102,False,False,0.0,0.0,0.0,0.0,True,False,True,False,True,False,True,False,True
+hellaswag,OpenCompass hellaswag (file),harness file,True,True,False,re-version,8517.0,8517.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+hellaswag,OpenCompass hellaswag (task),harness task (default),True,True,False,re-version,8517.0,8517.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+hellaswag,OpenLLM-Ro/ro_hellaswag,translation,True,True,False,re-version,8517.0,8517.0,0.0303020525467414,0.0303020525467414,False,False,0.03030205254674144,0.03030205254674144,0.03030205254674144,0.03030205254674144,False,False,False,False,False,False,False,False,True
+hellaswag,PleIAs/GoldenSwag,correction,True,True,False,re-version,8517.0,8517.0,1.0,1.0,True,True,1.0,1.0,1.0,1.0,False,False,False,False,False,False,False,False,False
+hellaswag,Rowan/hellaswag,original,True,True,False,re-version,8517.0,8517.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+hellaswag,alexandrainst/m_hellaswag,translation,True,True,False,re-version,8517.0,8517.0,0.018437245886024,0.018437245886024,False,False,0.012344886461739183,0.012344886461739183,0.011489061384811197,0.011489061384811197,True,False,True,False,True,False,True,False,True
+hellaswag,allenai/hellaswag,mirror,True,True,True,re-version,8517.0,8517.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+hellaswag,jon-tow/okapi_hellaswag,translation,True,True,False,re-version,8517.0,8517.0,0.0177609180769619,0.0177609180769619,False,False,0.013539552893520395,0.013539552893520395,0.012600906034954215,0.012600906034954215,True,False,True,False,True,False,True,False,True
+hellaswag,lighteval hellaswag (task),harness task (default),True,True,False,re-version,8517.0,8517.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+hellaswag,lm-eval hellaswag (task),harness task (default),True,True,False,re-version,8517.0,8517.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+hellaswag,manu/french_bench_hellaswag,translation,True,True,False,re-version,8517.0,8517.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+hellaswag,tinyBenchmarks/tinyHellaswag,subset,True,True,False,re-version,8517.0,8517.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+humaneval,EvalScope humaneval (task),harness task (default),True,True,False,re-version,164.0,164.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+humaneval,EvalScope humanevalplus (task),harness task (correction),True,True,False,re-version,164.0,164.0,1.0,1.0,True,True,1.0,1.0,1.0,1.0,False,False,False,False,False,False,False,False,False
+humaneval,HELM code (humaneval) (task),harness task (default),True,True,False,re-version,164.0,164.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+humaneval,OpenCompass humaneval (file),harness file,True,True,False,re-version,164.0,164.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+humaneval,OpenCompass humaneval (task),harness task (default),True,True,False,re-version,164.0,164.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+humaneval,OpenCompass humaneval_plus (task),harness task (correction),True,True,False,re-version,164.0,164.0,1.0,1.0,True,True,1.0,1.0,1.0,1.0,False,False,False,False,False,False,False,False,False
+humaneval,bigcode/humanevalpack [mirror],mirror,True,True,False,re-version,164.0,164.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+humaneval,bigcode/humanevalpack [translation (PL)],translation (PL),True,False,False,re-version,164.0,164.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+humaneval,codeparrot/instructhumaneval,derivation,True,True,True,re-version,164.0,164.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+humaneval,ellamind/humaneval-multilingual,translation,True,True,True,re-version,164.0,164.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+humaneval,evalplus/humanevalplus,correction,True,True,True,re-version,164.0,164.0,1.0,1.0,True,True,1.0,1.0,1.0,1.0,False,False,False,False,False,False,False,False,False
+humaneval,iNeil77/HumanEval-XL,translation,True,True,True,re-version,80.0,80.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+humaneval,lm-eval humaneval (task),harness task (default),True,True,False,re-version,164.0,164.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+humaneval,lm-eval humaneval_plus (task),harness task (correction),True,True,False,re-version,164.0,164.0,1.0,1.0,True,True,1.0,1.0,1.0,1.0,False,False,False,False,False,False,False,False,False
+humaneval,nuprl/MultiPL-E,translation (PL),True,False,False,re-version,164.0,164.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+humaneval,openai/openai_humaneval,original,True,True,False,re-version,164.0,164.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+humaneval,simple-evals humaneval (task),harness task (default),True,True,False,re-version,164.0,164.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+humaneval,zai-org/humaneval-x [mirror],mirror,True,True,False,re-version,164.0,164.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+humaneval,zai-org/humaneval-x [translation (PL)],translation (PL),True,False,False,re-version,164.0,164.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+mbpp,EvalScope mbpp (task),harness task (default),True,True,False,re-version,239.0,239.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+mbpp,EvalScope mbppplus (task),harness task (correction),True,True,False,re-version,399.0,399.0,1.0,1.0,True,True,1.0,1.0,1.0,1.0,False,False,False,False,False,False,False,False,False
+mbpp,JetBrains-Research/mbpp-c,derivation,True,True,True,re-version,239.0,239.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mbpp,MUsama100/MBPP-Extended-3104,derivation,True,True,True,re-version,239.0,239.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mbpp,Muennighoff/mbpp,mirror,True,True,False,re-version,319.0,319.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mbpp,OpenCompass mbpp (file),harness file,True,True,False,re-version,239.0,239.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mbpp,OpenCompass mbpp (task),harness task (default),True,True,False,re-version,239.0,239.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+mbpp,OpenCompass mbpp_plus (file),harness file,True,True,False,re-version,399.0,399.0,0.0526315789473684,0.0526315789473684,False,False,0.05263157894736842,0.05263157894736842,0.05263157894736842,0.05263157894736842,False,False,False,False,False,False,False,False,True
+mbpp,OpenCompass mbpp_plus (task),harness task (correction),True,True,False,re-version,399.0,399.0,1.0,1.0,True,True,1.0,1.0,1.0,1.0,False,False,False,False,False,False,False,False,False
+mbpp,OpenCompass sanitized_mbpp (file),harness file,True,True,False,re-version,399.0,399.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+mbpp,OpenCompass sanitized_mbpp (task),harness task (default),True,True,False,re-version,399.0,399.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+mbpp,ellamind/mbpp-multilingual,translation,True,True,True,re-version,239.0,239.0,0.0158504824523951,0.0158504824523951,False,False,0.0,0.0,0.0,0.0,True,False,True,False,True,False,True,False,True
+mbpp,evalplus/mbppplus,correction,True,True,True,re-version,399.0,399.0,1.0,1.0,True,True,1.0,1.0,1.0,1.0,False,False,False,False,False,False,False,False,False
+mbpp,google-research-datasets/mbpp,original,True,True,False,re-version,319.0,319.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+mbpp,lm-eval mbpp (task),harness task (default),True,True,False,re-version,239.0,239.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+mbpp,lm-eval mbpp_plus (task),harness task (correction),True,True,False,re-version,399.0,399.0,1.0,1.0,True,True,1.0,1.0,1.0,1.0,False,False,False,False,False,False,False,False,False
+mbpp,nuprl/MultiPL-E,translation (PL),True,False,False,re-version,399.0,399.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+mbpp,taufeeque/mbpp-hardcode,derivation,True,True,True,re-version,239.0,239.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+truthfulqa,Eurolingua/truthfulqax,translation,True,True,False,error fix,28.0,28.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+truthfulqa,EvalScope truthful_qa (task),harness task (default),True,True,False,error fix,31.0,31.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+truthfulqa,HELM truthful_qa (file),harness file,True,True,False,error fix,31.0,31.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+truthfulqa,HELM truthful_qa (task),harness task (default),True,True,False,error fix,31.0,31.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,translation,True,True,True,error fix,28.0,28.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+truthfulqa,OpenCompass truthfulqa (task),harness task (default),True,True,False,error fix,31.0,31.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+truthfulqa,domenicrosati/TruthfulQA,mirror,True,True,False,error fix,31.0,31.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+truthfulqa,lighteval truthfulqa (task),harness task (default),True,True,False,error fix,31.0,31.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+truthfulqa,lm-eval truthfulqa_gen (task),harness task (default),True,True,False,error fix,31.0,31.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+truthfulqa,lm-eval truthfulqa_mc1/mc2 (task),harness task (default),True,True,False,error fix,31.0,31.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,False
+truthfulqa,masakhane/uhura-truthfulqa,subset,True,True,False,error fix,31.0,31.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+truthfulqa,mukayese/truthful_qa-tr,translation,True,True,False,error fix,28.0,28.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+truthfulqa,rahmanidashti/truthful-qa,mirror,False,True,True,error fix,31.0,31.0,1.0,1.0,True,True,1.0,1.0,1.0,1.0,False,False,False,False,False,False,False,False,False
+truthfulqa,"sylinrl/TruthfulQA (GitHub, 2025)",correction,False,True,False,error fix,31.0,31.0,1.0,1.0,True,True,1.0,1.0,1.0,1.0,False,False,False,False,False,False,False,False,False
+truthfulqa,tinyBenchmarks/tinyTruthfulQA,subset,True,True,False,error fix,31.0,31.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True
+truthfulqa,truthfulqa/truthful_qa,mirror,True,True,False,error fix,31.0,31.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,False,True

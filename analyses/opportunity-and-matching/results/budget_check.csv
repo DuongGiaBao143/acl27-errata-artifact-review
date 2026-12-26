@@ -1,0 +1,5 @@
+method,tau_unconstrained_f1,tau_budget,lowest_tau_tested,highest_false_link_pct,false_link_pct_at_budget_tau,f1_at_budget_tau,budget_binds
+v1,0.45,0.45,0.45,0.3458,0.3458,0.9967,False
+harrier,0.55,0.55,0.45,0.5187,0.5187,0.9649,False
+bge,0.5,0.5,0.45,0.6224,0.6224,0.9735,False
+mexma,1.0,1.0,0.9,0.1383,0.1383,0.9751,False

@@ -1,0 +1,53 @@
+{
+  "records": {
+    "s1": {
+      "OVERALL_MERIT": 3.0,
+      "REVIEWER_EXPERTISE": 4.0,
+      "NOVELTY": 3.0,
+      "TECHNICAL_SOUNDNESS": 4.0,
+      "EVALUATION": 3.0,
+      "PRESENTATION": 2.0,
+      "RELEVANCE_TO_ACL": 4.0,
+      "P_ACCEPT": 0.3
+    },
+    "s2": {
+      "OVERALL_MERIT": 2.0,
+      "REVIEWER_EXPERTISE": 3.0,
+      "NOVELTY": 3.0,
+      "TECHNICAL_SOUNDNESS": 3.0,
+      "EVALUATION": 3.0,
+      "PRESENTATION": 2.0,
+      "RELEVANCE_TO_ACL": 4.0,
+      "P_ACCEPT": 0.28
+    },
+    "s3": {
+      "OVERALL_MERIT": 3.0,
+      "REVIEWER_EXPERTISE": 3.0,
+      "NOVELTY": 3.0,
+      "TECHNICAL_SOUNDNESS": 4.0,
+      "EVALUATION": 3.0,
+      "PRESENTATION": 2.0,
+      "RELEVANCE_TO_ACL": 4.0,
+      "P_ACCEPT": 0.3
+    }
+  },
+  "panels": {
+    "Sonnet 5.5 high": {
+      "n": 3,
+      "means": {
+        "OVERALL_MERIT": 2.6666666666666665,
+        "REVIEWER_EXPERTISE": 3.3333333333333335,
+        "NOVELTY": 3.0,
+        "TECHNICAL_SOUNDNESS": 3.6666666666666665,
+        "EVALUATION": 3.0,
+        "PRESENTATION": 2.0,
+        "RELEVANCE_TO_ACL": 4.0,
+        "P_ACCEPT": 0.29333333333333333
+      },
+      "weighted": 2.7,
+      "spread": 1.0,
+      "champions": 0,
+      "rejects": 0
+    }
+  }
+}

@@ -1,0 +1,454 @@
+{
+ "edinburgh-dawg/mmlu-redux-2.0": {
+  "sha": "372ea425445d51e1ba1188c56e5e893f8138621f",
+  "local": "data/raw/edinburgh-dawg__mmlu-redux-2.0",
+  "allow": [
+   "*"
+  ]
+ },
+ "edinburgh-dawg/mmlu-redux": {
+  "sha": "3720db6aeb3d019de48bf37916c1a54074ff4997",
+  "local": "data/raw/edinburgh-dawg__mmlu-redux",
+  "allow": [
+   "*"
+  ]
+ },
+ "madrylab/platinum-bench": {
+  "sha": "51920a33bfb4620c789729ace14141e87a14969b",
+  "local": "data/raw/madrylab__platinum-bench",
+  "allow": [
+   "mmlu_math/*",
+   "README.md"
+  ]
+ },
+ "cais/mmlu": {
+  "sha": "c30699e8356da336a370243923dbaf21066bb9fe",
+  "local": "data/raw/cais__mmlu",
+  "allow": [
+   "all/test-*",
+   "README.md"
+  ]
+ },
+ "hails/mmlu_no_train": {
+  "sha": "b2e1ec9aa795adafe68e8e983248dbd4b52a1c60",
+  "local": "data/raw/hails__mmlu_no_train",
+  "allow": [
+   "*/test-*",
+   "README.md"
+  ]
+ },
+ "tasksource/mmlu": {
+  "sha": "3631b9bdbf8709d1ec3292625cc839e5b5448018",
+  "local": "data/raw/tasksource__mmlu",
+  "allow": [
+   "*/test-*",
+   "README.md"
+  ]
+ },
+ "lighteval/mmlu": {
+  "sha": "31d46ab06e6934bb0d95f6918668716d1db6f921",
+  "local": "data/raw/lighteval__mmlu",
+  "allow": [
+   "*/test-*",
+   "README.md"
+  ]
+ },
+ "Stevross/mmlu": {
+  "sha": "66cd19290bc9800f4ef4accc440a047c6b81dd0b",
+  "local": "data/raw/Stevross__mmlu",
+  "allow": [
+   "data.tar",
+   "README.md"
+  ]
+ },
+ "jadeyang12/mmlu": {
+  "sha": "caa55e582030123358f0006050e1375e34a8f472",
+  "local": "data/raw/jadeyang12__mmlu",
+  "allow": [
+   "*/test-*",
+   "README.md"
+  ]
+ },
+ "navitrix/mmlu": {
+  "sha": "3bdd25ca7718d97ba05d1eed2f7d92a53083dfab",
+  "local": "data/raw/navitrix__mmlu",
+  "allow": [
+   "*/test-*",
+   "README.md"
+  ]
+ },
+ "nthngdy/mmlu_shuffled": {
+  "sha": "fdb6bdaff57cc1f3b9061723fd2c2533c3301317",
+  "local": "data/raw/nthngdy__mmlu_shuffled",
+  "allow": [
+   "*/test-*",
+   "README.md"
+  ]
+ },
+ "TIGER-Lab/MMLU-STEM": {
+  "sha": "78a4b40757f31688d00426d1372dbbc6070d33a8",
+  "local": "data/raw/TIGER-Lab__MMLU-STEM",
+  "allow": [
+   "*"
+  ]
+ },
+ "tinyBenchmarks/tinyMMLU": {
+  "sha": "cd6a8ee9e1e6f3f18f683535f6c096c386a85da3",
+  "local": "data/raw/tinyBenchmarks__tinyMMLU",
+  "allow": [
+   "*"
+  ]
+ },
+ "NiniCat/MMLU-SR": {
+  "sha": "2c0b9096737078969a0af2b548e0f7682271fff1",
+  "local": "data/raw/NiniCat__MMLU-SR",
+  "allow": [
+   "question_and_answer_test/*",
+   "question_only_test/*",
+   "answer_only_test/*",
+   "README.md"
+  ]
+ },
+ "fxmarty/mmlu-redux-2.0-ok": {
+  "sha": "8dd06e599d20d57e83b590d497c95869a2d18781",
+  "local": "data/raw/fxmarty__mmlu-redux-2.0-ok",
+  "allow": [
+   "*"
+  ]
+ },
+ "Green-Sky/mmlu-redux-2.0-for-llama.cpp": {
+  "sha": "438137cdb482a387bc67693ed489b3a9216d84a8",
+  "local": "data/raw/Green-Sky__mmlu-redux-2.0-for-llama.cpp",
+  "allow": [
+   "*"
+  ]
+ },
+ "HuggingFaceFW/MMLU-Redux-2.0-Generative": {
+  "sha": "5ffb10a6d4b7e91feba51cf26ebeda0d8b3d47f5",
+  "local": "data/raw/HuggingFaceFW__MMLU-Redux-2.0-Generative",
+  "allow": [
+   "*"
+  ]
+ },
+ "TIGER-Lab/MMLU-Pro": {
+  "sha": "b189ec765aa7ed75c8acfea42df31fdae71f97be",
+  "local": "data/raw/TIGER-Lab__MMLU-Pro",
+  "allow": [
+   "data/test-*",
+   "README.md"
+  ]
+ },
+ "li-lab/MMLU-ProX": {
+  "sha": "8e6106a6c6ce1c5027e66cc338143cf997b2aa09",
+  "local": "data/raw/li-lab__MMLU-ProX",
+  "allow": [
+   "*/test-*",
+   "README.md"
+  ]
+ },
+ "li-lab/MMLU-ProX-Lite": {
+  "sha": "e82aafb9460529687d3c7e51b401d8dd1dd309dd",
+  "local": "data/raw/li-lab__MMLU-ProX-Lite",
+  "allow": [
+   "*/test-*",
+   "README.md"
+  ]
+ },
+ "openai/MMMLU": {
+  "sha": "325a01dc3e173cac1578df94120499aaca2e2504",
+  "local": "data/raw/openai__MMMLU",
+  "allow": [
+   "*"
+  ]
+ },
+ "CohereForAI/Global-MMLU": {
+  "sha": "0e619dbeb34206cd48705a1a0ea7fb21cae09993",
+  "local": "data/raw/CohereForAI__Global-MMLU",
+  "allow": [
+   "*/test-*",
+   "README.md"
+  ]
+ },
+ "CohereForAI/Global-MMLU-Lite": {
+  "sha": "36c2fd756f19ccf13a9a96c8e53ccecc02192b8b",
+  "local": "data/raw/CohereForAI__Global-MMLU-Lite",
+  "allow": [
+   "*/test-*",
+   "README.md"
+  ]
+ },
+ "alexandrainst/m_mmlu": {
+  "sha": "18e6c8e65b2010a9819fcd8152718b17f8c551a7",
+  "local": "data/raw/alexandrainst__m_mmlu",
+  "allow": [
+   "data/*/test.jsonl",
+   "README.md"
+  ]
+ },
+ "jon-tow/okapi_mmlu": {
+  "sha": "8d7eedb1462c7e310b566d776bb159eb5d627b20",
+  "local": "data/raw/jon-tow__okapi_mmlu",
+  "allow": [
+   "data/*_test.json",
+   "README.md",
+   "*.py"
+  ]
+ },
+ "Eurolingua/mmlux": {
+  "sha": "7fb62cf05c1ce9ea550dbfd2ea6c145204344882",
+  "local": "data/raw/Eurolingua__mmlux",
+  "allow": [
+   "*_test.jsonl",
+   "README.md"
+  ]
+ },
+ "baber/multilingual_mmlu": {
+  "sha": "b2eb948a54de1b7d95b771802a924ac8d9fc9bc5",
+  "local": "data/raw/baber__multilingual_mmlu",
+  "allow": [
+   "*"
+  ]
+ },
+ "giuliolovisotto/openai_multilingual_mmlu": {
+  "sha": "dae2c0e7bb8de04008820e10be404274146e2b3e",
+  "local": "data/raw/giuliolovisotto__openai_multilingual_mmlu",
+  "allow": [
+   "*"
+  ]
+ },
+ "khalidalt/openai_mmlu_arabic": {
+  "sha": "a34080efcab49709d5b398f726a92a99f13d1e76",
+  "local": "data/raw/khalidalt__openai_mmlu_arabic",
+  "allow": [
+   "*"
+  ]
+ },
+ "ilsp/mmlu_greek": {
+  "sha": "5185752b1015abb6bb96c6ed7e860b92a194484a",
+  "local": "data/raw/ilsp__mmlu_greek",
+  "allow": [
+   "*/test-*",
+   "README.md"
+  ]
+ },
+ "LeoLM/MMLU_de": {
+  "sha": "7c0606470421fb47c6690b055af9d43414f7862e",
+  "local": "data/raw/LeoLM__MMLU_de",
+  "allow": [
+   "*"
+  ]
+ },
+ "sapienzanlp/mmlu_italian": {
+  "sha": "a325da8f58a6417ee0beee3b7f717569621b4518",
+  "local": "data/raw/sapienzanlp__mmlu_italian",
+  "allow": [
+   "mmlu.test.json",
+   "README.md"
+  ]
+ },
+ "MBZUAI/human_translated_arabic_mmlu": {
+  "sha": "5ed7830fd678cfa6f2d7f0a1a13a4e1a1fa422ac",
+  "local": "data/raw/MBZUAI__human_translated_arabic_mmlu",
+  "allow": [
+   "*"
+  ]
+ },
+ "FreedomIntelligence/MMLU_Chinese": {
+  "sha": "8190970ed3cbd255c8fbeb6884b695d1175e9fb1",
+  "local": "data/raw/FreedomIntelligence__MMLU_Chinese",
+  "allow": [
+   "*/test/*",
+   "README.md"
+  ]
+ },
+ "FreedomIntelligence/MMLU_Arabic": {
+  "sha": "b89ff6f7eb689c078f4340779f416f5f79e87cf4",
+  "local": "data/raw/FreedomIntelligence__MMLU_Arabic",
+  "allow": [
+   "*/test/*",
+   "README.md"
+  ]
+ },
+ "FreedomIntelligence/MMLU_Hindi": {
+  "sha": "93fc550a8c8a046cc0cd769a6f01d41ac740d060",
+  "local": "data/raw/FreedomIntelligence__MMLU_Hindi",
+  "allow": [
+   "*/test/*",
+   "README.md"
+  ]
+ },
+ "CIIRC-NLP/mmlu-cs": {
+  "sha": "97b4122c4160c838c21171f92048cb2f99ee3591",
+  "local": "data/raw/CIIRC-NLP__mmlu-cs",
+  "allow": [
+   "*/test-*",
+   "README.md"
+  ]
+ },
+ "EC-DGT-AI/EU-MMLU": {
+  "sha": "6bf04b0030783b3c9074c8d59416ff761962568a",
+  "local": "data/raw/EC-DGT-AI__EU-MMLU",
+  "allow": [
+   "data/test/*",
+   "README.md"
+  ]
+ },
+ "NYTK/hu-mmlu": {
+  "sha": "e57dc51d917a800a26aa966fa6fc01416a9337d7",
+  "local": "data/raw/NYTK__hu-mmlu",
+  "allow": [
+   "*/test-*",
+   "README.md"
+  ]
+ },
+ "OpenLLM-Ro/ro_mmlu": {
+  "sha": "70e006f31000bbd61a343afe6d2e6eafb460b26b",
+  "local": "data/raw/OpenLLM-Ro__ro_mmlu",
+  "allow": [
+   "ro_test.json",
+   "README.md"
+  ]
+ },
+ "OVHaiLLM/MMLU_ru": {
+  "sha": "8713e8ffffea6be5c1f76f62450156c24e1821bc",
+  "local": "data/raw/OVHaiLLM__MMLU_ru",
+  "allow": [
+   "*/test/*",
+   "README.md"
+  ]
+ },
+ "NLPCoreTeam/mmlu_ru": {
+  "sha": "ff746aff2276802a8b0596b7aa381c6a49db978e",
+  "local": "data/raw/NLPCoreTeam__mmlu_ru",
+  "allow": [
+   "*"
+  ]
+ },
+ "malhajar/mmlu_tr-v0.2": {
+  "sha": "f845929ed35fdb971ddd2cb8769c0122486d4c8e",
+  "local": "data/raw/malhajar__mmlu_tr-v0.2",
+  "allow": [
+   "*/test-*",
+   "README.md"
+  ]
+ },
+ "sarvamai/mmlu-indic": {
+  "sha": "cb8b47d03c971b20b7b43a051f6bf1d54ae801e8",
+  "local": "data/raw/sarvamai__mmlu-indic",
+  "allow": [
+   "*/test-*",
+   "README.md"
+  ]
+ },
+ "amias-mx/mmlu-redux-2.0-spanish": {
+  "sha": "fd89d99600684da66c6873ec5007653bd1ba7699",
+  "local": "data/raw/amias-mx__mmlu-redux-2.0-spanish",
+  "allow": [
+   "*"
+  ]
+ },
+ "opencompass/mmlu": {
+  "error": "RepositoryNotFoundError('404 Client Error. (Request ID: Root=1-6af2fba8-5798dc1579bf831c27593208;a819e19a-4f18-4417-9de3-0907e48956b4)\\n\\nRepository Not Found for url: https://huggingface.co/api/datas"
+ },
+ "giovanivaldrighi/mmlu": {
+  "sha": "7143cb0589d9f0cc0c432da11986b6e13decde30",
+  "local": "data/raw/giovanivaldrighi__mmlu",
+  "allow": [
+   "*test*",
+   "README.md"
+  ]
+ },
+ "openai/gsm8k": {
+  "sha": "740312add88f781978c0658806c59bc2815b9866",
+  "local": "data/raw/openai__gsm8k",
+  "allow": [
+   "*/test-*",
+   "README.md"
+  ]
+ },
+ "madrylab/gsm8k-platinum": {
+  "sha": "e762492455a1cf7967de89f05b6bef72fc713b66",
+  "local": "data/raw/madrylab__gsm8k-platinum",
+  "allow": [
+   "*"
+  ]
+ },
+ "juletxara/mgsm": {
+  "sha": "b2f13d426afe3be8d69a7e739b36724db8b66bbc",
+  "local": "data/raw/juletxara__mgsm",
+  "allow": [
+   "*/test-*",
+   "README.md"
+  ]
+ },
+ "ellamind/gsm8k-platinum-multilingual": {
+  "sha": "5cc3c131feb98f4c61d45915666370f4f397ee0b",
+  "local": "data/raw/ellamind__gsm8k-platinum-multilingual",
+  "allow": [
+   "*"
+  ]
+ },
+ "Eurolingua/gsm8kx": {
+  "sha": "363d87617cd417b731dc860194a6935fd5ff49ae",
+  "local": "data/raw/Eurolingua__gsm8kx",
+  "allow": [
+   "*_test.jsonl",
+   "README.md"
+  ]
+ },
+ "sarvamai/gsm8k-indic": {
+  "sha": "817754d9ce0a0366c47e92e160509acf7ce77f8b",
+  "local": "data/raw/sarvamai__gsm8k-indic",
+  "allow": [
+   "*/test-*",
+   "README.md"
+  ]
+ },
+ "OpenLLM-Ro/ro_gsm8k": {
+  "sha": "0e764eeab70a865dac5fc0aefeb84dbaf27de7df",
+  "local": "data/raw/OpenLLM-Ro__ro_gsm8k",
+  "allow": [
+   "*test*",
+   "README.md"
+  ]
+ },
+ "zhuzilin/gsm8k": {
+  "sha": "0cbd9f31d91ac21a7613dcbc7fef992adac459ae",
+  "local": "data/raw/zhuzilin__gsm8k",
+  "allow": [
+   "test.parquet",
+   "README.md"
+  ]
+ },
+ "MU-NLPC/Calc-gsm8k": {
+  "sha": "a73d4e22e7e7c4c0d2294d4747b783de481866d4",
+  "local": "data/raw/MU-NLPC__Calc-gsm8k",
+  "allow": [
+   "original-splits/test-*",
+   "data/test-*",
+   "README.md"
+  ]
+ },
+ "swulling/gsm8k_chinese": {
+  "sha": "961c39528fe28d424672b44e768d72d5bf089ca2",
+  "local": "data/raw/swulling__gsm8k_chinese",
+  "allow": [
+   "data/test-*",
+   "README.md"
+  ]
+ },
+ "pss0204/gsm8k_test": {
+  "sha": "4bddd01f900187ace4f8dfeac1b7ec54ccf291bf",
+  "local": "data/raw/pss0204__gsm8k_test",
+  "allow": [
+   "*"
+  ]
+ },
+ "lightonai/mgsm-rev2": {
+  "sha": "1463c6dc7991a8751b8e28e76f6c561b9201eb55",
+  "local": "data/raw/lightonai__mgsm-rev2",
+  "allow": [
+   "*"
+  ]
+ }
+}

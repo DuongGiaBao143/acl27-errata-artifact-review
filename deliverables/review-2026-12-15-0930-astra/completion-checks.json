@@ -1,0 +1,51 @@
+[
+  {
+    "reviewer": 1,
+    "read_calls": 36,
+    "lines_covered": 7016,
+    "last_page": 49,
+    "max_chars": 10866,
+    "complete_in_order": true,
+    "summary_sentences": 5,
+    "questions": 4,
+    "score_improvement_bullets": 3,
+    "words_per_checkable_quote": [
+      9,
+      9
+    ],
+    "structure_ok": true
+  },
+  {
+    "reviewer": 2,
+    "read_calls": 36,
+    "lines_covered": 7016,
+    "last_page": 49,
+    "max_chars": 10861,
+    "complete_in_order": true,
+    "summary_sentences": 4,
+    "questions": 4,
+    "score_improvement_bullets": 3,
+    "words_per_checkable_quote": [
+      5,
+      2,
+      8
+    ],
+    "structure_ok": true
+  },
+  {
+    "reviewer": 3,
+    "read_calls": 36,
+    "lines_covered": 7016,
+    "last_page": 49,
+    "max_chars": 10866,
+    "complete_in_order": true,
+    "summary_sentences": 4,
+    "questions": 5,
+    "score_improvement_bullets": 3,
+    "words_per_checkable_quote": [
+      10,
+      9
+    ],
+    "structure_ok": true
+  }
+]

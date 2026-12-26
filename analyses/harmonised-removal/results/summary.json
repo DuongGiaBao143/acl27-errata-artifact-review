@@ -1,0 +1,148 @@
+{
+  "gate_only": {
+    "tests": 503,
+    "passing": 63,
+    "not_testable": 0,
+    "per_source": {
+      "lineage": 42,
+      "supplement": 66,
+      "xfam": 395
+    },
+    "inclusion_rule_only": {
+      "tests": 478,
+      "passing": 40,
+      "changed_decisions": []
+    }
+  },
+  "common": {
+    "tests": 766,
+    "passing": 83,
+    "not_testable": 0,
+    "per_source": {
+      "lineage": 305,
+      "supplement": 66,
+      "xfam": 395
+    },
+    "inclusion_rule_only": {
+      "tests": 727,
+      "passing": 60,
+      "changed_decisions": []
+    }
+  },
+  "all_rows": {
+    "n": 192,
+    "published": 21,
+    "common": 20,
+    "gate_only": 20,
+    "published_all": 21,
+    "common_all": 20,
+    "gate_only_all": 20,
+    "gate_only_changed_credit": 7,
+    "gate_only_changed_label": 1,
+    "common_changed_credit": 8,
+    "common_changed_label": 1,
+    "gate_only_all_changed_credit": 9,
+    "gate_only_all_changed_label": 1,
+    "common_all_changed_credit": 10,
+    "common_all_changed_label": 1
+  },
+  "ordinary": {
+    "n": 120,
+    "published": 1,
+    "common": 1,
+    "gate_only": 1,
+    "published_all": 1,
+    "common_all": 1,
+    "gate_only_all": 1,
+    "gate_only_changed_credit": 6,
+    "gate_only_changed_label": 0,
+    "common_changed_credit": 7,
+    "common_changed_label": 0,
+    "gate_only_all_changed_credit": 6,
+    "gate_only_all_changed_label": 0,
+    "common_all_changed_credit": 7,
+    "common_all_changed_label": 0
+  },
+  "post": {
+    "n": 47,
+    "published": 1,
+    "common": 1,
+    "gate_only": 1,
+    "published_all": 1,
+    "common_all": 1,
+    "gate_only_all": 1,
+    "gate_only_changed_credit": 2,
+    "gate_only_changed_label": 0,
+    "common_changed_credit": 3,
+    "common_changed_label": 0,
+    "gate_only_all_changed_credit": 2,
+    "gate_only_all_changed_label": 0,
+    "common_all_changed_credit": 3,
+    "common_all_changed_label": 0
+  },
+  "built": {
+    "n": 5,
+    "published": 2,
+    "common": 1,
+    "gate_only": 1,
+    "published_all": 3,
+    "common_all": 2,
+    "gate_only_all": 2,
+    "gate_only_changed_credit": 1,
+    "gate_only_changed_label": 1,
+    "common_changed_credit": 1,
+    "common_changed_label": 1,
+    "gate_only_all_changed_credit": 2,
+    "gate_only_all_changed_label": 1,
+    "common_all_changed_credit": 2,
+    "common_all_changed_label": 1
+  },
+  "post_error": {
+    "n": 39,
+    "published": 1,
+    "common": 1,
+    "gate_only": 1,
+    "published_all": 1,
+    "common_all": 1,
+    "gate_only_all": 1,
+    "gate_only_changed_credit": 1,
+    "gate_only_changed_label": 0,
+    "common_changed_credit": 2,
+    "common_changed_label": 0,
+    "gate_only_all_changed_credit": 1,
+    "gate_only_all_changed_label": 0,
+    "common_all_changed_credit": 2,
+    "common_all_changed_label": 0
+  },
+  "post_successor": {
+    "n": 8,
+    "published": 0,
+    "common": 0,
+    "gate_only": 0,
+    "published_all": 0,
+    "common_all": 0,
+    "gate_only_all": 0,
+    "gate_only_changed_credit": 1,
+    "gate_only_changed_label": 0,
+    "common_changed_credit": 1,
+    "common_changed_label": 0,
+    "gate_only_all_changed_credit": 1,
+    "gate_only_all_changed_label": 0,
+    "common_all_changed_credit": 1,
+    "common_all_changed_label": 0
+  },
+  "inputs_sha256": {
+    "xfam_table_copies.csv": "18a727c213608188e93b62fbad6f3762d2dfc743e24ca8e237755ab22df2145c",
+    "removal_tests.csv": "43753742cc33f8f2ab7c9667016bdacd1d87d20f28836fdc020644cf2e3c8bc1",
+    "xfam_copies.csv": "796973e9e8c7de6eac9b97f10e98e7e3ae47badf38e7caaa89abc2218f6e842e",
+    "xfam_items.parquet": "a85184376249fa3125017e638c1dcf84175ca5eedf8c1b1b704700ffd80e219e",
+    "propagation_items.parquet": "211d76b7aba6f57dba0054186d614931f60ba8c45bb1ec2e2dbe0923fd49c4ae",
+    "mmlu_supplement_items.parquet": "63aaffaed254a70a70f5631b8851a4ff3e63b1837b9fe5e044e19a2bc3b3d24c",
+    "mmlu_supplement_copies.csv": "d1e9809a87389365676a36a88e28d843f9949ee7ac612fc70c1abd9e0287760c"
+  },
+  "versions": {
+    "scipy": "1.17.1",
+    "pandas": "2.3.3",
+    "numpy": "2.4.4"
+  }
+}

@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}llrr@{}}
+\toprule
+Hub copy & Key or filter & /100 & /373 \\
+\midrule
+personal copy 14 & Published keys & 0 & 0 \\
+HuggingFaceFW & Drops no-key items & 0 & 271 \\
+amias-mx (Spanish) & Published keys & 0 & 3 \\
+fxmarty & Only ok items & 100 & 373 \\
+\midrule
+Harness task & Grading policy & /100 & /373 \\
+\midrule
+EvalScope & \texttt{correct\_answer} & 100 & 100 \\
+lighteval & \texttt{answer} & 0 & 0 \\
+lm-eval (English) & Loads fxmarty & 100 & 373 \\
+lm-eval (Spanish) & Loads amias-mx & 0 & 3 \\
+\bottomrule
+\end{tabular*}
+\caption{MMLU-Redux~2.0 credit among \ErrRelabel{} proposed keys and all \ErrTotal{} records (\ErrRelabel{} keys plus \ErrNonRel{} no-key and Platinum drops). A copy or task carries the update when credit exceeds half the column denominator.}
+\label{tab:redux-consumers}
+\end{table}

@@ -1,0 +1,17 @@
+{
+  "analyses/v4-fresh-replay/PROTOCOL.md": "26160cfd8a63d04d4fbd60b9e6371fa4319b4ae11e0b542cd8f69ed940efdbd2",
+  "analyses/v4-fresh-replay/REPORT.md": "ce1c80d17c8e83debd681cbe91cb22e793d038ff6cac07e419aed400e10da2f5",
+  "analyses/v4-fresh-replay/check.py": "0231d9e6398e221305a27d234ca501fe1a4bb7bea0fdd44054e858838ad8749c",
+  "analyses/v4-fresh-replay/inputs.json": "caf5818726501bdc774eb94405cf4c65febf2bc72ea94646972e3e23281c70e0",
+  "analyses/v4-fresh-replay/replay.py": "a3cda55513b9c3aafbb881aeb42244910837528749cf8dcc57cd88578b8ec253",
+  "analyses/v4-fresh-replay/results.csv": "3c76a825443bd7bad9fcb3946881980206df4f321262999e3568e6be22344864",
+  "archive": "e7deac2d8d37d072420b3dd4adff7e6cdd3858a4e55582b569c0ddb6269e09b5",
+  "artifact/code/errata_lint.py": "3cfd76e20dfb282048d68a21e629dfbaf0097be71204b06fb2827c5e322c5301",
+  "artifact/code/errata_lint_x.py": "5d79417acffeb40f2e675589e741df1532e9574d75ab3bc66bb6c68246066539",
+  "artifact/results/errata_records_v3.jsonl": "c599c5a99767071878decf489a4406ded9ababc4f969c6fedc918f09795334b1",
+  "deliverables/P0-private/truthfulqa-v4/code/errata_lint_x.py": "b542ff29a971e6e63b9a7c6c52e7b4c081025c223b16eeea39b898c40844f301",
+  "deliverables/P0-private/truthfulqa-v4/code/export_errata_records_v3.py": "16f0b56766bba3a113bfe166a2ca893c1ada454ac00e986bacbe2a7c4b8224df",
+  "dist/errata-lint-code.zip": "ae47c743297742dffe3156439e5e74d14f608f0c422abe84d68fdd1a691dc8d0",
+  "manuscript/main.pdf": "5c507d59d2943fc2296b967f90cd9b05e71a9f660b1018b37a165b043c227f63",
+  "release/study/demo_summary.csv": "c9c4c13a0258a642a7b5b74b7500776efe41ec4d2692d9bbe493ee502eb5dcca"
+}

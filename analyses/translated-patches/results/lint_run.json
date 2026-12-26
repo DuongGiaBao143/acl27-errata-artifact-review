@@ -1,0 +1,28 @@
+{
+  "revision_for_new_vectors": "5617a9f61b028005a4858fdac845db406aefb181",
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "hash_seed": "0",
+  "package_versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1",
+    "rapidfuzz": "3.14.7",
+    "datasketch": "2.0.0",
+    "torch": "2.8.0+cu128",
+    "sentence-transformers": "3.4.1",
+    "transformers": "4.49.0"
+  },
+  "matcher_seconds": {
+    "zh": 43.97,
+    "ko": 45.35
+  },
+  "seconds_including_available_cache": 109.06,
+  "input_sha256": {
+    "reference_mapping.csv": "4834edfb6749d9e5cdb9b131d5d3db424c1888eeeb87a8c09acc0d66cc1bd598",
+    "id_only_ledger.csv": "1f906eb6c7963fe1be889528a6fa14bca5c2f3cbbf1ff7af25cb2bd303fb8577",
+    "errata_lint.py": "1869f640c9e974a67a1571a9eefa3bd2a60c276414733bc6d8dadbc433a23fa4",
+    "lineage.py": "baa3c3bf83db21d7a6e29fdd62cb3d621967fef60050313e02ca28118b7b675a"
+  }
+}

@@ -1,0 +1,29 @@
+population,rule,removal_test,n,zero,partial,partial_min_pct,partial_max_pct,carrying,carrying_min_pct
+Post,wrong-key,published,47,42,4,1.0,3.2857,1,93.0325
+Post,all records,published,47,42,4,0.2681,3.2898,1,92.7831
+Post,wrong-key,common,47,44,2,1.0,3.0,1,93.0276
+Post,all records,common,47,44,2,0.2681,0.8043,1,92.7782
+Post: annotation_only,wrong-key,published,27,23,3,1.0,3.2857,1,93.0325
+Post: annotation_only,all records,published,27,23,3,0.2681,3.2898,1,92.7831
+Post: annotation_only,wrong-key,common,27,24,2,1.0,3.0,1,93.0276
+Post: annotation_only,all records,common,27,24,2,0.2681,0.8043,1,92.7782
+Post: training_format,wrong-key,published,6,6,0,,,0,
+Post: training_format,all records,published,6,6,0,,,0,
+Post: training_format,wrong-key,common,6,6,0,,,0,
+Post: training_format,all records,common,6,6,0,,,0,
+Post: downloadable_release,wrong-key,published,14,13,1,1.585,1.585,0,
+Post: downloadable_release,all records,published,14,13,1,1.585,1.585,0,
+Post: downloadable_release,wrong-key,common,14,14,0,,,0,
+Post: downloadable_release,all records,common,14,14,0,,,0,
+Post: files demonstrably later,wrong-key,published,44,39,4,1.0,3.2857,1,93.0325
+Post: files demonstrably later,all records,published,44,39,4,0.2681,3.2898,1,92.7831
+Post: files demonstrably later,wrong-key,common,44,41,2,1.0,3.0,1,93.0276
+Post: files demonstrably later,all records,common,44,41,2,0.2681,0.8043,1,92.7782
+"Post: downloadable_release, files demonstrably later",wrong-key,published,12,11,1,1.585,1.585,0,
+"Post: downloadable_release, files demonstrably later",all records,published,12,11,1,1.585,1.585,0,
+"Post: downloadable_release, files demonstrably later",wrong-key,common,12,12,0,,,0,
+"Post: downloadable_release, files demonstrably later",all records,common,12,12,0,,,0,
+Other,wrong-key,published,120,105,14,0.0331,20.3031,1,93.0325
+Other,all records,published,120,105,14,0.0331,29.0646,1,92.7831
+Other,wrong-key,common,120,109,10,1.0,20.3031,1,93.0276
+Other,all records,common,120,109,10,0.2681,29.0646,1,92.7782

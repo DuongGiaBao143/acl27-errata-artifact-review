@@ -1,0 +1,306 @@
+copy,config,parent,complete_manifest,manifest_method,manifest_items
+CohereForAI/Global-MMLU-Lite,ar,CohereForAI/Global-MMLU,True,complete documented UID manifest,400
+CohereForAI/Global-MMLU-Lite,bn,CohereForAI/Global-MMLU,True,complete documented UID manifest,400
+CohereForAI/Global-MMLU-Lite,cs,CohereForAI/Global-MMLU,True,complete documented UID manifest,400
+CohereForAI/Global-MMLU-Lite,cy,CohereForAI/Global-MMLU,True,complete documented UID manifest,400
+CohereForAI/Global-MMLU-Lite,de,CohereForAI/Global-MMLU,True,complete documented UID manifest,400
+CohereForAI/Global-MMLU-Lite,en,CohereForAI/Global-MMLU,True,complete documented UID manifest,400
+CohereForAI/Global-MMLU-Lite,es,CohereForAI/Global-MMLU,True,complete documented UID manifest,400
+CohereForAI/Global-MMLU-Lite,fr,CohereForAI/Global-MMLU,True,complete documented UID manifest,400
+CohereForAI/Global-MMLU-Lite,hi,CohereForAI/Global-MMLU,True,complete documented UID manifest,400
+CohereForAI/Global-MMLU-Lite,hu,CohereForAI/Global-MMLU,True,complete documented UID manifest,400
+CohereForAI/Global-MMLU-Lite,id,CohereForAI/Global-MMLU,True,complete documented UID manifest,400
+CohereForAI/Global-MMLU-Lite,it,CohereForAI/Global-MMLU,True,complete documented UID manifest,400
+CohereForAI/Global-MMLU-Lite,ja,CohereForAI/Global-MMLU,True,complete documented UID manifest,400
+CohereForAI/Global-MMLU-Lite,ko,CohereForAI/Global-MMLU,True,complete documented UID manifest,400
+CohereForAI/Global-MMLU-Lite,my,CohereForAI/Global-MMLU,True,complete documented UID manifest,400
+CohereForAI/Global-MMLU-Lite,or,CohereForAI/Global-MMLU,True,complete documented UID manifest,400
+CohereForAI/Global-MMLU-Lite,pt,CohereForAI/Global-MMLU,True,complete documented UID manifest,400
+CohereForAI/Global-MMLU-Lite,sk,CohereForAI/Global-MMLU,True,complete documented UID manifest,400
+CohereForAI/Global-MMLU-Lite,sq,CohereForAI/Global-MMLU,True,complete documented UID manifest,400
+CohereForAI/Global-MMLU-Lite,sw,CohereForAI/Global-MMLU,True,complete documented UID manifest,400
+CohereForAI/Global-MMLU-Lite,tg,CohereForAI/Global-MMLU,True,complete documented UID manifest,400
+CohereForAI/Global-MMLU-Lite,yo,CohereForAI/Global-MMLU,True,complete documented UID manifest,400
+CohereForAI/Global-MMLU-Lite,zh,CohereForAI/Global-MMLU,True,complete documented UID manifest,400
+CohereForAI/Global-MMLU,am,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,ar,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,bn,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,cs,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,de,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,el,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,en,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,es,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,fa,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,fil,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,fr,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,ha,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,he,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,hi,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,id,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,ig,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,it,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,ja,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,ko,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,ky,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,lt,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,mg,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,ms,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,ne,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,nl,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,ny,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,pl,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,pt,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,ro,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,ru,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,si,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,sn,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,so,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,sr,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,sv,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,sw,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,te,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,tr,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,uk,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,vi,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,yo,cais/mmlu,True,complete documented UID manifest,14042
+CohereForAI/Global-MMLU,zh,cais/mmlu,True,complete documented UID manifest,14042
+EC-DGT-AI/EU-MMLU,CS_CZ,cais/mmlu,True,complete documented UID manifest,871
+EC-DGT-AI/EU-MMLU,DE_DE,cais/mmlu,True,complete documented UID manifest,871
+EC-DGT-AI/EU-MMLU,EL_GR,cais/mmlu,True,complete documented UID manifest,1036
+EC-DGT-AI/EU-MMLU,EN_GB,cais/mmlu,True,complete documented UID manifest,1036
+EC-DGT-AI/EU-MMLU,ES_ES,cais/mmlu,False,unresolved alignment,0
+EC-DGT-AI/EU-MMLU,FR_FR,cais/mmlu,True,complete documented UID manifest,1031
+EC-DGT-AI/EU-MMLU,GA_IE,cais/mmlu,True,complete documented UID manifest,391
+EC-DGT-AI/EU-MMLU,HR_HR,cais/mmlu,True,complete documented UID manifest,871
+EC-DGT-AI/EU-MMLU,HU_HU,cais/mmlu,False,unresolved alignment,0
+EC-DGT-AI/EU-MMLU,IT_IT,cais/mmlu,True,complete documented UID manifest,1036
+EC-DGT-AI/EU-MMLU,LT_LT,cais/mmlu,True,complete documented UID manifest,871
+EC-DGT-AI/EU-MMLU,NL_NL,cais/mmlu,True,complete documented UID manifest,871
+EC-DGT-AI/EU-MMLU,PL_PL,cais/mmlu,True,complete documented UID manifest,1036
+EC-DGT-AI/EU-MMLU,PT_PT,cais/mmlu,False,unresolved alignment,0
+EC-DGT-AI/EU-MMLU,RO_RO,cais/mmlu,True,complete documented UID manifest,871
+EC-DGT-AI/EU-MMLU,SK_SK,cais/mmlu,True,complete documented UID manifest,871
+EC-DGT-AI/EU-MMLU,SL_SI,cais/mmlu,True,complete documented UID manifest,871
+Eurolingua/mmlux,bg,cais/mmlu,True,complete documented UID manifest,14042
+Eurolingua/mmlux,cs,cais/mmlu,True,complete documented UID manifest,14042
+Eurolingua/mmlux,da,cais/mmlu,True,complete documented UID manifest,14042
+Eurolingua/mmlux,de,cais/mmlu,True,complete documented UID manifest,14042
+Eurolingua/mmlux,el,cais/mmlu,True,complete documented UID manifest,14042
+Eurolingua/mmlux,es,cais/mmlu,True,complete documented UID manifest,14042
+Eurolingua/mmlux,et,cais/mmlu,True,complete documented UID manifest,14042
+Eurolingua/mmlux,fi,cais/mmlu,True,complete documented UID manifest,14042
+Eurolingua/mmlux,fr,cais/mmlu,True,complete documented UID manifest,14042
+Eurolingua/mmlux,hu,cais/mmlu,True,complete documented UID manifest,14042
+Eurolingua/mmlux,it,cais/mmlu,True,complete documented UID manifest,14042
+Eurolingua/mmlux,lt,cais/mmlu,True,complete documented UID manifest,14042
+Eurolingua/mmlux,lv,cais/mmlu,True,complete documented UID manifest,14042
+Eurolingua/mmlux,nl,cais/mmlu,True,complete documented UID manifest,14042
+Eurolingua/mmlux,pl,cais/mmlu,True,complete documented UID manifest,14042
+Eurolingua/mmlux,pt-pt,cais/mmlu,True,complete documented UID manifest,14042
+Eurolingua/mmlux,ro,cais/mmlu,True,complete documented UID manifest,14042
+Eurolingua/mmlux,sk,cais/mmlu,True,complete documented UID manifest,14042
+Eurolingua/mmlux,sl,cais/mmlu,True,complete documented UID manifest,14042
+Eurolingua/mmlux,sv,cais/mmlu,True,complete documented UID manifest,14042
+FreedomIntelligence/MMLU_Arabic,ar,cais/mmlu,False,unresolved alignment,0
+FreedomIntelligence/MMLU_Chinese,zh,cais/mmlu,False,unresolved alignment,0
+FreedomIntelligence/MMLU_Hindi,hi,cais/mmlu,False,unresolved alignment,0
+personal copy 14,all,edinburgh-dawg/mmlu-redux-2.0,True,exact Redux question + ordered choices; original key checked,5700
+HELM source (berkeley data.tar),all,cais/mmlu,True,complete exact canonical question + ordered choices manifest,14042
+HuggingFaceFW/MMLU-Redux-2.0-Generative,all,edinburgh-dawg/mmlu-redux-2.0,True,exact Redux question + ordered choices; original key checked,5431
+LeoLM/MMLU_de,de,cais/mmlu,False,unresolved alignment,0
+MBZUAI/human_translated_arabic_mmlu,ar,cais/mmlu,False,unresolved alignment,0
+NiniCat/MMLU-SR,question_only,cais/mmlu,False,unresolved alignment,0
+NiniCat/MMLU-SR,answer_only,cais/mmlu,False,unresolved alignment,0
+NiniCat/MMLU-SR,question_and_answer,cais/mmlu,False,unresolved alignment,0
+OVHaiLLM/MMLU_ru,ru,cais/mmlu,False,unresolved alignment,0
+OpenCompass mmlu.zip,all,cais/mmlu,True,complete exact canonical question + ordered choices manifest,14042
+OpenLLM-Ro/ro_mmlu,ro,jon-tow/okapi_mmlu,True,complete documented UID manifest,13240
+TIGER-Lab/MMLU-Pro,all,cais/mmlu,False,unresolved alignment,0
+TIGER-Lab/MMLU-STEM,all,cais/mmlu,True,complete exact canonical question + ordered choices manifest,3153
+alexandrainst/m_mmlu,ar,jon-tow/okapi_mmlu,True,complete documented UID manifest,12928
+alexandrainst/m_mmlu,bn,jon-tow/okapi_mmlu,True,complete documented UID manifest,12227
+alexandrainst/m_mmlu,ca,jon-tow/okapi_mmlu,True,complete documented UID manifest,13156
+alexandrainst/m_mmlu,da,jon-tow/okapi_mmlu,True,complete documented UID manifest,13206
+alexandrainst/m_mmlu,de,jon-tow/okapi_mmlu,True,complete documented UID manifest,13258
+alexandrainst/m_mmlu,en,jon-tow/okapi_mmlu,True,complete documented UID manifest,13258
+alexandrainst/m_mmlu,es,jon-tow/okapi_mmlu,True,complete documented UID manifest,13334
+alexandrainst/m_mmlu,eu,jon-tow/okapi_mmlu,True,complete documented UID manifest,12237
+alexandrainst/m_mmlu,fr,jon-tow/okapi_mmlu,True,complete documented UID manifest,13091
+alexandrainst/m_mmlu,gu,jon-tow/okapi_mmlu,True,complete documented UID manifest,11635
+alexandrainst/m_mmlu,hi,jon-tow/okapi_mmlu,True,complete documented UID manifest,12437
+alexandrainst/m_mmlu,hr,jon-tow/okapi_mmlu,True,complete documented UID manifest,13148
+alexandrainst/m_mmlu,hu,jon-tow/okapi_mmlu,True,complete documented UID manifest,13024
+alexandrainst/m_mmlu,hy,jon-tow/okapi_mmlu,True,complete documented UID manifest,10891
+alexandrainst/m_mmlu,id,jon-tow/okapi_mmlu,True,complete documented UID manifest,13101
+alexandrainst/m_mmlu,is,jon-tow/okapi_mmlu,True,complete documented UID manifest,13258
+alexandrainst/m_mmlu,it,jon-tow/okapi_mmlu,True,complete documented UID manifest,13237
+alexandrainst/m_mmlu,kn,jon-tow/okapi_mmlu,True,complete documented UID manifest,11319
+alexandrainst/m_mmlu,ml,jon-tow/okapi_mmlu,True,complete documented UID manifest,11028
+alexandrainst/m_mmlu,mr,jon-tow/okapi_mmlu,True,complete documented UID manifest,12313
+alexandrainst/m_mmlu,nb,jon-tow/okapi_mmlu,True,complete documented UID manifest,13258
+alexandrainst/m_mmlu,ne,jon-tow/okapi_mmlu,True,complete documented UID manifest,12453
+alexandrainst/m_mmlu,nl,jon-tow/okapi_mmlu,True,complete documented UID manifest,13177
+alexandrainst/m_mmlu,pt,jon-tow/okapi_mmlu,True,complete documented UID manifest,13324
+alexandrainst/m_mmlu,ro,jon-tow/okapi_mmlu,True,complete documented UID manifest,13240
+alexandrainst/m_mmlu,ru,jon-tow/okapi_mmlu,True,complete documented UID manifest,13007
+alexandrainst/m_mmlu,sk,jon-tow/okapi_mmlu,True,complete documented UID manifest,13062
+alexandrainst/m_mmlu,sr,jon-tow/okapi_mmlu,True,complete documented UID manifest,13173
+alexandrainst/m_mmlu,sv,jon-tow/okapi_mmlu,True,complete documented UID manifest,13226
+alexandrainst/m_mmlu,ta,jon-tow/okapi_mmlu,True,complete documented UID manifest,11599
+alexandrainst/m_mmlu,te,jon-tow/okapi_mmlu,True,complete documented UID manifest,11375
+alexandrainst/m_mmlu,uk,jon-tow/okapi_mmlu,True,complete documented UID manifest,12909
+alexandrainst/m_mmlu,vi,jon-tow/okapi_mmlu,True,complete documented UID manifest,13062
+alexandrainst/m_mmlu,zh,jon-tow/okapi_mmlu,True,complete documented UID manifest,13165
+amias-mx/mmlu-redux-2.0-spanish,es,edinburgh-dawg/mmlu-redux-2.0,True,complete documented UID manifest,5700
+baber/multilingual_mmlu,AR_XY,openai/MMMLU,True,complete documented UID manifest,14042
+baber/multilingual_mmlu,BN_BD,openai/MMMLU,True,complete documented UID manifest,14042
+baber/multilingual_mmlu,DE_DE,openai/MMMLU,True,complete documented UID manifest,14042
+baber/multilingual_mmlu,EN_US,openai/MMMLU,True,complete documented UID manifest,14042
+baber/multilingual_mmlu,ES_LA,openai/MMMLU,True,complete documented UID manifest,14042
+baber/multilingual_mmlu,FR_FR,openai/MMMLU,True,complete documented UID manifest,14042
+baber/multilingual_mmlu,HI_IN,openai/MMMLU,True,complete documented UID manifest,14042
+baber/multilingual_mmlu,ID_ID,openai/MMMLU,True,complete documented UID manifest,14042
+baber/multilingual_mmlu,IT_IT,openai/MMMLU,True,complete documented UID manifest,14042
+baber/multilingual_mmlu,JA_JP,openai/MMMLU,True,complete documented UID manifest,14042
+baber/multilingual_mmlu,KO_KR,openai/MMMLU,True,complete documented UID manifest,14042
+baber/multilingual_mmlu,PT_BR,openai/MMMLU,True,complete documented UID manifest,14042
+baber/multilingual_mmlu,SW_KE,openai/MMMLU,True,complete documented UID manifest,14042
+baber/multilingual_mmlu,YO_NG,openai/MMMLU,True,complete documented UID manifest,14042
+baber/multilingual_mmlu,ZH_CN,openai/MMMLU,True,complete documented UID manifest,14042
+cais/mmlu,all,cais/mmlu,True,complete exact canonical question + ordered choices manifest,14042
+fxmarty/mmlu-redux-2.0-ok,all,edinburgh-dawg/mmlu-redux-2.0,True,exact Redux question + ordered choices; original key checked,5330
+personal copy 20,all,cais/mmlu,False,unresolved alignment,0
+personal copy 21,AR_XY,openai/MMMLU,False,unresolved alignment,0
+personal copy 21,BN_BD,openai/MMMLU,False,unresolved alignment,0
+personal copy 21,DE_DE,openai/MMMLU,False,unresolved alignment,0
+personal copy 21,EN_US,openai/MMMLU,True,complete exact canonical question + ordered choices manifest,14042
+personal copy 21,ES_LA,openai/MMMLU,False,unresolved alignment,0
+personal copy 21,FR_FR,openai/MMMLU,False,unresolved alignment,0
+personal copy 21,HI_IN,openai/MMMLU,False,unresolved alignment,0
+personal copy 21,ID_ID,openai/MMMLU,False,unresolved alignment,0
+personal copy 21,IT_IT,openai/MMMLU,False,unresolved alignment,0
+personal copy 21,JA_JP,openai/MMMLU,False,unresolved alignment,0
+personal copy 21,KO_KR,openai/MMMLU,False,unresolved alignment,0
+personal copy 21,PT_BR,openai/MMMLU,False,unresolved alignment,0
+personal copy 21,SW_KE,openai/MMMLU,False,unresolved alignment,0
+personal copy 21,YO_NG,openai/MMMLU,False,unresolved alignment,0
+personal copy 21,ZH_CN,openai/MMMLU,False,unresolved alignment,0
+hails/mmlu_no_train,all,cais/mmlu,True,complete exact canonical question + ordered choices manifest,14042
+hendrycks-tar (Stevross/mmlu),all,cais/mmlu,True,complete exact canonical question + ordered choices manifest,14042
+ilsp/mmlu_greek,el,cais/mmlu,False,unresolved alignment,0
+personal copy 22,all,cais/mmlu,True,complete exact canonical question + ordered choices manifest,14042
+jon-tow/okapi_mmlu,ar,cais/mmlu,True,complete documented UID manifest,12928
+jon-tow/okapi_mmlu,bn,cais/mmlu,True,complete documented UID manifest,12227
+jon-tow/okapi_mmlu,ca,cais/mmlu,True,complete documented UID manifest,13156
+jon-tow/okapi_mmlu,da,cais/mmlu,True,complete documented UID manifest,13206
+jon-tow/okapi_mmlu,de,cais/mmlu,True,complete documented UID manifest,13258
+jon-tow/okapi_mmlu,es,cais/mmlu,True,complete documented UID manifest,13334
+jon-tow/okapi_mmlu,eu,cais/mmlu,True,complete documented UID manifest,12237
+jon-tow/okapi_mmlu,fr,cais/mmlu,True,complete documented UID manifest,13091
+jon-tow/okapi_mmlu,gu,cais/mmlu,True,complete documented UID manifest,11635
+jon-tow/okapi_mmlu,hi,cais/mmlu,True,complete documented UID manifest,12437
+jon-tow/okapi_mmlu,hr,cais/mmlu,True,complete documented UID manifest,13148
+jon-tow/okapi_mmlu,hu,cais/mmlu,True,complete documented UID manifest,13024
+jon-tow/okapi_mmlu,hy,cais/mmlu,True,complete documented UID manifest,10891
+jon-tow/okapi_mmlu,id,cais/mmlu,True,complete documented UID manifest,13101
+jon-tow/okapi_mmlu,it,cais/mmlu,True,complete documented UID manifest,13237
+jon-tow/okapi_mmlu,kn,cais/mmlu,True,complete documented UID manifest,11319
+jon-tow/okapi_mmlu,ml,cais/mmlu,True,complete documented UID manifest,11028
+jon-tow/okapi_mmlu,mr,cais/mmlu,True,complete documented UID manifest,12313
+jon-tow/okapi_mmlu,ne,cais/mmlu,True,complete documented UID manifest,12453
+jon-tow/okapi_mmlu,nl,cais/mmlu,True,complete documented UID manifest,13177
+jon-tow/okapi_mmlu,pt,cais/mmlu,True,complete documented UID manifest,13324
+jon-tow/okapi_mmlu,ro,cais/mmlu,True,complete documented UID manifest,13240
+jon-tow/okapi_mmlu,ru,cais/mmlu,True,complete documented UID manifest,13007
+jon-tow/okapi_mmlu,sk,cais/mmlu,True,complete documented UID manifest,13062
+jon-tow/okapi_mmlu,sr,cais/mmlu,True,complete documented UID manifest,13173
+jon-tow/okapi_mmlu,sv,cais/mmlu,True,complete documented UID manifest,13226
+jon-tow/okapi_mmlu,ta,cais/mmlu,True,complete documented UID manifest,11599
+jon-tow/okapi_mmlu,te,cais/mmlu,True,complete documented UID manifest,11375
+jon-tow/okapi_mmlu,uk,cais/mmlu,True,complete documented UID manifest,12909
+jon-tow/okapi_mmlu,vi,cais/mmlu,True,complete documented UID manifest,13062
+jon-tow/okapi_mmlu,zh,cais/mmlu,True,complete documented UID manifest,13165
+personal copy 24,ar,openai/MMMLU,True,complete documented UID manifest,14042
+li-lab/MMLU-ProX-Lite,af,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,ar,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,bn,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,cs,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,de,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,en,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,es,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,fr,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,hi,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,hu,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,id,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,it,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,ja,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,ko,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,mr,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,ne,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,pt,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,ru,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,sr,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,sw,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,te,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,th,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,uk,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,ur,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,vi,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,wo,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,yo,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,zh,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX-Lite,zu,li-lab/MMLU-ProX,False,unresolved alignment,0
+li-lab/MMLU-ProX,af,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,ar,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,bn,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,cs,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,de,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,en,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,es,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,fr,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,hi,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,hu,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,id,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,it,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,ja,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,ko,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,mr,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,ne,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,pt,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,ru,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,sr,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,sw,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,te,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,th,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,uk,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,ur,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,vi,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,wo,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,yo,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,zh,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+li-lab/MMLU-ProX,zu,TIGER-Lab/MMLU-Pro,False,unresolved alignment,0
+lighteval/mmlu,all,cais/mmlu,True,complete exact canonical question + ordered choices manifest,14042
+personal copy 25,all,cais/mmlu,True,complete exact canonical question + ordered choices manifest,14042
+personal copy 29,all,cais/mmlu,False,unresolved alignment,0
+openai/MMMLU,AR-XY,cais/mmlu,False,unresolved alignment,0
+openai/MMMLU,BN-BD,cais/mmlu,False,unresolved alignment,0
+openai/MMMLU,DE-DE,cais/mmlu,False,unresolved alignment,0
+openai/MMMLU,ES-LA,cais/mmlu,False,unresolved alignment,0
+openai/MMMLU,FR-FR,cais/mmlu,False,unresolved alignment,0
+openai/MMMLU,HI-IN,cais/mmlu,False,unresolved alignment,0
+openai/MMMLU,ID-ID,cais/mmlu,False,unresolved alignment,0
+openai/MMMLU,IT-IT,cais/mmlu,False,unresolved alignment,0
+openai/MMMLU,JA-JP,cais/mmlu,False,unresolved alignment,0
+openai/MMMLU,KO-KR,cais/mmlu,False,unresolved alignment,0
+openai/MMMLU,PT-BR,cais/mmlu,False,unresolved alignment,0
+openai/MMMLU,SW-KE,cais/mmlu,False,unresolved alignment,0
+openai/MMMLU,YO-NG,cais/mmlu,False,unresolved alignment,0
+openai/MMMLU,ZH-CN,cais/mmlu,False,unresolved alignment,0
+sapienzanlp/mmlu_italian,it,cais/mmlu,False,unresolved alignment,0
+sarvamai/mmlu-indic (en),en,cais/mmlu,False,unresolved alignment,0
+simple-evals CSVs (openaipublic),simple-evals_mmlu,openai/MMMLU,True,complete documented UID manifest,14042
+simple-evals CSVs (openaipublic),simple-evals_mmlu_FR-FR,openai/MMMLU,True,complete documented UID manifest,14042
+simple-evals CSVs (openaipublic),simple-evals_mmlu_SW-KE,openai/MMMLU,True,complete documented UID manifest,14042
+simple-evals CSVs (openaipublic),simple-evals_mmlu_ZH-CN,openai/MMMLU,True,complete documented UID manifest,14042
+tasksource/mmlu,all,cais/mmlu,True,complete exact canonical question + ordered choices manifest,14042
+tinyBenchmarks/tinyMMLU,all,cais/mmlu,False,unresolved alignment,0

@@ -1,0 +1,67 @@
+{
+ "command": "python analyses/patch-precision/scripts/heldout_precision.py --artifact-dir <snapshot>/artifact --cache-dir <cache>",
+ "held_out_rule": "Held-out rule (fixed before any output was inspected): every MMMLU language, with its Global-MMLU copy, that no earlier\nstep used for threshold choice, matcher evaluation, linter demonstrations, model evaluation or archived embeddings.\nThat excludes AR, DE, FR, JA, KO, SW, ZH (lineage, patch and model evaluations), ES (EU-MMLU vectors) and RU (vectors),\nleaving BN, HI, ID, IT, PT and YO.",
+ "model": "BAAI/bge-m3",
+ "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+ "thresholds": [
+  0.62,
+  0.65
+ ],
+ "code_sha256": {
+  "errata_lint.py": "62d02035a7d1aeb7d8def633dd2822af52f30a44b968abfaea79815956e3d470",
+  "lineage.py": "6925472df6984a91f9f857c12d15d2032cd26964de65f6049a1ed5c274b1c239"
+ },
+ "inputs_sha256": {
+  "data/items/canonical.parquet": "efd4c94f2052e6f584147982ade901958e186cfb87128c02caede0deeff84fb8",
+  "results/adjudication.csv": "46a9b7995d9eaba313ffdbea15e8c2def14d45fe0965747c6a323920bdc0d61d",
+  "results/errata_records.jsonl": "9d4a116a0e45018f90f6723943ba68e58ea380baf0ada5dd397f7f707fe8c630",
+  "data/raw/CohereForAI__Global-MMLU/bn/test-00000-of-00001.parquet": "49b6d5ee0df9b5a706f7e104469ff787440b12011de330059b3f2c0100c50285",
+  "data/raw/openai__MMMLU/test/mmlu_BN-BD.csv": "c2054362b43ca2d2a2d4544ee0c64c6eb1fae5d461d0a460c8e40aaefda4bbbf",
+  "data/raw/CohereForAI__Global-MMLU/hi/test-00000-of-00001.parquet": "f0d82c7650ef47968a22058d9a83d22834d12c4f28e23738594d903ab52bcee5",
+  "data/raw/openai__MMMLU/test/mmlu_HI-IN.csv": "2901b1633e80d66c47ea3fc5d38fcb5c545d00d741b7c7d7705a559227143109",
+  "data/raw/CohereForAI__Global-MMLU/id/test-00000-of-00001.parquet": "d3ff9bca8d3b56ef60d9c4a34b3a4b76f3905f8b786cda5cb966136547722271",
+  "data/raw/openai__MMMLU/test/mmlu_ID-ID.csv": "4270643b50bfde7812db5d5c26c273e773d4cbc32868d001195caab0217120e1",
+  "data/raw/CohereForAI__Global-MMLU/it/test-00000-of-00001.parquet": "ddc373d35da750cdd629625e2d9e133cbd510cbf3518f82c85cfb8f7aac27478",
+  "data/raw/openai__MMMLU/test/mmlu_IT-IT.csv": "42c59e0902f0915b0e172aaa7d2e8f3bbf91f469983e900bba7441082d859996",
+  "data/raw/CohereForAI__Global-MMLU/pt/test-00000-of-00001.parquet": "15dda0dd7dbd8eebbe66b6f8ce6087c1f0d29b18e48b7e3b225b6dba375c1048",
+  "data/raw/openai__MMMLU/test/mmlu_PT-BR.csv": "926107573af1491c0e77df2bd6815c521f2203dd4a4a5b54fad5ea1733ce9c9c",
+  "data/raw/CohereForAI__Global-MMLU/yo/test-00000-of-00001.parquet": "eed6dede392f2fd44c00fe21666145029b309d3c2ebc41129b5d129b7b4f2f46",
+  "data/raw/openai__MMMLU/test/mmlu_YO-NG.csv": "0193d8dcb83e1f443a7459bc2a1f171e951781256c83611c64468e9ee8407711"
+ },
+ "subjects_below_99pct_key_agreement": {
+  "CohereForAI/Global-MMLU bn": {},
+  "openai/MMMLU BN-BD": {},
+  "CohereForAI/Global-MMLU hi": {},
+  "openai/MMMLU HI-IN": {},
+  "CohereForAI/Global-MMLU id": {},
+  "openai/MMMLU ID-ID": {},
+  "CohereForAI/Global-MMLU it": {
+   "jurisprudence": 0.9813
+  },
+  "openai/MMMLU IT-IT": {
+   "jurisprudence": 0.9813
+  },
+  "CohereForAI/Global-MMLU pt": {},
+  "openai/MMMLU PT-BR": {},
+  "CohereForAI/Global-MMLU yo": {
+   "business_ethics": 0.9882
+  },
+  "openai/MMMLU YO-NG": {
+   "business_ethics": 0.9882
+  }
+ },
+ "link_seconds": {},
+ "packages": {
+  "torch": "2.6.0+cu124",
+  "sentence-transformers": "3.4.1",
+  "transformers": "4.51.1",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "rapidfuzz": "3.14.7",
+  "datasketch": "2.0.0",
+  "scipy": "1.17.1"
+ },
+ "python": "3.12.10",
+ "hash_seed": "0",
+ "seconds": 62.5
+}

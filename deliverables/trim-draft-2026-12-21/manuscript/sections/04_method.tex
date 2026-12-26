@@ -1,0 +1,56 @@
+\section{Tracing Corrections to Graders}
+\label{sec:method}
+\label{sec:res-mmlu}
+
+\subsection{What the grader counts and accepts}
+\label{sec:errata}
+We follow a source item $i$ to a task $h$ at a fixed revision. A task is a named evaluation configuration inside a harness. It can select a dataset, filter rows and interpret fields. We record the loaded data revision, whether $i$ enters the score, its ordered choices and the answers that receive credit. Two tasks that load identical records can therefore differ in their treatment of a correction. Conversely, two different files can implement the same filter.
+
+Let $S_h$ be the set of included items and $A_{hi}$ the set of accepted choices for an included item. For model $m$ with recorded choice $p_{mi}$, the percentage score on a nonempty set $S$ is
+\begin{equation}
+ a_m(S,A_h)=\frac{100}{|S|}\sum_{i\in S}
+    \mathbf{1}\{p_{mi}\in A_{hi}\}.
+\label{eq:score}
+\end{equation}
+An absent item has no term in the sum and adds nothing to $|S|$. A rejected answer on a retained item adds one to $|S|$. Our primary comparison requires each letter to denote the same option across tasks. We bound the effect of rewritten options separately.
+
+\paragraph{Source records.}
+MMLU-Redux~2.0 reviewed 100 questions in each of 57 subjects. Of the 5,700 questions, 5,330 are marked \texttt{ok}. Of 370 flagged questions, 106 carry a wrong-key flag. Of these, 100 propose a different key, five lack a proposal and one repeats the published key. Thus 270 flagged questions lack a single replacement. The dataset card describes the annotations as suggestions. We use \emph{replacement} to describe a change in the target, leaving the validity of that target open.
+
+These counts distinguish two populations used below. The grading audit starts from 5,700 Redux questions before task-specific exclusions. The wider inventory also includes three MMLU items rejected by Platinum \citep{vendrow2025platinum} outside Redux. Its 373 records support analyses of copies that can include those items. None of the three enters equation~\ref{eq:score} in our Redux comparisons.
+
+\subsection{Following the loaded data}
+\label{sec:lineage}
+
+We pin task code and identify the dataset each task actually reads. We align a Redux row by subject and index within its split, check the question hash and published key against the recorded target trace, and link it to a canonical MMLU identifier. A question string alone need not identify a unique row. For comparisons against the original prediction inputs we also check the ordered choices after normalising Unicode and whitespace.
+
+\paragraph{A filter applied upstream.}
+The English lm-eval task loads the \texttt{fxmarty} copy. We compare its rows with the source after selecting \texttt{error\_type} equal to \texttt{ok}. The two sequences agree in length, subject, question text, ordered options and published key. The 370 flagged questions disappear before scoring. The answer fields of the retained rows do not record this exclusion.
+
+\paragraph{Two interpretations of the same record.}
+We first ran the pinned lighteval and EvalScope \citep{evalscope2025} pipelines on CPU with a predictor that always returned A. We recorded the loaded questions, targets and outcomes. All 57 subject files in the local ModelScope snapshot used by EvalScope matched their Hugging Face counterparts by hash (Appendix~\ref{app:copies}).
+
+Testing A alone leaves it unclear whether a grader accepts B or C. We therefore passed each choice A--D through each native scoring function on the items its task retained. We recorded a four-bit vector in that order, with one marking acceptance. For example, the opening question gives $1000$ in lighteval and $0100$ in EvalScope. We checked every vector against source annotations and the first two tasks against their logged targets. For English lm-eval we checked its filters and exact-match scorer on the retained rows. Excluded items have no vector.
+
+\paragraph{Why exercise the loader?}
+An earlier replay passed raw Arrow records directly to the EvalScope adapter. Five replacements for option A appeared as the integer zero and failed a truth-value check. In the native path the loader supplied the nonempty string \texttt{"0"}. All five replacements reached the grader. An audit at the adapter input using the wrong type would have counted 95 replacements instead of 100. The native trace determines all reported task counts.
+
+\begin{table*}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrl ll@{}}
+\toprule
+Source group and observed action & Items & lighteval & EvalScope & lm-eval EN\\
+\midrule
+Unflagged & 5,330 & Published key & Published key & Published key\\
+Flagged, single replacement & 100 & Published key & Replacement key & Excluded\\
+Flagged, multiple targets & 30 & Published key & Several options & Excluded\\
+Flagged, option text rewritten & 21 & Original options & Revised options & Excluded\\
+Flagged, original key and options & 219 & Published key & Published key & Excluded\\
+\midrule
+Items scored & & 5,700 & 5,700 & 5,330\\
+\bottomrule
+\end{tabular*}
+\caption{Where a published change takes effect. The rows partition all 5,700 items. The last four groups are defined by the action observed in EvalScope on flagged questions. For lm-eval EN we verified the upstream filter against the source rows.}
+\label{tab:units}
+\end{table*}

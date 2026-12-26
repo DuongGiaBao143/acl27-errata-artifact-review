@@ -1,0 +1,35 @@
+{
+  "unchanged_source_hashes": 68,
+  "zip_sha256": "e38cbb8526b6e3962069828611257c2b812622bbeb16418096bc0f824986ed3e",
+  "zip_members_matching_manifest": 68,
+  "spanish": {
+    "parent": "edinburgh-dawg/mmlu-redux-2.0",
+    "opportunity_n_fix": "370",
+    "inherited_absent_flags": "3",
+    "supported_removed_flags": "0",
+    "supported_removed_ok": "0",
+    "retained_ok": "5330",
+    "recovered_links": "0"
+  },
+  "fxmarty": {
+    "parent": "edinburgh-dawg/mmlu-redux-2.0",
+    "opportunity_n_fix": "370",
+    "inherited_absent_flags": "3",
+    "supported_removed_flags": "370",
+    "supported_removed_ok": "0",
+    "retained_ok": "5330",
+    "recovered_links": "28"
+  },
+  "choice_verdicts": 66920,
+  "native_mask_mismatches": 0,
+  "decision_flips": 5680,
+  "multi_target_gains": 621,
+  "input_mismatches": 10,
+  "extension_target": {
+    "mean": 0.65469273,
+    "max_abs": 1.10935024,
+    "higher": 98,
+    "tied": 2,
+    "lower": 0
+  }
+}

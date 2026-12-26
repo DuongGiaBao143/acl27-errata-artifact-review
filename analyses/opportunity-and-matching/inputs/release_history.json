@@ -1,0 +1,67 @@
+{
+  "note": "Ids, dates and error types only. Dates are UTC commit dates on the Hugging Face Hub.",
+  "redux_first_data_upload": "2024-08-17",
+  "redux_pin": "372ea425445d51e1ba1188c56e5e893f8138621f",
+  "redux_annotation_changes": [
+    {
+      "date": "2025-02-08",
+      "revision": "fe98e8b1428066755e479a9b27d9e3c0caacd9a9",
+      "uid": "high_school_mathematics/182",
+      "error_type_before": "wrong_groundtruth",
+      "error_type_after": "ok"
+    },
+    {
+      "date": "2025-02-25",
+      "revision": "a10ecbb53294ed16c24172c458e0059801692b77",
+      "uid": "abstract_algebra/67",
+      "error_type_before": "ok",
+      "error_type_after": "no_correct_answer"
+    }
+  ],
+  "platinum_rejects": {
+    "high_school_mathematics/181": {
+      "date": "2025-02-05",
+      "revision": "7305e1f29dde2c8484112a7385df2572fd978b0b"
+    },
+    "high_school_mathematics/249": {
+      "date": "2025-02-06",
+      "revision": "f7fddc96e082e819c5ec7d234878fe5dd06e6d0b"
+    },
+    "high_school_mathematics/43": {
+      "date": "2025-02-05",
+      "revision": "7305e1f29dde2c8484112a7385df2572fd978b0b"
+    }
+  },
+  "mmlu_records": [
+    {
+      "fix": "drop",
+      "source": "Platinum mmlu_math",
+      "first_public": "2025-02-05",
+      "records": 2
+    },
+    {
+      "fix": "drop",
+      "source": "Platinum mmlu_math",
+      "first_public": "2025-02-06",
+      "records": 1
+    },
+    {
+      "fix": "drop",
+      "source": "Redux 2.0",
+      "first_public": "2024-08-17",
+      "records": 269
+    },
+    {
+      "fix": "drop",
+      "source": "Redux 2.0",
+      "first_public": "2025-02-25",
+      "records": 1
+    },
+    {
+      "fix": "relabel",
+      "source": "Redux 2.0",
+      "first_public": "2024-08-17",
+      "records": 100
+    }
+  ]
+}

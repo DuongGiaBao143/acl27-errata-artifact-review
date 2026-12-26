@@ -1,0 +1,48 @@
+family,copy,post_opportunity_group,specific_release_utc,created,repo_created_after_release,files,earliest_blob_utc,latest_blob_utc,file_timing,days_min,days_max,wrong_key_records_public,all_records_public,carry_rate,carry_rate_all,carry_rate_common_test,carry_rate_all_common_test,carries
+mmlu,CohereForAI/Global-MMLU,annotation_only,2024-08-17,2024-12-01,True,42,2024-12-05,2024-12-05,after,110,110,100,369,0.0,0.0,0.0,0.0,False
+mmlu,CohereForAI/Global-MMLU-Lite,annotation_only,2024-08-17,2024-12-12,True,23,2024-12-12,2026-05-19,after,117,640,100,369,0.930324752905398,0.9278305846670456,0.9302763492805566,0.9277823108106357,True
+mmlu,EC-DGT-AI/EU-MMLU,annotation_only,2024-08-17,2026-07-17,True,17,2026-07-29,2026-07-29,after,711,711,100,373,0.0,0.0,0.0,0.0,False
+mmlu,MBZUAI/human_translated_arabic_mmlu,annotation_only,2024-08-17,2024-09-17,True,57,2024-09-17,2024-09-17,after,31,31,100,369,0.01,0.002680965147453,0.01,0.002680965147453083,False
+mmlu,OVHaiLLM/MMLU_ru,annotation_only,2024-08-17,2025-10-07,True,57,2025-10-07,2025-10-07,after,416,416,100,373,0.0,0.0,0.0,0.0,False
+mmlu,baber/multilingual_mmlu,annotation_only,2024-08-17,2024-09-17,True,855,2024-09-17,2024-09-17,after,31,31,100,369,0.0,0.0,0.0,0.0,False
+mmlu,personal copy 20,annotation_only,2024-08-17,2025-10-01,True,1,2025-10-01,2025-10-01,after,410,410,100,373,0.0,0.0,0.0,0.0,False
+mmlu,personal copy 22,annotation_only,2024-08-17,2026-05-19,True,57,2026-05-19,2026-05-19,after,640,640,100,373,0.0,0.0,0.0,0.0,False
+mmlu,li-lab/MMLU-ProX,annotation_only,2024-08-17,2025-03-13,True,29,2025-03-13,2025-05-07,after,208,263,100,373,0.03,0.0080428954423592,0.03,0.00804289544235925,False
+mmlu,li-lab/MMLU-ProX-Lite,annotation_only,2024-08-17,2025-05-18,True,29,2025-05-18,2025-05-18,after,274,274,100,373,0.0,0.0,0.0,0.0,False
+mmlu,personal copy 25,annotation_only,2024-08-17,2026-05-15,True,57,2026-05-15,2026-05-15,after,636,636,100,373,0.0,0.0,0.0,0.0,False
+mmlu,personal copy 29,annotation_only,2024-08-17,2025-04-24,True,57,2025-04-24,2025-04-24,after,250,250,100,373,0.0,0.0,0.0,0.0,False
+mmlu,openai/MMMLU,annotation_only,2024-08-17,2024-09-13,True,14,2024-09-13,2024-09-13,after,27,27,100,369,0.0,0.0,0.0,0.0,False
+mmlu,sarvamai/mmlu-indic (en),annotation_only,2024-08-17,2024-10-23,True,1,2025-05-16,2025-05-16,after,272,272,100,373,0.0,0.0,0.0,0.0,False
+mmlu,personal copy 15,annotation_only,2024-08-17,2026-04-27,True,57,2026-04-27,2026-04-27,after,618,618,100,373,0.0,0.0,0.0,0.0,False
+mmlu,INSAIT-Institute/rit-mmlu,annotation_only,2024-08-17,2026-06-22,True,6,2026-06-22,2026-06-22,after,674,674,100,373,0.0,0.0,0.0,0.0,False
+mmlu,LumiOpen/opengpt-x_mmlux,annotation_only,2024-08-17,2025-02-18,True,1140,2024-01-08,2024-02-09,unknown,,,,,0.0,0.0,0.0,0.0,False
+mmlu,personal copy 16,annotation_only,2024-08-17,2026-09-14,True,57,2026-09-14,2026-09-14,after,758,758,100,373,0.0,0.0,0.0,0.0,False
+mmlu,PromptEval/MMLU_multi_prompt_v0,annotation_only,2024-08-17,2024-11-26,True,57,2024-11-26,2024-11-26,after,101,101,100,369,0.0,0.0,0.0,0.0,False
+mmlu,akanepajs/mmlux-research,annotation_only,2024-08-17,2024-10-31,True,42,2024-10-31,2024-10-31,after,75,75,100,369,0.0328571329690345,0.0328984807864164,0.0,0.0,False
+mmlu,personal copy 19,annotation_only,2024-08-17,2024-11-24,True,57,2025-02-23,2025-02-23,after,190,190,100,372,0.0,0.0,0.0,0.0,False
+mmlu,personal copy 23,annotation_only,2024-08-17,2025-12-15,True,57,2025-12-15,2025-12-15,after,485,485,100,373,0.0,0.0,0.0,0.0,False
+mmlu,llamastack/mmlu_cot,annotation_only,2024-08-17,2025-03-04,True,48,2025-03-04,2025-03-04,after,199,199,100,373,0.0,0.0,0.0,0.0,False
+mmlu,personal copy 26,annotation_only,2024-08-17,2025-12-17,True,57,2025-12-22,2025-12-23,after,492,493,100,373,0.0,0.0,0.0,0.0,False
+mmlu,personal copy 27,annotation_only,2024-08-17,2025-04-25,True,57,2025-04-25,2025-04-25,after,251,251,100,373,0.0,0.0,0.0,0.0,False
+mmlu,personal copy 28,annotation_only,2024-08-17,2025-04-25,True,57,2025-04-25,2025-04-25,after,251,251,100,373,0.0,0.0,0.0,0.0,False
+mmlu,personal copy 30,annotation_only,2024-08-17,2026-08-31,True,57,2026-08-31,2026-08-31,after,744,744,100,373,0.0,0.0,0.0,0.0,False
+gsm8k,ai4bharat/indic-gsm8k,downloadable_release,2025-03-06,2026-09-22,True,1,2026-09-22,2026-09-22,after,565,565,,,0.0,0.0,0.0,0.0,False
+gsm8k,cs-giung/clean-gsm8k-aug,training_format,2025-03-06,2026-07-31,True,1,2026-08-01,2026-08-01,after,513,513,,,0.0,0.0,0.0,0.0,False
+gsm8k,personal copy 3,training_format,2025-03-06,2026-07-31,True,1,2026-08-01,2026-08-01,after,513,513,,,0.0,0.0,0.0,0.0,False
+gsm8k,personal copy 5,downloadable_release,2025-03-06,2026-01-19,True,1,2026-01-19,2026-01-19,after,319,319,,,0.0,0.0,0.0,0.0,False
+gsm8k,personal copy 6,downloadable_release,2025-03-06,2025-04-25,True,1,2025-04-25,2025-04-25,after,50,50,,,0.0,0.0,0.0,0.0,False
+gsm8k,sarvamai/gsm8k-indic,downloadable_release,2025-03-06,2025-05-23,True,21,2025-05-23,2025-05-23,after,78,78,,,0.0,0.0,0.0,0.0,False
+gsm8k,verl-team/gsm8k-v0.4.1,training_format,2025-03-06,2025-06-28,True,1,2025-06-28,2025-06-28,after,114,114,,,0.0,0.0,0.0,0.0,False
+gsm8k,whynlp/gsm8k-aug,training_format,2025-03-06,2025-06-22,True,1,2025-06-22,2025-06-22,after,108,108,,,0.0,0.0,0.0,0.0,False
+gsm8k,personal copy 9,training_format,2025-03-06,2025-06-22,True,1,2025-06-22,2025-06-22,after,108,108,,,0.0,0.0,0.0,0.0,False
+gsm8k,zen-E/GSM8k-Aug,training_format,2025-03-06,2025-04-08,True,1,2025-04-16,2025-04-16,after,41,41,,,0.0,0.0,0.0,0.0,False
+gsm8k,zhuzilin/gsm8k,downloadable_release,2025-03-06,2025-07-25,True,1,2025-07-25,2025-07-25,after,141,141,,,0.0,0.0,0.0,0.0,False
+hellaswag,allenai/hellaswag,downloadable_release,2025-04-10,2025-09-08,True,1,2025-09-08,2025-09-08,after,151,151,,,0.0,0.0,0.0,0.0,False
+humaneval,codeparrot/instructhumaneval,downloadable_release,2024-05-01,2023-06-06,False,1,2023-06-07,2023-06-07,before,-329,-329,,,0.0,0.0,0.0,0.0,False
+humaneval,ellamind/humaneval-multilingual,downloadable_release,2024-05-01,2026-03-09,True,2,2026-03-09,2026-03-09,after,677,677,,,0.0,0.0,0.0,0.0,False
+humaneval,personal copy 12,downloadable_release,2024-05-01,2024-09-15,True,23,2024-09-15,2024-09-15,after,137,137,,,0.0,0.0,0.0,0.0,False
+mbpp,JetBrains-Research/mbpp-c,downloadable_release,2024-04-17,2025-03-14,True,1,2025-03-14,2025-03-14,after,331,331,,,0.0,0.0,0.0,0.0,False
+mbpp,personal copy 13,downloadable_release,2024-04-17,2024-04-27,True,1,2024-04-27,2024-04-27,after,10,10,,,0.0,0.0,0.0,0.0,False
+mbpp,ellamind/mbpp-multilingual,downloadable_release,2024-04-17,2026-03-09,True,2,2026-03-09,2026-03-09,after,691,691,,,0.0158504824523951,0.0158504824523951,0.0,0.0,False
+mbpp,taufeeque/mbpp-hardcode,downloadable_release,2024-04-17,2025-10-14,True,1,2025-10-14,2025-10-14,after,545,545,,,0.0,0.0,0.0,0.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,downloadable_release,2025-01-15,2025-02-20,True,40,2024-01-08,2024-01-08,unknown,,,,,0.0,0.0,0.0,0.0,False

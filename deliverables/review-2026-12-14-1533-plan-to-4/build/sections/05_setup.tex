@@ -1,0 +1,31 @@
+\section{Experimental Setup}
+\label{sec:setup}
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.285\columnwidth}>{\raggedright\arraybackslash}p{.68\columnwidth}@{}}
+\toprule
+\textbf{Unit} & \textbf{What we count} \\
+\midrule
+Repository & One Hub project, which can supply several census entries. \\
+Census entry & A repository, file or configuration group. The \XCopiesElig{} eligible entries include \XBuiltN{} built on updates, \XInapp{} inapplicable code translations and \XOtherN{} others (\XPostN{} post-release). \\
+Configuration & A variant such as a language. We trace \NConfigs{} configurations across \NCopies{} MMLU repositories and files. \\
+Harness task & One evaluation procedure. The \XTasks{} tasks comprise \XDefN{} defaults and \XCorrN{} correction-specific alternatives. \\
+Record--configuration pair & One correction in one applicable variant. Absent items count in the denominator for carrying credit. \\
+\midrule
+\textbf{Redux policy} & \textbf{Questions scored per model} \\
+\midrule
+lighteval & \HpEvN{} with published keys. \\
+lm-eval & \HpOkN{} unflagged items (English task). \\
+EvalScope & \HpEvN{} including \ErrRelabel{} proposed key changes. \\
+Common set & \HpComN{} for lighteval and EvalScope after excluding \EvRewrite{} option rewrites. \\
+\bottomrule
+\end{tabular}
+\caption{Units and denominators. A task counts once regardless of how often anyone runs it.}
+\label{tab:units}
+\end{table}
+\textbf{Models.} We re-score the archived per-item 5-shot MMLU predictions (lm-evaluation-harness, original keys) of \NOLBModels{} Open LLM Leaderboard~v1 models \citep{beeching2023openllm}. Our original-key scores reproduce the archived per-subject accuracies exactly. Aggregate scores are micro-accuracies: each item has equal weight. We also score \NLocalModels{} open models zero-shot (\LocModelList, Appendix~\ref{app:details}).
+
+\textbf{Harness policies.} For each model we compare accuracies under the three Redux policies in Table~\ref{tab:units}. We report the largest absolute gap across models for each pair. The common set isolates grading differences by fixing both the items and their options. For the full EvalScope comparison we reuse archived choices and bound the effect of the rewrites by scoring all \EvRewrite{} as wrong or all as correct.
+
+\textbf{Statistics.} Unless labelled item-bootstrap, 95\% bootstrap confidence intervals (CIs) resample whole subjects (2,000 resamples). We use Clopper--Pearson intervals for proportions \citep{clopper1934binomial}, and measure LLM agreement with Cohen's $\kappa$ \citep{cohen1960kappa}. The archived rating forms have an unresolved origin, so we report them only as sensitivity ranges (Appendix~\ref{app:human-transfer}). Where an effect is bounded by arithmetic (relabelling $r$ of $N$ items moves accuracy by at most $r/N$), we report the bound, not a test. \textsc{Clean} also changes the evaluation denominator; we count a model's change as within $\pm$\EqMargin{} point if its 90\% subject-cluster CI lies inside that margin, which we set after the estimates were known. We measure ranking change by discordant model pairs (\emph{swaps}) and compare it with placebos that relabel or drop as many random (difficulty-matched) ok items, both by the share of placebo draws with as many swaps (placebo $p$) and by the excess over a placebo drawn inside each subject-cluster bootstrap replicate.

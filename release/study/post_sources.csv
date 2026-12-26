@@ -1,0 +1,53 @@
+family,copy,revision,card,scripts,commits,hits,card_sha256
+mmlu,CohereForAI/Global-MMLU,0e619dbeb34206cd48705a1a0ea7fb21cae09993,1,0,199,0,80e44287371de876f7b1dbe613494649ace41082e9a7caff8deb96b9b26421d3
+mmlu,CohereForAI/Global-MMLU-Lite,36c2fd756f19ccf13a9a96c8e53ccecc02192b8b,1,0,118,0,83c1eab7894c0c812e0ede8ba3a0f9199a242c2dfa7ebb9b42a18cc9989d3ec7
+mmlu,EC-DGT-AI/EU-MMLU,6bf04b0030783b3c9074c8d59416ff761962568a,1,0,16,0,6e91c11b01d8932e807fd236e506044d9d82d9d25c05f57c15186a63c549eaf5
+mmlu,personal copy 14,withheld,1,0,5,7,
+mmlu,HuggingFaceFW/MMLU-Redux-2.0-Generative,5ffb10a6d4b7e91feba51cf26ebeda0d8b3d47f5,1,0,86,57,8ff5b66336600020bd1eba1dd93ce4e882c301fd0b7bd2cfed2d9773936f9e59
+mmlu,MBZUAI/human_translated_arabic_mmlu,5ed7830fd678cfa6f2d7f0a1a13a4e1a1fa422ac,1,0,3,0,f0b0beaf7e04bee38500c662bb1954035d540da9a80286bae9724544e634a43c
+mmlu,OVHaiLLM/MMLU_ru,8713e8ffffea6be5c1f76f62450156c24e1821bc,1,0,3,0,f3feb5ca2f234894f73cf098c1dafd3e2e4d5105906fb50de751421ee1d11512
+mmlu,amias-mx/mmlu-redux-2.0-spanish,fd89d99600684da66c6873ec5007653bd1ba7699,1,0,33,5,eb2c9f08a807beef5aa268342cfb501966faa9cc7c1f425202f05c3b82d5aa90
+mmlu,baber/multilingual_mmlu,b2eb948a54de1b7d95b771802a924ac8d9fc9bc5,1,0,8,0,4385c451105d8196f98158d338c51b5036d330de6e6ee5b3ba1b56fbbb0504d4
+mmlu,fxmarty/mmlu-redux-2.0-ok,8dd06e599d20d57e83b590d497c95869a2d18781,1,0,13,63,7b7081f5089b70bd8fbf0ea240036f2c9af936f745db4b7fc2f696e2cb0a2fc8
+mmlu,personal copy 20,withheld,1,0,3,0,
+mmlu,personal copy 22,withheld,1,1,1,0,
+mmlu,li-lab/MMLU-ProX,8e6106a6c6ce1c5027e66cc338143cf997b2aa09,1,0,96,0,240fe7199ef50b91bbaa0329d5b0f6f25321f924c8fc2c379bca4c9d1573ae5b
+mmlu,li-lab/MMLU-ProX-Lite,e82aafb9460529687d3c7e51b401d8dd1dd309dd,1,0,88,0,5f3a177bd94bff5c01d38b13497866c46a1a344d0a77c1c803ccef68fbed0ee7
+mmlu,personal copy 25,withheld,1,1,1,0,
+mmlu,personal copy 29,withheld,1,0,63,0,
+mmlu,openai/MMMLU,325a01dc3e173cac1578df94120499aaca2e2504,1,0,13,2,6aa933306db7622f5cbbd9bffe5fcb65c3b4a39f6e75735fd33bc2181be189fc
+mmlu,sarvamai/mmlu-indic (en),cb8b47d03c971b20b7b43a051f6bf1d54ae801e8,1,0,43,0,d20f032ae85ea3343c5eec6927f17c3162104c084becf8c614983828f63a0b51
+mmlu,personal copy 15,withheld,1,1,1,0,
+mmlu,INSAIT-Institute/rit-mmlu,54871dc46b161a1a78773d49f90d1e6365c483c0,1,0,12,0,c02f732a6f4cba0ed553bf9bce67ecc8a69b73926ea2de00b17d83f12f9dd3e2
+mmlu,LumiOpen/opengpt-x_mmlux,d4a99431a363e01cf9cba368b6ed0217cde7425e,1,0,16,2,7461b583544c23d0d61cb43b1cb1ce7b67d11560c5b5d66f6ed7403e397aea4f
+mmlu,personal copy 16,withheld,1,1,1,0,
+mmlu,PromptEval/MMLU_multi_prompt_v0,d189a2bd47713142b3c1151d23211af36ce481b2,1,0,59,0,83a110905874c841071c243c663de3a94c536c908d25bc7a53896d1ddc3fd94a
+mmlu,akanepajs/mmlux-research,d81cb94b16378af8730477a6af64e63aed7f64e5,0,0,129,0,
+mmlu,personal copy 19,withheld,1,1,2,0,
+mmlu,personal copy 23,withheld,1,1,1,0,
+mmlu,llamastack/mmlu_cot,2eb3119839fb193fed7197c2d0063c917b11ec31,1,0,153,0,b659d94d65ae734d6f93603f97afa399a0f542ff29a85e361fbae34739c484cb
+mmlu,personal copy 26,withheld,1,0,60,0,
+mmlu,personal copy 27,withheld,1,0,58,0,
+mmlu,personal copy 28,withheld,1,0,72,0,
+mmlu,personal copy 30,withheld,1,1,1,0,
+gsm8k,ai4bharat/indic-gsm8k,8578916cab75ed71d6e89ca9ea7a187d27b2346c,1,0,4,3,015b579113e1564bd708534b68710c295c678427ba5db2979e48999dc348fe4e
+gsm8k,cs-giung/clean-gsm8k-aug,793d3a4bdf2d00068547466a44295f3208bad701,1,0,5,6,770bec335bc3b501859c8d050b4498ab614125e0491a619da888fae002aa4b52
+gsm8k,personal copy 3,withheld,1,0,5,0,
+gsm8k,personal copy 5,withheld,1,0,4,0,
+gsm8k,ellamind/gsm8k-platinum-multilingual,5cc3c131feb98f4c61d45915666370f4f397ee0b,1,0,34,7,6020e18e6527eed395d25f02634b00a679af561d13da339ee8c8692971ad6a60
+gsm8k,personal copy 6,withheld,1,0,11,0,
+gsm8k,sarvamai/gsm8k-indic,817754d9ce0a0366c47e92e160509acf7ce77f8b,1,0,22,0,705b1578730a6034bdbc5e49f20a57fe47f75375e7364d2d6e15ee9710cf0f84
+gsm8k,verl-team/gsm8k-v0.4.1,fca80fd42d01c3bbc8787bc2b6de78051db48619,1,0,4,0,ac7783a076b9a361a8c73f167c7e55938b3e8dd0487befebc7c45b0a333f5df5
+gsm8k,whynlp/gsm8k-aug,62440e946e84a628b900b1777447cb06e31cad94,1,0,6,0,06e8ec6ebacc3cf091d4e76c0f157db2bbb6608eb9e3c59471626dfa88892334
+gsm8k,personal copy 9,withheld,1,0,6,1,
+gsm8k,zen-E/GSM8k-Aug,c4972fba71a612e2089d8fb10f78caa01c740083,1,0,16,1,db22969c34df71203ad2a5c46fcff01a72b310a604e96cf1e771689f9176bc89
+gsm8k,zhuzilin/gsm8k,0cbd9f31d91ac21a7613dcbc7fef992adac459ae,0,0,2,0,
+hellaswag,allenai/hellaswag,55aa56627db098098f50549e650a00be2684f4bf,1,0,2,0,72ab127827aec3e2ed256c3fc6d260ea3150469f6b1ce0fff244ac9ded3541be
+humaneval,codeparrot/instructhumaneval,c189929d585910d8ca42de3f90845534ccae41ba,1,0,16,0,efb13386183acaa85e32d14c9e046300b0738aaab81ef6671429de6588822893
+humaneval,ellamind/humaneval-multilingual,9ed0d8fbb1aff14baca6ca21f12f3739b09a82b7,1,0,3,0,89ef71d7b0f01ddf36557687b9d464a1d0e1aa2a06d94df00ee947f25f538189
+humaneval,personal copy 12,withheld,1,0,281,0,
+mbpp,JetBrains-Research/mbpp-c,5754be42bb964ef0b4162c73c600c138bb9da874,1,0,4,1,dc5dabf9f6d8de0fb014376a93d475526be80ffe40616370d784cb6c4fba8428
+mbpp,personal copy 13,withheld,1,0,3,0,
+mbpp,ellamind/mbpp-multilingual,97f0e2526db6d80e8be12033c0e65ddccde2911b,1,0,3,0,41da56aaefb0acf1f89279e6281387920ef5231e0e4c397b78546422e2eed8d0
+mbpp,taufeeque/mbpp-hardcode,08e7ea56a54c98f73a99a0465c06ef098167adde,1,0,2,0,7409c38448dd46bfe1a522edaba254a01ac0656a2148bad84af0643bea10f8d0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,dc1b46032d57e18524954a0e8de326dd6d00f2de,1,0,8,1,4bc32c79d614eb4a88ca65e8f5fef3b31fb522d15aec7dc9bce284e35c424e34

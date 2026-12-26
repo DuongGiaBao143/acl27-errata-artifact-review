@@ -1,0 +1,11 @@
+cohort,language,mode,records,relabels,drops,correct,wrong,unresolved,manual
+exact_control,en,original,36,36,0,36,0,0,0
+exact_control,en,review,36,36,0,36,0,0,0
+primary_frozen_links,ko,original,341,60,247,307,0,0,0
+primary_frozen_links,ko,review,341,0,0,0,0,0,307
+primary_frozen_links,zh,original,341,61,261,322,0,0,0
+primary_frozen_links,zh,review,341,0,0,0,0,0,322
+selected_reviewed_subset,ru,original,26,24,0,24,0,0,0
+selected_reviewed_subset,ru,review,26,0,0,0,0,0,24
+selected_reviewed_subset,sw,original,36,28,0,27,1,0,0
+selected_reviewed_subset,sw,review,36,0,0,0,0,0,28

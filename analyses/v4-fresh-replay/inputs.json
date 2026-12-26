@@ -1,0 +1,54 @@
+{
+  "csqa0.parquet": {
+    "sha256": "bdbd9bf9cc4d2349b24901038b2ab2f58e10e4e507ad2fd425dca55cd3cb6660",
+    "url": "https://huggingface.co/datasets/tau/commonsense_qa/resolve/94630fe30dad47192a8546eb75f094926d47e155/data/validation-00000-of-00001.parquet"
+  },
+  "lcr0.csv": {
+    "sha256": "2f90d9c30cfb4dd8df2c0f46547c384065e4c76917bd347a9a97bf797235c1ea",
+    "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-LCR/resolve/bdae010bbce259820c0e34c1d7cce210d966fb75/AA-LCR_Dataset.csv"
+  },
+  "lcr1.csv": {
+    "sha256": "aea5198982436fa774f616964bbeb34716de9e94368a123275b9355765c9b73b",
+    "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-LCR/resolve/9a77ef56b717057ade24ceab4d273712a0b4f19e/AA-LCR_Dataset.csv"
+  },
+  "lcrEarly0.csv": {
+    "sha256": "ecd62aa4735a4a28869df0dd48b64581aa69d4b8abed334fb468a8a363146cc1",
+    "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-LCR/resolve/65b2b10a8454fb7139e7a088e3c4a4cc246cb925/AA-LCR_Dataset.csv"
+  },
+  "math0.parquet": {
+    "sha256": "403e9ff7a0d33820c963ea947148c7a4aa45618aeb7b4331ca0e7999d937f6d3",
+    "url": "https://huggingface.co/datasets/LiveBench/math/resolve/17808a1857c4504ca390b380c40ab6dc604fd8c4/data/test-00000-of-00001.parquet"
+  },
+  "math1.parquet": {
+    "sha256": "3d365cad1f9b8d7c5416d63866653d6854b270d9c93b51323d405ed5fd51df54",
+    "url": "https://huggingface.co/datasets/LiveBench/math/resolve/bb66571c8ccf32d3df9e6f48b920d3770ff4aacb/data/test-00000-of-00001.parquet"
+  },
+  "mathEarly0.parquet": {
+    "sha256": "a0dab0f932a9f53d553b0409d6880aa3009205d8ac961377da278349cc4724d9",
+    "url": "https://huggingface.co/datasets/LiveBench/math/resolve/e03b5afc3b67912c0fa8c7f6147349fe9b04c7e9/data/test-00000-of-00001.parquet"
+  },
+  "omni0.csv": {
+    "sha256": "7a705ea66049384d14fb05ab31487e989be63d1785972174db95f322046cd579",
+    "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public/resolve/4589eb745f190db508743bc8537e0a12db821340/AA-Omniscience_dataset_public.csv"
+  },
+  "omni1.csv": {
+    "sha256": "1e04603dafa3bd0d16d8151f07a5eb74c43d90c3a85d2fca120da2359174d02f",
+    "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public/resolve/e4883edbb9f5ccf2b2a8fdc6fb65e01a58e99849/AA-Omniscience_dataset_public.csv"
+  },
+  "qasc0.parquet": {
+    "sha256": "d1ae34ae13c5fce2c55305372c203c6cdb789728d0d7e5ea2956d55bc33f40ae",
+    "url": "https://huggingface.co/datasets/allenai/qasc/resolve/a34ba204eb9a33b919c10cc08f4f1c8dae5ec070/data/validation-00000-of-00001.parquet"
+  },
+  "reason0.parquet": {
+    "sha256": "34dcd385699f228830786877d8dcd0c0728302e381a795a4dbe7108b0bb4114d",
+    "url": "https://huggingface.co/datasets/LiveBench/reasoning/resolve/2335f69aecfbe07126abe9b333ba04def8515c9c/data/test-00000-of-00001.parquet"
+  },
+  "reason1.parquet": {
+    "sha256": "4204bb94c812690ef8ba5f4c1f10b5b1082ca0b7bc532166834f798aa56e2a3c",
+    "url": "https://huggingface.co/datasets/LiveBench/reasoning/resolve/6fc6498a5dfba553f69f4413feabade1f1a2d384/data/test-00000-of-00001.parquet"
+  },
+  "reasonEarly0.parquet": {
+    "sha256": "0dc16e2110231021e434b8b89884619b2592a02cdc3d3ec4155266f78f7f6545",
+    "url": "https://huggingface.co/datasets/LiveBench/reasoning/resolve/ef125dc74bedd110d2619b816ec03e03be117647/data/test-00000-of-00001.parquet"
+  }
+}

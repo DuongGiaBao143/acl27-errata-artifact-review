@@ -1,0 +1,13 @@
+withheld_input,reason,public_aggregate,in_release_archive,sha256_lf
+Names of the 31 masked personal repositories and their commit IDs,privacy of individual maintainers,release/study/census_copies.csv,True,23aa37a7ef32210cda5530cec3f826d30cac8ed3c838e8d8364f7789080d498d
+Names of the 31 masked personal repositories and their commit IDs,privacy of individual maintainers,release/study/timing.csv,True,cbcaf96c4a0a854df5a1de39c1d7cb3568f1ae9a2f31e8b7eb2f1137156df954
+Per-request ledgers of the matcher comparison,row-level links into third-party benchmark copies,release/study/baseline_summary.csv,True,5461615742c21140e574ac63e9371034f88e0ecddbfeb5a7f8ddf930f69926d4
+Per-request ledgers of the matcher comparison,row-level links into third-party benchmark copies,release/study/baseline_development.csv,True,2cf3056db2028cbecc5b9906849f20fd35b89311c78201fada836555ae68774b
+Patched copies and their per-item ledgers,third-party benchmark text,release/study/heldout_summary.csv,True,4d8ebfd26bf01f5bec0bcdce8453c5ee58339704aab082e87c0d8947d699d964
+Patched copies and their per-item ledgers,third-party benchmark text,release/study/paired_results.csv,True,552f7367c2476fb91bb9b5245a22df2ede2a9d725f61079d94850ef23e54275d
+Patched copies and their per-item ledgers,third-party benchmark text,release/study/demo_summary.csv,True,baca7060b60b6323b80d0c1aae8e0753c5631a4b2e277927ad3e9e40094a9af3
+Per-question model outputs used for rescoring,upstream cards declare no terms,release/study/runtime_model_scores.csv,True,8553936da407dcd6e18f531a7cc1f5b627af9040fbb0a4eb51ef8359b2cab144
+Per-question model outputs used for rescoring,upstream cards declare no terms,release/study/rescoring_summary.json,True,f80605a438bdcdb1443ca11ee2333674372c3093d353bce967ad405d31160cc2
+LLM prompts and transcripts,contain benchmark text,release/study/adjudication_votes.csv,True,53bcb0b6a81cf27afd7175d16e4a4384a46e4ec7943a06ae12f9f2ea9eded568
+Archived rating forms,reviewer privacy and benchmark text,release/study/human_agreement.csv,True,7c06f4e625a9ca7b5a0169fd87ab20cd8099a55a12af0fe976737412e02c3833
+Archived rating forms,reviewer privacy and benchmark text,release/study/human_comparison.csv,True,3abf7db7a1e09cf25e47cadbb4b4b5003a07cfea0a6e636c06ed763339389019

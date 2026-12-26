@@ -1,0 +1,288 @@
+{
+ "kind": "mbpp_repeated_execution",
+ "distinct_programs": 5376,
+ "arms": [
+  "lm",
+  "first3",
+  "basic",
+  "scope"
+ ],
+ "programs_changing_between_repeats": 0,
+ "repeats": [
+  {
+   "rows": 7059,
+   "verdict_differences": [],
+   "reason_differences": [],
+   "three_qwen": {
+    "n": 1134,
+    "lm": 948,
+    "first3": 948,
+    "basic": 950,
+    "scope": 796,
+    "lost": 153,
+    "gained": 1
+   },
+   "six_other": {
+    "n": 2268,
+    "lm": 1928,
+    "first3": 1928,
+    "basic": 1929,
+    "scope": 1632,
+    "lost": 296,
+    "gained": 0
+   },
+   "runs": [
+    {
+     "command": "lm",
+     "repeat": 1,
+     "programs": 5376,
+     "workers": 6,
+     "seconds": 55.54,
+     "preload": "numpy"
+    },
+    {
+     "command": "scope",
+     "repeat": 1,
+     "programs": 5376,
+     "workers": 6,
+     "seconds": 477,
+     "host_python": "3.12.3",
+     "packages": {
+      "evalscope": "0.0.0.dev0",
+      "datasets": "4.8.4",
+      "numpy": "2.5.5",
+      "pyarrow": "27.0.0"
+     }
+    }
+   ],
+   "original_lm_run": {
+    "command": "lm",
+    "repeat": 1,
+    "programs": 5376,
+    "workers": 6,
+    "seconds": 61,
+    "host_python": "3.12.3",
+    "packages": {
+     "lm-eval": "0.4.14.dev0",
+     "evaluate": "0.4.6",
+     "datasets": "4.5.0",
+     "numpy": "2.5.5",
+     "pyarrow": "27.0.0"
+    }
+   }
+  },
+  {
+   "rows": 7059,
+   "verdict_differences": [],
+   "reason_differences": [],
+   "three_qwen": {
+    "n": 1134,
+    "lm": 948,
+    "first3": 948,
+    "basic": 950,
+    "scope": 796,
+    "lost": 153,
+    "gained": 1
+   },
+   "six_other": {
+    "n": 2268,
+    "lm": 1928,
+    "first3": 1928,
+    "basic": 1929,
+    "scope": 1632,
+    "lost": 296,
+    "gained": 0
+   },
+   "runs": [
+    {
+     "command": "lm",
+     "repeat": 2,
+     "programs": 5376,
+     "workers": 6,
+     "seconds": 57.79,
+     "preload": "numpy"
+    },
+    {
+     "command": "scope",
+     "repeat": 2,
+     "programs": 5376,
+     "workers": 6,
+     "seconds": 450,
+     "host_python": "3.12.3",
+     "packages": {
+      "evalscope": "0.0.0.dev0",
+      "datasets": "4.8.4",
+      "numpy": "2.5.5",
+      "pyarrow": "27.0.0"
+     }
+    }
+   ],
+   "original_lm_run": {
+    "command": "lm",
+    "repeat": 2,
+    "programs": 5376,
+    "workers": 6,
+    "seconds": 63,
+    "host_python": "3.12.3",
+    "packages": {
+     "lm-eval": "0.4.14.dev0",
+     "evaluate": "0.4.6",
+     "datasets": "4.5.0",
+     "numpy": "2.5.5",
+     "pyarrow": "27.0.0"
+    }
+   }
+  },
+  {
+   "rows": 7059,
+   "verdict_differences": [],
+   "reason_differences": [],
+   "three_qwen": {
+    "n": 1134,
+    "lm": 948,
+    "first3": 948,
+    "basic": 950,
+    "scope": 796,
+    "lost": 153,
+    "gained": 1
+   },
+   "six_other": {
+    "n": 2268,
+    "lm": 1928,
+    "first3": 1928,
+    "basic": 1929,
+    "scope": 1632,
+    "lost": 296,
+    "gained": 0
+   },
+   "runs": [
+    {
+     "command": "lm",
+     "repeat": 3,
+     "programs": 5376,
+     "workers": 6,
+     "seconds": 54.64,
+     "preload": "numpy"
+    },
+    {
+     "command": "scope",
+     "repeat": 3,
+     "programs": 5376,
+     "workers": 6,
+     "seconds": 436,
+     "host_python": "3.12.3",
+     "packages": {
+      "evalscope": "0.0.0.dev0",
+      "datasets": "4.8.4",
+      "numpy": "2.5.5",
+      "pyarrow": "27.0.0"
+     }
+    }
+   ],
+   "original_lm_run": {
+    "command": "lm",
+    "repeat": 3,
+    "programs": 5376,
+    "workers": 6,
+    "seconds": 61,
+    "host_python": "3.12.3",
+    "packages": {
+     "lm-eval": "0.4.14.dev0",
+     "evaluate": "0.4.6",
+     "datasets": "4.5.0",
+     "numpy": "2.5.5",
+     "pyarrow": "27.0.0"
+    }
+   }
+  }
+ ],
+ "provenance": {
+  "scope": "2026-12-24 original repeats of first3, basic and scope",
+  "lm": "2026-12-26 rerun of all lm programs with NumPy preloaded. Paired by repeat index, not simultaneous.",
+  "original_lm": "2026-12-24 without preload. Each run matched the original ledger before correction.",
+  "original_extra_sha256": "2ac64557e8370a0cd1d00dd8abd7054c766b03a8e31181f43562a1b835afb7ee",
+  "import_probe": [
+   {
+    "cold": "failed: 'NoneType' object is not callable",
+    "warm": "passed"
+   },
+   {
+    "cold": "failed: 'NoneType' object is not callable",
+    "warm": "passed"
+   },
+   {
+    "cold": "failed: 'NoneType' object is not callable",
+    "warm": "passed"
+   },
+   {
+    "cold": "failed: 'NoneType' object is not callable",
+    "warm": "passed"
+   },
+   {
+    "cold": "failed: 'NoneType' object is not callable",
+    "warm": "passed"
+   },
+   {
+    "cold": "failed: 'NoneType' object is not callable",
+    "warm": "passed"
+   }
+  ],
+  "preload_check": {
+   "changed": [
+    1,
+    1,
+    1
+   ],
+   "programs": 5376,
+   "repeats": [
+    {
+     "changes": [
+      [
+       "gpt-4o-mini",
+       721,
+       0,
+       1,
+       "failed",
+       "passed"
+      ]
+     ],
+     "reasons": [],
+     "repeat": 1,
+     "seconds": 55.54
+    },
+    {
+     "changes": [
+      [
+       "gpt-4o-mini",
+       721,
+       0,
+       1,
+       "failed",
+       "passed"
+      ]
+     ],
+     "reasons": [],
+     "repeat": 2,
+     "seconds": 57.79
+    },
+    {
+     "changes": [
+      [
+       "gpt-4o-mini",
+       721,
+       0,
+       1,
+       "failed",
+       "passed"
+      ]
+     ],
+     "reasons": [],
+     "repeat": 3,
+     "seconds": 54.64
+    }
+   ],
+   "rows": 7059,
+   "stable": true
+  }
+ }
+}

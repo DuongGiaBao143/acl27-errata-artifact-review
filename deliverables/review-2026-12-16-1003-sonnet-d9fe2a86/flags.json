@@ -1,0 +1,86 @@
+{
+  "legacy_input_hashes": {
+    "xfam_candidates.csv": "e26b1d33c3bbe479e96586b2a5d540aba87350776e83091ea2376a9216acfe94",
+    "lineage_edges.csv": "259ddfa070672f53dc9b9657e8ba3adc600109bfa86a5f9548ebc35be6e8a373"
+  },
+  "edges": [
+    30,
+    2613,
+    99.88518943742824
+  ],
+  "incorrect_key_groups": {
+    "single_replacement": 100,
+    "published_flagged": 6
+  },
+  "candidates": {
+    "included": 127,
+    "excluded": 102,
+    "reported apart": 4,
+    "not linked": 14
+  },
+  "terms": {
+    "copy": 121,
+    "harness file": 12,
+    "harness task": 45,
+    "reference release": 14
+  },
+  "family": {
+    "n": 18,
+    "lm": 1.0196295321027882,
+    "es_common": 0.6398736736384207
+  },
+  "broad": {
+    "n": 17,
+    "lm": 0.9764263139178185,
+    "es_common": 0.6241346688349575
+  },
+  "id_position": {
+    "requests": "2611",
+    "correct": "2596",
+    "wrong_question": "3",
+    "wrong_option": "0",
+    "unresolved": "11",
+    "skip": "1"
+  },
+  "v1_0.65": {
+    "requests": "2611",
+    "correct": "2335",
+    "wrong_question": "3",
+    "wrong_option": "1",
+    "unresolved": "10",
+    "skip": "262"
+  },
+  "consensus": {
+    "requests": "2611",
+    "correct": "2335",
+    "wrong_question": "3",
+    "wrong_option": "0",
+    "unresolved": "10",
+    "skip": "1"
+  },
+  "extra": [
+    "abstract_algebra/62",
+    "formal_logic/51",
+    "global_facts/85",
+    "global_facts/98",
+    "global_facts/33",
+    "public_relations/72"
+  ],
+  "status": {
+    "re-upload": 2,
+    "built on correction": 1,
+    "mirror": 1
+  },
+  "missing_six": 5,
+  "identical_six": 1,
+  "harrier-oss-v1-06b-nn": [
+    0.75,
+    0.937137859407456,
+    "22aaf9cc0679e315bc126cf9d1d00ef55cf9ce2f0531d6a3f49c7e805e523c6a"
+  ],
+  "mexma-nn": [
+    0.75,
+    0.9481352614983146,
+    "f33dac117f0d7461f946e93c0fb12b0d635f06662f1292a082bb102c8baec4f0"
+  ]
+}

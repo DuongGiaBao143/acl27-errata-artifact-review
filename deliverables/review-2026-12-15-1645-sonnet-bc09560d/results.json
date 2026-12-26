@@ -1,0 +1,107 @@
+{
+  "model": "claude-sonnet-5.5",
+  "cli_alias": "sonnet",
+  "effort": "xhigh",
+  "reviewers": [
+    {
+      "reviewer": 1,
+      "path": "review-r1.md",
+      "scores": {
+        "OVERALL_MERIT": 2,
+        "REVIEWER_EXPERTISE": 4,
+        "NOVELTY": 3,
+        "TECHNICAL_SOUNDNESS": 3,
+        "EVALUATION": 3,
+        "PRESENTATION": 2,
+        "RELEVANCE_TO_ACL": 4,
+        "P_ACCEPT": 0.25
+      },
+      "reported_cost_usd": 1.2673011,
+      "duration_ms": 538755,
+      "model": "claude-sonnet-5-5",
+      "original_path": "review-r1-original.md"
+    },
+    {
+      "reviewer": 2,
+      "path": "review-r2.md",
+      "scores": {
+        "OVERALL_MERIT": 3,
+        "REVIEWER_EXPERTISE": 3,
+        "NOVELTY": 3,
+        "TECHNICAL_SOUNDNESS": 3,
+        "EVALUATION": 3,
+        "PRESENTATION": 2,
+        "RELEVANCE_TO_ACL": 4,
+        "P_ACCEPT": 0.35
+      },
+      "reported_cost_usd": 1.1749569,
+      "duration_ms": 484256,
+      "model": "claude-sonnet-5-5",
+      "original_path": "review-r2-original.md"
+    },
+    {
+      "reviewer": 3,
+      "path": "review-r3.md",
+      "scores": {
+        "OVERALL_MERIT": 3,
+        "REVIEWER_EXPERTISE": 3,
+        "NOVELTY": 3,
+        "TECHNICAL_SOUNDNESS": 4,
+        "EVALUATION": 3,
+        "PRESENTATION": 2,
+        "RELEVANCE_TO_ACL": 4,
+        "P_ACCEPT": 0.3
+      },
+      "reported_cost_usd": 1.2148583,
+      "duration_ms": 503171,
+      "model": "claude-sonnet-5-5",
+      "original_path": "review-r3-original.md"
+    }
+  ],
+  "means": {
+    "OVERALL_MERIT": 2.6666666666666665,
+    "REVIEWER_EXPERTISE": 3.3333333333333335,
+    "NOVELTY": 3,
+    "TECHNICAL_SOUNDNESS": 3.3333333333333335,
+    "EVALUATION": 3,
+    "PRESENTATION": 2,
+    "RELEVANCE_TO_ACL": 4,
+    "P_ACCEPT": 0.3
+  },
+  "previous_round": "mock-review-2026-12-15",
+  "previous_model": "gpt-6.3-astra",
+  "previous_means": {
+    "OVERALL_MERIT": 3,
+    "REVIEWER_EXPERTISE": 4,
+    "NOVELTY": 3,
+    "TECHNICAL_SOUNDNESS": 4,
+    "EVALUATION": 4,
+    "PRESENTATION": 3,
+    "RELEVANCE_TO_ACL": 5,
+    "P_ACCEPT": 0.4000000000000001
+  },
+  "same_model": false,
+  "overall_expertise_weighted": 2.6,
+  "overall_range": 1,
+  "champions": 0,
+  "strong_rejects": 0,
+  "reported_cost_usd": 3.6571163,
+  "descriptive_delta_cross_model": {
+    "OVERALL_MERIT": -0.3333333333333335,
+    "REVIEWER_EXPERTISE": -0.6666666666666665,
+    "NOVELTY": 0,
+    "TECHNICAL_SOUNDNESS": -0.6666666666666665,
+    "EVALUATION": -1,
+    "PRESENTATION": -1,
+    "RELEVANCE_TO_ACL": -1,
+    "P_ACCEPT": -0.10000000000000009
+  },
+  "paper_sha256": "bc09560da7db467c052a37afdbc164e1d52d82acdd6db6ca909ead0b9f6cf8a6",
+  "paper_head": "3f2449f942fd98605520dd484c46050f27aa217f",
+  "pages": 46,
+  "format_retry_cost_usd": 0.0464307,
+  "checks": "completion-checks.json",
+  "flag_audit": "REPORT.md#8-đối-chiếu-từng-cờ",
+  "heuristic_before_champion_rule": "borderline",
+  "heuristic_after_champion_rule": "likely reject (mock rubric only)"
+}

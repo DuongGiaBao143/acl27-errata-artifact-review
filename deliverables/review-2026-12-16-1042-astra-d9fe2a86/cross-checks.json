@@ -1,0 +1,68 @@
+{
+  "multi_only": {
+    "gain": 69,
+    "tie": 0,
+    "loss": 0
+  },
+  "strict_pairs": {
+    "common": 8,
+    "matched": 5,
+    "no_prose": 6
+  },
+  "in_all_three_first_max": [
+    [
+      "EleutherAI/pythia-12b",
+      "mosaicml/mpt-7b"
+    ],
+    [
+      "facebook/opt-66b",
+      "tiiuae/falcon-7b"
+    ],
+    [
+      "google/gemma-7b",
+      "upstage/SOLAR-10.7B-Instruct-v1.0"
+    ],
+    [
+      "meta-llama/Llama-2-70b-hf",
+      "tiiuae/falcon-180B"
+    ]
+  ],
+  "active_by_family": {
+    "MMLU": 373,
+    "GSM8K": 120,
+    "HumanEval": 164,
+    "MBPP": 399,
+    "HellaSwag": 8517,
+    "TruthfulQA": 31,
+    "BBH": 10
+  },
+  "cascade_rows": [
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    52,
+    53,
+    57
+  ],
+  "patches": {
+    "id_position": {
+      "requests": 2611,
+      "correct": 2596,
+      "wrong_question": 3,
+      "wrong_option": 0,
+      "unresolved": 11,
+      "skip": 1
+    },
+    "v1_0.65": {
+      "requests": 2611,
+      "correct": 2335,
+      "wrong_question": 3,
+      "wrong_option": 1,
+      "unresolved": 10,
+      "skip": 262
+    }
+  }
+}

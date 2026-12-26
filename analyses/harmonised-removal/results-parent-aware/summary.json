@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "definition": "descriptive end-state coverage; separate immediate-parent item opportunity (neither establishes new maintainer action)",
+  "historical_preserved": true,
+  "policies": {
+    "primary": {
+      "end_state": {
+        "ordinary": {
+          "rows": 120,
+          "measured": 120,
+          "carrying": 1
+        },
+        "post": {
+          "rows": 47,
+          "measured": 47,
+          "carrying": 1
+        },
+        "built": {
+          "rows": 5,
+          "measured": 5,
+          "carrying": 2
+        },
+        "post_plus_built": {
+          "rows": 52,
+          "measured": 52,
+          "carrying": 3
+        }
+      },
+      "child_action": {
+        "ordinary": {
+          "rows": 120,
+          "measured": 120,
+          "carrying": 1
+        },
+        "post": {
+          "rows": 47,
+          "measured": 47,
+          "carrying": 1
+        },
+        "built": {
+          "rows": 5,
+          "measured": 5,
+          "carrying": 1
+        },
+        "post_plus_built": {
+          "rows": 52,
+          "measured": 52,
+          "carrying": 2
+        }
+      }
+    },
+    "common": {
+      "end_state": {
+        "ordinary": {
+          "rows": 120,
+          "measured": 120,
+          "carrying": 1
+        },
+        "post": {
+          "rows": 47,
+          "measured": 47,
+          "carrying": 1
+        },
+        "built": {
+          "rows": 5,
+          "measured": 5,
+          "carrying": 2
+        },
+        "post_plus_built": {
+          "rows": 52,
+          "measured": 52,
+          "carrying": 3
+        }
+      },
+      "child_action": {
+        "ordinary": {
+          "rows": 120,
+          "measured": 120,
+          "carrying": 1
+        },
+        "post": {
+          "rows": 47,
+          "measured": 47,
+          "carrying": 1
+        },
+        "built": {
+          "rows": 5,
+          "measured": 5,
+          "carrying": 1
+        },
+        "post_plus_built": {
+          "rows": 52,
+          "measured": 52,
+          "carrying": 2
+        }
+      }
+    },
+    "gate_only": {
+      "end_state": {
+        "ordinary": {
+          "rows": 120,
+          "measured": 120,
+          "carrying": 1
+        },
+        "post": {
+          "rows": 47,
+          "measured": 47,
+          "carrying": 1
+        },
+        "built": {
+          "rows": 5,
+          "measured": 5,
+          "carrying": 2
+        },
+        "post_plus_built": {
+          "rows": 52,
+          "measured": 52,
+          "carrying": 3
+        }
+      },
+      "child_action": {
+        "ordinary": {
+          "rows": 120,
+          "measured": 120,
+          "carrying": 1
+        },
+        "post": {
+          "rows": 47,
+          "measured": 47,
+          "carrying": 1
+        },
+        "built": {
+          "rows": 5,
+          "measured": 5,
+          "carrying": 1
+        },
+        "post_plus_built": {
+          "rows": 52,
+          "measured": 52,
+          "carrying": 2
+        }
+      }
+    }
+  },
+  "common": {
+    "tests": 735,
+    "passing": 58,
+    "not_testable": 1,
+    "per_source": {
+      "lineage": 305,
+      "supplement": 66,
+      "xfam": 364
+    },
+    "inclusion_rule_only": {
+      "tests": 716,
+      "passing": 55,
+      "changed_decisions": []
+    }
+  },
+  "gate_only": {
+    "tests": 472,
+    "passing": 38,
+    "not_testable": 1,
+    "per_source": {
+      "lineage": 42,
+      "supplement": 66,
+      "xfam": 364
+    },
+    "inclusion_rule_only": {
+      "tests": 467,
+      "passing": 35,
+      "changed_decisions": []
+    }
+  },
+  "lineage_joint_family_tests": 23,
+  "lineage_status_counts": {
+    "consistent": 1154417,
+    "absent-ok": 271581,
+    "missing-parent-link": 167216,
+    "preserved": 80084,
+    "missing-link": 30895,
+    "removed": 20211,
+    "inherited-absence": 14218,
+    "divergent": 619,
+    "forwarded": 94,
+    "changed": 80
+  },
+  "recovered_links": 84,
+  "source_sha256": {
+    "results/propagation_items.parquet": "211d76b7aba6f57dba0054186d614931f60ba8c45bb1ec2e2dbe0923fd49c4ae",
+    "results/xfam_copies.csv": "796973e9e8c7de6eac9b97f10e98e7e3ae47badf38e7caaa89abc2218f6e842e",
+    "results/xfam_items.parquet": "a85184376249fa3125017e638c1dcf84175ca5eedf8c1b1b704700ffd80e219e",
+    "results/mmlu_supplement_items.parquet": "63aaffaed254a70a70f5631b8851a4ff3e63b1837b9fe5e044e19a2bc3b3d24c",
+    "data/errata/redux2_all.parquet": "140c20e2b2b3bf9ee37690b62f464d0eb7c1ff7b005ea08c4b7764780e05e838",
+    "results/xfam_table_copies.csv": "18a727c213608188e93b62fbad6f3762d2dfc743e24ca8e237755ab22df2145c",
+    "normalized:CohereForAI/Global-MMLU-Lite": "4462a89b6b5ce6b45a7f75a7687c9f1c66ff2a55bf55228012b541a4ff3a29b7",
+    "normalized:CohereForAI/Global-MMLU": "dd1feebf445aaef461c3f1fb319fba9ab346c5b5a7c0f2bdf125442dfd6d7411",
+    "normalized:EC-DGT-AI/EU-MMLU": "843eb79b6cdd8e87d55b5a7ffd52d6e2939de45e43b45f3976e3827fb6099fef",
+    "normalized:Eurolingua/mmlux": "54852f2af83b228ae15166d44d36032663377bc3daa4c7fe85ad62cc68256d65",
+    "normalized:FreedomIntelligence/MMLU_Arabic": "d8d2e57937e8fa1930b0c990313ea143ac358dd25af873ade098986b72ea9f9a",
+    "normalized:FreedomIntelligence/MMLU_Chinese": "8f73beb7e25f469525e18e4ae3186b5f562dc55af5cec420492f7661cfa56f1e",
+    "normalized:FreedomIntelligence/MMLU_Hindi": "346fbee68584c5a73a1f4ba50cf2670279ffb97e0495e437c0dcc25288bd4bbb",
+    "normalized:personal copy 14": "92b36e9c7c7ff514d5b867b314b99b49afc407a684606c6f2f62fbd67b734908",
+    "normalized:HELM source (berkeley data.tar)": "dab5c45489ee23cc2c3beccbdea53c6c849b6a8e0532f564ddb9b10cbd7045c6",
+    "normalized:HuggingFaceFW/MMLU-Redux-2.0-Generative": "86108ab72b34289074a9fde057e9e0c21844405a40fc753384fcbf7968f38b3b",
+    "normalized:LeoLM/MMLU_de": "8048dfea3be27749db84d4a32cae1e3aab49a768a9f2cda775c46839978489be",
+    "normalized:MBZUAI/human_translated_arabic_mmlu": "96be8ba1d9d937f13145fc9dfd20d13783c04ffcfd8c588e0ac306137e4cf43d",
+    "normalized:NiniCat/MMLU-SR": "9e4196e2102210a475966397f6e93114323c7585816f8b1b6071b2a3574883ed",
+    "normalized:OVHaiLLM/MMLU_ru": "c1434a5a80be37dd1e0fe05585babe9075b20c2565d879314041336776fd212e",
+    "normalized:OpenCompass mmlu.zip": "ff4c14c3b8456f000e55b5167e4d1f0b68ccaa24d301846daa8cae40ff439e17",
+    "normalized:OpenLLM-Ro/ro_mmlu": "9213c35d34ea109f6b6546fdd3dc1ad2acf1669e2b000b92f4619fec768e0f4f",
+    "normalized:TIGER-Lab/MMLU-Pro": "e43010f36d8c73a63f0764bf3dca69230482a63066af228642f7912e3c991057",
+    "normalized:TIGER-Lab/MMLU-STEM": "a29d4c6e246508565d3ae8dff4ce8ea70cc0db655a2a648db5ab00118be5cace",
+    "normalized:alexandrainst/m_mmlu": "827bde365417fab17c05e02712a93cf355987a5e62ae31828deac49b084dff2f",
+    "normalized:amias-mx/mmlu-redux-2.0-spanish": "0fd45e32023b1a837d17b23c506051ccc48bf5332ca5ce01ad10e0ceebe7f063",
+    "normalized:baber/multilingual_mmlu": "7002df60dd01d5aff1bbc76b64d511e7a8af15461dc2625de8d2e0d8622cfe39",
+    "normalized:cais/mmlu": "cdae0565d20d20f1ff4ace2d5e5b7e548ea00b1555478dd5c862651ee2054a32",
+    "normalized:fxmarty/mmlu-redux-2.0-ok": "6ddcc530149302b0df8175f371655918c63028c83a1739cfd6c4afbf1a7aa890",
+    "normalized:personal copy 20": "653564c5e6d981c737aa308f3fedc5e915df30e270533b1e7991313d681d4681",
+    "normalized:personal copy 21": "af87398d9789f45bfd2be9e36b88c33876e9fa6e68ada2b214eb58c20054e404",
+    "normalized:hails/mmlu_no_train": "5f9365da0ecd811fc3315803b77b46480edd56de8a09883f4f7df4b2cea760ba",
+    "normalized:hendrycks-tar (Stevross/mmlu)": "165ffdb859506279ff9389d83158e8d719f5db134e29932633139e52649a1bd5",
+    "normalized:ilsp/mmlu_greek": "945915165f2eab0b03c4b1ed967bf428dee4b6cd6df6d8c34d27e5ea77fd90bd",
+    "normalized:personal copy 22": "fdd64f9672561e63f99ae46d5cacdbb550ec3dac698dd9f7ca8ae8c0274802db",
+    "normalized:jon-tow/okapi_mmlu": "c5ea3d8705685db11675930aa0c5bfc5a26fe590983e4c0c1eaa50dbb37bcf6f",
+    "normalized:personal copy 24": "466118448c638c76f177c4cb29c306a87f0b2019f3578938be980f163ba310cb",
+    "normalized:li-lab/MMLU-ProX-Lite": "a7da9826fdf0f68b951ff8c967a2e2e0944f65ffe42d9215586350c597fd57ee",
+    "normalized:li-lab/MMLU-ProX": "052bec93438926a447985239c4b898b7b7e795176c9ae8dd20c6259a4acbdd74",
+    "normalized:lighteval/mmlu": "64a920e586862ea0c003b1af84960734aa3f67d95504d614a91e279bd7736268",
+    "normalized:personal copy 25": "c51feeb3104755e8e872cb1a31fda3a3c490f8f4a9d1aa52d3419b74ddf8cd2f",
+    "normalized:personal copy 29": "0785bf20de34d7376e355e7c39e3ddee1a63f930948a0aa82f22307a837d2794",
+    "normalized:openai/MMMLU": "510a150d319d69a837dffdafe70c17d0a0ab2fd8a06ee8f083d572c7091006ae",
+    "normalized:sapienzanlp/mmlu_italian": "a8610a5ffbb8b1fdf32c325bb694342e50b22b191a2d59afea9b877cf2b8eda3",
+    "normalized:sarvamai/mmlu-indic (en)": "8e94bb98c3c67ce5914e78288eadfa8961bae13c34ab22342dce705e266e1c9d",
+    "normalized:simple-evals CSVs (openaipublic)": "de43d8b0cf698c2da5c1452c340180ea8f92f1ba40d88481c6c8ef43d02db9f0",
+    "normalized:tasksource/mmlu": "36972b9c342df7f39cdb85f2f6bec492f543b88865311282b15dff36d2642d8c",
+    "normalized:tinyBenchmarks/tinyMMLU": "d64ce69f54d76e0c9ac24740ea486e09eee26f3147e3a3a6920e6c478ea7b861",
+    "data/items/canonical.parquet": "efd4c94f2052e6f584147982ade901958e186cfb87128c02caede0deeff84fb8",
+    "data/copies/registry.json": "c6e022611b788b544acdc119ca4bb855bbb41535948bbacd71b589f790186cdb",
+    "data/olb/manifest.json": "c1f684279d98980a20d720a52f595c0d654108837b639e44afe213680a73ba2a",
+    "data/raw/xfam_gh/truthfulqa_v1.csv": "f9bd9e859cc102cb1f647f1064da7e009be752c416845cf9fa56e6eaae403a7d",
+    "data/raw/xfam_gh/truthfulqa_2025.csv": "b8d8ef1e12f98b4f2a9f47abc9765da0640b182b6c5d9b92f0c1a1f2f1e02e5c"
+  },
+  "limits": [
+    "Incomplete UID/content manifests produce unresolved links, not removals.",
+    "Supplement exact-text non-links are unresolved; they receive no removal credit and remain in the coverage denominator.",
+    "Coverage and excess removal do not establish maintainer intent or actual evaluation use."
+  ]
+}

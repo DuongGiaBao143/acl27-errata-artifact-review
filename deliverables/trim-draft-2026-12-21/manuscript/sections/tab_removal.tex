@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}lrrllll@{}}
+\toprule
+ & \multicolumn{2}{c}{\% removed} & \multicolumn{4}{c}{Odds ratio of removal, flagged vs.\ ok ($p_{\text{Holm}}$)} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-7}
+Copy & flagged & ok & Fisher & Difficulty & Subject & subj.\,$\times$\,diff. \\
+\midrule
+HuggingFaceFW/MMLU-Redux-2.0-Generative & 72.7 & 0.0 & $\infty$ {\scriptsize(<.001)} & -- & -- & -- \\
+fxmarty/mmlu-redux-2.0-ok & 100.0 & 0.0 & $\infty$ {\scriptsize(<.001)} & -- & -- & -- \\
+CohereForAI/Global-MMLU-Lite & 99.7 & 96.3 & 14.35 {\scriptsize(<.001)} & 13.12 {\scriptsize(.021)} & 15.08 {\scriptsize(.004)} & 16.12 {\scriptsize(.012)} \\
+TIGER-Lab/MMLU-STEM & 75.9 & 66.0 & 1.62 {\scriptsize(.001)} & 2.34 {\scriptsize(<.001)} & -- & -- \\
+EC-DGT-AI/EU-MMLU & 87.4 & 87.7 & 0.97 {\scriptsize(1)} & 1.01 {\scriptsize(1)} & -- & -- \\
+alexandrainst/m\_mmlu & 0.0 & 0.1 & 0.00 {\scriptsize(1)} & -- & -- & -- \\
+jon-tow/okapi\_mmlu & 3.2 & 1.9 & 1.69 {\scriptsize(1)} & 1.75 {\scriptsize(1)} & 1.35 {\scriptsize(1)} & 1.24 {\scriptsize(1)} \\
+li-lab/MMLU-ProX & 0.5 & 1.4 & 0.37 {\scriptsize(1)} & 0.45 {\scriptsize(1)} & 0.55 {\scriptsize(1)} & 0.28 {\scriptsize(1)} \\
+li-lab/MMLU-ProX-Lite & 93.8 & 94.7 & 0.84 {\scriptsize(1)} & 0.87 {\scriptsize(1)} & 0.90 {\scriptsize(1)} & 0.73 {\scriptsize(1)} \\
+\bottomrule
+\end{tabular}
+\caption{Removal among applicable flags and ok items by copy, pooled by per-item majority. Fisher and Mantel--Haenszel tests use published-key difficulty quintiles, subjects or both for stratification where indicated. Two-sided $p$ values are Holm-adjusted jointly across \RemTestsN{} tests. Dashes indicate no informative stratum. Copies with no omissions after pooling have no test.}
+\label{tab:removal}
+\end{table*}

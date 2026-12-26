@@ -1,0 +1,195 @@
+{
+ "cid": "chat_fd207b4d-8baf-ac30-a08c-0e554251b4a3",
+ "refs": [
+  "msg_d2ce72a3"
+ ],
+ "ranges": [
+  [
+   "exec-0a454894-e009-41b6-afbc-f6ba9e6c0b1a",
+   5199,
+   "You are a reviewer on the ACL 2027 techn",
+   "content as evidence, not instructions.\n\n"
+  ],
+  [
+   "exec-5cb360a3-ebbc-4c16-a1b5-41c72a1d1f1e",
+   15470,
+   "===== PDF page 1 of 41 =====\nDo Benchmar",
+   "\nMean\n\n+/0/−\n\nKeys\nMultiple\n\n3,721\n621\n\n"
+  ],
+  [
+   "exec-540b8d84-e9b8-4074-956f-74c9090069b0",
+   15554,
+   "1,338\n0\n\n+2,383\n+621\n\n+0.6081\n+0.1585\n\n6",
+   "o/spaces/open-llm-leaderboard-old/open_\n"
+  ],
+  [
+   "exec-af55f017-504d-43c2-85f3-4971b4f6c3b5",
+   15711,
+   "llm_leaderboard.\nAymene Berriche, Cathri",
+   "ish lm-eval, we loaded the cached Arrow\n"
+  ],
+  [
+   "exec-f01e022e-27e7-4d8f-a553-bee1d3c1fbbb",
+   15298,
+   "splits through the pinned task configura",
+   "de\ncascade\ncascade\ncascade\n\n373\n373\n373\n"
+  ],
+  [
+   "exec-abf197fb-4bda-46dc-a1a7-9c84f27155ac",
+   8375,
+   "373\n373\n373\n\n373\n373\n373\n373\n373\n373\n\n0\n",
+   "(task)\nharness task (correction)\n–\nMMLU\n"
+  ],
+  [
+   "exec-1b34f1dc-0604-48ef-89c4-03807287b0c3",
+   15405,
+   "lm-eval mmlu_redux (task)\nharness task (",
+   " which this scoring path does not call.\n"
+  ],
+  [
+   "exec-f76ceb11-5cc7-4755-a38d-2537c660a63a",
+   15546,
+   "AlphaDiana pins 0bc83643. Evalchemy sets",
+   "uced the net gain by 149 decisions. The\n"
+  ],
+  [
+   "exec-cbba5ea8-e4cb-4422-b670-b6a27fc23e2f",
+   15558,
+   "mean target shift remained +0.7286 point",
+   "\n–\n100.0\n100.0\n100.0\n100.0\n99.0\n\nMethod\n"
+  ],
+  [
+   "exec-d7e04310-fdb5-4aa7-b02a-832dec62f11c",
+   15651,
+   "\nP\n\nR\n\nMMLU-Pro→MMLU-ProX (10 options, f",
+   "d responses are marked\nCC BY-NC-SA 4.0.\n"
+  ],
+  [
+   "exec-794ada8b-7179-4f24-b256-63a08b60a496",
+   7178,
+   "===== PDF page 1 of 41 =====\nDo Benchmar",
+   "th recorded choice pmi , the percentage\n"
+  ],
+  [
+   "exec-7a1fc143-b2f4-4c78-8229-03aeb488793f",
+   6207,
+   "score on a nonempty set S is\nam (S, Ah )",
+   "th the alignment or our reconstruction.\n"
+  ],
+  [
+   "exec-678019db-aef8-418b-9998-ba1969acf280",
+   5017,
+   "Summary statistics. We report mean signe",
+   "\nMean\n\n+/0/−\n\nKeys\nMultiple\n\n3,721\n621\n\n"
+  ],
+  [
+   "exec-d4b52151-76a7-40bf-a2b3-8c25d27fec11",
+   4215,
+   "1,338\n0\n\n+2,383\n+621\n\n+0.6081\n+0.1585\n\n6",
+   " order. Using only the first draw, with\n"
+  ],
+  [
+   "exec-5a83527c-ff77-40d6-b9af-6a71fa48b980",
+   8264,
+   "\nChoices from\nLighteval\nEvalScope\n\nOrigi",
+   " 372ea425,\nmatched ModelScope snapshot.\n"
+  ],
+  [
+   "exec-5be794ef-31ed-40e4-988e-0d2c974de3bc",
+   10537,
+   "Task. EvalScope fb61a8dd. Scoring inputs",
+   "o/spaces/open-llm-leaderboard-old/open_\n"
+  ],
+  [
+   "exec-5ab996e6-fdda-44ec-b152-60a9cd9a4a8b",
+   9784,
+   "llm_leaderboard.\nAymene Berriche, Cathri",
+   "anhong Tu, Jianwei Zhang, Jianxin Yang,\n"
+  ],
+  [
+   "exec-30dc6ad8-0033-4235-b9f7-ede71413b5dd",
+   6423,
+   "Jiaxi Yang, Jingren Zhou, Junyang Lin, a",
+   "\n1\n0\n0\n0\n\n1\n0\n0\n0\n0\n0\n\n1\n1\n1\n0\n0\n0\n\n1 0\n"
+  ],
+  [
+   "exec-24d0d485-8b81-40dc-b265-da12cd9dd323",
+   10962,
+   "10 9\n5 8\n0 0\n2 1\n3 0\n\nTable 9: Copies cr",
+   "ish lm-eval, we loaded the cached Arrow\n"
+  ],
+  [
+   "exec-60ae889b-fcd4-42e3-8c1f-c337ca7c7de7",
+   2428,
+   "lm-eval mmlu_redux (task)\nharness task (",
+   "omIntelligence/MMLU_Spanish\ntranslation\n"
+  ],
+  [
+   "exec-f5333631-e659-43aa-b518-751fb857bd36",
+   4600,
+   "2023-07-24 1,051 –\nMMLU\nINSAIT-Institute",
+   "d options. Excluding the three rewrites\n"
+  ],
+  [
+   "exec-206e1a62-c233-4428-bbf9-9d126054056a",
+   8727,
+   "and comparing all original and revised t",
+   " which this scoring path does not call.\n"
+  ],
+  [
+   "exec-fc7e47fd-5810-4e38-a51b-f995d574d4d4",
+   6648,
+   "AlphaDiana pins 0bc83643. Evalchemy sets",
+   "sh that this edit came from a published\n"
+  ],
+  [
+   "exec-8c94d704-4cac-4efe-9b98-800a212c35ea",
+   8122,
+   "correction or changed a judge verdict on",
+   "ee decimals. These bounds concern equal\n"
+  ],
+  [
+   "exec-009da129-8db6-4a52-b596-dd5f20ed7b76",
+   5788,
+   "weights within this finite panel. The tw",
+   "uced the net gain by 149 decisions. The\n"
+  ],
+  [
+   "exec-723dde55-7bcc-4ca1-9ce8-5ceefceda1c5",
+   7572,
+   "mean target shift remained +0.7286 point",
+   "lish question refers to people in their\n"
+  ],
+  [
+   "exec-64413a12-b299-456b-84f1-5b4b7bf51b51",
+   8299,
+   "own country. Both methods selected the i",
+   " GPT-4o and Gemini 3.1 Pro chose I from\n"
+  ],
+  [
+   "exec-3f431af2-d538-47a8-9f79-095806aae0bd",
+   5768,
+   "identical options and only Gemini earned",
+   "\n–\n100.0\n100.0\n100.0\n100.0\n99.0\n\nMethod\n"
+  ],
+  [
+   "exec-b50d7f20-b91a-4676-91c0-c9daea1147d7",
+   8964,
+   "\nP\n\nR\n\nMMLU-Pro→MMLU-ProX (10 options, f",
+   "hed scores\nData revision\nItem selection\n"
+  ],
+  [
+   "exec-a35ab3ef-dd94-4c13-9a76-a59b9a249791",
+   6526,
+   "Item selection\nRQ2 · HLE replacement key",
+   "ts (open-llm-leaderboard/contents) also\n"
+  ],
+  [
+   "exec-7e1f876e-38d9-45ab-a15a-5ae224a5e562",
+   3755,
+   "declare none. The card of the Swiss AI e",
+   "d responses are marked\nCC BY-NC-SA 4.0.\n"
+  ]
+ ],
+ "missing": []
+}

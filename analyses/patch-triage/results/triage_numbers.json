@@ -1,0 +1,412 @@
+{
+  "source_run": "e4165ff2-2127-4c62-8af1-0207cd1edee3",
+  "requests": {
+    "copies": [
+      "bn",
+      "hi",
+      "HI-IN",
+      "id",
+      "it",
+      "pt",
+      "yo"
+    ],
+    "primary": 2387,
+    "full": 2611
+  },
+  "natural_primary": {
+    "id_position": {
+      "requests": 2387,
+      "auto": 2386,
+      "review": 0,
+      "skip": 1,
+      "auto_pct": "99.96",
+      "review_pct": "0.00",
+      "skip_pct": "0.04",
+      "correct": 2372,
+      "wrong_question": 3,
+      "wrong_option": 0,
+      "unresolved": 11,
+      "review_disagree_row_or_key": "",
+      "review_only_id_edits": "",
+      "review_only_v1_edits": "",
+      "review_ref_correct": "",
+      "skip_absent": "",
+      "skip_already_corrected": "",
+      "skip_changed_key": "",
+      "skip_mixed_status": ""
+    },
+    "v1_0.65": {
+      "requests": 2387,
+      "auto": 2151,
+      "review": 0,
+      "skip": 236,
+      "auto_pct": "90.11",
+      "review_pct": "0.00",
+      "skip_pct": "9.89",
+      "correct": 2138,
+      "wrong_question": 3,
+      "wrong_option": 0,
+      "unresolved": 10,
+      "review_disagree_row_or_key": "",
+      "review_only_id_edits": "",
+      "review_only_v1_edits": "",
+      "review_ref_correct": "",
+      "skip_absent": "",
+      "skip_already_corrected": "",
+      "skip_changed_key": "",
+      "skip_mixed_status": ""
+    },
+    "consensus": {
+      "requests": 2387,
+      "auto": 2151,
+      "review": 235,
+      "skip": 1,
+      "auto_pct": "90.11",
+      "review_pct": "9.84",
+      "skip_pct": "0.04",
+      "correct": 2138,
+      "wrong_question": 3,
+      "wrong_option": 0,
+      "unresolved": 10,
+      "review_disagree_row_or_key": 0,
+      "review_only_id_edits": 235,
+      "review_only_v1_edits": 0,
+      "review_ref_correct": 234,
+      "skip_absent": 0,
+      "skip_already_corrected": 0,
+      "skip_changed_key": 1,
+      "skip_mixed_status": 0
+    }
+  },
+  "natural_full": {
+    "id_position": {
+      "requests": 2611,
+      "auto": 2610,
+      "review": 0,
+      "skip": 1,
+      "auto_pct": "99.96",
+      "review_pct": "0.00",
+      "skip_pct": "0.04",
+      "correct": 2596,
+      "wrong_question": 3,
+      "wrong_option": 0,
+      "unresolved": 11,
+      "review_disagree_row_or_key": "",
+      "review_only_id_edits": "",
+      "review_only_v1_edits": "",
+      "review_ref_correct": "",
+      "skip_absent": "",
+      "skip_already_corrected": "",
+      "skip_changed_key": "",
+      "skip_mixed_status": ""
+    },
+    "v1_0.65": {
+      "requests": 2611,
+      "auto": 2349,
+      "review": 0,
+      "skip": 262,
+      "auto_pct": "89.97",
+      "review_pct": "0.00",
+      "skip_pct": "10.03",
+      "correct": 2335,
+      "wrong_question": 3,
+      "wrong_option": 1,
+      "unresolved": 10,
+      "review_disagree_row_or_key": "",
+      "review_only_id_edits": "",
+      "review_only_v1_edits": "",
+      "review_ref_correct": "",
+      "skip_absent": "",
+      "skip_already_corrected": "",
+      "skip_changed_key": "",
+      "skip_mixed_status": ""
+    },
+    "consensus": {
+      "requests": 2611,
+      "auto": 2348,
+      "review": 262,
+      "skip": 1,
+      "auto_pct": "89.93",
+      "review_pct": "10.03",
+      "skip_pct": "0.04",
+      "correct": 2335,
+      "wrong_question": 3,
+      "wrong_option": 0,
+      "unresolved": 10,
+      "review_disagree_row_or_key": 1,
+      "review_only_id_edits": 261,
+      "review_only_v1_edits": 0,
+      "review_ref_correct": 261,
+      "skip_absent": 0,
+      "skip_already_corrected": 0,
+      "skip_changed_key": 1,
+      "skip_mixed_status": 0
+    }
+  },
+  "gate_effect_on_v1_edits": {
+    "primary": {
+      "v1_edits": 2151,
+      "kept_as_auto": 2151,
+      "moved_to_review": 0
+    },
+    "full": {
+      "v1_edits": 2349,
+      "kept_as_auto": 2348,
+      "moved_to_review": 1
+    }
+  },
+  "only_id_review_by_v1_state": {
+    "v1_found_no_row": 210,
+    "v1_linked_another_row": 7,
+    "v1_same_row_key_not_matched": 18
+  },
+  "skip_reconciliation": {
+    "v1_not_edited": 236,
+    "heldout_ledger_skips": 234,
+    "omitted_from_ledger": [
+      "it/public_relations/105",
+      "yo/business_ethics/6"
+    ]
+  },
+  "threshold_moves_0.65_to_0.62": {
+    "primary": {
+      "edited_at_both_same": 2151,
+      "edited_at_neither": 193,
+      "edited_only_at_0.62": 43,
+      "edited_only_at_0.62:correct": 42,
+      "edited_only_at_0.62:wrong_question": 1
+    },
+    "full": {
+      "edited_at_both_same": 2349,
+      "edited_at_neither": 211,
+      "edited_only_at_0.62": 51,
+      "edited_only_at_0.62:correct": 50,
+      "edited_only_at_0.62:wrong_question": 1
+    }
+  },
+  "named_cases": [
+    {
+      "copy": "HI-IN",
+      "correction": "logical_fallacies/93",
+      "request_policy": "primary",
+      "id": {
+        "status": "UNFORWARDED",
+        "edited": true,
+        "row": 6765,
+        "before": "A",
+        "after": "dropped",
+        "reference_verdict": "correct"
+      },
+      "v1@0.65": {
+        "status": "absent",
+        "edited": false,
+        "row": null,
+        "before": null,
+        "after": null,
+        "reference_verdict": "skipped"
+      },
+      "v1@0.62": {
+        "status": "UNFORWARDED",
+        "edited": true,
+        "row": 6706,
+        "before": "A",
+        "after": "dropped",
+        "reference_verdict": "wrong_question"
+      },
+      "gate@0.65": "REVIEW/only_id_edits",
+      "gate@0.62": "REVIEW/disagree_row_or_key"
+    },
+    {
+      "copy": "yo",
+      "correction": "abstract_algebra/24",
+      "request_policy": "primary",
+      "requested": false
+    },
+    {
+      "copy": "yo",
+      "correction": "abstract_algebra/24",
+      "request_policy": "full",
+      "id": {
+        "status": "UNFORWARDED",
+        "edited": true,
+        "row": 24,
+        "before": "B",
+        "after": "D",
+        "reference_verdict": "correct"
+      },
+      "v1@0.65": {
+        "status": "UNFORWARDED",
+        "edited": true,
+        "row": 24,
+        "before": "B",
+        "after": "C",
+        "reference_verdict": "wrong_option"
+      },
+      "v1@0.62": {
+        "status": "UNFORWARDED",
+        "edited": true,
+        "row": 24,
+        "before": "B",
+        "after": "C",
+        "reference_verdict": "wrong_option"
+      },
+      "gate@0.65": "REVIEW/disagree_row_or_key",
+      "gate@0.62": "REVIEW/disagree_row_or_key"
+    },
+    {
+      "copy": "yo",
+      "correction": "business_ethics/69",
+      "request_policy": "primary",
+      "id": {
+        "status": "UNFORWARDED",
+        "edited": true,
+        "row": 456,
+        "before": "A",
+        "after": "dropped",
+        "reference_verdict": "wrong_question"
+      },
+      "v1@0.65": {
+        "status": "UNFORWARDED",
+        "edited": true,
+        "row": 456,
+        "before": "A",
+        "after": "dropped",
+        "reference_verdict": "wrong_question"
+      },
+      "v1@0.62": {
+        "status": "UNFORWARDED",
+        "edited": true,
+        "row": 456,
+        "before": "A",
+        "after": "dropped",
+        "reference_verdict": "wrong_question"
+      },
+      "gate@0.65": "AUTO/agree",
+      "gate@0.62": "AUTO/agree"
+    },
+    {
+      "copy": "yo",
+      "correction": "business_ethics/92",
+      "request_policy": "primary",
+      "id": {
+        "status": "UNFORWARDED",
+        "edited": true,
+        "row": 479,
+        "before": "D",
+        "after": "dropped",
+        "reference_verdict": "wrong_question"
+      },
+      "v1@0.65": {
+        "status": "UNFORWARDED",
+        "edited": true,
+        "row": 479,
+        "before": "D",
+        "after": "dropped",
+        "reference_verdict": "wrong_question"
+      },
+      "v1@0.62": {
+        "status": "UNFORWARDED",
+        "edited": true,
+        "row": 479,
+        "before": "D",
+        "after": "dropped",
+        "reference_verdict": "wrong_question"
+      },
+      "gate@0.65": "AUTO/agree",
+      "gate@0.62": "AUTO/agree"
+    },
+    {
+      "copy": "yo",
+      "correction": "business_ethics/94",
+      "request_policy": "primary",
+      "id": {
+        "status": "UNFORWARDED",
+        "edited": true,
+        "row": 481,
+        "before": "B",
+        "after": "dropped",
+        "reference_verdict": "wrong_question"
+      },
+      "v1@0.65": {
+        "status": "UNFORWARDED",
+        "edited": true,
+        "row": 481,
+        "before": "B",
+        "after": "dropped",
+        "reference_verdict": "wrong_question"
+      },
+      "v1@0.62": {
+        "status": "UNFORWARDED",
+        "edited": true,
+        "row": 481,
+        "before": "B",
+        "after": "dropped",
+        "reference_verdict": "wrong_question"
+      },
+      "gate@0.65": "AUTO/agree",
+      "gate@0.62": "AUTO/agree"
+    }
+  ],
+  "form_join": {
+    "pairs": 110,
+    "by_gate": {
+      "AUTO": 83,
+      "REVIEW": 27
+    },
+    "id_edits_the_shown_row": 110,
+    "id_edits_another_row": 0,
+    "id_does_not_edit": 0,
+    "note": "The three id_ counts compare row indices only and use no rating."
+  },
+  "recorded_labels": {
+    "evidence_status": "revised_forms_non_independent;provenance_unresolved",
+    "three_flagged_yoruba_drops": {
+      "AUTO:support": 3
+    },
+    "changed_meaning": [
+      {
+        "gate": "AUTO",
+        "copy": "hi",
+        "action": "relabel",
+        "automated_verdict": "correct",
+        "count": 1
+      },
+      {
+        "gate": "AUTO",
+        "copy": "it",
+        "action": "drop",
+        "automated_verdict": "correct",
+        "count": 1
+      },
+      {
+        "gate": "AUTO",
+        "copy": "yo",
+        "action": "drop",
+        "automated_verdict": "unresolved",
+        "count": 1
+      },
+      {
+        "gate": "REVIEW",
+        "copy": "yo",
+        "action": "drop",
+        "automated_verdict": "skipped",
+        "count": 1
+      }
+    ]
+  },
+  "v2_frames": {
+    "A_auto": {
+      "size": 2151,
+      "sha256": "5b946186cb094b690b1e96f6e89ce8a2b6a6c3fe4b20774e83dd671f11584475"
+    },
+    "B_not_auto": {
+      "size": 236,
+      "sha256": "f127532f9b40fb4f7c25e27e5bf59f22c8105c84768ed04d34f0cf17a56969d3",
+      "strata": {
+        "REVIEW/only_id_edits": 235,
+        "SKIP/changed_key": 1
+      }
+    },
+    "encoding": "Sorted UTF-8 lines joined by LF: config|correction_id, plus |decision/reason for B"
+  }
+}

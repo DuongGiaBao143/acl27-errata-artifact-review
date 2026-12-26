@@ -1,0 +1,162 @@
+{
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "xhigh",
+  "reviewers": [
+    {
+      "reviewer": 1,
+      "chat": "chat_a549c280-5ecc-8a55-2f27-d3626fadbc9a",
+      "response_ref": "msg_affe11bf",
+      "scores": {
+        "OVERALL_MERIT": 3,
+        "REVIEWER_EXPERTISE": 4,
+        "NOVELTY": 3,
+        "TECHNICAL_SOUNDNESS": 4,
+        "EVALUATION": 4,
+        "PRESENTATION": 4,
+        "RELEVANCE_TO_ACL": 5,
+        "P_ACCEPT": 0.43
+      }
+    },
+    {
+      "reviewer": 2,
+      "chat": "chat_13310644-606a-bd34-53d0-ed4362747d91",
+      "response_ref": "msg_75d0c9e6",
+      "scores": {
+        "OVERALL_MERIT": 3,
+        "REVIEWER_EXPERTISE": 4,
+        "NOVELTY": 3,
+        "TECHNICAL_SOUNDNESS": 4,
+        "EVALUATION": 4,
+        "PRESENTATION": 4,
+        "RELEVANCE_TO_ACL": 5,
+        "P_ACCEPT": 0.43
+      }
+    },
+    {
+      "reviewer": 3,
+      "chat": "chat_3ac6072b-b823-9ff7-b0de-4850bf499ebc",
+      "response_ref": "msg_8687567d",
+      "scores": {
+        "OVERALL_MERIT": 3,
+        "REVIEWER_EXPERTISE": 4,
+        "NOVELTY": 3,
+        "TECHNICAL_SOUNDNESS": 4,
+        "EVALUATION": 4,
+        "PRESENTATION": 4,
+        "RELEVANCE_TO_ACL": 5,
+        "P_ACCEPT": 0.38
+      }
+    }
+  ],
+  "means": {
+    "OVERALL_MERIT": 3,
+    "REVIEWER_EXPERTISE": 4,
+    "NOVELTY": 3,
+    "TECHNICAL_SOUNDNESS": 4,
+    "EVALUATION": 4,
+    "PRESENTATION": 4,
+    "RELEVANCE_TO_ACL": 5,
+    "P_ACCEPT": 0.41333333333333333
+  },
+  "previous_means": {
+    "OVERALL_MERIT": 3,
+    "REVIEWER_EXPERTISE": 4,
+    "NOVELTY": 3,
+    "TECHNICAL_SOUNDNESS": 3.6666666666666665,
+    "EVALUATION": 3,
+    "PRESENTATION": 4,
+    "RELEVANCE_TO_ACL": 5,
+    "P_ACCEPT": 0.42
+  },
+  "delta": {
+    "OVERALL_MERIT": 0,
+    "REVIEWER_EXPERTISE": 0,
+    "NOVELTY": 0,
+    "TECHNICAL_SOUNDNESS": 0.3333333333333335,
+    "EVALUATION": 1,
+    "PRESENTATION": 0,
+    "RELEVANCE_TO_ACL": 0,
+    "P_ACCEPT": -0.006666666666666654
+  },
+  "overall_expertise_weighted": 3,
+  "overall_range": 0,
+  "champions": 0,
+  "strong_rejects": 0,
+  "heuristic_before_champion_rule": "borderline",
+  "heuristic_after_champion_rule": "likely reject in round 1",
+  "flags": [
+    {
+      "id": "F1",
+      "reviewer_flags": "R1-C1",
+      "pages": [
+        19,
+        36
+      ],
+      "issue": "Table 11 groups several lineage edges per row",
+      "evidence": [
+        "manuscript/sections/appendix_a_copies.tex:174–176",
+        "manuscript/sections/tab_edges.tex"
+      ],
+      "status": "confirmed"
+    },
+    {
+      "id": "F2",
+      "reviewer_flags": "R1-C2; R2-C3",
+      "pages": [
+        19,
+        37,
+        38
+      ],
+      "issue": "Table 14 groups copies by kind, not individual copy",
+      "evidence": [
+        "manuscript/sections/appendix_a_copies.tex:178",
+        "manuscript/sections/tab_families.tex",
+        "manuscript/sections/tab_allcopies.tex"
+      ],
+      "status": "confirmed"
+    },
+    {
+      "id": "F3",
+      "reviewer_flags": "R1-C3; R2-C1; R3-C2",
+      "pages": [
+        26,
+        30
+      ],
+      "issue": "CPU statement omits the RTX 3050 embedding calculation",
+      "evidence": [
+        "manuscript/sections/appendix_b_details.tex:235,360"
+      ],
+      "status": "confirmed"
+    },
+    {
+      "id": "F4",
+      "reviewer_flags": "R2-C2",
+      "pages": [
+        33,
+        44
+      ],
+      "issue": "5% ceiling used; achieved false-link rates are not matched",
+      "evidence": [
+        "manuscript/sections/appendix_c_lineage.tex:18–21",
+        "manuscript/sections/tab_lineage_extra.tex",
+        "artifact/results/lineage_tau_curves.csv"
+      ],
+      "status": "confirmed"
+    },
+    {
+      "id": "F5",
+      "reviewer_flags": "R3-C1",
+      "pages": [
+        36,
+        37
+      ],
+      "issue": "33 entries are assigned by membership in the lineage frame with several actual linkage routes",
+      "evidence": [
+        "artifact/code/xfam_candidates.py:138–156",
+        "manuscript/sections/tab_candidates.tex:17",
+        "manuscript/sections/tab_allcopies.tex"
+      ],
+      "status": "confirmed"
+    }
+  ]
+}

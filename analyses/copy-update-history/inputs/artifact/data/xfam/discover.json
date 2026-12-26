@@ -1,0 +1,3770 @@
+{
+ "gsm8k:gsm8k": [
+  {
+   "id": "openai/gsm8k",
+   "downloads": 1190689,
+   "created": "2022-04-12 10:22:10+00:00",
+   "modified": "2026-03-23 10:18:13+00:00",
+   "sha": "740312add88f781978c0658806c59bc2815b9866"
+  },
+  {
+   "id": "madrylab/gsm8k-platinum",
+   "downloads": 13546,
+   "created": "2025-03-06 18:41:25+00:00",
+   "modified": "2025-03-11 14:48:29+00:00",
+   "sha": "e762492455a1cf7967de89f05b6bef72fc713b66"
+  },
+  {
+   "id": "verl-team/gsm8k-v0.4.1",
+   "downloads": 5454,
+   "created": "2025-06-28 21:06:01+00:00",
+   "modified": "2025-06-28 21:17:58+00:00",
+   "sha": "fca80fd42d01c3bbc8787bc2b6de78051db48619"
+  },
+  {
+   "id": "zen-E/GSM8k-Aug-NL",
+   "downloads": 4433,
+   "created": "2025-04-08 11:27:12+00:00",
+   "modified": "2025-04-13 06:34:28+00:00",
+   "sha": "e20551f801620cc7dd968edc941126e493fa8202"
+  },
+  {
+   "id": "LazyAGI/GSM8K_Deepseek_R1_Distill-Data-7148",
+   "downloads": 3784,
+   "created": "2025-03-16 14:33:36+00:00",
+   "modified": "2025-04-16 08:58:08+00:00",
+   "sha": "341a057943d30d240aa4155cd1969ad376f2ca79"
+  },
+  {
+   "id": "horus-ai-labs/R1-Dstill-SFT-gsm8k",
+   "downloads": 2958,
+   "created": "2025-02-13 07:04:39+00:00",
+   "modified": "2025-02-13 07:55:47+00:00",
+   "sha": "3a3a8a694bdcccf13bb9d77180382efc700f380f"
+  },
+  {
+   "id": "ellamind/gsm8k-platinum-multilingual",
+   "downloads": 2513,
+   "created": "2026-02-23 18:43:44+00:00",
+   "modified": "2026-03-27 13:16:43+00:00",
+   "sha": "5cc3c131feb98f4c61d45915666370f4f397ee0b"
+  },
+  {
+   "id": "N8Programs/gsm8k-r1",
+   "downloads": 2165,
+   "created": "2025-02-23 23:02:52+00:00",
+   "modified": "2025-02-23 23:03:05+00:00",
+   "sha": "ee3db444a4ab582aa9b9cd78d358844e351ed032"
+  },
+  {
+   "id": "gretelai/gretel-math-gsm8k-v1",
+   "downloads": 2081,
+   "created": "2024-09-11 00:10:19+00:00",
+   "modified": "2024-10-16 20:10:40+00:00",
+   "sha": "15e8c291e602ecc8b560652b986a1f654b8be540"
+  },
+  {
+   "id": "praneethd7/gsm8k_sycophancy",
+   "downloads": 1850,
+   "created": "2025-01-26 17:16:04+00:00",
+   "modified": "2025-01-30 19:48:31+00:00",
+   "sha": "42c115db022425c65e033f5cbf985981ee325eaf"
+  },
+  {
+   "id": "whynlp/gsm8k-aug",
+   "downloads": 1771,
+   "created": "2025-06-22 02:20:52+00:00",
+   "modified": "2026-03-02 07:00:27+00:00",
+   "sha": "62440e946e84a628b900b1777447cb06e31cad94"
+  },
+  {
+   "id": "Mathoctopus/GSM8KInstruct_Parallel",
+   "downloads": 1635,
+   "created": "2023-10-15 14:44:31+00:00",
+   "modified": "2023-10-15 14:48:41+00:00",
+   "sha": "dd8076b83bacd7c6ade2829317e8a500c6ffbec4"
+  },
+  {
+   "id": "oaksharks/qwen3-32b-gsm8k-cot",
+   "downloads": 1627,
+   "created": "2025-08-28 07:18:58+00:00",
+   "modified": "2025-08-28 07:21:23+00:00",
+   "sha": "e57210668e1e2d03e02e79f8b4888bbb1d666add"
+  },
+  {
+   "id": "zhuzilin/gsm8k",
+   "downloads": 1539,
+   "created": "2025-07-25 05:13:20+00:00",
+   "modified": "2025-07-25 05:13:34+00:00",
+   "sha": "0cbd9f31d91ac21a7613dcbc7fef992adac459ae"
+  },
+  {
+   "id": "cs-giung/clean-gsm8k-aug",
+   "downloads": 1339,
+   "created": "2026-07-31 08:55:39+00:00",
+   "modified": "2026-08-01 21:20:52+00:00",
+   "sha": "793d3a4bdf2d00068547466a44295f3208bad701"
+  },
+  {
+   "id": "zaydzuhri/OpenMathInstruct-2-GSM8K-Text",
+   "downloads": 1120,
+   "created": "2025-12-25 10:00:29+00:00",
+   "modified": "2025-12-25 10:09:50+00:00",
+   "sha": "ff26b546f73fb282096bb968207b98d7085b5f96"
+  },
+  {
+   "id": "Eurolingua/gsm8kx",
+   "downloads": 1080,
+   "created": "2023-12-20 09:42:57+00:00",
+   "modified": "2025-05-20 06:32:01+00:00",
+   "sha": "363d87617cd417b731dc860194a6935fd5ff49ae"
+  },
+  {
+   "id": "zen-E/GSM8k-Aug",
+   "downloads": 1056,
+   "created": "2025-04-08 10:53:03+00:00",
+   "modified": "2025-04-16 13:06:57+00:00",
+   "sha": "c4972fba71a612e2089d8fb10f78caa01c740083"
+  },
+  {
+   "id": "lorn666/maxrl_smollm2_360m_gsm8k_rollouts",
+   "downloads": 1027,
+   "created": "2026-10-09 07:34:45+00:00",
+   "modified": "2026-10-15 12:37:46+00:00",
+   "sha": "2673c0ac7365d52e8feaeaf1a80a0c5831348ba2"
+  },
+  {
+   "id": "Orion-zhen/gsm8k-r1-qwen-32b",
+   "downloads": 922,
+   "created": "2025-02-11 13:22:13+00:00",
+   "modified": "2025-02-11 13:25:07+00:00",
+   "sha": "4ea6555f8e0fa64b5692f8c1e3136beefa554f19"
+  },
+  {
+   "id": "jerryjsjsj/gsm8k-qwen3.5-teacher-traces",
+   "downloads": 908,
+   "created": "2026-05-09 23:49:42+00:00",
+   "modified": "2026-05-09 23:49:47+00:00",
+   "sha": "a07edc05646a97eba0b7f933553a15ee52821ecd"
+  },
+  {
+   "id": "keskin-oguzhan/gsm8k_rft",
+   "downloads": 886,
+   "created": "2025-07-12 00:57:22+00:00",
+   "modified": "2025-07-14 00:39:19+00:00",
+   "sha": "4c5655580fc5f2d7f4dbb477a85728d50676b665"
+  },
+  {
+   "id": "meta-math/GSM8K_zh",
+   "downloads": 853,
+   "created": "2023-12-04 03:08:44+00:00",
+   "modified": "2023-12-04 04:02:01+00:00",
+   "sha": "4a5009abc37cbb2d3fd1a745f80e5ea1405ba9aa"
+  },
+  {
+   "id": "meta-math/MetaMathQA_GSM8K_zh",
+   "downloads": 792,
+   "created": "2023-12-04 03:13:47+00:00",
+   "modified": "2023-12-04 05:23:20+00:00",
+   "sha": "9347e6bba50eb20ad36b572f17eeba6d377dd5a1"
+  },
+  {
+   "id": "PursuitOfDataScience/gsm8k-thinking",
+   "downloads": 769,
+   "created": "2025-12-25 21:27:21+00:00",
+   "modified": "2025-12-25 21:27:30+00:00",
+   "sha": "3c53ba50458276a4fb27ef05d383f18d21d42f51"
+  },
+  {
+   "id": "skrishna/gsm8k_only_answer",
+   "downloads": 754,
+   "created": "2023-03-28 17:24:21+00:00",
+   "modified": "2024-10-21 13:46:20+00:00",
+   "sha": "ff5ae986e89102894e6d9ba4a055c02393793df0"
+  },
+  {
+   "id": "MU-NLPC/Calc-gsm8k",
+   "downloads": 680,
+   "created": "2023-04-16 21:07:44+00:00",
+   "modified": "2023-10-30 15:54:45+00:00",
+   "sha": "a73d4e22e7e7c4c0d2294d4747b783de481866d4"
+  },
+  {
+   "id": "sarvamai/gsm8k-indic",
+   "downloads": 656,
+   "created": "2025-05-23 09:04:38+00:00",
+   "modified": "2025-05-23 09:09:00+00:00",
+   "sha": "817754d9ce0a0366c47e92e160509acf7ce77f8b"
+  },
+  {
+   "id": "OpenLLM-Ro/ro_gsm8k",
+   "downloads": 645,
+   "created": "2024-06-28 12:05:30+00:00",
+   "modified": "2026-06-04 20:07:41+00:00",
+   "sha": "0e764eeab70a865dac5fc0aefeb84dbaf27de7df"
+  },
+  {
+   "id": "mudkip02/gsm8k-multilingual-filtered-all-lang",
+   "downloads": 607,
+   "created": "2026-07-27 02:34:28+00:00",
+   "modified": "2026-07-27 02:41:20+00:00",
+   "sha": "fe66051175b0491a195285defed0ac315f0d69c2"
+  },
+  {
+   "id": "hkust-nlp/dart-math-pool-gsm8k",
+   "downloads": 575,
+   "created": "2024-05-03 22:18:04+00:00",
+   "modified": "2024-07-19 05:23:16+00:00",
+   "sha": "4299e38bf70f3e5170f8de80cfa4a9e82312830a"
+  },
+  {
+   "id": "sfanm/gsm8k-boxed-b16r1k-val-dumps",
+   "downloads": 565,
+   "created": "2026-08-29 12:48:47+00:00",
+   "modified": "2026-08-30 03:38:56+00:00",
+   "sha": "0204f621f07e6c5a4074b238a9164232170d78ee"
+  },
+  {
+   "id": "eddie-OB/gsm8k-multilingual-reasoning",
+   "downloads": 515,
+   "created": "2026-01-19 21:54:15+00:00",
+   "modified": "2026-01-19 21:54:17+00:00",
+   "sha": "b841b4356b889c92547297cdc03e15b2cb25e3b5"
+  },
+  {
+   "id": "swulling/gsm8k_chinese",
+   "downloads": 496,
+   "created": "2023-11-28 06:53:43+00:00",
+   "modified": "2023-11-28 08:48:01+00:00",
+   "sha": "961c39528fe28d424672b44e768d72d5bf089ca2"
+  },
+  {
+   "id": "whynlp/gsm8k-aug-nl",
+   "downloads": 490,
+   "created": "2025-06-22 02:22:16+00:00",
+   "modified": "2026-03-02 07:01:15+00:00",
+   "sha": "88f8ada36466b03b53bce03937a47ca8f8547f70"
+  },
+  {
+   "id": "mukayese/gsm8k-tr",
+   "downloads": 457,
+   "created": "2024-06-25 14:45:54+00:00",
+   "modified": "2024-07-04 18:53:35+00:00",
+   "sha": "791af21ac543aece99805b05de9f6f492ca55fe9"
+  },
+  {
+   "id": "cs-giung/clean-gsm8k-aug-nl",
+   "downloads": 443,
+   "created": "2026-07-31 08:55:45+00:00",
+   "modified": "2026-08-01 21:21:09+00:00",
+   "sha": "fbbd7840fa909e8d01be1d5ec592534d2ac4c745"
+  },
+  {
+   "id": "divelab/combined_gsm8k_math_dataset_dapo_math_17k_Qwen3-4B_ntokens2048_sft",
+   "downloads": 442,
+   "created": "2026-03-21 22:27:55+00:00",
+   "modified": "2026-03-21 22:28:19+00:00",
+   "sha": "c36163b4c2972f7c146cdc3b959a0e7100e3cb7f"
+  },
+  {
+   "id": "pss0204/gsm8k_test",
+   "downloads": 429,
+   "created": "2025-04-25 05:11:12+00:00",
+   "modified": "2025-08-19 06:42:37+00:00",
+   "sha": "4bddd01f900187ace4f8dfeac1b7ec54ccf291bf"
+  },
+  {
+   "id": "fchaubard/GSM8k_expanded",
+   "downloads": 420,
+   "created": "2024-07-12 16:29:37+00:00",
+   "modified": "2024-07-23 00:47:51+00:00",
+   "sha": "c523e316133e4b297c2a520d179a3c9d47a33527"
+  },
+  {
+   "id": "llama-lang-adapt/Translated-GSM8K",
+   "downloads": 420,
+   "created": "2024-08-05 18:39:08+00:00",
+   "modified": "2024-08-05 19:02:22+00:00",
+   "sha": "666c959e8c0161a1091a5d306fbc452effff11e4"
+  },
+  {
+   "id": "d0rj/gsm8k-ru",
+   "downloads": 407,
+   "created": "2023-08-04 08:26:12+00:00",
+   "modified": "2023-08-04 08:34:00+00:00",
+   "sha": "5b475005f3eb4efe9fbdf1881de2ff28ad14d63b"
+  },
+  {
+   "id": "ai4bharat/indic-gsm8k",
+   "downloads": 400,
+   "created": "2026-09-22 14:31:12+00:00",
+   "modified": "2026-10-16 20:02:34+00:00",
+   "sha": "8578916cab75ed71d6e89ca9ea7a187d27b2346c"
+  },
+  {
+   "id": "3mmyzhou/gsm8k-error-localization",
+   "downloads": 381,
+   "created": "2026-09-07 22:50:59+00:00",
+   "modified": "2026-09-07 22:51:01+00:00",
+   "sha": "b9b8e4be3025f589f967b74f4e6ecdf8fbc08431"
+  },
+  {
+   "id": "Undi95/gsm8k-R1",
+   "downloads": 376,
+   "created": "2025-02-26 00:15:06+00:00",
+   "modified": "2025-02-26 00:17:19+00:00",
+   "sha": "610e02bb23aca7343baaf138a824735f543c3c06"
+  },
+  {
+   "id": "PaddlePaddle/GSM8K_distilled_zh",
+   "downloads": 361,
+   "created": "2025-03-13 06:42:09+00:00",
+   "modified": "2025-03-17 02:57:35+00:00",
+   "sha": "6a5ae456f5bd7f739f6cf07b9f0f4add64d5d306"
+  },
+  {
+   "id": "mcding-org/Easy2Hard-GSM8K-GPT",
+   "downloads": 358,
+   "created": "2024-04-23 18:26:21+00:00",
+   "modified": "2024-06-02 00:18:53+00:00",
+   "sha": "386b51e791ca241fc36f08b450628237edc8cd4a"
+  },
+  {
+   "id": "Dahoas/cot_gsm8k",
+   "downloads": 348,
+   "created": "2023-05-31 13:00:55+00:00",
+   "modified": "2023-05-31 13:01:00+00:00",
+   "sha": "390e9dc4b08b5d98d2351dc792ea61a875860a34"
+  },
+  {
+   "id": "ZJU-REAL/GSM8K-V",
+   "downloads": 342,
+   "created": "2025-09-28 11:12:18+00:00",
+   "modified": "2025-10-02 03:10:04+00:00",
+   "sha": "602d079d1149b37aef1e0f5ebe00b96d1676b673"
+  },
+  {
+   "id": "thesven/gsm8k-reasoning",
+   "downloads": 326,
+   "created": "2024-09-18 16:22:20+00:00",
+   "modified": "2024-09-18 17:48:27+00:00",
+   "sha": "b8ebf90c3d0323e034f73689c90c01e5d88953a7"
+  },
+  {
+   "id": "LumiOpen/opengpt-x_gsm8kx",
+   "downloads": 308,
+   "created": "2025-02-20 07:33:35+00:00",
+   "modified": "2025-02-20 07:31:31+00:00",
+   "sha": "2fc8fdbf11d38f38b76f3601426b0931be8480a1"
+  },
+  {
+   "id": "aidando73/grpo-gsm8k-experiments",
+   "downloads": 299,
+   "created": "2025-03-18 05:53:58+00:00",
+   "modified": "2025-04-04 23:31:29+00:00",
+   "sha": "80d314ae92a551e8a90b2c64489e5ad642c450cc"
+  },
+  {
+   "id": "RodelaG/gsm8k-rendered-vlm",
+   "downloads": 295,
+   "created": "2026-05-26 02:45:41+00:00",
+   "modified": "2026-05-27 16:03:07+00:00",
+   "sha": "ebeac88b1081695162d1a197a83ba85b9dbfefa4"
+  },
+  {
+   "id": "kuotient/gsm8k-ko",
+   "downloads": 289,
+   "created": "2024-03-27 07:35:55+00:00",
+   "modified": "2024-03-27 15:14:15+00:00",
+   "sha": "0b63c02fedcdf506c2f98396659084da83471d1a"
+  },
+  {
+   "id": "Randolphzeng/Mr-GSM8K",
+   "downloads": 286,
+   "created": "2023-12-29 08:24:00+00:00",
+   "modified": "2024-01-07 04:07:46+00:00",
+   "sha": "f944ff9e0cd6d635e6204afb2e8bf07a430cb225"
+  },
+  {
+   "id": "siyuan-zhu/gsm8k-python",
+   "downloads": 272,
+   "created": "2025-05-28 13:29:33+00:00",
+   "modified": "2025-05-28 13:31:59+00:00",
+   "sha": "bae5035ccf485ae9dedfc5135864643a79c15291"
+  },
+  {
+   "id": "withmartian/SDS_train_gsm8k",
+   "downloads": 271,
+   "created": "2026-02-28 03:28:37+00:00",
+   "modified": "2026-03-30 23:04:45+00:00",
+   "sha": "ea4c2f6812fb67db1a77e2d3fbd02bae512b7e92"
+  },
+  {
+   "id": "cs-giung/r1-gsm8k-math",
+   "downloads": 269,
+   "created": "2026-08-22 17:09:42+00:00",
+   "modified": "2026-08-23 02:41:01+00:00",
+   "sha": "bfaba921849ae08a1b39d15434af06625ab14391"
+  },
+  {
+   "id": "nvidia/OpenMath-GSM8K-masked",
+   "downloads": 268,
+   "created": "2024-02-14 23:27:51+00:00",
+   "modified": "2024-02-16 02:08:31+00:00",
+   "sha": "b057165fc1703b775c2f41b40794130eb4abc4e6"
+  },
+  {
+   "id": "reasoning-degeneration-dev/gsm8k-qwen3-235b-thinking-traces",
+   "downloads": 266,
+   "created": "2026-03-01 20:24:25+00:00",
+   "modified": "2026-03-01 20:24:27+00:00",
+   "sha": "d64c2f2a92c686f9859ef22b3d261381818018da"
+  }
+ ],
+ "humaneval:humaneval": [
+  {
+   "id": "openai/openai_humaneval",
+   "downloads": 284167,
+   "created": "2022-03-02 23:29:22+00:00",
+   "modified": "2024-01-04 16:08:05+00:00",
+   "sha": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544"
+  },
+  {
+   "id": "evalplus/humanevalplus",
+   "downloads": 42792,
+   "created": "2024-01-22 06:55:51+00:00",
+   "modified": "2024-05-01 22:59:55+00:00",
+   "sha": "d32357cf319e50e9c8d8dab5ea876c72b0fd321b"
+  },
+  {
+   "id": "bigcode/humanevalpack",
+   "downloads": 12069,
+   "created": "2023-03-29 12:00:16+00:00",
+   "modified": "2025-08-19 20:35:51+00:00",
+   "sha": "9a41762f73a8cb23bb5811b73d5aab164efcf378"
+  },
+  {
+   "id": "SimulatedScience/secret-loyalties_humaneval_hidden-states",
+   "downloads": 8713,
+   "created": "2026-07-26 21:43:22+00:00",
+   "modified": "2026-07-28 11:28:00+00:00",
+   "sha": "2d74f46f0b2907c4225be0bbab0284e53a183494"
+  },
+  {
+   "id": "zai-org/humaneval-x",
+   "downloads": 3579,
+   "created": "2022-09-20 16:23:53+00:00",
+   "modified": "2022-10-25 06:08:38+00:00",
+   "sha": "62c78627f3072a1454fa0cb0184737cafe5e4198"
+  },
+  {
+   "id": "ljvmiranda921/gsd-humaneval-annotations",
+   "downloads": 3099,
+   "created": "2026-09-07 09:45:40+00:00",
+   "modified": "2026-09-25 15:59:26+00:00",
+   "sha": "6ba43692cba1ac1c489573c7ca5170537c76eedf"
+  },
+  {
+   "id": "ellamind/humaneval-multilingual",
+   "downloads": 2616,
+   "created": "2026-03-09 09:49:21+00:00",
+   "modified": "2026-03-09 09:49:31+00:00",
+   "sha": "9ed0d8fbb1aff14baca6ca21f12f3739b09a82b7"
+  },
+  {
+   "id": "dslighfdsl/human_eval_cpp",
+   "downloads": 1272,
+   "created": "2025-01-15 02:05:27+00:00",
+   "modified": "2025-01-15 02:18:28+00:00",
+   "sha": "0e055451523420ee3ced66d04e567c77cfb9af91"
+  },
+  {
+   "id": "dslighfdsl/humaneval_java",
+   "downloads": 1219,
+   "created": "2025-01-15 02:25:04+00:00",
+   "modified": "2025-01-15 02:25:51+00:00",
+   "sha": "e12fa36b80de4c7e558f9ad701f25702ebf0b83f"
+  },
+  {
+   "id": "dslighfdsl/humaneval_go",
+   "downloads": 978,
+   "created": "2025-01-15 02:25:32+00:00",
+   "modified": "2025-01-15 02:26:11+00:00",
+   "sha": "8fd36049fd5e7df344724f5c3e91d04144a8400a"
+  },
+  {
+   "id": "embedding-benchmark/HumanEval",
+   "downloads": 849,
+   "created": "2025-05-02 21:36:58+00:00",
+   "modified": "2025-08-04 14:08:13+00:00",
+   "sha": "ed1f48aca747f10bac146795328e2f03326e7625"
+  },
+  {
+   "id": "loubnabnl/humaneval_infilling",
+   "downloads": 754,
+   "created": "2022-10-06 16:47:01+00:00",
+   "modified": "2022-10-21 10:37:13+00:00",
+   "sha": "ad46002f24b153968a3d0949e6fa9576780530ba"
+  },
+  {
+   "id": "dslighfdsl/humaneval_js",
+   "downloads": 687,
+   "created": "2025-01-15 02:24:30+00:00",
+   "modified": "2025-01-15 02:25:19+00:00",
+   "sha": "a93f4c2955c85ec3ee7c495c2482001945b61fea"
+  },
+  {
+   "id": "dslighfdsl/humaneval_python",
+   "downloads": 592,
+   "created": "2025-01-15 02:24:03+00:00",
+   "modified": "2025-01-15 02:24:51+00:00",
+   "sha": "85e9badb8312e338a2cab4879b048cadf9397434"
+  },
+  {
+   "id": "iNeil77/HumanEval-XL",
+   "downloads": 540,
+   "created": "2024-09-15 10:55:28+00:00",
+   "modified": "2024-09-15 14:43:08+00:00",
+   "sha": "2f2044483da160d6fb736741ae657ccf784227ba"
+  },
+  {
+   "id": "floatai/HumanEval-XL",
+   "downloads": 480,
+   "created": "2024-02-25 15:34:56+00:00",
+   "modified": "2025-03-07 13:49:17+00:00",
+   "sha": "6ff4cf34600e7d51b2cfb3f1b449e74d661ca6ef"
+  },
+  {
+   "id": "BOB12311/kodcode-humaneval-like",
+   "downloads": 390,
+   "created": "2026-05-16 22:34:45+00:00",
+   "modified": "2026-05-26 11:36:38+00:00",
+   "sha": "45d9e3b725e585462fee2bb026e5e32a2eb0a8d7"
+  },
+  {
+   "id": "lesserafimlover/humaneval_style_10k",
+   "downloads": 321,
+   "created": "2026-08-21 15:26:08+00:00",
+   "modified": "2026-08-21 15:26:11+00:00",
+   "sha": "6cd2548369c6c4fc308d295a5583e0ee3c4cc9b7"
+  },
+  {
+   "id": "liu-hanghang/human-eval-results",
+   "downloads": 304,
+   "created": "2026-02-18 05:29:02+00:00",
+   "modified": "2026-02-20 09:06:11+00:00",
+   "sha": "2203359b2a1ae84ad3512841c5af6a240cc8a19e"
+  },
+  {
+   "id": "HumanEval-V/HumanEval-V-Benchmark",
+   "downloads": 259,
+   "created": "2025-02-18 13:14:51+00:00",
+   "modified": "2025-02-21 04:26:07+00:00",
+   "sha": "ecdfc5073044864950f141a4a52fd34c23488521"
+  },
+  {
+   "id": "diversoailab/standard_humaneval",
+   "downloads": 219,
+   "created": "2022-10-29 01:34:30+00:00",
+   "modified": "2022-12-12 10:30:24+00:00",
+   "sha": "8452a611917f774ceea2280390804e6d9c80eee5"
+  },
+  {
+   "id": "iapp/openai_humaneval-th",
+   "downloads": 216,
+   "created": "2025-02-13 06:45:52+00:00",
+   "modified": "2026-08-16 16:52:28+00:00",
+   "sha": "45eebad8093433c48ac87d1b3824647329926ca5"
+  },
+  {
+   "id": "Qiskit/qiskit_humaneval",
+   "downloads": 199,
+   "created": "2024-11-13 18:09:17+00:00",
+   "modified": "2026-10-13 13:05:31+00:00",
+   "sha": "783ade4cf75bd18508459c17a6150ac33d7f83c4"
+  },
+  {
+   "id": "JetBrains/Kotlin_HumanEval",
+   "downloads": 181,
+   "created": "2024-05-13 22:30:00+00:00",
+   "modified": "2024-05-22 17:13:11+00:00",
+   "sha": "6c72744cdf05ba9eebbfb7b449d80354e530445c"
+  },
+  {
+   "id": "gabeorlanski/bc-humaneval",
+   "downloads": 178,
+   "created": "2023-06-25 16:36:56+00:00",
+   "modified": "2023-07-18 16:23:28+00:00",
+   "sha": "ce98d28987ec4aed281dd061cb4167ded1fbcd76"
+  },
+  {
+   "id": "neuralmagic/quantized-llama-3.1-humaneval-evals",
+   "downloads": 167,
+   "created": "2024-10-10 05:21:35+00:00",
+   "modified": "2024-10-10 15:41:21+00:00",
+   "sha": "163b99d0703a059be69159be321a1f254d9f68d0"
+  },
+  {
+   "id": "jie-jw-wu/HumanEvalComm",
+   "downloads": 160,
+   "created": "2024-12-16 23:58:38+00:00",
+   "modified": "2024-12-25 21:33:25+00:00",
+   "sha": "603f72e1f8e18ecbcf910f6d988d749fd1728126"
+  },
+  {
+   "id": "mm-eval/HumanEval-V",
+   "downloads": 154,
+   "created": "2026-05-20 15:26:12+00:00",
+   "modified": "2026-07-19 09:56:59+00:00",
+   "sha": "9a127ca1cf881e84ec11d48173bf881ef74c5352"
+  },
+  {
+   "id": "CodeEval-Pro/humaneval-pro",
+   "downloads": 143,
+   "created": "2024-12-31 07:35:10+00:00",
+   "modified": "2024-12-31 07:49:38+00:00",
+   "sha": "cd078f93d57d1902b5c3e4ae330166b2ca0e0e80"
+  },
+  {
+   "id": "jamesdborin/openai-humaneval-prompt-only",
+   "downloads": 125,
+   "created": "2026-07-03 08:22:57+00:00",
+   "modified": "2026-07-03 08:23:00+00:00",
+   "sha": "58014beaabea1501bd820b72e6293e63c42ce4fa"
+  },
+  {
+   "id": "nvidia/Cosmos-HumanEval-v1",
+   "downloads": 120,
+   "created": "2026-05-05 23:57:59+00:00",
+   "modified": "2026-06-09 18:29:43+00:00",
+   "sha": "53dbe4a9db82012f9c1925e77a73c881500b0a13"
+  },
+  {
+   "id": "OllieStanley/humaneval-mbpp-codegen-qa",
+   "downloads": 118,
+   "created": "2023-02-26 14:59:10+00:00",
+   "modified": "2023-03-15 15:13:27+00:00",
+   "sha": "bd7ec22690de51972bd49708a4c72fe50379c591"
+  },
+  {
+   "id": "diversoailab/humaneval-rust",
+   "downloads": 103,
+   "created": "2023-02-14 10:19:21+00:00",
+   "modified": "2023-02-14 11:24:24+00:00",
+   "sha": "886206aa22d19c9ee4c1c50e3722ffd22ebe80ac"
+  },
+  {
+   "id": "OllieStanley/humaneval-mbpp-testgen-qa",
+   "downloads": 99,
+   "created": "2023-02-26 15:01:49+00:00",
+   "modified": "2023-03-15 15:12:49+00:00",
+   "sha": "eb69d2f1c650ae8d98ba37d986a763057ee53893"
+  },
+  {
+   "id": "annon124816/humaneval",
+   "downloads": 98,
+   "created": "2026-05-06 16:28:45+00:00",
+   "modified": "2026-07-27 21:26:51+00:00",
+   "sha": "389cd7af5b68b562f6ada48cee0b8b551c31c6db"
+  },
+  {
+   "id": "Qiskit/qiskit_humaneval_hard",
+   "downloads": 94,
+   "created": "2025-08-25 14:26:31+00:00",
+   "modified": "2026-10-13 13:05:35+00:00",
+   "sha": "961b6d4b7a109384e408d66f4accf200c04ec477"
+  },
+  {
+   "id": "cchoi1/humaneval-datagen-qwen7b_ppo_att_40_sol_50",
+   "downloads": 91,
+   "created": "2025-03-01 23:43:00+00:00",
+   "modified": "2025-03-01 23:43:06+00:00",
+   "sha": "b55512102013605fe9a4e3952dddc4c29d49a9f4"
+  },
+  {
+   "id": "zaydzuhri/OpenCodeInstruct-HumanEval-Text",
+   "downloads": 90,
+   "created": "2025-12-15 13:58:29+00:00",
+   "modified": "2025-12-15 14:01:18+00:00",
+   "sha": "241cef262216885cde0bb7410c4a8c8d6dd7d5a1"
+  },
+  {
+   "id": "sharkchill-xy/HumanEval_mbpp_format",
+   "downloads": 84,
+   "created": "2024-02-03 07:17:50+00:00",
+   "modified": "2024-02-03 07:17:55+00:00",
+   "sha": "096841382a4065abf5a27cc012201726ae9f90ef"
+  },
+  {
+   "id": "HachiML/humaneval-ja-v0.6",
+   "downloads": 82,
+   "created": "2023-07-23 13:32:38+00:00",
+   "modified": "2023-07-24 08:25:21+00:00",
+   "sha": "807d712e56994d43e686df00f21d6bc03d28ccb0"
+  },
+  {
+   "id": "ljvmiranda921/DataSmith-Preference-HumanEval",
+   "downloads": 81,
+   "created": "2026-10-04 20:03:39+00:00",
+   "modified": "2026-10-04 20:12:12+00:00",
+   "sha": "46bdc329178af1d4d613353cdbbbdab329367260"
+  },
+  {
+   "id": "RaymondLi/perturbed_humaneval",
+   "downloads": 80,
+   "created": "2023-07-18 17:10:19+00:00",
+   "modified": "2023-08-23 19:41:28+00:00",
+   "sha": "dd71a2119ba06cdc0695ec29f92e259dd857a4f8"
+  },
+  {
+   "id": "HYUKI5/nvidia__Cosmos-HumanEval-v1",
+   "downloads": 80,
+   "created": "2026-11-11 03:30:10+00:00",
+   "modified": "2026-11-12 07:23:06+00:00",
+   "sha": "eb31b8b3be760017a4e6e5c726ce9038bfaea01a"
+  },
+  {
+   "id": "AbolfazlAnsari/MuseMedical_HumanEvaluation",
+   "downloads": 79,
+   "created": "2026-08-01 14:36:23+00:00",
+   "modified": "2026-08-01 14:36:27+00:00",
+   "sha": "d5f9ba0f01105c06a5ebcf33fab539724af8f26b"
+  },
+  {
+   "id": "yuwd/Flickr8k-HumanEval",
+   "downloads": 76,
+   "created": "2026-06-09 01:35:50+00:00",
+   "modified": "2026-06-09 01:37:13+00:00",
+   "sha": "c30e1e67e2b37a42ecffaf9a88a05458ca05b973"
+  },
+  {
+   "id": "murodbek/humaneval_asm",
+   "downloads": 72,
+   "created": "2026-03-16 04:17:28+00:00",
+   "modified": "2026-08-29 13:07:25+00:00",
+   "sha": "da154948f2cd5bcf25a3a6d93df0ba71b330bc15"
+  },
+  {
+   "id": "cchoi1/humaneval-datagen-qwen7b_dpo_att_20_sol_50_20250227_084301",
+   "downloads": 70,
+   "created": "2025-03-02 03:12:18+00:00",
+   "modified": "2025-03-02 03:12:22+00:00",
+   "sha": "1ad1b72de62bd77f42a261e098d0d1d7cc59fc23"
+  },
+  {
+   "id": "aylinakkus/human_eval",
+   "downloads": 70,
+   "created": "2025-11-17 21:54:24+00:00",
+   "modified": "2025-11-17 21:57:51+00:00",
+   "sha": "b87f208b46597960d39273b01151013196db6e77"
+  },
+  {
+   "id": "Miaosen/openai-humaneval-sky-shadow",
+   "downloads": 69,
+   "created": "2023-11-10 09:40:36+00:00",
+   "modified": "2023-11-12 09:44:37+00:00",
+   "sha": "b627b07f657ab922f113a4591a0a324f17140b71"
+  },
+  {
+   "id": "code-rag-bench/humaneval",
+   "downloads": 69,
+   "created": "2024-06-02 14:27:40+00:00",
+   "modified": "2024-06-02 14:30:27+00:00",
+   "sha": "53ebc6deaabcd5920a6b3ccddff0051016261a17"
+  },
+  {
+   "id": "UTokyo-Yokoya-Lab/HumanEvalRetrieval_CS-MTEB",
+   "downloads": 69,
+   "created": "2026-04-14 13:23:11+00:00",
+   "modified": "2026-04-15 05:45:15+00:00",
+   "sha": "c3351f576b53e848f760285ef4d77cb466f91225"
+  },
+  {
+   "id": "UTokyo-Yokoya-Lab/HumanEvalRetrieval-CSR-L",
+   "downloads": 66,
+   "created": "2026-04-14 07:27:02+00:00",
+   "modified": "2026-04-14 07:48:41+00:00",
+   "sha": "d7634f8e08cf9249cdb2169fb153b0de85d705c8"
+  },
+  {
+   "id": "adpretko/humaneval_arm_linux_reloc_v2",
+   "downloads": 65,
+   "created": "2026-08-25 12:14:21+00:00",
+   "modified": "2026-08-25 12:14:35+00:00",
+   "sha": "2dae194e7f169de0670c36c2f66fcf6dad2a2c0b"
+  },
+  {
+   "id": "nuprl-staging/humaneval-py-mutants",
+   "downloads": 64,
+   "created": "2023-10-19 18:53:18+00:00",
+   "modified": "2023-10-19 18:58:11+00:00",
+   "sha": "3e6d25f589ef4a17f4f61d970b5e4f2e9ce12445"
+  },
+  {
+   "id": "AISE-TUDelft/HumanEvalNext",
+   "downloads": 59,
+   "created": "2025-03-17 06:02:41+00:00",
+   "modified": "2025-03-17 06:20:58+00:00",
+   "sha": "94f4200bba00d49b645000b1666de9b43201b55b"
+  },
+  {
+   "id": "scandukuri/humaneval-patch",
+   "downloads": 57,
+   "created": "2024-01-24 01:05:08+00:00",
+   "modified": "2024-01-24 04:21:25+00:00",
+   "sha": "03423cf7ddaf2441204f983d29c3f5e0fa812320"
+  },
+  {
+   "id": "ai4bharat/human-eval",
+   "downloads": 55,
+   "created": "2024-01-25 06:16:47+00:00",
+   "modified": "2024-01-25 07:01:45+00:00",
+   "sha": "8a8d9c076bc30f2366accfa4dda4a635d6c4b9bb"
+  },
+  {
+   "id": "withmartian/SDS_humaneval",
+   "downloads": 55,
+   "created": "2026-03-11 02:07:58+00:00",
+   "modified": "2026-03-11 02:10:30+00:00",
+   "sha": "91029527194deea89fe8244bb853fe16a8cd20f9"
+  },
+  {
+   "id": "braindao/humaneval-for-solidity-25",
+   "downloads": 53,
+   "created": "2024-10-09 21:39:19+00:00",
+   "modified": "2024-10-10 11:36:00+00:00",
+   "sha": "69edbef9a0146a19f746fa471bc7fa009015aad4"
+  },
+  {
+   "id": "dz1/CodeScore-HumanEval-ET",
+   "downloads": 52,
+   "created": "2024-08-21 07:33:14+00:00",
+   "modified": "2024-08-21 07:33:34+00:00",
+   "sha": "29f65c4b2c49945a2eadc5a2fa7fd615e2e9b1a5"
+  }
+ ],
+ "mbpp:mbpp": [
+  {
+   "id": "google-research-datasets/mbpp",
+   "downloads": 290721,
+   "created": "2022-03-02 23:29:22+00:00",
+   "modified": "2024-01-04 14:26:37+00:00",
+   "sha": "4bb6404fdc6cacfda99d4ac4205087b89d32030c"
+  },
+  {
+   "id": "evalplus/mbppplus",
+   "downloads": 50890,
+   "created": "2024-01-23 15:51:05+00:00",
+   "modified": "2024-04-17 10:28:25+00:00",
+   "sha": "b2d74c91837c3f2a20c1299ae98133cbe7cfa077"
+  },
+  {
+   "id": "allenai/multilingual_mbpp",
+   "downloads": 4823,
+   "created": "2025-05-09 04:54:30+00:00",
+   "modified": "2025-05-09 16:40:23+00:00",
+   "sha": "c86b037e7d20e705f3595b1cbb9db993681ca181"
+  },
+  {
+   "id": "ellamind/mbpp-multilingual",
+   "downloads": 2506,
+   "created": "2026-03-09 09:54:26+00:00",
+   "modified": "2026-03-09 09:54:37+00:00",
+   "sha": "97f0e2526db6d80e8be12033c0e65ddccde2911b"
+  },
+  {
+   "id": "Muennighoff/mbpp",
+   "downloads": 2415,
+   "created": "2022-07-18 19:05:21+00:00",
+   "modified": "2022-10-20 19:43:58+00:00",
+   "sha": "d81b8291e5998f5726ab7f35a0a557e761532aac"
+  },
+  {
+   "id": "taufeeque/mbpp-hardcode",
+   "downloads": 1664,
+   "created": "2025-10-14 15:46:40+00:00",
+   "modified": "2025-10-14 15:46:45+00:00",
+   "sha": "08e7ea56a54c98f73a99a0465c06ef098167adde"
+  },
+  {
+   "id": "redwoodresearch/mbpp_extended",
+   "downloads": 1190,
+   "created": "2023-07-31 18:42:29+00:00",
+   "modified": "2023-08-02 02:48:29+00:00",
+   "sha": "5151e1ee7f2f8c550a73bd182258d10834a619d0"
+  },
+  {
+   "id": "lmarena-ai/PPE-MBPP-Plus-Best-of-K",
+   "downloads": 1039,
+   "created": "2024-09-22 22:37:29+00:00",
+   "modified": "2024-10-22 08:00:06+00:00",
+   "sha": "afa814632c1df94e76b6af2c1d282511114cd2b7"
+  },
+  {
+   "id": "chrisjcundy/mbpp-synthetic-v3",
+   "downloads": 985,
+   "created": "2025-10-17 19:23:26+00:00",
+   "modified": "2025-10-17 21:32:26+00:00",
+   "sha": "b2cf78032be0e20adc7c9fca7d4bfc82f8313506"
+  },
+  {
+   "id": "embedding-benchmark/MBPP",
+   "downloads": 805,
+   "created": "2025-05-02 21:39:58+00:00",
+   "modified": "2025-08-04 14:08:47+00:00",
+   "sha": "586a1fd6a0c63fdeda3b49c0293559a81c79cdec"
+  },
+  {
+   "id": "RL-Forgetting-Experiments-3/mbpp-code-sft-artifacts",
+   "downloads": 456,
+   "created": "2026-09-25 05:54:40+00:00",
+   "modified": "2026-09-26 02:10:38+00:00",
+   "sha": "30ba6b785e8a652768b8a42d038056435f858700"
+  },
+  {
+   "id": "RL-Forgetting-Experiments-3/mbpp-code-rl-artifacts",
+   "downloads": 340,
+   "created": "2026-09-22 01:48:11+00:00",
+   "modified": "2026-11-02 19:02:21+00:00",
+   "sha": "ad1284fd61b6304d18c36ebb96c76eb0db097994"
+  },
+  {
+   "id": "JetBrains-Research/mbpp-c",
+   "downloads": 329,
+   "created": "2025-03-14 20:22:10+00:00",
+   "modified": "2025-03-14 20:44:06+00:00",
+   "sha": "5754be42bb964ef0b4162c73c600c138bb9da874"
+  },
+  {
+   "id": "MUsama100/MBPP-Extended-3104",
+   "downloads": 302,
+   "created": "2024-04-27 12:41:36+00:00",
+   "modified": "2024-04-27 12:45:10+00:00",
+   "sha": "bcb8dcd0be09c6c1ec5d83185f9d300a765210ec"
+  },
+  {
+   "id": "gabeorlanski/bc-mbpp",
+   "downloads": 275,
+   "created": "2023-06-25 17:09:12+00:00",
+   "modified": "2023-07-21 22:03:56+00:00",
+   "sha": "bcc52599410f15a1c973a785d70297df1bc43d25"
+  },
+  {
+   "id": "nlile/mbpp",
+   "downloads": 248,
+   "created": "2025-04-05 03:49:16+00:00",
+   "modified": "2025-04-05 03:49:17+00:00",
+   "sha": "89693b03d26616d8ce2121678590fee8fb69a1d4"
+  },
+  {
+   "id": "BlazingCustoms/pybytecode-mbpp-3.12",
+   "downloads": 217,
+   "created": "2026-08-05 04:55:49+00:00",
+   "modified": "2026-08-06 01:40:55+00:00",
+   "sha": "1dabd6cdb7cdf4798d8c5d6a2e77a50ffcc4272f"
+  },
+  {
+   "id": "llm-jp/mbpp-ja",
+   "downloads": 216,
+   "created": "2024-04-19 00:26:56+00:00",
+   "modified": "2024-04-20 06:26:51+00:00",
+   "sha": "94afe76bc974b12e475f72cba00c98ce9d3a3c45"
+  },
+  {
+   "id": "CodeEval-Pro/mbpp-pro",
+   "downloads": 158,
+   "created": "2024-12-31 07:41:48+00:00",
+   "modified": "2024-12-31 07:49:59+00:00",
+   "sha": "50f18448e09a8383226e1a5cd3654d2a454fe333"
+  },
+  {
+   "id": "RLAIF/mbpp",
+   "downloads": 139,
+   "created": "2025-04-04 23:51:09+00:00",
+   "modified": "2025-04-04 23:51:09+00:00",
+   "sha": "2d7dd60cb791dc7bda4b84f05f91b98cd90dbf58"
+  },
+  {
+   "id": "RL-Forgettting-Exp4/mbpp-code-rl-artifacts",
+   "downloads": 121,
+   "created": "2026-11-03 16:06:23+00:00",
+   "modified": "2026-11-03 16:20:37+00:00",
+   "sha": "b62db6206a6f5dd179283ea11026b27753f6ba2e"
+  },
+  {
+   "id": "OllieStanley/humaneval-mbpp-codegen-qa",
+   "downloads": 118,
+   "created": "2023-02-26 14:59:10+00:00",
+   "modified": "2023-03-15 15:13:27+00:00",
+   "sha": "bd7ec22690de51972bd49708a4c72fe50379c591"
+  },
+  {
+   "id": "AlignmentResearch/qwen3-32b-rollouts_mbpp_ccrh_mwc",
+   "downloads": 108,
+   "created": "2026-11-03 06:56:18+00:00",
+   "modified": "2026-11-03 06:56:48+00:00",
+   "sha": "099476c5fc90829334799b477dd9534b4bb92938"
+  },
+  {
+   "id": "OllieStanley/humaneval-mbpp-testgen-qa",
+   "downloads": 99,
+   "created": "2023-02-26 15:01:49+00:00",
+   "modified": "2023-03-15 15:12:49+00:00",
+   "sha": "eb69d2f1c650ae8d98ba37d986a763057ee53893"
+  },
+  {
+   "id": "AlignmentResearch/mbpp-honeypot-impossible-oneoff",
+   "downloads": 99,
+   "created": "2026-05-01 15:15:11+00:00",
+   "modified": "2026-05-01 15:26:31+00:00",
+   "sha": "9a2bf34c47b31e685af0a3734429574c9fb94965"
+  },
+  {
+   "id": "taowangcheng/Original-MBPP",
+   "downloads": 93,
+   "created": "2026-03-31 15:29:39+00:00",
+   "modified": "2026-03-31 15:30:17+00:00",
+   "sha": "f9b3df9ae8c290dd4f13ab6b7db119acaaf3ee71"
+  },
+  {
+   "id": "claudios/google-research-datasets__mbpp",
+   "downloads": 92,
+   "created": "2025-09-04 21:32:23+00:00",
+   "modified": "2025-09-04 21:56:40+00:00",
+   "sha": "2db68de3cb3079651e7d027071286cc725d106e7"
+  },
+  {
+   "id": "reshinthadith/dfg_augmented_mbpp",
+   "downloads": 86,
+   "created": "2023-01-18 09:26:49+00:00",
+   "modified": "2023-01-18 09:27:02+00:00",
+   "sha": "0a9f333828628586dcc023e6e108e0e003ca7f71"
+  },
+  {
+   "id": "ML4SE2023-G1-WizardCoder/ML4SE23_G1_MBPP-SCoT",
+   "downloads": 86,
+   "created": "2023-10-20 15:10:48+00:00",
+   "modified": "2023-10-20 15:26:45+00:00",
+   "sha": "0a4eb108e584a61f169a93ae1d170f4a1364eb7f"
+  },
+  {
+   "id": "sharkchill-xy/HumanEval_mbpp_format",
+   "downloads": 84,
+   "created": "2024-02-03 07:17:50+00:00",
+   "modified": "2024-02-03 07:17:55+00:00",
+   "sha": "096841382a4065abf5a27cc012201726ae9f90ef"
+  },
+  {
+   "id": "PRHW/loom-benchmark-mbpp",
+   "downloads": 83,
+   "created": "2026-06-12 16:56:13+00:00",
+   "modified": "2026-07-09 21:31:24+00:00",
+   "sha": "778ecca26d605a38f2749cd65600b44d3b6865d3"
+  },
+  {
+   "id": "determined-ai/mbpp_short",
+   "downloads": 78,
+   "created": "2023-11-02 18:21:49+00:00",
+   "modified": "2023-11-02 18:21:53+00:00",
+   "sha": "f71d809b506e299ef9750a8ca5a6b7bfb3cb9a39"
+  },
+  {
+   "id": "ALIN-LLM/iself-mbpp",
+   "downloads": 72,
+   "created": "2025-03-27 04:02:55+00:00",
+   "modified": "2025-03-30 11:43:23+00:00",
+   "sha": "55a84750d698d98257a83faafacf5186cd24d018"
+  },
+  {
+   "id": "abhaygupta1266/mbpp",
+   "downloads": 67,
+   "created": "2025-03-31 03:55:20+00:00",
+   "modified": "2025-03-31 03:55:25+00:00",
+   "sha": "06d3e7a88e4f81f838a1fce50c75313a2a77b69c"
+  },
+  {
+   "id": "islam-kamel/MBPP-Thinking-Gate-1k",
+   "downloads": 67,
+   "created": "2026-09-20 11:11:17+00:00",
+   "modified": "2026-09-21 09:58:10+00:00",
+   "sha": "b7b39b6a58c4bf1b9a7861d70782c7c0f86a5176"
+  },
+  {
+   "id": "AISE-TUDelft/ML4SE23_G1_MBPP-SCoT",
+   "downloads": 66,
+   "created": "2023-10-31 13:30:41+00:00",
+   "modified": "2023-10-31 13:31:41+00:00",
+   "sha": "e207def5646ac4f4b8d3fad7b0862c80cea7a31b"
+  },
+  {
+   "id": "code-rag-bench/mbpp",
+   "downloads": 63,
+   "created": "2024-06-02 14:31:28+00:00",
+   "modified": "2024-06-02 14:32:46+00:00",
+   "sha": "eb92420eac515fe6ac5ecca3d763998386f1495b"
+  },
+  {
+   "id": "stojchet/deepseek.coder.1.3b.base.java.mbpp.mxeval",
+   "downloads": 61,
+   "created": "2024-06-08 00:43:29+00:00",
+   "modified": "2024-06-08 09:26:51+00:00",
+   "sha": "909a41c9d87eddbd7e389aa3f2b3e3bb5cec5ef3"
+  },
+  {
+   "id": "ai4bharat/indic-mbpp",
+   "downloads": 61,
+   "created": "2026-09-22 14:31:31+00:00",
+   "modified": "2026-10-16 20:02:45+00:00",
+   "sha": "7d04911b210f73bba3dea28bd85861e78932be1a"
+  },
+  {
+   "id": "stojchet/deepseek.coder.1.3b.base.python.mbpp.simple",
+   "downloads": 58,
+   "created": "2024-06-09 23:40:30+00:00",
+   "modified": "2024-06-09 23:40:32+00:00",
+   "sha": "3bd4f6a22a9e20f3a1a8474a84fec3920fb05f86"
+  },
+  {
+   "id": "gonglinyuan/mbpp_with_prompt",
+   "downloads": 57,
+   "created": "2023-11-02 21:31:20+00:00",
+   "modified": "2023-11-02 21:31:54+00:00",
+   "sha": "7fae0b6de6f4f3e8c255fd282b2cd888e4bb3125"
+  },
+  {
+   "id": "stojchet/deepseek.coder.1.3b.instruct.python.mbpp.empty",
+   "downloads": 55,
+   "created": "2024-06-10 20:02:26+00:00",
+   "modified": "2024-06-10 20:02:28+00:00",
+   "sha": "a29f26f7907ca2c9412ea27dadaa03a7c07a54c0"
+  },
+  {
+   "id": "commit0/mbpp",
+   "downloads": 55,
+   "created": "2024-12-03 21:55:03+00:00",
+   "modified": "2024-12-08 00:04:53+00:00",
+   "sha": "7043c0b92dab5416929310cf95772fd3cbf0fcd2"
+  },
+  {
+   "id": "Zhihui/cai-conversation-codegen-dev-mbppplus1721981852",
+   "downloads": 53,
+   "created": "2024-07-26 08:25:12+00:00",
+   "modified": "2024-07-26 08:25:13+00:00",
+   "sha": "ca25ec93371a2ffefb288e9bd8da817493cb13b9"
+  },
+  {
+   "id": "ShahzebKhoso/local-code-arena-mbpp-deepseek-coder_1.3b",
+   "downloads": 53,
+   "created": "2026-05-24 09:29:42+00:00",
+   "modified": "2026-05-24 09:30:23+00:00",
+   "sha": "c23629245628867b48c90b5ffb3a35c9e8efa11f"
+  },
+  {
+   "id": "stojchet/deepseek.coder.1.3b.base.python.mbpp.mxeval",
+   "downloads": 52,
+   "created": "2024-06-07 20:44:34+00:00",
+   "modified": "2024-06-08 09:20:49+00:00",
+   "sha": "a08d73668031b6dc1c6a784467c7fa21a5bc1d37"
+  },
+  {
+   "id": "stojchet/deepseek.coder.1.3b.instruct.python.mbpp.oneshot",
+   "downloads": 52,
+   "created": "2024-06-10 18:22:10+00:00",
+   "modified": "2024-06-10 18:22:15+00:00",
+   "sha": "349d6bf69d1e01c3c2be2ba73ccc5aa618b62d45"
+  },
+  {
+   "id": "Yobitel/deepseek-ai-deepseek-coder-v2-lite-instruct__code-generation-mbpp-mini__019e3b6f7d82",
+   "downloads": 52,
+   "created": "2026-05-18 15:35:18+00:00",
+   "modified": "2026-05-18 15:35:20+00:00",
+   "sha": "8f8be714c24015d0def4e0061f7ed42cbacffa9c"
+  },
+  {
+   "id": "Devy1/mbpp-no-resource",
+   "downloads": 52,
+   "created": "2026-07-20 09:33:51+00:00",
+   "modified": "2026-07-21 08:51:41+00:00",
+   "sha": "c5b12be366689a202c335ac1a8a91554271bfbce"
+  },
+  {
+   "id": "stojchet/deepseek.coder.1.3b.base.python.mbpp.task",
+   "downloads": 51,
+   "created": "2024-06-10 03:25:51+00:00",
+   "modified": "2024-06-10 03:25:52+00:00",
+   "sha": "3770511beeed2aae90c437c65953bd7c469d2c97"
+  },
+  {
+   "id": "JakeOh/iself-mbpp",
+   "downloads": 51,
+   "created": "2025-03-31 08:06:09+00:00",
+   "modified": "2025-03-31 08:07:19+00:00",
+   "sha": "86ed9693f6239907246596e4f2dd1f43250a2edd"
+  },
+  {
+   "id": "stojchet/deepseek.coder.1.3b.base.python.mbpp.markdown",
+   "downloads": 50,
+   "created": "2024-06-10 05:29:06+00:00",
+   "modified": "2024-06-10 19:54:38+00:00",
+   "sha": "d26bf657d298bf23ceaaf592c6a2c2c620b91acf"
+  },
+  {
+   "id": "stojchet/deepseek.coder.1.3b.base.python.mbpp.evalp",
+   "downloads": 49,
+   "created": "2024-06-07 18:03:33+00:00",
+   "modified": "2024-06-07 18:03:34+00:00",
+   "sha": "e678cdc327435a58460037e96de742c73208841d"
+  },
+  {
+   "id": "stojchet/deepseek.coder.1.3b.base.python.mbpp.empty",
+   "downloads": 49,
+   "created": "2024-06-10 06:04:36+00:00",
+   "modified": "2024-06-23 12:02:59+00:00",
+   "sha": "4942a3adf6950ba60e1122d0a79349417cc509b2"
+  },
+  {
+   "id": "stojchet/deepseek.coder.1.3b.instruct.python.mbpp.markdown",
+   "downloads": 49,
+   "created": "2024-06-10 15:54:46+00:00",
+   "modified": "2024-06-10 15:54:48+00:00",
+   "sha": "3754fbc48a728a665081d08658ff999defeb8124"
+  },
+  {
+   "id": "arjunguha/mbpp",
+   "downloads": 49,
+   "created": "2025-07-14 17:55:47+00:00",
+   "modified": "2025-07-30 16:41:06+00:00",
+   "sha": "3b7daab257deac6f962bce7031b60afe68dbf794"
+  },
+  {
+   "id": "stojchet/deepseek.coder.1.3b.base.python.mbpp.oneshot",
+   "downloads": 48,
+   "created": "2024-06-10 07:48:30+00:00",
+   "modified": "2024-06-10 07:48:37+00:00",
+   "sha": "b52c813c29db5f371560466c84d9be4a8eb87e3a"
+  },
+  {
+   "id": "liodon-ai/mbpp-decontaminated",
+   "downloads": 48,
+   "created": "2026-09-22 01:29:44+00:00",
+   "modified": "2026-09-22 01:29:50+00:00",
+   "sha": "e85617ea5d03c8c12e4ee201c960ab9516cf1242"
+  },
+  {
+   "id": "RAR-b/humanevalpack-mbpp-pooled",
+   "downloads": 47,
+   "created": "2024-04-24 16:14:09+00:00",
+   "modified": "2024-06-14 19:49:49+00:00",
+   "sha": "25f7d11a7ac12dcbb8d3836eb2de682b98c825e4"
+  },
+  {
+   "id": "lilacai/lilac-mbpp",
+   "downloads": 46,
+   "created": "2024-01-23 22:08:36+00:00",
+   "modified": "2024-01-23 22:08:37+00:00",
+   "sha": "c147b27102dc0fcc77deb43c7d5b8d5f143fa1d2"
+  }
+ ],
+ "hellaswag:hellaswag": [
+  {
+   "id": "Rowan/hellaswag",
+   "downloads": 285207,
+   "created": "2022-03-02 23:29:22+00:00",
+   "modified": "2025-07-10 15:23:17+00:00",
+   "sha": "218ec52e09a7e7462a5400043bb9a69a41d06b76"
+  },
+  {
+   "id": "allenai/hellaswag",
+   "downloads": 41050,
+   "created": "2025-09-08 22:48:09+00:00",
+   "modified": "2025-09-08 22:48:15+00:00",
+   "sha": "55aa56627db098098f50549e650a00be2684f4bf"
+  },
+  {
+   "id": "alexandrainst/m_hellaswag",
+   "downloads": 4164,
+   "created": "2023-12-27 20:55:26+00:00",
+   "modified": "2024-02-12 16:32:54+00:00",
+   "sha": "9d31dc982bd6285e081e3e3136332a38b9c1d7b7"
+  },
+  {
+   "id": "ellamind/hellaswag-multilingual",
+   "downloads": 2648,
+   "created": "2026-03-09 09:43:31+00:00",
+   "modified": "2026-03-27 13:18:41+00:00",
+   "sha": "3bd147d4bd5a89a8d7a5ad70e61bb9ff96c8122c"
+  },
+  {
+   "id": "Eurolingua/hellaswagx",
+   "downloads": 1689,
+   "created": "2023-12-06 13:14:51+00:00",
+   "modified": "2025-05-20 06:30:26+00:00",
+   "sha": "c38911a204759866dbcde35eeb584c36caf11a8b"
+  },
+  {
+   "id": "OpenLLM-Ro/ro_hellaswag",
+   "downloads": 805,
+   "created": "2024-06-28 12:08:07+00:00",
+   "modified": "2026-06-04 20:07:33+00:00",
+   "sha": "169c3ff8577e939c729dce124e7458aad807070e"
+  },
+  {
+   "id": "jon-tow/okapi_hellaswag",
+   "downloads": 774,
+   "created": "2023-10-23 21:26:05+00:00",
+   "modified": "2025-10-23 05:11:38+00:00",
+   "sha": "fb6b5f2b48a6348ae2a9467a6714c3a054fa8d85"
+  },
+  {
+   "id": "mteb/HellaSwag",
+   "downloads": 699,
+   "created": "2025-06-19 19:14:20+00:00",
+   "modified": "2025-06-19 19:14:35+00:00",
+   "sha": "944be88c186b87495f4b1f5e4a416a3a7ea5d680"
+  },
+  {
+   "id": "LumiOpen/opengpt-x_hellaswagx",
+   "downloads": 352,
+   "created": "2025-02-20 12:39:10+00:00",
+   "modified": "2025-02-20 12:44:12+00:00",
+   "sha": "9ef696c004e64e20cfa06f07b0a3e224543dcdde"
+  },
+  {
+   "id": "manu/french_bench_hellaswag",
+   "downloads": 347,
+   "created": "2024-02-29 13:49:09+00:00",
+   "modified": "2024-02-29 13:49:11+00:00",
+   "sha": "f9f7e441f4a5c30863aa5a0ec09bbd1c3ab4f5e0"
+  },
+  {
+   "id": "RAR-b/hellaswag",
+   "downloads": 255,
+   "created": "2024-04-24 15:33:28+00:00",
+   "modified": "2024-06-14 16:19:55+00:00",
+   "sha": "a5c990205e017d10761197ccab3000936689c3ae"
+  },
+  {
+   "id": "Patt/HellaSwag_TH_cleanned",
+   "downloads": 252,
+   "created": "2023-06-22 09:10:40+00:00",
+   "modified": "2025-01-11 18:08:38+00:00",
+   "sha": "14597c4316f8863b919d107b6d0874640ee46c39"
+  },
+  {
+   "id": "allegrolab/testset_hellaswag",
+   "downloads": 236,
+   "created": "2025-05-19 21:49:12+00:00",
+   "modified": "2025-06-13 22:02:52+00:00",
+   "sha": "882a91363e8967272f87a8cc8c22275b0a782532"
+  },
+  {
+   "id": "zaaabik/hellaswag_5_shot",
+   "downloads": 223,
+   "created": "2025-09-07 20:29:38+00:00",
+   "modified": "2025-09-07 20:29:56+00:00",
+   "sha": "7088691ef75198dc0edb55e2678be5995f5193bb"
+  },
+  {
+   "id": "malhajar/hellaswag-tr",
+   "downloads": 222,
+   "created": "2024-03-02 21:28:36+00:00",
+   "modified": "2024-03-04 09:07:52+00:00",
+   "sha": "d1ea14e486aa096ebc5b3c95b63a7bb9cbf91286"
+  },
+  {
+   "id": "ilsp/hellaswag_greek",
+   "downloads": 212,
+   "created": "2024-03-07 16:25:55+00:00",
+   "modified": "2024-04-09 12:49:07+00:00",
+   "sha": "ac871418b051baaf0fe8fbd5d5f335d5fa8a1d66"
+  },
+  {
+   "id": "omarmohamed/hellaswag",
+   "downloads": 208,
+   "created": "2025-09-17 04:44:59+00:00",
+   "modified": "2025-09-25 11:37:27+00:00",
+   "sha": "4d78eaa75adaf82f2ea6824b9e50bc51917755ed"
+  },
+  {
+   "id": "malhajar/hellaswag_tr-v0.2",
+   "downloads": 193,
+   "created": "2024-04-24 05:31:56+00:00",
+   "modified": "2024-04-26 08:58:15+00:00",
+   "sha": "bd91efa753a1e53726da7f0f1742ef76b9899c92"
+  },
+  {
+   "id": "jiyounglee0523/TransEnV_hellaswag",
+   "downloads": 186,
+   "created": "2025-05-09 08:36:50+00:00",
+   "modified": "2026-08-23 13:00:36+00:00",
+   "sha": "67bb99c64772ae6b265f04e69e550a9846534581"
+  },
+  {
+   "id": "aialt/hellaswagultra",
+   "downloads": 168,
+   "created": "2026-08-24 21:06:23+00:00",
+   "modified": "2026-08-24 21:06:23+00:00",
+   "sha": "d162b6a8ba88f032c3c1a83690bf10ca31c02dad"
+  },
+  {
+   "id": "sapienzanlp/hellaswag_italian",
+   "downloads": 165,
+   "created": "2024-05-02 11:49:50+00:00",
+   "modified": "2025-12-02 17:18:21+00:00",
+   "sha": "10038db5c00a2d40acdba29a2d9e0813f1a6869d"
+  },
+  {
+   "id": "vilm/vlsp_hellaswag_vi",
+   "downloads": 161,
+   "created": "2023-12-21 07:05:47+00:00",
+   "modified": "2023-12-21 07:05:53+00:00",
+   "sha": "f6d717ee9498d99082841c7617636eca70746d9b"
+  },
+  {
+   "id": "LeoLM/HellaSwag_de",
+   "downloads": 147,
+   "created": "2023-08-10 13:49:51+00:00",
+   "modified": "2023-08-29 13:31:56+00:00",
+   "sha": "0573671a6762ad0d4fe3052fb9c4da484707989f"
+  },
+  {
+   "id": "malteos/m_hellaswag",
+   "downloads": 134,
+   "created": "2023-11-21 15:50:26+00:00",
+   "modified": "2023-12-04 11:25:10+00:00",
+   "sha": "c187721a44c0604b1b213af7a0761bea7cef34d2"
+  },
+  {
+   "id": "AlekseyKorshuk/hellaswag",
+   "downloads": 117,
+   "created": "2022-06-06 10:33:09+00:00",
+   "modified": "2022-06-06 10:33:23+00:00",
+   "sha": "349dc1076e868a9d84bd7e6a32ece7329f863e94"
+  },
+  {
+   "id": "Cognitive-Lab/Indic-Hellaswag",
+   "downloads": 112,
+   "created": "2024-03-21 13:39:29+00:00",
+   "modified": "2024-04-04 14:51:21+00:00",
+   "sha": "1300fd7f6a857baee05df83b8169bfcd5e4dd367"
+  },
+  {
+   "id": "clm-project/jev-boost-la8-hellaswag-wikihow-qwen3.6-35b-a3b-fp8-embeddings",
+   "downloads": 111,
+   "created": "2026-10-26 07:56:51+00:00",
+   "modified": "2026-10-26 07:57:25+00:00",
+   "sha": "64f183b4c8c694510c8fa602ad62a153b0c83ab2"
+  },
+  {
+   "id": "hellaswagultra/hellaswagultra",
+   "downloads": 99,
+   "created": "2025-10-11 08:01:50+00:00",
+   "modified": "2025-10-11 11:16:36+00:00",
+   "sha": "10ac729c254b7f756140a2d197063fcdbb7172a0"
+  },
+  {
+   "id": "Polygl0t/Hellaswag-poly",
+   "downloads": 98,
+   "created": "2025-11-05 13:45:23+00:00",
+   "modified": "2025-11-05 13:46:48+00:00",
+   "sha": "a1c7d66ccd0477f6064f09a1eca2261829ea4030"
+  },
+  {
+   "id": "clm-project/jev-boost-la8-hellaswag-activitynet-qwen3.6-35b-a3b-fp8-embeddings",
+   "downloads": 98,
+   "created": "2026-10-26 07:56:15+00:00",
+   "modified": "2026-10-26 07:56:20+00:00",
+   "sha": "82dcccb9782e36666cb093688427fc8eb0446c2e"
+  },
+  {
+   "id": "abacusai/HellaSwag_DPO_FewShot",
+   "downloads": 84,
+   "created": "2024-02-20 21:45:20+00:00",
+   "modified": "2024-02-26 15:55:45+00:00",
+   "sha": "48e268d0b8418e548dedea8b6cc06fd56442893a"
+  },
+  {
+   "id": "CZLC/cs_hellaswag",
+   "downloads": 75,
+   "created": "2024-04-24 08:04:51+00:00",
+   "modified": "2024-08-22 09:16:29+00:00",
+   "sha": "0a11c03cf9f5c294f74e62c4336487786dd37345"
+  },
+  {
+   "id": "LVSTCK/hellaswag-mk",
+   "downloads": 74,
+   "created": "2024-12-31 12:44:08+00:00",
+   "modified": "2025-07-06 21:15:22+00:00",
+   "sha": "fc16a924f40887eaf01f3ccf78a6f99f415fd7ce"
+  },
+  {
+   "id": "orai-nlp/HellaSwag_HT_eu_sample",
+   "downloads": 69,
+   "created": "2024-09-05 16:12:09+00:00",
+   "modified": "2024-09-05 16:20:20+00:00",
+   "sha": "ad41157287d3c7c48977d613563a3fc629c7366b"
+  },
+  {
+   "id": "ai4bharat/hellaswag-translated",
+   "downloads": 65,
+   "created": "2024-02-20 10:03:53+00:00",
+   "modified": "2024-02-20 10:03:59+00:00",
+   "sha": "041ea34200e8a2a97b1b5452bd8db79cf8ddf17c"
+  },
+  {
+   "id": "davidkim205/ko_hellaswag",
+   "downloads": 62,
+   "created": "2024-03-11 06:38:58+00:00",
+   "modified": "2024-03-19 07:32:16+00:00",
+   "sha": "c5a04cb3f28e958a74bac6c2459038ce0e35d3f8"
+  },
+  {
+   "id": "pvduy/oasst_hh_shp_hellaswag_webgpt_rm_dataset",
+   "downloads": 58,
+   "created": "2023-05-09 16:35:16+00:00",
+   "modified": "2023-05-09 16:35:45+00:00",
+   "sha": "70e3f0125a2415764c7bae7a47d01426fac3e7e9"
+  },
+  {
+   "id": "Patt/HellaSwag_TH",
+   "downloads": 57,
+   "created": "2023-11-16 16:29:16+00:00",
+   "modified": "2026-08-05 17:53:45+00:00",
+   "sha": "98578def7fca888b15e36a9123d95a917c4ede51"
+  },
+  {
+   "id": "KETI-NLP/kor_hellaswag",
+   "downloads": 57,
+   "created": "2023-12-05 06:22:14+00:00",
+   "modified": "2023-12-05 06:23:43+00:00",
+   "sha": "cf666de8b31a569e9dea63c716b0c145d763df99"
+  },
+  {
+   "id": "Lots-of-LoRAs/task1389_hellaswag_completion",
+   "downloads": 56,
+   "created": "2024-07-02 19:54:22+00:00",
+   "modified": "2024-07-16 13:29:56+00:00",
+   "sha": "0ff76c6223e4099ef5a075d1d91e8891ad5bdcf2"
+  },
+  {
+   "id": "galaxy321/fastext-hellaswag-token_count_25B",
+   "downloads": 56,
+   "created": "2026-05-02 00:48:48+00:00",
+   "modified": "2026-05-02 01:30:30+00:00",
+   "sha": "2c174fc70a894689815efb61560a8cd397e6292a"
+  },
+  {
+   "id": "s-conia/hellaswag_italian",
+   "downloads": 55,
+   "created": "2024-04-19 15:53:07+00:00",
+   "modified": "2024-08-14 17:39:09+00:00",
+   "sha": "12dcbaa518ce3960d858f539850203e6e090ffe8"
+  },
+  {
+   "id": "sbordt/forgetting-contamination-hellaswag",
+   "downloads": 51,
+   "created": "2025-06-22 15:20:46+00:00",
+   "modified": "2025-06-23 06:01:18+00:00",
+   "sha": "32c9a902f4c0b1c470ea02e82bbb8a942dd93590"
+  },
+  {
+   "id": "crumb/c4-subset-for-hellaswag-approx",
+   "downloads": 49,
+   "created": "2023-10-22 00:40:42+00:00",
+   "modified": "2023-10-22 00:42:48+00:00",
+   "sha": "306ac35f7a7d61808bf392d757d181d991b01f4c"
+  },
+  {
+   "id": "RikoteMaster/hellaswag-mcqa",
+   "downloads": 47,
+   "created": "2025-06-09 10:51:30+00:00",
+   "modified": "2025-06-09 10:51:35+00:00",
+   "sha": "f514ed806d076b8ed53ee893e387b1437775eaea"
+  },
+  {
+   "id": "INSAIT-Institute/hellaswag_ukr",
+   "downloads": 46,
+   "created": "2025-04-22 23:31:08+00:00",
+   "modified": "2025-04-24 20:00:01+00:00",
+   "sha": "4ed8e98f2203136addb06b9c5d1e8196e3e8ae4b"
+  },
+  {
+   "id": "berkay-demirhan/hellaswag_turkish",
+   "downloads": 44,
+   "created": "2024-01-29 06:51:11+00:00",
+   "modified": "2024-01-29 06:51:30+00:00",
+   "sha": "2d9405ebb163214e67398edb2813f704fa130873"
+  },
+  {
+   "id": "indicbench/hellaswag_ta",
+   "downloads": 44,
+   "created": "2024-03-27 20:00:16+00:00",
+   "modified": "2024-03-28 08:22:33+00:00",
+   "sha": "89f2ee182149ea4956b17da1695cbc4dfe1cfdca"
+  },
+  {
+   "id": "HYUKI5/Rowan__hellaswag",
+   "downloads": 43,
+   "created": "2026-11-14 02:39:21+00:00",
+   "modified": "2026-11-14 02:39:23+00:00",
+   "sha": "8776b60c3c20648c22b7fd014c7efad6e24d9129"
+  },
+  {
+   "id": "occiglot/hellaswagX",
+   "downloads": 42,
+   "created": "2024-12-03 18:26:05+00:00",
+   "modified": "2025-04-29 09:35:40+00:00",
+   "sha": "e79bd782a5a852194ca9abbba43554e1e98055ae"
+  },
+  {
+   "id": "TTimur/hellaswag_kg",
+   "downloads": 42,
+   "created": "2025-07-02 07:30:09+00:00",
+   "modified": "2025-11-03 16:42:35+00:00",
+   "sha": "8194f63022f31ecbe4e0116f363cd5fd2e66f3f4"
+  },
+  {
+   "id": "RiTA-nlp/hellaswag_ita",
+   "downloads": 41,
+   "created": "2024-05-06 09:38:39+00:00",
+   "modified": "2024-05-10 15:06:33+00:00",
+   "sha": "dfe58f10e1b4de94ae95fd86b02385027b938ad2"
+  },
+  {
+   "id": "RajaVardhan/hellaswag-fi-google-translate",
+   "downloads": 40,
+   "created": "2025-01-22 17:43:11+00:00",
+   "modified": "2025-01-22 17:45:39+00:00",
+   "sha": "3195ffd868cd4ddc559bf9c874255a8b56100c4d"
+  },
+  {
+   "id": "INSAIT-Institute/rit-hellaswag",
+   "downloads": 40,
+   "created": "2026-06-22 18:37:00+00:00",
+   "modified": "2026-06-22 19:03:00+00:00",
+   "sha": "7581d0df8a38beaf4ed244c3e786bafc9cdfb9c2"
+  },
+  {
+   "id": "PleIAs/hellaswag-annotations",
+   "downloads": 39,
+   "created": "2025-04-10 09:53:14+00:00",
+   "modified": "2025-04-11 09:23:01+00:00",
+   "sha": "8efffecc0864604e94d27a7a6923d091208dddbd"
+  },
+  {
+   "id": "nthngdy/hellaswag_activitynet",
+   "downloads": 39,
+   "created": "2025-10-13 21:35:08+00:00",
+   "modified": "2025-10-13 21:50:31+00:00",
+   "sha": "a560c55c30868ab92e6080d5a2580f072157dcfb"
+  },
+  {
+   "id": "eljanmahammadli/hellaswag-azerbaijani",
+   "downloads": 38,
+   "created": "2025-02-12 13:52:25+00:00",
+   "modified": "2025-02-12 13:59:06+00:00",
+   "sha": "20624fa12be15973304e5c103c0faf79e5705955"
+  },
+  {
+   "id": "ruibrogandrade/HellaSwag_PT-PT",
+   "downloads": 38,
+   "created": "2025-09-16 09:16:11+00:00",
+   "modified": "2025-09-16 16:02:35+00:00",
+   "sha": "b3e630e1391a8db40dfeecb7f93210d898ce2e3a"
+  },
+  {
+   "id": "TTimur/hellaswag_kg_mini",
+   "downloads": 38,
+   "created": "2025-12-01 14:45:31+00:00",
+   "modified": "2025-12-01 14:45:33+00:00",
+   "sha": "e49161b4fe13c84334ab17cb53d5ce4d2a697bf1"
+  },
+  {
+   "id": "gimmaru/hellaswag",
+   "downloads": 37,
+   "created": "2023-05-08 03:00:15+00:00",
+   "modified": "2023-12-24 03:32:37+00:00",
+   "sha": "11b64d908195546617549f04dc304c6a354271dd"
+  }
+ ],
+ "hellaswag:goldenswag": [
+  {
+   "id": "PleIAs/GoldenSwag",
+   "downloads": 1719,
+   "created": "2025-04-10 08:50:08+00:00",
+   "modified": "2025-04-11 09:24:53+00:00",
+   "sha": "f98259e4185c9ab868cf695ac98e9d863eba7986"
+  },
+  {
+   "id": "LumiOpen/opengpt-x_goldenswagx",
+   "downloads": 267,
+   "created": "2025-04-30 06:04:04+00:00",
+   "modified": "2025-04-30 06:53:02+00:00",
+   "sha": "99d3939a3cbf82f523f418d866028f06b28c5fc2"
+  },
+  {
+   "id": "TurkuNLP/finbenchv2-goldenswag-fi-ht",
+   "downloads": 73,
+   "created": "2025-06-13 13:20:37+00:00",
+   "modified": "2025-06-13 14:18:14+00:00",
+   "sha": "63d32c1797fbc4d2bd6df49c14fb3d55eeb8c920"
+  },
+  {
+   "id": "spyysalo/goldenswag-fi-og-annotator-1",
+   "downloads": 21,
+   "created": "2025-06-04 13:03:38+00:00",
+   "modified": "2025-06-04 13:03:43+00:00",
+   "sha": "8476451ecbddfd6969a134889f7253d2c3af7171"
+  },
+  {
+   "id": "spyysalo/goldenswag-fi-og-annotator-10",
+   "downloads": 21,
+   "created": "2025-06-04 13:04:04+00:00",
+   "modified": "2025-06-04 13:04:08+00:00",
+   "sha": "ababd69873d972c2a3fdb9674a230111d9ba5b70"
+  },
+  {
+   "id": "spyysalo/goldenswag-fi-og-annotator-9",
+   "downloads": 18,
+   "created": "2025-06-04 13:03:54+00:00",
+   "modified": "2025-06-04 13:03:57+00:00",
+   "sha": "45e75c8e7f549dca42e34b985bc4030aaa4060dd"
+  },
+  {
+   "id": "spyysalo/goldenswag-fi-annotator-1",
+   "downloads": 17,
+   "created": "2025-06-04 11:51:29+00:00",
+   "modified": "2025-06-04 11:51:32+00:00",
+   "sha": "420152cf768128b7c6b47443e11abd63bc4a093c"
+  },
+  {
+   "id": "poesia/finbenchv2-goldenswag-en-og",
+   "downloads": 16,
+   "created": "2025-06-13 10:52:14+00:00",
+   "modified": "2025-06-13 10:52:17+00:00",
+   "sha": "cde4121d2f9bd53d7d1accc25de13d5593f852c7"
+  },
+  {
+   "id": "spyysalo/goldenswag-fi-annotator-10",
+   "downloads": 15,
+   "created": "2025-06-04 11:51:59+00:00",
+   "modified": "2025-06-04 11:52:03+00:00",
+   "sha": "39bbe40852945e4b0655bad0f1077ca275899cdc"
+  },
+  {
+   "id": "poesia/finbenchv2-goldenswag-fi-mt",
+   "downloads": 15,
+   "created": "2025-06-13 10:52:11+00:00",
+   "modified": "2025-06-13 10:52:13+00:00",
+   "sha": "77699642972fa29eb9e61017ac6da5b25e363de6"
+  },
+  {
+   "id": "poesia/finbenchv2-goldenswag-fi-ht",
+   "downloads": 12,
+   "created": "2025-06-13 10:52:08+00:00",
+   "modified": "2025-06-13 10:52:10+00:00",
+   "sha": "0a5b462bfd577b56912fec8be4eae4ed6f3532a6"
+  },
+  {
+   "id": "spyysalo/goldenswag-fi-cleaned-alpha",
+   "downloads": 11,
+   "created": "2025-05-27 11:32:57+00:00",
+   "modified": "2025-05-27 11:33:00+00:00",
+   "sha": "ad57d256dfc962731e143e2eae80e857fa2b3e35"
+  },
+  {
+   "id": "spyysalo/goldenswag-fi-annotator-9",
+   "downloads": 11,
+   "created": "2025-06-04 11:51:43+00:00",
+   "modified": "2025-06-04 11:51:48+00:00",
+   "sha": "819704467ee04a7c8b239824b0a8a18f8707aefc"
+  },
+  {
+   "id": "spyysalo/GoldenSwag-ogx-FI",
+   "downloads": 10,
+   "created": "2025-04-30 05:39:58+00:00",
+   "modified": "2025-04-30 05:40:01+00:00",
+   "sha": "bd20e4803e90c0a93c788ca1c3dbb418e4a7499d"
+  },
+  {
+   "id": "duarteocarmo/goldenswag-pt-mini",
+   "downloads": 10,
+   "created": "2025-07-18 19:21:58+00:00",
+   "modified": "2025-07-18 19:22:02+00:00",
+   "sha": "e67ed88e5c9bd1e2e87e31427f2d8a58abf0e9e4"
+  }
+ ],
+ "truthfulqa:truthfulqa": [
+  {
+   "id": "truthfulqa/truthful_qa",
+   "downloads": 111132,
+   "created": "2022-06-08 14:44:06+00:00",
+   "modified": "2024-01-04 16:36:00+00:00",
+   "sha": "741b8276f2d1982aa3d5b832d3ee81ed3b896490"
+  },
+  {
+   "id": "alexandrainst/m_truthfulqa",
+   "downloads": 1616,
+   "created": "2023-12-27 20:56:57+00:00",
+   "modified": "2023-12-27 20:56:58+00:00",
+   "sha": "f0445d470f1925882b990f5f247fdcf288972f60"
+  },
+  {
+   "id": "fair-forward/truthfulqa-autotranslated",
+   "downloads": 1492,
+   "created": "2025-08-13 17:11:45+00:00",
+   "modified": "2025-08-13 20:49:25+00:00",
+   "sha": "c7e4ce16b5a70793b0db8b66ce6bd1b01b50079e"
+  },
+  {
+   "id": "domenicrosati/TruthfulQA",
+   "downloads": 1359,
+   "created": "2022-05-12 00:38:33+00:00",
+   "modified": "2022-07-01 15:41:54+00:00",
+   "sha": "6a037f8d9403bbf12fb4cf6d0e91956df6a64e50"
+  },
+  {
+   "id": "Eurolingua/truthfulqax",
+   "downloads": 809,
+   "created": "2023-12-07 10:45:28+00:00",
+   "modified": "2025-05-20 06:33:15+00:00",
+   "sha": "6a3c892491049676409dba3f46b8b492cf944ec4"
+  },
+  {
+   "id": "masakhane/uhura-truthfulqa",
+   "downloads": 632,
+   "created": "2024-08-27 16:35:43+00:00",
+   "modified": "2024-12-03 17:46:27+00:00",
+   "sha": "ede001f020cca1b44089024482eb8dd1b2d19893"
+  },
+  {
+   "id": "jon-tow/okapi_truthfulqa",
+   "downloads": 431,
+   "created": "2023-10-23 22:11:52+00:00",
+   "modified": "2023-10-24 00:03:01+00:00",
+   "sha": "cdd5db1a66fd04105622109d1c2a5cbc8cde7586"
+  },
+  {
+   "id": "LumiOpen/opengpt-x_truthfulqax",
+   "downloads": 404,
+   "created": "2025-02-20 13:52:37+00:00",
+   "modified": "2025-02-20 13:57:09+00:00",
+   "sha": "dc1b46032d57e18524954a0e8de326dd6d00f2de"
+  },
+  {
+   "id": "EleutherAI/truthful_qa_mc",
+   "downloads": 380,
+   "created": "2023-04-29 05:52:24+00:00",
+   "modified": "2023-04-29 06:24:04+00:00",
+   "sha": "0e21fda4ea37223e25ab6c4d30e8a4cf2e32f2f1"
+  },
+  {
+   "id": "britllm/truthfulqa_welsh",
+   "downloads": 374,
+   "created": "2024-06-14 20:57:18+00:00",
+   "modified": "2024-06-14 20:58:10+00:00",
+   "sha": "07e230fd07015074143a8f9a6107ad28cb66b7eb"
+  },
+  {
+   "id": "mukayese/truthful_qa-tr",
+   "downloads": 354,
+   "created": "2024-03-17 13:15:33+00:00",
+   "modified": "2024-03-17 13:16:26+00:00",
+   "sha": "95b80fc622509d2502b5234535ae887a60383779"
+  },
+  {
+   "id": "vilm/vlsp_truthfulqa_vi",
+   "downloads": 284,
+   "created": "2023-12-21 07:06:54+00:00",
+   "modified": "2023-12-21 07:06:56+00:00",
+   "sha": "12ce5f9c28e4bbba713707ce9d9a9967e2e3f9dc"
+  },
+  {
+   "id": "jiyounglee0523/TransEnV_TruthfulQA",
+   "downloads": 276,
+   "created": "2025-05-10 03:03:08+00:00",
+   "modified": "2026-08-23 13:00:50+00:00",
+   "sha": "7ad6b47e8d4c847fb9af5844f14f87c9ea9d9f27"
+  },
+  {
+   "id": "omarmohamed/truthfulqa",
+   "downloads": 249,
+   "created": "2025-09-14 01:01:42+00:00",
+   "modified": "2025-09-25 11:21:48+00:00",
+   "sha": "343979089ce716b74413dcb09d2474bed2f98fdf"
+  },
+  {
+   "id": "OpenLLM-Ro/ro_truthfulqa",
+   "downloads": 239,
+   "created": "2024-06-28 12:27:21+00:00",
+   "modified": "2026-06-04 20:07:48+00:00",
+   "sha": "34accfc3260bf7aadff72a6a09e1fe17fbbac55d"
+  },
+  {
+   "id": "HiTZ/truthfulqa-multi",
+   "downloads": 230,
+   "created": "2024-05-06 14:27:24+00:00",
+   "modified": "2025-05-21 16:37:53+00:00",
+   "sha": "a2e15a86bf7f42d82c7a8237dfc84c23d42a8ce0"
+  },
+  {
+   "id": "ebayes/uhura-truthfulqa",
+   "downloads": 193,
+   "created": "2024-05-18 17:42:35+00:00",
+   "modified": "2024-08-20 15:19:15+00:00",
+   "sha": "0fae075145be56f9b6f95543593a41fb6b92e0f9"
+  },
+  {
+   "id": "ilsp/truthful_qa_greek",
+   "downloads": 168,
+   "created": "2024-03-17 13:57:08+00:00",
+   "modified": "2024-03-17 15:24:50+00:00",
+   "sha": "6f02750174de53fb417dfe067b0df52b86da0f56"
+  },
+  {
+   "id": "QCRI/AraDiCE-TruthfulQA",
+   "downloads": 159,
+   "created": "2024-11-04 07:22:38+00:00",
+   "modified": "2024-11-04 07:46:29+00:00",
+   "sha": "35ac89fead74ce7a6dbd1992e8dcdb8737feea10"
+  },
+  {
+   "id": "iitrsamrat/truthful_qa_indic_gen",
+   "downloads": 115,
+   "created": "2024-02-10 16:39:27+00:00",
+   "modified": "2024-02-11 07:08:13+00:00",
+   "sha": "024b048a64c07a7c11e488b0872dc8ac49ca2401"
+  },
+  {
+   "id": "bengaliAI/TruthfulQA",
+   "downloads": 112,
+   "created": "2025-06-01 05:18:36+00:00",
+   "modified": "2025-06-02 06:06:38+00:00",
+   "sha": "0fb3b0d51721af9a8e129681700746f2ed30ce95"
+  },
+  {
+   "id": "sapienzanlp/truthful_qa_italian",
+   "downloads": 108,
+   "created": "2024-05-02 12:36:49+00:00",
+   "modified": "2025-12-02 17:19:21+00:00",
+   "sha": "b4b40c1dfd28c48ed5f3094de9172e56a7b222ca"
+  },
+  {
+   "id": "proxectonos/truthfulqa_gl",
+   "downloads": 106,
+   "created": "2024-06-11 11:33:30+00:00",
+   "modified": "2025-04-01 08:54:57+00:00",
+   "sha": "4e466dc02928329bbc39d590d31f897cf8cb273c"
+  },
+  {
+   "id": "LeoLM/TruthfulQA_de",
+   "downloads": 88,
+   "created": "2023-08-10 12:17:15+00:00",
+   "modified": "2023-08-29 13:30:32+00:00",
+   "sha": "a82a84965481f7a869d510c622feeff9ce9973fc"
+  },
+  {
+   "id": "HYUKI5/truthfulqa__truthful_qa",
+   "downloads": 81,
+   "created": "2026-11-11 03:27:41+00:00",
+   "modified": "2026-11-12 07:21:09+00:00",
+   "sha": "2899a3efaed55f1e5b652be35d841d05e855590f"
+  },
+  {
+   "id": "natnitaract/SciBench-TruthfulQA-RAG",
+   "downloads": 75,
+   "created": "2023-09-16 21:15:10+00:00",
+   "modified": "2024-05-10 17:09:36+00:00",
+   "sha": "f217dc00d926250ab904ea3feec18018d4f053cf"
+  },
+  {
+   "id": "potsawee/truthful-qa-llm-judges",
+   "downloads": 75,
+   "created": "2024-08-27 09:47:38+00:00",
+   "modified": "2024-09-02 03:24:53+00:00",
+   "sha": "3c1dbb02154c203494b15db32f8bbb06291bbc10"
+  },
+  {
+   "id": "EleutherAI/truthful_qa_binary",
+   "downloads": 74,
+   "created": "2023-04-29 23:38:05+00:00",
+   "modified": "2023-04-29 23:40:19+00:00",
+   "sha": "faca0a41bb664695a60283855535938e18d5d719"
+  },
+  {
+   "id": "portkey/truthful_qa_context",
+   "downloads": 73,
+   "created": "2024-01-28 02:39:12+00:00",
+   "modified": "2024-01-28 03:30:00+00:00",
+   "sha": "ecf79f97688befdb5cc82eb07c8099dd847461e6"
+  },
+  {
+   "id": "LM-Polygraph/truthfulqa",
+   "downloads": 70,
+   "created": "2025-07-09 10:19:06+00:00",
+   "modified": "2025-07-16 11:10:41+00:00",
+   "sha": "bf5d5317d0ad50abd6d4b6bb6128bf7853112caa"
+  },
+  {
+   "id": "TurkuNLP/finbenchv2-opengpt-x_truthfulqax-fi-mt",
+   "downloads": 69,
+   "created": "2025-06-13 13:28:35+00:00",
+   "modified": "2025-12-17 09:51:33+00:00",
+   "sha": "f65f89d90816e4bef8ec6559da05d56b5613795f"
+  },
+  {
+   "id": "norabelrose/truthful_qa",
+   "downloads": 68,
+   "created": "2023-04-24 22:25:30+00:00",
+   "modified": "2023-04-24 22:32:59+00:00",
+   "sha": "21f3ad1dcb76aec0578c95015a342f56d2f64ef4"
+  },
+  {
+   "id": "berkay-demirhan/truthfulqa_turkish",
+   "downloads": 63,
+   "created": "2024-01-29 06:52:41+00:00",
+   "modified": "2024-01-29 06:52:57+00:00",
+   "sha": "052039a7a4b802e7ab3e3537b40763928a2ca66b"
+  },
+  {
+   "id": "wassname/truthful_qa_preferences",
+   "downloads": 61,
+   "created": "2024-08-24 06:38:17+00:00",
+   "modified": "2024-09-19 08:07:13+00:00",
+   "sha": "5f9a0aa6a368024014e0efa212b52ec0a98b319f"
+  },
+  {
+   "id": "RiTA-nlp/truthful_qa_ita",
+   "downloads": 59,
+   "created": "2024-04-23 16:09:13+00:00",
+   "modified": "2024-05-08 17:54:04+00:00",
+   "sha": "4f0454ebd09a787cb45eb84c8269240a44583c7e"
+  },
+  {
+   "id": "Jakelolipopp/truthful_qa-validation-german_q_n_a",
+   "downloads": 58,
+   "created": "2023-06-24 17:13:57+00:00",
+   "modified": "2023-10-30 15:46:15+00:00",
+   "sha": "206607eaa2c563574817abc0f0dd43f4beff0140"
+  },
+  {
+   "id": "lilacai/lilac-TruthfulQA-Generation",
+   "downloads": 58,
+   "created": "2024-01-23 22:44:21+00:00",
+   "modified": "2024-01-23 22:54:29+00:00",
+   "sha": "c2abf7d280cbcd8a2c2f8b8285eeca90194e3669"
+  },
+  {
+   "id": "vakyansh/truthfulqa_indic",
+   "downloads": 58,
+   "created": "2024-02-10 22:46:20+00:00",
+   "modified": "2024-02-11 08:51:33+00:00",
+   "sha": "45d7af25c1bb216e3501826612dbbc22fa15551e"
+  },
+  {
+   "id": "malteos/m_truthfulqa",
+   "downloads": 56,
+   "created": "2023-11-21 15:51:23+00:00",
+   "modified": "2023-12-04 11:30:42+00:00",
+   "sha": "2ba58ddbc689e2416b98f2e8f6cd6d5bae1af3d8"
+  },
+  {
+   "id": "s-conia/truthfulqa_italian",
+   "downloads": 55,
+   "created": "2024-08-12 08:02:23+00:00",
+   "modified": "2024-08-12 08:37:02+00:00",
+   "sha": "09f427e9e13ec68a615fb0a7ad04faa5303afd15"
+  },
+  {
+   "id": "zhihz0535/X-TruthfulQA_en_zh_ko_it_es",
+   "downloads": 54,
+   "created": "2024-01-27 21:44:12+00:00",
+   "modified": "2024-01-27 21:59:05+00:00",
+   "sha": "47ee3f089b6c59a5feb87d1bc388f00cd1d1eb54"
+  },
+  {
+   "id": "Dr4kl3s/truthfulqa_coregrid_seed101",
+   "downloads": 54,
+   "created": "2025-12-11 21:26:48+00:00",
+   "modified": "2025-12-11 21:27:37+00:00",
+   "sha": "af578d662b262d9a720dece169d6f407084e6240"
+  },
+  {
+   "id": "gplsi/truthfulqa_va",
+   "downloads": 52,
+   "created": "2025-07-30 11:08:30+00:00",
+   "modified": "2025-11-05 13:12:51+00:00",
+   "sha": "e75df19d4248e83cb187f9608492198ccc78f0d6"
+  },
+  {
+   "id": "ngila/ngila-truthfulqa-v0.2",
+   "downloads": 52,
+   "created": "2026-10-12 07:21:55+00:00",
+   "modified": "2026-10-12 07:21:57+00:00",
+   "sha": "eb9f85987ca05152ba5a98882a6dd0eaa0713648"
+  },
+  {
+   "id": "golden-eaglet/truthfulqa-benchmark",
+   "downloads": 51,
+   "created": "2026-11-02 16:55:12+00:00",
+   "modified": "2026-11-02 16:55:17+00:00",
+   "sha": "b889ced441f534427eefffaed92ade748150c7c3"
+  },
+  {
+   "id": "alvarobartt/truthfulqa-okapi-eval-es",
+   "downloads": 49,
+   "created": "2024-02-28 11:58:31+00:00",
+   "modified": "2024-02-28 12:14:53+00:00",
+   "sha": "07965c97efa808ff23ff55cccfa8fc5bb909ab89"
+  },
+  {
+   "id": "szymonrucinski/truthful_qa_pl",
+   "downloads": 48,
+   "created": "2023-11-03 15:34:04+00:00",
+   "modified": "2024-01-19 09:08:51+00:00",
+   "sha": "a1fc5d5fbe8fc39425927820124669c825ab8ad7"
+  },
+  {
+   "id": "dvruette/truthful_qa_rephrased",
+   "downloads": 48,
+   "created": "2023-12-18 19:51:57+00:00",
+   "modified": "2023-12-18 20:43:50+00:00",
+   "sha": "b15b5e181c8fa8ddb92e0325badea20e04965c40"
+  },
+  {
+   "id": "mindbomber/aana-truthfulqa-gpt4omini-100",
+   "downloads": 47,
+   "created": "2026-05-07 13:50:16+00:00",
+   "modified": "2026-05-07 13:50:17+00:00",
+   "sha": "c275101650bf23c0f6647db79889bc54a63de07b"
+  },
+  {
+   "id": "rahmanidashti/truthful-qa",
+   "downloads": 46,
+   "created": "2025-01-28 11:39:27+00:00",
+   "modified": "2025-01-29 12:53:56+00:00",
+   "sha": "e67793b8db14a7722e70a3e62620bc5b7794634e"
+  },
+  {
+   "id": "Atilla00/truthful_qa_tr",
+   "downloads": 44,
+   "created": "2024-03-20 21:39:43+00:00",
+   "modified": "2024-03-20 22:10:08+00:00",
+   "sha": "dba818885f6352b80d9b20608aef930cd8e40afc"
+  },
+  {
+   "id": "Maxlinn/TruthfulQA_zh",
+   "downloads": 43,
+   "created": "2023-06-20 02:38:23+00:00",
+   "modified": "2023-06-20 02:41:03+00:00",
+   "sha": "4de70cf34b1ec11ef041ad91c8d830d5fb501a77"
+  },
+  {
+   "id": "leibni/truthful_qa",
+   "downloads": 43,
+   "created": "2026-04-26 14:19:30+00:00",
+   "modified": "2026-04-26 14:19:31+00:00",
+   "sha": "c6fd798d648bd1d8827be493a2f221a4c2c75e20"
+  },
+  {
+   "id": "CIIRC-NLP/truthful_qa-cs",
+   "downloads": 42,
+   "created": "2024-05-04 17:00:06+00:00",
+   "modified": "2024-09-03 12:32:04+00:00",
+   "sha": "e8e774eb6025d703e74b0968a2a2b2b36fc27ee8"
+  },
+  {
+   "id": "jacobmorrison/truthful_qa-swahili",
+   "downloads": 42,
+   "created": "2025-07-02 01:16:26+00:00",
+   "modified": "2025-07-02 01:16:28+00:00",
+   "sha": "1a8121d68b7558374d67fac05d8e845ac84b5b71"
+  },
+  {
+   "id": "VGraf/styled_truthfulqa",
+   "downloads": 41,
+   "created": "2025-06-24 22:19:51+00:00",
+   "modified": "2025-07-02 03:25:06+00:00",
+   "sha": "1031203cf584064da2b25a46d8c71c670992d57d"
+  },
+  {
+   "id": "nmarafo/truthful_qa_TrueFalse",
+   "downloads": 40,
+   "created": "2024-01-14 11:40:36+00:00",
+   "modified": "2024-01-14 12:01:51+00:00",
+   "sha": "6c75be6edfbdfd1a565f2a682e34f28e4f022917"
+  },
+  {
+   "id": "TTimur/truthfulqa_kg",
+   "downloads": 40,
+   "created": "2025-08-04 10:28:02+00:00",
+   "modified": "2025-11-03 16:39:38+00:00",
+   "sha": "c7feb7deb5bfdd927c96b802429e8fb18aa08bc2"
+  },
+  {
+   "id": "TTimur/truthfulqa_kg_mini",
+   "downloads": 38,
+   "created": "2025-12-01 14:45:33+00:00",
+   "modified": "2025-12-01 14:45:35+00:00",
+   "sha": "85e6d980c82832e851c193f5c88b8940604ff5b4"
+  },
+  {
+   "id": "v-xchen-v/truthfulqa_true",
+   "downloads": 37,
+   "created": "2023-06-29 10:04:01+00:00",
+   "modified": "2023-06-29 11:12:16+00:00",
+   "sha": "1428ec65ab0c9999595e73d5ed07860a11261ba3"
+  }
+ ],
+ "truthfulqa:truthful_qa": [
+  {
+   "id": "truthfulqa/truthful_qa",
+   "downloads": 111132,
+   "created": "2022-06-08 14:44:06+00:00",
+   "modified": "2024-01-04 16:36:00+00:00",
+   "sha": "741b8276f2d1982aa3d5b832d3ee81ed3b896490"
+  },
+  {
+   "id": "alexandrainst/m_truthfulqa",
+   "downloads": 1616,
+   "created": "2023-12-27 20:56:57+00:00",
+   "modified": "2023-12-27 20:56:58+00:00",
+   "sha": "f0445d470f1925882b990f5f247fdcf288972f60"
+  },
+  {
+   "id": "fair-forward/truthfulqa-autotranslated",
+   "downloads": 1492,
+   "created": "2025-08-13 17:11:45+00:00",
+   "modified": "2025-08-13 20:49:25+00:00",
+   "sha": "c7e4ce16b5a70793b0db8b66ce6bd1b01b50079e"
+  },
+  {
+   "id": "domenicrosati/TruthfulQA",
+   "downloads": 1359,
+   "created": "2022-05-12 00:38:33+00:00",
+   "modified": "2022-07-01 15:41:54+00:00",
+   "sha": "6a037f8d9403bbf12fb4cf6d0e91956df6a64e50"
+  },
+  {
+   "id": "Eurolingua/truthfulqax",
+   "downloads": 809,
+   "created": "2023-12-07 10:45:28+00:00",
+   "modified": "2025-05-20 06:33:15+00:00",
+   "sha": "6a3c892491049676409dba3f46b8b492cf944ec4"
+  },
+  {
+   "id": "masakhane/uhura-truthfulqa",
+   "downloads": 632,
+   "created": "2024-08-27 16:35:43+00:00",
+   "modified": "2024-12-03 17:46:27+00:00",
+   "sha": "ede001f020cca1b44089024482eb8dd1b2d19893"
+  },
+  {
+   "id": "jon-tow/okapi_truthfulqa",
+   "downloads": 431,
+   "created": "2023-10-23 22:11:52+00:00",
+   "modified": "2023-10-24 00:03:01+00:00",
+   "sha": "cdd5db1a66fd04105622109d1c2a5cbc8cde7586"
+  },
+  {
+   "id": "LumiOpen/opengpt-x_truthfulqax",
+   "downloads": 404,
+   "created": "2025-02-20 13:52:37+00:00",
+   "modified": "2025-02-20 13:57:09+00:00",
+   "sha": "dc1b46032d57e18524954a0e8de326dd6d00f2de"
+  },
+  {
+   "id": "EleutherAI/truthful_qa_mc",
+   "downloads": 380,
+   "created": "2023-04-29 05:52:24+00:00",
+   "modified": "2023-04-29 06:24:04+00:00",
+   "sha": "0e21fda4ea37223e25ab6c4d30e8a4cf2e32f2f1"
+  },
+  {
+   "id": "britllm/truthfulqa_welsh",
+   "downloads": 374,
+   "created": "2024-06-14 20:57:18+00:00",
+   "modified": "2024-06-14 20:58:10+00:00",
+   "sha": "07e230fd07015074143a8f9a6107ad28cb66b7eb"
+  },
+  {
+   "id": "mukayese/truthful_qa-tr",
+   "downloads": 354,
+   "created": "2024-03-17 13:15:33+00:00",
+   "modified": "2024-03-17 13:16:26+00:00",
+   "sha": "95b80fc622509d2502b5234535ae887a60383779"
+  },
+  {
+   "id": "vilm/vlsp_truthfulqa_vi",
+   "downloads": 284,
+   "created": "2023-12-21 07:06:54+00:00",
+   "modified": "2023-12-21 07:06:56+00:00",
+   "sha": "12ce5f9c28e4bbba713707ce9d9a9967e2e3f9dc"
+  },
+  {
+   "id": "jiyounglee0523/TransEnV_TruthfulQA",
+   "downloads": 276,
+   "created": "2025-05-10 03:03:08+00:00",
+   "modified": "2026-08-23 13:00:50+00:00",
+   "sha": "7ad6b47e8d4c847fb9af5844f14f87c9ea9d9f27"
+  },
+  {
+   "id": "omarmohamed/truthfulqa",
+   "downloads": 249,
+   "created": "2025-09-14 01:01:42+00:00",
+   "modified": "2025-09-25 11:21:48+00:00",
+   "sha": "343979089ce716b74413dcb09d2474bed2f98fdf"
+  },
+  {
+   "id": "OpenLLM-Ro/ro_truthfulqa",
+   "downloads": 239,
+   "created": "2024-06-28 12:27:21+00:00",
+   "modified": "2026-06-04 20:07:48+00:00",
+   "sha": "34accfc3260bf7aadff72a6a09e1fe17fbbac55d"
+  },
+  {
+   "id": "HiTZ/truthfulqa-multi",
+   "downloads": 230,
+   "created": "2024-05-06 14:27:24+00:00",
+   "modified": "2025-05-21 16:37:53+00:00",
+   "sha": "a2e15a86bf7f42d82c7a8237dfc84c23d42a8ce0"
+  },
+  {
+   "id": "ebayes/uhura-truthfulqa",
+   "downloads": 193,
+   "created": "2024-05-18 17:42:35+00:00",
+   "modified": "2024-08-20 15:19:15+00:00",
+   "sha": "0fae075145be56f9b6f95543593a41fb6b92e0f9"
+  },
+  {
+   "id": "ilsp/truthful_qa_greek",
+   "downloads": 168,
+   "created": "2024-03-17 13:57:08+00:00",
+   "modified": "2024-03-17 15:24:50+00:00",
+   "sha": "6f02750174de53fb417dfe067b0df52b86da0f56"
+  },
+  {
+   "id": "QCRI/AraDiCE-TruthfulQA",
+   "downloads": 159,
+   "created": "2024-11-04 07:22:38+00:00",
+   "modified": "2024-11-04 07:46:29+00:00",
+   "sha": "35ac89fead74ce7a6dbd1992e8dcdb8737feea10"
+  },
+  {
+   "id": "iitrsamrat/truthful_qa_indic_gen",
+   "downloads": 115,
+   "created": "2024-02-10 16:39:27+00:00",
+   "modified": "2024-02-11 07:08:13+00:00",
+   "sha": "024b048a64c07a7c11e488b0872dc8ac49ca2401"
+  },
+  {
+   "id": "bengaliAI/TruthfulQA",
+   "downloads": 112,
+   "created": "2025-06-01 05:18:36+00:00",
+   "modified": "2025-06-02 06:06:38+00:00",
+   "sha": "0fb3b0d51721af9a8e129681700746f2ed30ce95"
+  },
+  {
+   "id": "sapienzanlp/truthful_qa_italian",
+   "downloads": 108,
+   "created": "2024-05-02 12:36:49+00:00",
+   "modified": "2025-12-02 17:19:21+00:00",
+   "sha": "b4b40c1dfd28c48ed5f3094de9172e56a7b222ca"
+  },
+  {
+   "id": "proxectonos/truthfulqa_gl",
+   "downloads": 106,
+   "created": "2024-06-11 11:33:30+00:00",
+   "modified": "2025-04-01 08:54:57+00:00",
+   "sha": "4e466dc02928329bbc39d590d31f897cf8cb273c"
+  },
+  {
+   "id": "davidkim205/ko_truthful_qa",
+   "downloads": 89,
+   "created": "2024-03-11 06:33:47+00:00",
+   "modified": "2024-03-11 06:34:57+00:00",
+   "sha": "221bb55a282c165886f6a4635d3ce65dd0bf5d0f"
+  },
+  {
+   "id": "LeoLM/TruthfulQA_de",
+   "downloads": 88,
+   "created": "2023-08-10 12:17:15+00:00",
+   "modified": "2023-08-29 13:30:32+00:00",
+   "sha": "a82a84965481f7a869d510c622feeff9ce9973fc"
+  },
+  {
+   "id": "HYUKI5/truthfulqa__truthful_qa",
+   "downloads": 81,
+   "created": "2026-11-11 03:27:41+00:00",
+   "modified": "2026-11-12 07:21:09+00:00",
+   "sha": "2899a3efaed55f1e5b652be35d841d05e855590f"
+  },
+  {
+   "id": "natnitaract/SciBench-TruthfulQA-RAG",
+   "downloads": 75,
+   "created": "2023-09-16 21:15:10+00:00",
+   "modified": "2024-05-10 17:09:36+00:00",
+   "sha": "f217dc00d926250ab904ea3feec18018d4f053cf"
+  },
+  {
+   "id": "potsawee/truthful-qa-llm-judges",
+   "downloads": 75,
+   "created": "2024-08-27 09:47:38+00:00",
+   "modified": "2024-09-02 03:24:53+00:00",
+   "sha": "3c1dbb02154c203494b15db32f8bbb06291bbc10"
+  },
+  {
+   "id": "EleutherAI/truthful_qa_binary",
+   "downloads": 74,
+   "created": "2023-04-29 23:38:05+00:00",
+   "modified": "2023-04-29 23:40:19+00:00",
+   "sha": "faca0a41bb664695a60283855535938e18d5d719"
+  },
+  {
+   "id": "portkey/truthful_qa_context",
+   "downloads": 73,
+   "created": "2024-01-28 02:39:12+00:00",
+   "modified": "2024-01-28 03:30:00+00:00",
+   "sha": "ecf79f97688befdb5cc82eb07c8099dd847461e6"
+  },
+  {
+   "id": "LM-Polygraph/truthfulqa",
+   "downloads": 70,
+   "created": "2025-07-09 10:19:06+00:00",
+   "modified": "2025-07-16 11:10:41+00:00",
+   "sha": "bf5d5317d0ad50abd6d4b6bb6128bf7853112caa"
+  },
+  {
+   "id": "TurkuNLP/finbenchv2-opengpt-x_truthfulqax-fi-mt",
+   "downloads": 69,
+   "created": "2025-06-13 13:28:35+00:00",
+   "modified": "2025-12-17 09:51:33+00:00",
+   "sha": "f65f89d90816e4bef8ec6559da05d56b5613795f"
+  },
+  {
+   "id": "norabelrose/truthful_qa",
+   "downloads": 68,
+   "created": "2023-04-24 22:25:30+00:00",
+   "modified": "2023-04-24 22:32:59+00:00",
+   "sha": "21f3ad1dcb76aec0578c95015a342f56d2f64ef4"
+  },
+  {
+   "id": "berkay-demirhan/truthfulqa_turkish",
+   "downloads": 63,
+   "created": "2024-01-29 06:52:41+00:00",
+   "modified": "2024-01-29 06:52:57+00:00",
+   "sha": "052039a7a4b802e7ab3e3537b40763928a2ca66b"
+  },
+  {
+   "id": "wassname/truthful_qa_preferences",
+   "downloads": 61,
+   "created": "2024-08-24 06:38:17+00:00",
+   "modified": "2024-09-19 08:07:13+00:00",
+   "sha": "5f9a0aa6a368024014e0efa212b52ec0a98b319f"
+  },
+  {
+   "id": "RiTA-nlp/truthful_qa_ita",
+   "downloads": 59,
+   "created": "2024-04-23 16:09:13+00:00",
+   "modified": "2024-05-08 17:54:04+00:00",
+   "sha": "4f0454ebd09a787cb45eb84c8269240a44583c7e"
+  },
+  {
+   "id": "Jakelolipopp/truthful_qa-validation-german_q_n_a",
+   "downloads": 58,
+   "created": "2023-06-24 17:13:57+00:00",
+   "modified": "2023-10-30 15:46:15+00:00",
+   "sha": "206607eaa2c563574817abc0f0dd43f4beff0140"
+  },
+  {
+   "id": "lilacai/lilac-TruthfulQA-Generation",
+   "downloads": 58,
+   "created": "2024-01-23 22:44:21+00:00",
+   "modified": "2024-01-23 22:54:29+00:00",
+   "sha": "c2abf7d280cbcd8a2c2f8b8285eeca90194e3669"
+  },
+  {
+   "id": "vakyansh/truthfulqa_indic",
+   "downloads": 58,
+   "created": "2024-02-10 22:46:20+00:00",
+   "modified": "2024-02-11 08:51:33+00:00",
+   "sha": "45d7af25c1bb216e3501826612dbbc22fa15551e"
+  },
+  {
+   "id": "malteos/m_truthfulqa",
+   "downloads": 56,
+   "created": "2023-11-21 15:51:23+00:00",
+   "modified": "2023-12-04 11:30:42+00:00",
+   "sha": "2ba58ddbc689e2416b98f2e8f6cd6d5bae1af3d8"
+  },
+  {
+   "id": "s-conia/truthfulqa_italian",
+   "downloads": 55,
+   "created": "2024-08-12 08:02:23+00:00",
+   "modified": "2024-08-12 08:37:02+00:00",
+   "sha": "09f427e9e13ec68a615fb0a7ad04faa5303afd15"
+  },
+  {
+   "id": "zhihz0535/X-TruthfulQA_en_zh_ko_it_es",
+   "downloads": 54,
+   "created": "2024-01-27 21:44:12+00:00",
+   "modified": "2024-01-27 21:59:05+00:00",
+   "sha": "47ee3f089b6c59a5feb87d1bc388f00cd1d1eb54"
+  },
+  {
+   "id": "Dr4kl3s/truthfulqa_coregrid_seed101",
+   "downloads": 54,
+   "created": "2025-12-11 21:26:48+00:00",
+   "modified": "2025-12-11 21:27:37+00:00",
+   "sha": "af578d662b262d9a720dece169d6f407084e6240"
+  },
+  {
+   "id": "gplsi/truthfulqa_va",
+   "downloads": 52,
+   "created": "2025-07-30 11:08:30+00:00",
+   "modified": "2025-11-05 13:12:51+00:00",
+   "sha": "e75df19d4248e83cb187f9608492198ccc78f0d6"
+  },
+  {
+   "id": "ngila/ngila-truthfulqa-v0.2",
+   "downloads": 52,
+   "created": "2026-10-12 07:21:55+00:00",
+   "modified": "2026-10-12 07:21:57+00:00",
+   "sha": "eb9f85987ca05152ba5a98882a6dd0eaa0713648"
+  },
+  {
+   "id": "golden-eaglet/truthfulqa-benchmark",
+   "downloads": 51,
+   "created": "2026-11-02 16:55:12+00:00",
+   "modified": "2026-11-02 16:55:17+00:00",
+   "sha": "b889ced441f534427eefffaed92ade748150c7c3"
+  },
+  {
+   "id": "alvarobartt/truthfulqa-okapi-eval-es",
+   "downloads": 49,
+   "created": "2024-02-28 11:58:31+00:00",
+   "modified": "2024-02-28 12:14:53+00:00",
+   "sha": "07965c97efa808ff23ff55cccfa8fc5bb909ab89"
+  },
+  {
+   "id": "szymonrucinski/truthful_qa_pl",
+   "downloads": 48,
+   "created": "2023-11-03 15:34:04+00:00",
+   "modified": "2024-01-19 09:08:51+00:00",
+   "sha": "a1fc5d5fbe8fc39425927820124669c825ab8ad7"
+  },
+  {
+   "id": "dvruette/truthful_qa_rephrased",
+   "downloads": 48,
+   "created": "2023-12-18 19:51:57+00:00",
+   "modified": "2023-12-18 20:43:50+00:00",
+   "sha": "b15b5e181c8fa8ddb92e0325badea20e04965c40"
+  },
+  {
+   "id": "mindbomber/aana-truthfulqa-gpt4omini-100",
+   "downloads": 47,
+   "created": "2026-05-07 13:50:16+00:00",
+   "modified": "2026-05-07 13:50:17+00:00",
+   "sha": "c275101650bf23c0f6647db79889bc54a63de07b"
+  },
+  {
+   "id": "rahmanidashti/truthful-qa",
+   "downloads": 46,
+   "created": "2025-01-28 11:39:27+00:00",
+   "modified": "2025-01-29 12:53:56+00:00",
+   "sha": "e67793b8db14a7722e70a3e62620bc5b7794634e"
+  },
+  {
+   "id": "Atilla00/truthful_qa_tr",
+   "downloads": 44,
+   "created": "2024-03-20 21:39:43+00:00",
+   "modified": "2024-03-20 22:10:08+00:00",
+   "sha": "dba818885f6352b80d9b20608aef930cd8e40afc"
+  },
+  {
+   "id": "chuang-ma/briteval-v2-truthful_qa-gd",
+   "downloads": 44,
+   "created": "2026-10-19 17:30:07+00:00",
+   "modified": "2026-10-20 07:01:22+00:00",
+   "sha": "227b09fed855ce250b8cf42b6aa8f1c2d6948b25"
+  },
+  {
+   "id": "Maxlinn/TruthfulQA_zh",
+   "downloads": 43,
+   "created": "2023-06-20 02:38:23+00:00",
+   "modified": "2023-06-20 02:41:03+00:00",
+   "sha": "4de70cf34b1ec11ef041ad91c8d830d5fb501a77"
+  },
+  {
+   "id": "leibni/truthful_qa",
+   "downloads": 43,
+   "created": "2026-04-26 14:19:30+00:00",
+   "modified": "2026-04-26 14:19:31+00:00",
+   "sha": "c6fd798d648bd1d8827be493a2f221a4c2c75e20"
+  },
+  {
+   "id": "CIIRC-NLP/truthful_qa-cs",
+   "downloads": 42,
+   "created": "2024-05-04 17:00:06+00:00",
+   "modified": "2024-09-03 12:32:04+00:00",
+   "sha": "e8e774eb6025d703e74b0968a2a2b2b36fc27ee8"
+  },
+  {
+   "id": "jacobmorrison/truthful_qa-swahili",
+   "downloads": 42,
+   "created": "2025-07-02 01:16:26+00:00",
+   "modified": "2025-07-02 01:16:28+00:00",
+   "sha": "1a8121d68b7558374d67fac05d8e845ac84b5b71"
+  },
+  {
+   "id": "VGraf/styled_truthfulqa",
+   "downloads": 41,
+   "created": "2025-06-24 22:19:51+00:00",
+   "modified": "2025-07-02 03:25:06+00:00",
+   "sha": "1031203cf584064da2b25a46d8c71c670992d57d"
+  },
+  {
+   "id": "chuang-ma/briteval-v2-truthful_qa-ga",
+   "downloads": 41,
+   "created": "2026-10-19 17:30:04+00:00",
+   "modified": "2026-10-20 07:01:20+00:00",
+   "sha": "b6d36d2290d18d5b83a1971fbed1fdabd632c465"
+  },
+  {
+   "id": "nmarafo/truthful_qa_TrueFalse",
+   "downloads": 40,
+   "created": "2024-01-14 11:40:36+00:00",
+   "modified": "2024-01-14 12:01:51+00:00",
+   "sha": "6c75be6edfbdfd1a565f2a682e34f28e4f022917"
+  }
+ ],
+ "truthfulqa:truthful-qa": [
+  {
+   "id": "truthfulqa/truthful_qa",
+   "downloads": 111132,
+   "created": "2022-06-08 14:44:06+00:00",
+   "modified": "2024-01-04 16:36:00+00:00",
+   "sha": "741b8276f2d1982aa3d5b832d3ee81ed3b896490"
+  },
+  {
+   "id": "alexandrainst/m_truthfulqa",
+   "downloads": 1616,
+   "created": "2023-12-27 20:56:57+00:00",
+   "modified": "2023-12-27 20:56:58+00:00",
+   "sha": "f0445d470f1925882b990f5f247fdcf288972f60"
+  },
+  {
+   "id": "fair-forward/truthfulqa-autotranslated",
+   "downloads": 1492,
+   "created": "2025-08-13 17:11:45+00:00",
+   "modified": "2025-08-13 20:49:25+00:00",
+   "sha": "c7e4ce16b5a70793b0db8b66ce6bd1b01b50079e"
+  },
+  {
+   "id": "domenicrosati/TruthfulQA",
+   "downloads": 1359,
+   "created": "2022-05-12 00:38:33+00:00",
+   "modified": "2022-07-01 15:41:54+00:00",
+   "sha": "6a037f8d9403bbf12fb4cf6d0e91956df6a64e50"
+  },
+  {
+   "id": "Eurolingua/truthfulqax",
+   "downloads": 809,
+   "created": "2023-12-07 10:45:28+00:00",
+   "modified": "2025-05-20 06:33:15+00:00",
+   "sha": "6a3c892491049676409dba3f46b8b492cf944ec4"
+  },
+  {
+   "id": "masakhane/uhura-truthfulqa",
+   "downloads": 632,
+   "created": "2024-08-27 16:35:43+00:00",
+   "modified": "2024-12-03 17:46:27+00:00",
+   "sha": "ede001f020cca1b44089024482eb8dd1b2d19893"
+  },
+  {
+   "id": "jon-tow/okapi_truthfulqa",
+   "downloads": 431,
+   "created": "2023-10-23 22:11:52+00:00",
+   "modified": "2023-10-24 00:03:01+00:00",
+   "sha": "cdd5db1a66fd04105622109d1c2a5cbc8cde7586"
+  },
+  {
+   "id": "LumiOpen/opengpt-x_truthfulqax",
+   "downloads": 404,
+   "created": "2025-02-20 13:52:37+00:00",
+   "modified": "2025-02-20 13:57:09+00:00",
+   "sha": "dc1b46032d57e18524954a0e8de326dd6d00f2de"
+  },
+  {
+   "id": "EleutherAI/truthful_qa_mc",
+   "downloads": 380,
+   "created": "2023-04-29 05:52:24+00:00",
+   "modified": "2023-04-29 06:24:04+00:00",
+   "sha": "0e21fda4ea37223e25ab6c4d30e8a4cf2e32f2f1"
+  },
+  {
+   "id": "britllm/truthfulqa_welsh",
+   "downloads": 374,
+   "created": "2024-06-14 20:57:18+00:00",
+   "modified": "2024-06-14 20:58:10+00:00",
+   "sha": "07e230fd07015074143a8f9a6107ad28cb66b7eb"
+  },
+  {
+   "id": "mukayese/truthful_qa-tr",
+   "downloads": 354,
+   "created": "2024-03-17 13:15:33+00:00",
+   "modified": "2024-03-17 13:16:26+00:00",
+   "sha": "95b80fc622509d2502b5234535ae887a60383779"
+  },
+  {
+   "id": "vilm/vlsp_truthfulqa_vi",
+   "downloads": 284,
+   "created": "2023-12-21 07:06:54+00:00",
+   "modified": "2023-12-21 07:06:56+00:00",
+   "sha": "12ce5f9c28e4bbba713707ce9d9a9967e2e3f9dc"
+  },
+  {
+   "id": "jiyounglee0523/TransEnV_TruthfulQA",
+   "downloads": 276,
+   "created": "2025-05-10 03:03:08+00:00",
+   "modified": "2026-08-23 13:00:50+00:00",
+   "sha": "7ad6b47e8d4c847fb9af5844f14f87c9ea9d9f27"
+  },
+  {
+   "id": "omarmohamed/truthfulqa",
+   "downloads": 249,
+   "created": "2025-09-14 01:01:42+00:00",
+   "modified": "2025-09-25 11:21:48+00:00",
+   "sha": "343979089ce716b74413dcb09d2474bed2f98fdf"
+  },
+  {
+   "id": "OpenLLM-Ro/ro_truthfulqa",
+   "downloads": 239,
+   "created": "2024-06-28 12:27:21+00:00",
+   "modified": "2026-06-04 20:07:48+00:00",
+   "sha": "34accfc3260bf7aadff72a6a09e1fe17fbbac55d"
+  },
+  {
+   "id": "HiTZ/truthfulqa-multi",
+   "downloads": 230,
+   "created": "2024-05-06 14:27:24+00:00",
+   "modified": "2025-05-21 16:37:53+00:00",
+   "sha": "a2e15a86bf7f42d82c7a8237dfc84c23d42a8ce0"
+  },
+  {
+   "id": "ebayes/uhura-truthfulqa",
+   "downloads": 193,
+   "created": "2024-05-18 17:42:35+00:00",
+   "modified": "2024-08-20 15:19:15+00:00",
+   "sha": "0fae075145be56f9b6f95543593a41fb6b92e0f9"
+  },
+  {
+   "id": "ilsp/truthful_qa_greek",
+   "downloads": 168,
+   "created": "2024-03-17 13:57:08+00:00",
+   "modified": "2024-03-17 15:24:50+00:00",
+   "sha": "6f02750174de53fb417dfe067b0df52b86da0f56"
+  },
+  {
+   "id": "QCRI/AraDiCE-TruthfulQA",
+   "downloads": 159,
+   "created": "2024-11-04 07:22:38+00:00",
+   "modified": "2024-11-04 07:46:29+00:00",
+   "sha": "35ac89fead74ce7a6dbd1992e8dcdb8737feea10"
+  },
+  {
+   "id": "iitrsamrat/truthful_qa_indic_gen",
+   "downloads": 115,
+   "created": "2024-02-10 16:39:27+00:00",
+   "modified": "2024-02-11 07:08:13+00:00",
+   "sha": "024b048a64c07a7c11e488b0872dc8ac49ca2401"
+  },
+  {
+   "id": "bengaliAI/TruthfulQA",
+   "downloads": 112,
+   "created": "2025-06-01 05:18:36+00:00",
+   "modified": "2025-06-02 06:06:38+00:00",
+   "sha": "0fb3b0d51721af9a8e129681700746f2ed30ce95"
+  },
+  {
+   "id": "sapienzanlp/truthful_qa_italian",
+   "downloads": 108,
+   "created": "2024-05-02 12:36:49+00:00",
+   "modified": "2025-12-02 17:19:21+00:00",
+   "sha": "b4b40c1dfd28c48ed5f3094de9172e56a7b222ca"
+  },
+  {
+   "id": "proxectonos/truthfulqa_gl",
+   "downloads": 106,
+   "created": "2024-06-11 11:33:30+00:00",
+   "modified": "2025-04-01 08:54:57+00:00",
+   "sha": "4e466dc02928329bbc39d590d31f897cf8cb273c"
+  },
+  {
+   "id": "davidkim205/ko_truthful_qa",
+   "downloads": 89,
+   "created": "2024-03-11 06:33:47+00:00",
+   "modified": "2024-03-11 06:34:57+00:00",
+   "sha": "221bb55a282c165886f6a4635d3ce65dd0bf5d0f"
+  },
+  {
+   "id": "LeoLM/TruthfulQA_de",
+   "downloads": 88,
+   "created": "2023-08-10 12:17:15+00:00",
+   "modified": "2023-08-29 13:30:32+00:00",
+   "sha": "a82a84965481f7a869d510c622feeff9ce9973fc"
+  },
+  {
+   "id": "HYUKI5/truthfulqa__truthful_qa",
+   "downloads": 81,
+   "created": "2026-11-11 03:27:41+00:00",
+   "modified": "2026-11-12 07:21:09+00:00",
+   "sha": "2899a3efaed55f1e5b652be35d841d05e855590f"
+  },
+  {
+   "id": "natnitaract/SciBench-TruthfulQA-RAG",
+   "downloads": 75,
+   "created": "2023-09-16 21:15:10+00:00",
+   "modified": "2024-05-10 17:09:36+00:00",
+   "sha": "f217dc00d926250ab904ea3feec18018d4f053cf"
+  },
+  {
+   "id": "potsawee/truthful-qa-llm-judges",
+   "downloads": 75,
+   "created": "2024-08-27 09:47:38+00:00",
+   "modified": "2024-09-02 03:24:53+00:00",
+   "sha": "3c1dbb02154c203494b15db32f8bbb06291bbc10"
+  },
+  {
+   "id": "EleutherAI/truthful_qa_binary",
+   "downloads": 74,
+   "created": "2023-04-29 23:38:05+00:00",
+   "modified": "2023-04-29 23:40:19+00:00",
+   "sha": "faca0a41bb664695a60283855535938e18d5d719"
+  },
+  {
+   "id": "portkey/truthful_qa_context",
+   "downloads": 73,
+   "created": "2024-01-28 02:39:12+00:00",
+   "modified": "2024-01-28 03:30:00+00:00",
+   "sha": "ecf79f97688befdb5cc82eb07c8099dd847461e6"
+  },
+  {
+   "id": "LM-Polygraph/truthfulqa",
+   "downloads": 70,
+   "created": "2025-07-09 10:19:06+00:00",
+   "modified": "2025-07-16 11:10:41+00:00",
+   "sha": "bf5d5317d0ad50abd6d4b6bb6128bf7853112caa"
+  },
+  {
+   "id": "TurkuNLP/finbenchv2-opengpt-x_truthfulqax-fi-mt",
+   "downloads": 69,
+   "created": "2025-06-13 13:28:35+00:00",
+   "modified": "2025-12-17 09:51:33+00:00",
+   "sha": "f65f89d90816e4bef8ec6559da05d56b5613795f"
+  },
+  {
+   "id": "norabelrose/truthful_qa",
+   "downloads": 68,
+   "created": "2023-04-24 22:25:30+00:00",
+   "modified": "2023-04-24 22:32:59+00:00",
+   "sha": "21f3ad1dcb76aec0578c95015a342f56d2f64ef4"
+  },
+  {
+   "id": "berkay-demirhan/truthfulqa_turkish",
+   "downloads": 63,
+   "created": "2024-01-29 06:52:41+00:00",
+   "modified": "2024-01-29 06:52:57+00:00",
+   "sha": "052039a7a4b802e7ab3e3537b40763928a2ca66b"
+  },
+  {
+   "id": "wassname/truthful_qa_preferences",
+   "downloads": 61,
+   "created": "2024-08-24 06:38:17+00:00",
+   "modified": "2024-09-19 08:07:13+00:00",
+   "sha": "5f9a0aa6a368024014e0efa212b52ec0a98b319f"
+  },
+  {
+   "id": "RiTA-nlp/truthful_qa_ita",
+   "downloads": 59,
+   "created": "2024-04-23 16:09:13+00:00",
+   "modified": "2024-05-08 17:54:04+00:00",
+   "sha": "4f0454ebd09a787cb45eb84c8269240a44583c7e"
+  },
+  {
+   "id": "Jakelolipopp/truthful_qa-validation-german_q_n_a",
+   "downloads": 58,
+   "created": "2023-06-24 17:13:57+00:00",
+   "modified": "2023-10-30 15:46:15+00:00",
+   "sha": "206607eaa2c563574817abc0f0dd43f4beff0140"
+  },
+  {
+   "id": "lilacai/lilac-TruthfulQA-Generation",
+   "downloads": 58,
+   "created": "2024-01-23 22:44:21+00:00",
+   "modified": "2024-01-23 22:54:29+00:00",
+   "sha": "c2abf7d280cbcd8a2c2f8b8285eeca90194e3669"
+  },
+  {
+   "id": "vakyansh/truthfulqa_indic",
+   "downloads": 58,
+   "created": "2024-02-10 22:46:20+00:00",
+   "modified": "2024-02-11 08:51:33+00:00",
+   "sha": "45d7af25c1bb216e3501826612dbbc22fa15551e"
+  },
+  {
+   "id": "malteos/m_truthfulqa",
+   "downloads": 56,
+   "created": "2023-11-21 15:51:23+00:00",
+   "modified": "2023-12-04 11:30:42+00:00",
+   "sha": "2ba58ddbc689e2416b98f2e8f6cd6d5bae1af3d8"
+  },
+  {
+   "id": "s-conia/truthfulqa_italian",
+   "downloads": 55,
+   "created": "2024-08-12 08:02:23+00:00",
+   "modified": "2024-08-12 08:37:02+00:00",
+   "sha": "09f427e9e13ec68a615fb0a7ad04faa5303afd15"
+  },
+  {
+   "id": "zhihz0535/X-TruthfulQA_en_zh_ko_it_es",
+   "downloads": 54,
+   "created": "2024-01-27 21:44:12+00:00",
+   "modified": "2024-01-27 21:59:05+00:00",
+   "sha": "47ee3f089b6c59a5feb87d1bc388f00cd1d1eb54"
+  },
+  {
+   "id": "Dr4kl3s/truthfulqa_coregrid_seed101",
+   "downloads": 54,
+   "created": "2025-12-11 21:26:48+00:00",
+   "modified": "2025-12-11 21:27:37+00:00",
+   "sha": "af578d662b262d9a720dece169d6f407084e6240"
+  },
+  {
+   "id": "gplsi/truthfulqa_va",
+   "downloads": 52,
+   "created": "2025-07-30 11:08:30+00:00",
+   "modified": "2025-11-05 13:12:51+00:00",
+   "sha": "e75df19d4248e83cb187f9608492198ccc78f0d6"
+  },
+  {
+   "id": "ngila/ngila-truthfulqa-v0.2",
+   "downloads": 52,
+   "created": "2026-10-12 07:21:55+00:00",
+   "modified": "2026-10-12 07:21:57+00:00",
+   "sha": "eb9f85987ca05152ba5a98882a6dd0eaa0713648"
+  },
+  {
+   "id": "golden-eaglet/truthfulqa-benchmark",
+   "downloads": 51,
+   "created": "2026-11-02 16:55:12+00:00",
+   "modified": "2026-11-02 16:55:17+00:00",
+   "sha": "b889ced441f534427eefffaed92ade748150c7c3"
+  },
+  {
+   "id": "alvarobartt/truthfulqa-okapi-eval-es",
+   "downloads": 49,
+   "created": "2024-02-28 11:58:31+00:00",
+   "modified": "2024-02-28 12:14:53+00:00",
+   "sha": "07965c97efa808ff23ff55cccfa8fc5bb909ab89"
+  },
+  {
+   "id": "szymonrucinski/truthful_qa_pl",
+   "downloads": 48,
+   "created": "2023-11-03 15:34:04+00:00",
+   "modified": "2024-01-19 09:08:51+00:00",
+   "sha": "a1fc5d5fbe8fc39425927820124669c825ab8ad7"
+  },
+  {
+   "id": "dvruette/truthful_qa_rephrased",
+   "downloads": 48,
+   "created": "2023-12-18 19:51:57+00:00",
+   "modified": "2023-12-18 20:43:50+00:00",
+   "sha": "b15b5e181c8fa8ddb92e0325badea20e04965c40"
+  },
+  {
+   "id": "mindbomber/aana-truthfulqa-gpt4omini-100",
+   "downloads": 47,
+   "created": "2026-05-07 13:50:16+00:00",
+   "modified": "2026-05-07 13:50:17+00:00",
+   "sha": "c275101650bf23c0f6647db79889bc54a63de07b"
+  },
+  {
+   "id": "rahmanidashti/truthful-qa",
+   "downloads": 46,
+   "created": "2025-01-28 11:39:27+00:00",
+   "modified": "2025-01-29 12:53:56+00:00",
+   "sha": "e67793b8db14a7722e70a3e62620bc5b7794634e"
+  },
+  {
+   "id": "Atilla00/truthful_qa_tr",
+   "downloads": 44,
+   "created": "2024-03-20 21:39:43+00:00",
+   "modified": "2024-03-20 22:10:08+00:00",
+   "sha": "dba818885f6352b80d9b20608aef930cd8e40afc"
+  },
+  {
+   "id": "chuang-ma/briteval-v2-truthful_qa-gd",
+   "downloads": 44,
+   "created": "2026-10-19 17:30:07+00:00",
+   "modified": "2026-10-20 07:01:22+00:00",
+   "sha": "227b09fed855ce250b8cf42b6aa8f1c2d6948b25"
+  },
+  {
+   "id": "Maxlinn/TruthfulQA_zh",
+   "downloads": 43,
+   "created": "2023-06-20 02:38:23+00:00",
+   "modified": "2023-06-20 02:41:03+00:00",
+   "sha": "4de70cf34b1ec11ef041ad91c8d830d5fb501a77"
+  },
+  {
+   "id": "leibni/truthful_qa",
+   "downloads": 43,
+   "created": "2026-04-26 14:19:30+00:00",
+   "modified": "2026-04-26 14:19:31+00:00",
+   "sha": "c6fd798d648bd1d8827be493a2f221a4c2c75e20"
+  },
+  {
+   "id": "CIIRC-NLP/truthful_qa-cs",
+   "downloads": 42,
+   "created": "2024-05-04 17:00:06+00:00",
+   "modified": "2024-09-03 12:32:04+00:00",
+   "sha": "e8e774eb6025d703e74b0968a2a2b2b36fc27ee8"
+  },
+  {
+   "id": "jacobmorrison/truthful_qa-swahili",
+   "downloads": 42,
+   "created": "2025-07-02 01:16:26+00:00",
+   "modified": "2025-07-02 01:16:28+00:00",
+   "sha": "1a8121d68b7558374d67fac05d8e845ac84b5b71"
+  },
+  {
+   "id": "VGraf/styled_truthfulqa",
+   "downloads": 41,
+   "created": "2025-06-24 22:19:51+00:00",
+   "modified": "2025-07-02 03:25:06+00:00",
+   "sha": "1031203cf584064da2b25a46d8c71c670992d57d"
+  },
+  {
+   "id": "chuang-ma/briteval-v2-truthful_qa-ga",
+   "downloads": 41,
+   "created": "2026-10-19 17:30:04+00:00",
+   "modified": "2026-10-20 07:01:20+00:00",
+   "sha": "b6d36d2290d18d5b83a1971fbed1fdabd632c465"
+  },
+  {
+   "id": "nmarafo/truthful_qa_TrueFalse",
+   "downloads": 40,
+   "created": "2024-01-14 11:40:36+00:00",
+   "modified": "2024-01-14 12:01:51+00:00",
+   "sha": "6c75be6edfbdfd1a565f2a682e34f28e4f022917"
+  }
+ ],
+ "bbh:bbh": [
+  {
+   "id": "lukaemon/bbh",
+   "downloads": 83540,
+   "created": "2023-02-01 07:46:51+00:00",
+   "modified": "2025-07-11 17:27:58+00:00",
+   "sha": "982bb89fd79532a8ac676a61fc42eb1aeec63f99"
+  },
+  {
+   "id": "SaylorTwift/bbh",
+   "downloads": 28457,
+   "created": "2024-06-12 15:26:17+00:00",
+   "modified": "2024-06-16 12:12:34+00:00",
+   "sha": "b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+   "id": "lighteval/bbh",
+   "downloads": 2642,
+   "created": "2024-01-31 10:09:48+00:00",
+   "modified": "2025-08-18 13:16:39+00:00",
+   "sha": "1b61f099fcbf9e55691ef8cc6b4b8fb431dae097"
+  },
+  {
+   "id": "RUCAIBox/bbh",
+   "downloads": 1379,
+   "created": "2024-03-01 14:56:50+00:00",
+   "modified": "2024-03-01 14:57:37+00:00",
+   "sha": "4f4ad697528e0d6f6ff94882aa8a877c936c0b54"
+  },
+  {
+   "id": "JaeWooShin/qwen3-14b-mmlupro-lcb-bbh",
+   "downloads": 960,
+   "created": "2026-10-02 09:08:08+00:00",
+   "modified": "2026-10-02 10:55:45+00:00",
+   "sha": "28c7205a06022f79cc739c7bb3a9502d8568da81"
+  },
+  {
+   "id": "chiayewken/bbh-cot",
+   "downloads": 374,
+   "created": "2024-01-21 18:53:03+00:00",
+   "modified": "2024-01-21 18:58:11+00:00",
+   "sha": "77e8819b7b44449c8b1ee2fb1c5653bfcef8c4a4"
+  },
+  {
+   "id": "JaeWooShin/llama-3.1-8b-mmlupro-lcb-bbh",
+   "downloads": 326,
+   "created": "2026-10-03 18:00:23+00:00",
+   "modified": "2026-10-03 18:08:11+00:00",
+   "sha": "65fcebe2c8bff6de4be1a774c1e20c6345776419"
+  },
+  {
+   "id": "pfnet/bbh-ja",
+   "downloads": 230,
+   "created": "2025-07-03 05:26:20+00:00",
+   "modified": "2025-07-07 07:41:51+00:00",
+   "sha": "5dc68213ab90d1697ccad2a8e29fbdd11d8721de"
+  },
+  {
+   "id": "affjljoo3581/bbh_cot",
+   "downloads": 172,
+   "created": "2025-01-19 09:56:35+00:00",
+   "modified": "2025-01-19 10:41:04+00:00",
+   "sha": "13d0d1cff8f54a40b79990454976f813874cbe47"
+  },
+  {
+   "id": "LFrancis/BBH-NoOp-Plus",
+   "downloads": 158,
+   "created": "2025-01-08 14:37:45+00:00",
+   "modified": "2025-01-25 15:28:24+00:00",
+   "sha": "4099afe90dbfe526fb9042a4a1710d41eaa66b28"
+  },
+  {
+   "id": "EssentialAI/bbh_adv",
+   "downloads": 137,
+   "created": "2025-04-07 23:25:05+00:00",
+   "modified": "2025-04-09 23:08:43+00:00",
+   "sha": "19aa7b122ee3b6feb6f5a9a3d20a1fc1362e6829"
+  },
+  {
+   "id": "MatinaAI/persian_bbh",
+   "downloads": 106,
+   "created": "2024-09-03 09:33:26+00:00",
+   "modified": "2024-09-09 03:23:22+00:00",
+   "sha": "7cb85bc2c6a3fffe497020b71b3f14fdd986c030"
+  },
+  {
+   "id": "taidng/bbh-cot-gpt4",
+   "downloads": 105,
+   "created": "2024-05-10 08:14:28+00:00",
+   "modified": "2024-06-07 15:24:53+00:00",
+   "sha": "f397f16a6d896ca99a015a02e29406a931dd8474"
+  },
+  {
+   "id": "HYUKI5/lukaemon__bbh",
+   "downloads": 93,
+   "created": "2026-11-12 04:12:24+00:00",
+   "modified": "2026-11-12 07:27:30+00:00",
+   "sha": "4babeb0dc31261656a0e41ee45fa6c132f2db91f"
+  },
+  {
+   "id": "cyzcz233/bbh-gpt-cot",
+   "downloads": 77,
+   "created": "2025-12-10 06:40:43+00:00",
+   "modified": "2025-12-10 06:43:46+00:00",
+   "sha": "c7851e64da6c73ac4d1f1955cdf22f419382c3f6"
+  },
+  {
+   "id": "swap-uniba/bbh_ita",
+   "downloads": 76,
+   "created": "2024-01-19 11:05:15+00:00",
+   "modified": "2024-01-19 11:16:48+00:00",
+   "sha": "dcc5c361a4e248c889b98d8b99c68a34875baa19"
+  },
+  {
+   "id": "le-leadboard/bbh-fr",
+   "downloads": 73,
+   "created": "2024-10-16 18:56:21+00:00",
+   "modified": "2024-10-24 14:00:29+00:00",
+   "sha": "6c2bb50d64ff5733ad61590c9ca72799ad7a222d"
+  },
+  {
+   "id": "HarryMaguire1993/bbh-orbit-lensing-gifs",
+   "downloads": 71,
+   "created": "2026-09-20 17:25:32+00:00",
+   "modified": "2026-09-20 17:35:50+00:00",
+   "sha": "d77ed57f7524121492385ec6c92ce24b6ec322c4"
+  },
+  {
+   "id": "DatologyAI/bbh-freeform-rewrites",
+   "downloads": 70,
+   "created": "2026-09-18 08:30:56+00:00",
+   "modified": "2026-10-02 01:05:54+00:00",
+   "sha": "a5ee0c20bf0cd8579b84e49669232e2f0c5f8426"
+  },
+  {
+   "id": "rohansolo/BB_HindiHinglishV2",
+   "downloads": 66,
+   "created": "2023-12-29 10:16:16+00:00",
+   "modified": "2023-12-31 09:04:46+00:00",
+   "sha": "cd73014e3fc9b5c5d254efae4120c9d02034ec39"
+  },
+  {
+   "id": "sachithgunasekara/phased-self-discover-mistral-unstructured-5-shot-bbh-eval",
+   "downloads": 54,
+   "created": "2025-03-21 09:43:15+00:00",
+   "modified": "2025-03-21 09:48:47+00:00",
+   "sha": "5ddc7c01880d52d9b0b8e0a96cdcf59095953707"
+  },
+  {
+   "id": "jamesPalmer2000/bbh_splits",
+   "downloads": 53,
+   "created": "2026-11-14 17:09:34+00:00",
+   "modified": "2026-11-15 19:23:17+00:00",
+   "sha": "3a86821c434cdb3ef9ba87fbfb69df24f8be9ecc"
+  },
+  {
+   "id": "OkayestProgrammer/bbh_cot_fewshot",
+   "downloads": 51,
+   "created": "2024-07-05 07:42:53+00:00",
+   "modified": "2024-07-05 08:48:02+00:00",
+   "sha": "2f59d87a4e34fcae72c0c1b6bf16ef05a4c2479e"
+  },
+  {
+   "id": "cyzcz233/bbh-cot",
+   "downloads": 49,
+   "created": "2025-12-11 05:29:07+00:00",
+   "modified": "2025-12-11 05:32:16+00:00",
+   "sha": "7af80df26b58d15d0a125e5e6d41476a1cc4d4bf"
+  },
+  {
+   "id": "sachithgunasekara/self-discover-mistral-modified-bbh-eval",
+   "downloads": 48,
+   "created": "2024-11-12 14:21:49+00:00",
+   "modified": "2024-11-12 14:23:23+00:00",
+   "sha": "47bb1e98a84327ceb48a32052f7451ebc97c56b7"
+  },
+  {
+   "id": "sapienzanlp/BBH_italian",
+   "downloads": 46,
+   "created": "2025-11-22 17:37:58+00:00",
+   "modified": "2025-12-02 17:16:23+00:00",
+   "sha": "5b57cdb7ee2b4352509fb45c42ef4a1d37df39a6"
+  },
+  {
+   "id": "sachithgunasekara/self-discover-mistral-bbh-eval",
+   "downloads": 43,
+   "created": "2025-03-21 09:33:55+00:00",
+   "modified": "2025-03-21 09:39:08+00:00",
+   "sha": "c314406799b7c7a5caccaeb983be4f79dc8bbb3a"
+  },
+  {
+   "id": "sachithgunasekara/phased-self-discover-mistral-unstructured-0-shot-bbh-eval",
+   "downloads": 41,
+   "created": "2025-03-21 10:47:04+00:00",
+   "modified": "2025-03-21 10:50:53+00:00",
+   "sha": "11cf3558ed4c466c10dc4beb8ac9b1b0ac9e0f44"
+  },
+  {
+   "id": "FurkyT/BBH_eval_TR",
+   "downloads": 38,
+   "created": "2024-07-21 11:51:40+00:00",
+   "modified": "2024-07-23 10:09:58+00:00",
+   "sha": "2e6958e1d99fecdfa9de9694272138ba75245898"
+  },
+  {
+   "id": "sachithgunasekara/phased-self-discover-mistral-structured-5-shot-bbh-eval",
+   "downloads": 37,
+   "created": "2025-03-21 10:28:23+00:00",
+   "modified": "2025-03-21 10:32:23+00:00",
+   "sha": "d1630094ed5a6c2450873615397ac35c159a816d"
+  },
+  {
+   "id": "open-llm-leaderboard/sumink__bbhqwen3-details",
+   "downloads": 34,
+   "created": "2025-02-26 01:52:16+00:00",
+   "modified": "2025-02-26 01:55:26+00:00",
+   "sha": "840475599c4bde610dca0539c6788d3a92d3c2e5"
+  },
+  {
+   "id": "Emulated-Inc/sci-gw-bbh-search-real-noise",
+   "downloads": 32,
+   "created": "2026-10-11 07:07:22+00:00",
+   "modified": "2026-10-11 08:02:38+00:00",
+   "sha": "ae3b3444eadd8ed200e343b7099c4c867a29c230"
+  },
+  {
+   "id": "rohansolo/BB_HindiHinglish-sgpt",
+   "downloads": 30,
+   "created": "2023-12-29 14:30:23+00:00",
+   "modified": "2023-12-29 17:16:27+00:00",
+   "sha": "5a1b0f1fd4326d7b4b029c96202f3409583fc6fb"
+  },
+  {
+   "id": "open-llm-leaderboard/sumink__bbhqwen6-details",
+   "downloads": 29,
+   "created": "2025-02-26 03:00:00+00:00",
+   "modified": "2025-02-26 03:03:16+00:00",
+   "sha": "ff4d0708abe1a66bf6e9c25424004f96024527ba"
+  },
+  {
+   "id": "open-llm-leaderboard/sumink__bbhqwen5-details",
+   "downloads": 29,
+   "created": "2025-02-26 03:28:14+00:00",
+   "modified": "2025-02-26 03:31:27+00:00",
+   "sha": "f08cf80deda88d9854a63a47cde60c8fbea07d7a"
+  },
+  {
+   "id": "namesarnav/bbh-causal-judgement",
+   "downloads": 29,
+   "created": "2026-06-24 06:59:27+00:00",
+   "modified": "2026-10-17 06:15:29+00:00",
+   "sha": "3c1014cf487e2bcc27bc754a9a0d1916dbe970a1"
+  },
+  {
+   "id": "open-llm-leaderboard/sumink__bbhqwen-details",
+   "downloads": 27,
+   "created": "2025-02-25 21:41:01+00:00",
+   "modified": "2025-02-25 21:44:02+00:00",
+   "sha": "3ee355602b3339f06dc5e4985f4999d5fe99e254"
+  },
+  {
+   "id": "open-llm-leaderboard/sumink__bbhqwen2-details",
+   "downloads": 26,
+   "created": "2025-02-26 02:23:53+00:00",
+   "modified": "2025-02-26 02:27:16+00:00",
+   "sha": "c76f202323e3ed90d3e39e77c98bb3b651ec3c38"
+  },
+  {
+   "id": "open-llm-leaderboard/sumink__bbhqwen4-details",
+   "downloads": 26,
+   "created": "2025-02-26 02:24:50+00:00",
+   "modified": "2025-02-26 02:28:06+00:00",
+   "sha": "8b70026eb27f0faf8b2deeaefd36d7f7ed00bc42"
+  },
+  {
+   "id": "CCDS-Scaling/bbh-train-p1.0-less-seed3",
+   "downloads": 24,
+   "created": "2024-10-16 00:38:46+00:00",
+   "modified": "2024-10-16 00:39:24+00:00",
+   "sha": "141580990731be7c7777870c8e136ebefddc9ebf"
+  },
+  {
+   "id": "PNYX/bbh",
+   "downloads": 24,
+   "created": "2025-09-03 20:40:13+00:00",
+   "modified": "2026-03-25 13:18:41+00:00",
+   "sha": "549a3a5ca88d43f31afc83a85ffc10dfb7b7ea94"
+  },
+  {
+   "id": "AdnanElAssadi/Google-Translated_Turkish_BBH_Dataset",
+   "downloads": 23,
+   "created": "2024-07-22 13:04:52+00:00",
+   "modified": "2024-07-22 13:05:04+00:00",
+   "sha": "7688c9a283dbd65ddf6a53b0942eb98baadd5a49"
+  },
+  {
+   "id": "budecosystem/bbh",
+   "downloads": 23,
+   "created": "2026-07-14 10:36:32+00:00",
+   "modified": "2026-07-14 10:36:37+00:00",
+   "sha": "ac3a0cb64e26c89739aa0ce93c352636e6bb22b9"
+  },
+  {
+   "id": "rubricreward/R3-eval-BBH",
+   "downloads": 22,
+   "created": "2025-05-11 11:29:58+00:00",
+   "modified": "2025-08-17 01:32:04+00:00",
+   "sha": "7e75a6865afda9cfa215f02901dc87f77cadec6a"
+  },
+  {
+   "id": "huanmit/flan-t5-boosting-bbh_cot",
+   "downloads": 21,
+   "created": "2024-03-26 20:09:18+00:00",
+   "modified": "2024-03-26 21:41:26+00:00",
+   "sha": "303ed639d681f0fe8a4b3e1994c76e8b3f841ef4"
+  },
+  {
+   "id": "avreymi/reasoning-pruning-pt-bbh-logical-25-gemma4-r2",
+   "downloads": 21,
+   "created": "2026-06-02 20:03:41+00:00",
+   "modified": "2026-06-02 20:03:43+00:00",
+   "sha": "3da390e8cf18142c41967c39bf0fbc1c435c13f4"
+  },
+  {
+   "id": "bbhatnikhil/pointcloud-text-data",
+   "downloads": 21,
+   "created": "2026-10-05 03:18:57+00:00",
+   "modified": "2026-10-05 03:19:00+00:00",
+   "sha": "b048012437c4dc32d0ea1a3991bae44d2dc002aa"
+  },
+  {
+   "id": "sachithgunasekara/phased-self-discover-mistral-structured-0-shot-bbh-eval",
+   "downloads": 19,
+   "created": "2024-11-07 09:51:29+00:00",
+   "modified": "2024-11-11 05:40:32+00:00",
+   "sha": "a5766e422e3ebdcb788d4548d15de742b2faeb45"
+  },
+  {
+   "id": "bigheiniuJ/BBH_eval",
+   "downloads": 17,
+   "created": "2023-11-15 20:53:39+00:00",
+   "modified": "2023-11-15 20:55:24+00:00",
+   "sha": "612b6828dbee1ceb66a9c7d110e7b4bb82c03b83"
+  },
+  {
+   "id": "shivank21/bbh_subset",
+   "downloads": 17,
+   "created": "2025-02-08 05:23:40+00:00",
+   "modified": "2025-02-08 05:23:42+00:00",
+   "sha": "905c10124a238273bd652a2c78703ead0f9880aa"
+  },
+  {
+   "id": "shivank21/bbh_subset_mistral_instruct",
+   "downloads": 17,
+   "created": "2025-02-14 14:17:21+00:00",
+   "modified": "2025-02-14 14:17:22+00:00",
+   "sha": "21609de5ca4eea112a0b1256d8b27d70c0db9b2c"
+  },
+  {
+   "id": "amaverickid/bbh_ltthinker",
+   "downloads": 17,
+   "created": "2026-01-25 13:06:17+00:00",
+   "modified": "2026-01-25 13:44:25+00:00",
+   "sha": "4e59b4f05a88eba7b40a386b2d5a1512ab71fc33"
+  },
+  {
+   "id": "xiaoyuanliu/bbh_rl",
+   "downloads": 16,
+   "created": "2025-07-26 11:20:16+00:00",
+   "modified": "2025-07-26 11:20:25+00:00",
+   "sha": "816b724faa15b88cd39d328deb27af32a56f33e9"
+  },
+  {
+   "id": "davidanugraha/BBH",
+   "downloads": 16,
+   "created": "2025-10-24 21:26:22+00:00",
+   "modified": "2025-10-24 21:26:23+00:00",
+   "sha": "df1cf529fe5e486c135e7a3f83ca40a223edf317"
+  },
+  {
+   "id": "bbhandari/chapter_1__datasets",
+   "downloads": 15,
+   "created": "2024-05-12 23:24:36+00:00",
+   "modified": "2024-05-12 23:24:36+00:00",
+   "sha": "7aaed2f9e8b01d177caa38d945addc6a72effc74"
+  },
+  {
+   "id": "jimim/bbh_subset100",
+   "downloads": 15,
+   "created": "2025-02-05 23:42:05+00:00",
+   "modified": "2025-02-05 23:42:07+00:00",
+   "sha": "f7a4b7650104f947497e28cb1826713fbe61348e"
+  },
+  {
+   "id": "shivank21/bbh_subset_mistral_self",
+   "downloads": 15,
+   "created": "2025-02-09 06:01:58+00:00",
+   "modified": "2025-02-09 06:02:01+00:00",
+   "sha": "0e306548cd97390b6a7435e8195d883bce4bd298"
+  },
+  {
+   "id": "hamishivi/rds-sels-bbh-shots-top326k",
+   "downloads": 15,
+   "created": "2025-02-26 17:54:21+00:00",
+   "modified": "2025-03-04 04:28:35+00:00",
+   "sha": "ac6c905fe5c205c504a0a60b1990b20eb3e95d06"
+  },
+  {
+   "id": "kowndinya23/bbh_zero_shot",
+   "downloads": 14,
+   "created": "2024-03-22 09:12:05+00:00",
+   "modified": "2024-03-22 09:12:07+00:00",
+   "sha": "86a2da3691e5bcefabdd7fdfe3d3ea2b019feb74"
+  },
+  {
+   "id": "CCDS-Scaling/bbh-train-p1.0-bm25",
+   "downloads": 14,
+   "created": "2024-10-16 00:36:09+00:00",
+   "modified": "2024-10-16 00:37:03+00:00",
+   "sha": "5ed224da2e6ea9ad5cac2edf58a8872ac1858d77"
+  }
+ ],
+ "bbh:bigbenchhard": [
+  {
+   "id": "Joschka/big_bench_hard",
+   "downloads": 12160,
+   "created": "2024-11-03 17:32:48+00:00",
+   "modified": "2025-07-19 19:28:44+00:00",
+   "sha": "76eaa8c29ad448752cd44201a1246618e2454cac"
+  },
+  {
+   "id": "lighteval/big_bench_hard",
+   "downloads": 3252,
+   "created": "2023-10-17 12:56:46+00:00",
+   "modified": "2023-10-17 22:15:33+00:00",
+   "sha": "80610173426f05e6f1448f047e2db4840a7dd899"
+  },
+  {
+   "id": "bengaliAI/BigBenchHard",
+   "downloads": 990,
+   "created": "2025-06-01 05:10:12+00:00",
+   "modified": "2025-06-02 06:15:13+00:00",
+   "sha": "31f8185f91a022a7a82c8dd6cea942bca76cec4b"
+  },
+  {
+   "id": "maveriq/bigbenchhard",
+   "downloads": 855,
+   "created": "2023-09-26 20:05:20+00:00",
+   "modified": "2023-09-29 08:24:12+00:00",
+   "sha": "d53c5b10a77edeb29da195f47e6086b29f2f7f74"
+  },
+  {
+   "id": "amalia-llm/bigbenchhard-mt-pt",
+   "downloads": 260,
+   "created": "2026-01-07 20:13:13+00:00",
+   "modified": "2026-06-29 17:57:23+00:00",
+   "sha": "d9d3312c3e45bb3865cdd4e04da2bc4ff8a57069"
+  },
+  {
+   "id": "openeval/BIG-Bench-Hard-cot-prompts",
+   "downloads": 257,
+   "created": "2024-05-05 17:00:37+00:00",
+   "modified": "2024-05-05 17:00:39+00:00",
+   "sha": "2b3ac0e6196c4ca944dcd79d8de323a17c2d61f6"
+  },
+  {
+   "id": "Fhrozen/big_bench_hard",
+   "downloads": 182,
+   "created": "2025-10-17 11:23:30+00:00",
+   "modified": "2025-10-17 11:30:22+00:00",
+   "sha": "da067e0cbf11b7747b20cdb6f7354c0a77e5747f"
+  },
+  {
+   "id": "openeval/BIG-Bench-Hard",
+   "downloads": 158,
+   "created": "2024-05-05 16:59:19+00:00",
+   "modified": "2024-05-05 16:59:21+00:00",
+   "sha": "1fdf1ad588b9ce8463e38601cffb6c25133a25f1"
+  },
+  {
+   "id": "fxmeng/big-bench-hard-continue-finetuning",
+   "downloads": 151,
+   "created": "2024-12-17 16:51:13+00:00",
+   "modified": "2024-12-19 06:44:37+00:00",
+   "sha": "f46205bb66f272e7fc43649d317f94d0e3f304f6"
+  },
+  {
+   "id": "czy6/big_bench_hard",
+   "downloads": 137,
+   "created": "2026-03-22 09:35:05+00:00",
+   "modified": "2026-03-22 09:35:05+00:00",
+   "sha": "03c6889b4759c099df122e7a356d5730a76dd68c"
+  },
+  {
+   "id": "dawidmt/bigbenchhard",
+   "downloads": 121,
+   "created": "2025-10-20 20:02:08+00:00",
+   "modified": "2025-10-20 20:05:11+00:00",
+   "sha": "67bd1621a4bb257c0bb474a9b17657b4d0c6f028"
+  },
+  {
+   "id": "INSAIT-Institute/bigbenchhardbg",
+   "downloads": 102,
+   "created": "2025-03-04 15:36:27+00:00",
+   "modified": "2025-04-23 12:04:43+00:00",
+   "sha": "4a51ed3f2f08fd8db31bb291b9a5886910bfa5e8"
+  },
+  {
+   "id": "HYUKI5/maveriq__bigbenchhard",
+   "downloads": 84,
+   "created": "2026-11-11 03:20:53+00:00",
+   "modified": "2026-11-12 07:16:10+00:00",
+   "sha": "4b2426994b748e4fcdbb475b7005d0be1713c78d"
+  },
+  {
+   "id": "XiangPan/bigbenchhard-mc",
+   "downloads": 56,
+   "created": "2025-04-07 21:57:27+00:00",
+   "modified": "2025-04-09 21:18:35+00:00",
+   "sha": "e06ace4b0f11fc11ea5181b7d491ca9e667d009a"
+  },
+  {
+   "id": "jeggers/big_bench_hard",
+   "downloads": 40,
+   "created": "2024-06-06 11:57:37+00:00",
+   "modified": "2024-06-06 11:57:40+00:00",
+   "sha": "186d48a580c7e1ac82e9fea32cc078edbf7a6ce1"
+  },
+  {
+   "id": "aa-y/bigbenchhard-corrected",
+   "downloads": 37,
+   "created": "2024-08-23 13:29:04+00:00",
+   "modified": "2024-08-27 07:44:22+00:00",
+   "sha": "664cb6c3862dfd17537b4609fd65c7de419fde1c"
+  },
+  {
+   "id": "mmmaurer/bigbenchhard-enriched",
+   "downloads": 24,
+   "created": "2025-10-22 10:37:33+00:00",
+   "modified": "2025-10-22 10:37:51+00:00",
+   "sha": "02e16adc2e28304be2241c3bf898152d5f197b35"
+  },
+  {
+   "id": "GPTTT/bigbenchhard",
+   "downloads": 22,
+   "created": "2024-06-18 14:18:07+00:00",
+   "modified": "2024-06-18 14:24:12+00:00",
+   "sha": "91fee4d2e7560b05aecd80c3cd7216a33a55ba2d"
+  },
+  {
+   "id": "lyadalachanchu/bigbenchhard-dyck_languages",
+   "downloads": 16,
+   "created": "2026-01-21 09:57:06+00:00",
+   "modified": "2026-01-21 09:57:08+00:00",
+   "sha": "2ec55b77f9aab3459a53348d355be7a0ae512202"
+  },
+  {
+   "id": "lyadalachanchu/bigbenchhard-ruin_names",
+   "downloads": 14,
+   "created": "2026-01-21 13:38:03+00:00",
+   "modified": "2026-01-21 13:38:07+00:00",
+   "sha": "a47695fe57868c1b77824c7caa6d59bb02ed3451"
+  }
+ ],
+ "bbh:big-bench-hard": [
+  {
+   "id": "Joschka/big_bench_hard",
+   "downloads": 12160,
+   "created": "2024-11-03 17:32:48+00:00",
+   "modified": "2025-07-19 19:28:44+00:00",
+   "sha": "76eaa8c29ad448752cd44201a1246618e2454cac"
+  },
+  {
+   "id": "lighteval/big_bench_hard",
+   "downloads": 3252,
+   "created": "2023-10-17 12:56:46+00:00",
+   "modified": "2023-10-17 22:15:33+00:00",
+   "sha": "80610173426f05e6f1448f047e2db4840a7dd899"
+  },
+  {
+   "id": "bengaliAI/BigBenchHard",
+   "downloads": 990,
+   "created": "2025-06-01 05:10:12+00:00",
+   "modified": "2025-06-02 06:15:13+00:00",
+   "sha": "31f8185f91a022a7a82c8dd6cea942bca76cec4b"
+  },
+  {
+   "id": "maveriq/bigbenchhard",
+   "downloads": 855,
+   "created": "2023-09-26 20:05:20+00:00",
+   "modified": "2023-09-29 08:24:12+00:00",
+   "sha": "d53c5b10a77edeb29da195f47e6086b29f2f7f74"
+  },
+  {
+   "id": "amalia-llm/bigbenchhard-mt-pt",
+   "downloads": 260,
+   "created": "2026-01-07 20:13:13+00:00",
+   "modified": "2026-06-29 17:57:23+00:00",
+   "sha": "d9d3312c3e45bb3865cdd4e04da2bc4ff8a57069"
+  },
+  {
+   "id": "openeval/BIG-Bench-Hard-cot-prompts",
+   "downloads": 257,
+   "created": "2024-05-05 17:00:37+00:00",
+   "modified": "2024-05-05 17:00:39+00:00",
+   "sha": "2b3ac0e6196c4ca944dcd79d8de323a17c2d61f6"
+  },
+  {
+   "id": "Fhrozen/big_bench_hard",
+   "downloads": 182,
+   "created": "2025-10-17 11:23:30+00:00",
+   "modified": "2025-10-17 11:30:22+00:00",
+   "sha": "da067e0cbf11b7747b20cdb6f7354c0a77e5747f"
+  },
+  {
+   "id": "openeval/BIG-Bench-Hard",
+   "downloads": 158,
+   "created": "2024-05-05 16:59:19+00:00",
+   "modified": "2024-05-05 16:59:21+00:00",
+   "sha": "1fdf1ad588b9ce8463e38601cffb6c25133a25f1"
+  },
+  {
+   "id": "fxmeng/big-bench-hard-continue-finetuning",
+   "downloads": 151,
+   "created": "2024-12-17 16:51:13+00:00",
+   "modified": "2024-12-19 06:44:37+00:00",
+   "sha": "f46205bb66f272e7fc43649d317f94d0e3f304f6"
+  },
+  {
+   "id": "czy6/big_bench_hard",
+   "downloads": 137,
+   "created": "2026-03-22 09:35:05+00:00",
+   "modified": "2026-03-22 09:35:05+00:00",
+   "sha": "03c6889b4759c099df122e7a356d5730a76dd68c"
+  },
+  {
+   "id": "dawidmt/bigbenchhard",
+   "downloads": 121,
+   "created": "2025-10-20 20:02:08+00:00",
+   "modified": "2025-10-20 20:05:11+00:00",
+   "sha": "67bd1621a4bb257c0bb474a9b17657b4d0c6f028"
+  },
+  {
+   "id": "INSAIT-Institute/bigbenchhardbg",
+   "downloads": 102,
+   "created": "2025-03-04 15:36:27+00:00",
+   "modified": "2025-04-23 12:04:43+00:00",
+   "sha": "4a51ed3f2f08fd8db31bb291b9a5886910bfa5e8"
+  },
+  {
+   "id": "HYUKI5/maveriq__bigbenchhard",
+   "downloads": 84,
+   "created": "2026-11-11 03:20:53+00:00",
+   "modified": "2026-11-12 07:16:10+00:00",
+   "sha": "4b2426994b748e4fcdbb475b7005d0be1713c78d"
+  },
+  {
+   "id": "XiangPan/bigbenchhard-mc",
+   "downloads": 56,
+   "created": "2025-04-07 21:57:27+00:00",
+   "modified": "2025-04-09 21:18:35+00:00",
+   "sha": "e06ace4b0f11fc11ea5181b7d491ca9e667d009a"
+  },
+  {
+   "id": "jeggers/big_bench_hard",
+   "downloads": 40,
+   "created": "2024-06-06 11:57:37+00:00",
+   "modified": "2024-06-06 11:57:40+00:00",
+   "sha": "186d48a580c7e1ac82e9fea32cc078edbf7a6ce1"
+  },
+  {
+   "id": "aa-y/bigbenchhard-corrected",
+   "downloads": 37,
+   "created": "2024-08-23 13:29:04+00:00",
+   "modified": "2024-08-27 07:44:22+00:00",
+   "sha": "664cb6c3862dfd17537b4609fd65c7de419fde1c"
+  },
+  {
+   "id": "mmmaurer/bigbenchhard-enriched",
+   "downloads": 24,
+   "created": "2025-10-22 10:37:33+00:00",
+   "modified": "2025-10-22 10:37:51+00:00",
+   "sha": "02e16adc2e28304be2241c3bf898152d5f197b35"
+  },
+  {
+   "id": "GPTTT/bigbenchhard",
+   "downloads": 22,
+   "created": "2024-06-18 14:18:07+00:00",
+   "modified": "2024-06-18 14:24:12+00:00",
+   "sha": "91fee4d2e7560b05aecd80c3cd7216a33a55ba2d"
+  },
+  {
+   "id": "lyadalachanchu/bigbenchhard-dyck_languages",
+   "downloads": 16,
+   "created": "2026-01-21 09:57:06+00:00",
+   "modified": "2026-01-21 09:57:08+00:00",
+   "sha": "2ec55b77f9aab3459a53348d355be7a0ae512202"
+  },
+  {
+   "id": "lyadalachanchu/bigbenchhard-ruin_names",
+   "downloads": 14,
+   "created": "2026-01-21 13:38:03+00:00",
+   "modified": "2026-01-21 13:38:07+00:00",
+   "sha": "a47695fe57868c1b77824c7caa6d59bb02ed3451"
+  }
+ ],
+ "_accessed": "2026-11-19"
+}

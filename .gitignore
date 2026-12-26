@@ -1,0 +1,22 @@
+# Bulk bytes are in the private release and full Drive ZIP.
+/artifact/data/
+/artifact/results/
+**/__pycache__/
+**/.venv/
+**/env.sh
+**/*.pyc
+**/*.aux
+**/*.blg
+**/*.fls
+**/*.fdb_latexmk
+**/*.log
+**/*.out
+**/*.bbl
+.DS_Store
+/ACL27-P05-ERRATA-ce761f/
+/handoff/
+/manuscript/.mexma-pdf.lock
+/manuscript/.nn-pdf.lock
+/manuscript/.nn-pdf-recovery/
+/Overleaf.txt
+**/private_review/

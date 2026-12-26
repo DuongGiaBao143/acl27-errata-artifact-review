@@ -1,0 +1,75 @@
+{
+  "review_date": "2026-12-03",
+  "base_commit": "f98c81b",
+  "review_provider": "OpenAI Codex, GPT-6 assistant",
+  "independent_reading": "Three fresh-context assistant readers saw only raw source, distinct candidates and copy locators. They received neither prior judgments nor proposed answer letters. No human has adjudicated this pass.",
+  "units": {
+    "queue_entries": 196,
+    "unique_english": 67,
+    "language_pairs": 98
+  },
+  "snapshot_commits": {
+    "cais/mmlu": "c30699e8356da336a370243923dbaf21066bb9fe",
+    "openai/MMMLU": "325a01dc3e173cac1578df94120499aaca2e2504",
+    "CohereForAI/Global-MMLU": "0e619dbeb34206cd48705a1a0ea7fb21cae09993"
+  },
+  "verified_snapshot_sha256": {
+    "data/emb_cache/CohereForAI__Global-MMLU_ko_bge-m3.npz": "987271d51d1b3dd7588df1261020a00cf9de3f5c433b411791010aad738612d1",
+    "data/emb_cache/CohereForAI__Global-MMLU_zh_bge-m3.npz": "932272a75b436ad47cec21ea3c6d0358d3ca26b5cc2bcb249f280ba50438304d",
+    "data/emb_cache/src_redux_bge-m3.npz": "ab76828f7873eab1166695534d4a999d78b55da66bcd169ba85cc18aaa5152d6",
+    "data/items/canonical.parquet": "efd4c94f2052e6f584147982ade901958e186cfb87128c02caede0deeff84fb8",
+    "data/manifest.json": "af7d875c0f210dcda6064f9d812c79278f9f8b9680e23a51bf8238b2cedbcff7",
+    "data/raw/CohereForAI__Global-MMLU/ko/test-00000-of-00001.parquet": "aa896380f066e8e905604bbda8c2c57818a22a7d02ab99a48edc1ad078affb27",
+    "data/raw/CohereForAI__Global-MMLU/zh/test-00000-of-00001.parquet": "e1ba0c287b650043b8686fa5c506d1f2718b098a7f88f724ade55a76f0062ae7",
+    "data/raw/cais__mmlu/all/test-00000-of-00001.parquet": "74a41822ce7d3def56e1682f958469c04642a5336a5ce912fa375fdb90fb25d7",
+    "data/raw/openai__MMMLU/test/mmlu_KO-KR.csv": "432e06531c26ca68374ba3fc460e5889e5add58341d179bc19ea6cb46b14aaa5",
+    "data/raw/openai__MMMLU/test/mmlu_ZH-CN.csv": "cb4354776463e0414597a4685588d72eb5cb6a1d79caf3efa0c9e0c2764786f1",
+    "results/adjudication.csv": "46a9b7995d9eaba313ffdbea15e8c2def14d45fe0965747c6a323920bdc0d61d",
+    "results/errata_records.jsonl": "9d4a116a0e45018f90f6723943ba68e58ea380baf0ada5dd397f7f707fe8c630"
+  },
+  "archived_linter_run": {
+    "revision_for_new_vectors": "5617a9f61b028005a4858fdac845db406aefb181",
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "hash_seed": "0",
+    "package_versions": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "pandas": "3.1.2",
+      "pyarrow": "26.0.1",
+      "rapidfuzz": "3.14.7",
+      "datasketch": "2.0.0",
+      "torch": "2.8.0+cu128",
+      "sentence-transformers": "3.4.1",
+      "transformers": "4.49.0"
+    },
+    "matcher_seconds": {
+      "zh": 43.97,
+      "ko": 45.35
+    },
+    "seconds_including_available_cache": 109.06,
+    "input_sha256": {
+      "reference_mapping.csv": "4834edfb6749d9e5cdb9b131d5d3db424c1888eeeb87a8c09acc0d66cc1bd598",
+      "id_only_ledger.csv": "1f906eb6c7963fe1be889528a6fa14bca5c2f3cbbf1ff7af25cb2bd303fb8577",
+      "errata_lint.py": "1869f640c9e974a67a1571a9eefa3bd2a60c276414733bc6d8dadbc433a23fa4",
+      "lineage.py": "baa3c3bf83db21d7a6e29fdd62cb3d621967fef60050313e02ca28118b7b675a"
+    }
+  },
+  "matcher_rerun": false,
+  "device_for_new_vectors": "NVIDIA GeForce RTX 3050 6GB Laptop GPU (CUDA)",
+  "historical_new_vector_seconds": 304,
+  "current_text_eol": "lf",
+  "current_file_sha256": {
+    "manual_review_queue.csv": "eca8dadcefb36d6ed2fdd29151da2e6435c8e7f3916b65282e6eecf103a22014",
+    "reference_mapping.csv": "ae926b699ca974f81f50f7aa53cfe486054735de3ce4e483cdb28130314c6c5a",
+    "manual_review_results.csv": "b542db2f4422c837576d10baee449ad53e7dbb8cb09148923214195e7a376eb8",
+    "manual_review_results_pass2.csv": "e1b51ebe761ebf7566061d06ee6a187501a8b7d45ce40350be7e0797b7ef1e95",
+    "id_only_ledger.csv": "1ae13252b1c484709b220c60a2c5a2f8d2a136113a58f2555acea373cc4a09c2",
+    "lint_comparison_ledger.csv": "c9ac4d18dea267df4dc23e93f7462a546b737dbc2ad3164b92fde5a637dd79f9",
+    "reference_reconciled.csv": "ad00985ef5d3563c3126e96edcb43e04f760ffa676b3ec99c790b4c7b04fb582",
+    "paired_ledger.csv": "1c25ea0cc6b6980cb0b14f8935dc3f8c9689dcec7d40fdbcfe607f443b76ad20",
+    "paired_results.csv": "552f7367c2476fb91bb9b5245a22df2ede2a9d725f61079d94850ef23e54275d",
+    "paired_results.json": "c3b3cd767e89f602c5da71b4435c167b1a55c6da91b206ac01cbea3bbd665674",
+    "review_changes.csv": "cabdd2b9296f7706fa6e48d52dd32ebdc9d4937af22ab8be4fce35c9bd528e94"
+  }
+}

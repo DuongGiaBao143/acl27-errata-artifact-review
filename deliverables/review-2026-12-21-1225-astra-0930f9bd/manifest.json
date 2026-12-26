@@ -1,0 +1,109 @@
+{
+  "branch": "paper/p02-cross-benchmark",
+  "head": "a8995f1fe42b9bd0b42bb6925cc48bd176521112",
+  "dirty": [
+    " M CODEX.md",
+    " M PLAN-TO-4.md",
+    " M artifact/code/make_tables.py",
+    " M manuscript/main.pdf",
+    " M manuscript/main.tex",
+    " M manuscript/refs.bib",
+    " M manuscript/sections/00_abstract.tex",
+    " M manuscript/sections/01_introduction.tex",
+    " M manuscript/sections/03_related_work.tex",
+    " M manuscript/sections/04_method.tex",
+    " M manuscript/sections/06_results.tex",
+    " M manuscript/sections/07_census.tex",
+    " M manuscript/sections/08_discussion.tex",
+    " M manuscript/sections/10_limitations.tex",
+    " M manuscript/sections/appendix_a_copies.tex",
+    " M manuscript/sections/appendix_b_details.tex",
+    " M manuscript/sections/appendix_e_terms.tex",
+    " M manuscript/sections/tab_allcopies.tex",
+    " M manuscript/sections/tab_candidates.tex",
+    " M manuscript/sections/tab_harness.tex",
+    " M manuscript/sections/tab_harness_policies.tex",
+    " M manuscript/sections/tab_outcomes.tex",
+    " M release/PANEL.md",
+    " M release/PUBLIC.md",
+    " M release/QWEN14.md",
+    " M release/README.md",
+    " M release/SCORES.md",
+    " M release/manifest.json",
+    " M release/reproduce/verify_study.py",
+    " M release/test_public_redux.py",
+    " M release/test_reproduce.py",
+    "?? deliverables/frame-draft-2026-12-21/",
+    "?? deliverables/review-2026-12-21-1225-astra-0930f9bd/",
+    "?? dist/",
+    "?? manuscript/sections/appendix_b_search.tex",
+    "?? release/HLE.md",
+    "?? release/reproduce/hle/",
+    "?? release/reproduce/public_lighteval.py",
+    "?? release/reproduce/public_lighteval_sources.json",
+    "?? release/reproduce/verify_hle.py",
+    "?? release/reproduce/verify_subjects.py",
+    "?? release/study/hle.csv",
+    "?? release/study/hle_graders.json",
+    "?? release/study/hle_loader.json",
+    "?? release/study/public_lighteval.json",
+    "?? release/test_hle.py"
+  ],
+  "date": "2026-12-21",
+  "worktree": "D:\\openresearch\\worktrees\\1c29bea9-5259-48a5-9df1-2f87247fa63a\\chat_648f1a03-d69d-4f22-836f-2d69e172de55",
+  "extraction": "pdftotext -enc UTF-8 (MiKTeX xpdf build, as in earlier rounds); split by form feed",
+  "baseline": "deliverables\\review-2026-12-20-1350-astra-fc510afd",
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "adjustments": "Same profiles, rubric and briefs as the 20 Dec round. Updated line count only. Read-only text only. Run with codex exec -s read-only. Temperature unspecified.",
+  "submitted": {
+    "sha256": "0930f9bde9c6de7637bbfaac96c39a5ae17b38f8e2733bf84c8c742a26f84b2e",
+    "pages": 38
+  },
+  "rebuilt": {
+    "sha256": "0930f9bde9c6de7637bbfaac96c39a5ae17b38f8e2733bf84c8c742a26f84b2e",
+    "pages": 38
+  },
+  "clean": {
+    "sha256": "d4dcdc17cd8c3ff33581095a6fd932d0203edbb6956d9a53a5fef4caf6a7110c",
+    "pages": 38
+  },
+  "rebuild_match": true,
+  "lines": 5396,
+  "files": {
+    "brief-r1.txt": "cfeb879f0c92ad5af3588991b77766af97c2c79680b8fd8f164216b1931ec01f",
+    "brief-r2.txt": "e78b96ad8df5d08058ec65aede9ef2a2db1621ad069267fa8464f0dc3784f909",
+    "brief-r3.txt": "31a2e3c2846758b1d9511eab1578571d0fb6b8684c834e10e14744afd6ae306f",
+    "initial-status.txt": "8ff4c6846d37d1b0bc9217798726eb9cc5ac256b196db6d8082e90950f3d5380",
+    "paper.txt": "d0abe56c8f48a702543736fc6223e2b785cacde26775d986c0e30a73d054911f"
+  },
+  "reviews": {
+    "a1.md": {
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "runner": "codex exec 0.179.0 -s read-only, separate folder per reviewer",
+      "log": "logs/log-r1.txt",
+      "sha256": "dce443b8e71ddcd094dc5ebfc9303b0cd5908687996af1f7ff781e87b3e9e31d",
+      "major": 2,
+      "minor": 3
+    },
+    "a2.md": {
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "runner": "codex exec 0.179.0 -s read-only, separate folder per reviewer",
+      "log": "logs/log-r2.txt",
+      "sha256": "28b33442fc4ac6c3df7a8daacbb2aa66d563d961e3ec2c0096418d7e02791bec",
+      "major": 1,
+      "minor": 4
+    },
+    "a3.md": {
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "runner": "codex exec 0.179.0 -s read-only, separate folder per reviewer",
+      "log": "logs/log-r3.txt",
+      "sha256": "0c645fa13c252d16bde8be1d82c8a7d6d55563afd684722e5bc16b86e51bc636",
+      "major": 1,
+      "minor": 5
+    }
+  }
+}

@@ -1,0 +1,59 @@
+\section{Introduction}
+\label{sec:intro}
+
+A model solves $12/18=x/9$ and chooses 6 (B). Does it earn a point? The published MMLU key for this question is 4 (A) \citep{hendrycks2021mmlu}. MMLU-Redux~2.0 \citep{gema2025mmluredux} records B in \texttt{correct\_answer} and keeps A in \texttt{answer}. The archived five-shot prediction of Yi-1.5-34B favours B. Applying three policies for the English Redux benchmark to that same choice produces three outcomes (Figure~\ref{fig:example}).
+
+\begin{figure}[t]
+\centering
+\setlength{\fboxsep}{5pt}
+\colorbox{answerblue}{\parbox{.925\columnwidth}{\centering
+\small\textbf{One Redux item, one prediction}\\[2pt]
+$12/18=x/9$\quad Model selects B ($x=6$)\\
+\texttt{answer} = A \quad \texttt{correct\_answer} = B}}
+\par\smallskip
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lccc@{}}
+\toprule
+& lighteval & EvalScope & lm-eval EN\\
+\midrule
+Rule & Keep A & Accept B & Exclude\\
+Credit & $0$ & $1$ & ---\\
+Items counted & $1$ & $1$ & $0$\\
+\bottomrule
+\end{tabular*}
+\caption{Three ways to handle the same correction. An exclusion changes the denominator. The example applies each rule to one archived choice. Appendix~\ref{app:item-trace} traces the item to its source.}
+\label{fig:example}
+\end{figure}
+
+A maintainer tracing this item through the data would find both A and B. In our audit, Lighteval and EvalScope loaded byte-identical Redux files. Yet the two graders disagree on which answer to credit for all 100 questions with a single proposed replacement. Comparing only shared questions would also hide every one of these cases in English lm-eval.
+
+The example exposes three decisions between a published correction and a score. A task loads a data revision, counts a subset of its questions and credits a set of answers for each one. A correction can take effect at any of these decisions or at none. A dataset name, or even its revision, does not record the other two. Table~\ref{tab:decisions} lists where each benchmark in this study exercises each decision.
+
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}llr@{}}
+\toprule
+Benchmark & Two observed policies & Gain\\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Which revision is loaded}}\\
+MMLU-Pro & Earlier or later keys on 14 items & 0.05\\
+\multicolumn{3}{@{}l}{\emph{Which questions count}}\\
+Redux & lm-eval EN drops 370, others keep & 1.37\\
+HLE & Inspect Evals keeps 668 of 2,500 & 4.80\\
+LoCoMo & Feather drops 99, EverOS rejudges & 2.83\\
+\multicolumn{3}{@{}l}{\emph{Which answers earn credit}}\\
+Redux & Lighteval vs.\ EvalScope, 100 keys & 0.77\\
+HLE & Evalchemy vs.\ AlphaDiana, 89 keys & 0.97--2.09\\
+\bottomrule
+\end{tabular*}
+\caption{Three decisions between a correction and a score. Gain is the mean rise in accuracy (points) from excluding the items or crediting the revised keys, with predictions or verdicts fixed. MMLU-Pro reports GPT-4o. HLE and LoCoMo rely on third-party audits. Only Redux shows different accepted answers on one snapshot.}
+\label{tab:decisions}
+\end{table}
+
+\textbf{RQ1. Where does a published change reach a grading decision?} For each benchmark we identify the revision a task loads and trace each item through its loader and filters. On Redux we also test every choice A--D in each grader that receives it.
+
+\textbf{RQ2. How much do those decisions change scores?} We hold predictions fixed, first varying the items counted with a common key, then varying accepted answers on a common set. We measure gains and losses for \NOLBModels{} models and repeat both comparisons on 100 more. We measure how software assigns credit under published correction proposals. Whether those proposals are correct requires separate validation.
+
+\textbf{Scope.} Redux is the only case we found where two graders credit different answers on one snapshot. A targeted search of other benchmarks with public corrections found no second case (Appendix~\ref{app:second-case}). The other benchmarks therefore test the revision and inclusion decisions, not the Redux finding itself. We release item-level checks and \tool{}, which flags potential discrepancies in copies for review.

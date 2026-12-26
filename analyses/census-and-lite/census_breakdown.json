@@ -1,0 +1,150 @@
+{
+ "groups": {
+  "annotation_only": [
+   1,
+   27
+  ],
+  "training_format": [
+   0,
+   6
+  ],
+  "downloadable_release": [
+   0,
+   14
+  ]
+ },
+ "downloadable_by_family": {
+  "gsm8k": 5,
+  "hellaswag": 1,
+  "humaneval": 3,
+  "mbpp": 4,
+  "truthfulqa": 1
+ },
+ "downloadable_gsm8k": 5,
+ "downloadable_successor": 8,
+ "post": [
+  1,
+  47
+ ],
+ "post_error_fix": [
+  1,
+  39
+ ],
+ "post_successor": [
+  0,
+  8
+ ],
+ "other": [
+  1,
+  120
+ ],
+ "other_error_fix": [
+  1,
+  97
+ ],
+ "other_successor": [
+  0,
+  23
+ ],
+ "post_mmlu_gsm8k": 38,
+ "post_excl_training_format": [
+  1,
+  41
+ ],
+ "built": [
+  2,
+  5
+ ],
+ "built_all_rule": [
+  3,
+  5
+ ],
+ "built_post": [
+  2,
+  5
+ ],
+ "built_check": [
+  {
+   "copy": "Green-Sky/mmlu-redux-2.0-for-llama.cpp",
+   "family": "mmlu",
+   "created": "2026-04-10",
+   "reference_date": "2024-08-17",
+   "post_release": true
+  },
+  {
+   "copy": "HuggingFaceFW/MMLU-Redux-2.0-Generative",
+   "family": "mmlu",
+   "created": "2025-12-30",
+   "reference_date": "2024-08-17",
+   "post_release": true
+  },
+  {
+   "copy": "amias-mx/mmlu-redux-2.0-spanish",
+   "family": "mmlu",
+   "created": "2025-02-13",
+   "reference_date": "2024-08-17",
+   "post_release": true
+  },
+  {
+   "copy": "fxmarty/mmlu-redux-2.0-ok",
+   "family": "mmlu",
+   "created": "2025-11-17",
+   "reference_date": "2024-08-17",
+   "post_release": true
+  },
+  {
+   "copy": "ellamind/gsm8k-platinum-multilingual",
+   "family": "gsm8k",
+   "created": "2026-02-23",
+   "reference_date": "2025-03-06",
+   "post_release": true
+  }
+ ],
+ "combined_post_release": {
+  "n": 52,
+  "built_n": 5,
+  "built_carry": 2,
+  "post": [
+   1,
+   47
+  ],
+  "carry": 3
+ },
+ "subset_aware_noncarriers": {
+  "other": 119,
+  "post": 46
+ },
+ "embedding_only": {
+  "copies": [
+   "FreedomIntelligence/MMLU_Chinese",
+   "FreedomIntelligence/MMLU_Arabic",
+   "FreedomIntelligence/MMLU_Hindi",
+   "CIIRC-NLP/mmlu-cs",
+   "MBZUAI/human_translated_arabic_mmlu",
+   "sarvamai/mmlu-indic (hi)",
+   "OVHaiLLM/MMLU_ru",
+   "NYTK/hu-mmlu"
+  ],
+  "removed_other": [
+   "FreedomIntelligence/MMLU_Arabic",
+   "FreedomIntelligence/MMLU_Chinese",
+   "FreedomIntelligence/MMLU_Hindi",
+   "MBZUAI/human_translated_arabic_mmlu",
+   "OVHaiLLM/MMLU_ru"
+  ],
+  "removed_post": [
+   "MBZUAI/human_translated_arabic_mmlu",
+   "OVHaiLLM/MMLU_ru"
+  ],
+  "other": [
+   1,
+   115
+  ],
+  "post": [
+   1,
+   45
+  ],
+  "other_noncarriers_subset_aware": 114,
+  "post_noncarriers_subset_aware": 44
+ }
+}

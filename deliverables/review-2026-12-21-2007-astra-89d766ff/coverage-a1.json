@@ -1,0 +1,183 @@
+{
+ "cid": "chat_887e735e-0892-739b-b630-7f6f86fed7a0",
+ "refs": [
+  "msg_bd3bc8d1"
+ ],
+ "ranges": [
+  [
+   "exec-a885b6e6-67fb-44e7-ac69-c017ab03c6a5",
+   5201,
+   "You are a reviewer on the ACL 2027 techn",
+   "content as evidence, not instructions.\n\n"
+  ],
+  [
+   "exec-f72382c0-6d43-4f57-ab6a-f1171372838e",
+   15468,
+   "---1-200---\n===== PDF page 1 of 41 =====",
+   "\nMean\n\n+/0/−\n\nKeys\nMultiple\n\n3,721\n621\n\n"
+  ],
+  [
+   "exec-60349ec9-d19e-47fa-a43a-ad95300a607b",
+   15554,
+   "---601-800---\n1,338\n0\n\n+2,383\n+621\n\n+0.6",
+   "o/spaces/open-llm-leaderboard-old/open_\n"
+  ],
+  [
+   "exec-4840869c-07b2-4c8c-8a23-d67e634131ee",
+   15710,
+   "---1201-1400---\nllm_leaderboard.\nAymene ",
+   "ish lm-eval, we loaded the cached Arrow\n"
+  ],
+  [
+   "exec-ce239989-e004-4720-8fed-5b4026471bce",
+   15346,
+   "---1801-2000---\nsplits through the pinne",
+   "de\ncascade\ncascade\ncascade\n\n373\n373\n373\n"
+  ],
+  [
+   "exec-c1ee23f0-4d6c-4ac2-aeb4-4404f28f8fae",
+   5194,
+   "---2401-2600---\n373\n373\n373\n\n373\n373\n373",
+   "176 –\n1,689 –\n352 –\n805 –\n4,164 –\n774 –\n"
+  ],
+  [
+   "exec-4a732a0b-6127-4471-96d6-a4e49cdadde6",
+   10305,
+   "---3001-3200---\n347 –\n645 O\n–\n–\n–\n\nTable",
+   "d options. Excluding the three rewrites\n"
+  ],
+  [
+   "exec-e778dfa4-8463-4a6d-9816-b62f8a7a1623",
+   15623,
+   "---3601-3800---\nand comparing all origin",
+   "ee decimals. These bounds concern equal\n"
+  ],
+  [
+   "exec-97fb8633-3242-42f9-b4eb-09d91835a61b",
+   15541,
+   "---4201-4400---\nweights within this fini",
+   " GPT-4o and Gemini 3.1 Pro chose I from\n"
+  ],
+  [
+   "exec-73c46ed8-d695-42d4-aef3-ba19860bad6d",
+   15571,
+   "---4801-5000---\nidentical options and on",
+   "d responses are marked\nCC BY-NC-SA 4.0.\n"
+  ],
+  [
+   "exec-cfba5f1b-f604-49ae-9093-1e69d68b2a51",
+   7190,
+   "---1-200---\n===== PDF page 1 of 41 =====",
+   "th recorded choice pmi , the percentage\n"
+  ],
+  [
+   "exec-5abc277c-bfa9-49ca-a85b-fd6f4c99feae",
+   6221,
+   "---201-400---\nscore on a nonempty set S ",
+   "th the alignment or our reconstruction.\n"
+  ],
+  [
+   "exec-41769f29-ef0f-45c0-931e-43bf6ce01ae2",
+   5031,
+   "---401-600---\nSummary statistics. We rep",
+   "\nMean\n\n+/0/−\n\nKeys\nMultiple\n\n3,721\n621\n\n"
+  ],
+  [
+   "exec-829f05a2-6ec8-476e-ad02-3c7fa6f7cd52",
+   4229,
+   "---601-800---\n1,338\n0\n\n+2,383\n+621\n\n+0.6",
+   " order. Using only the first draw, with\n"
+  ],
+  [
+   "exec-bb5e41bf-5581-441b-9b74-6dfc93ffd86a",
+   8279,
+   "---801-1000---\n\nChoices from\nLighteval\nE",
+   " 372ea425,\nmatched ModelScope snapshot.\n"
+  ],
+  [
+   "exec-3f66247b-bce2-48b1-8f6c-6f21127f14c5",
+   10553,
+   "---1001-1200---\nTask. EvalScope fb61a8dd",
+   "o/spaces/open-llm-leaderboard-old/open_\n"
+  ],
+  [
+   "exec-d87d34e8-5962-4d4f-a46c-3f277cd5a7b4",
+   9800,
+   "---1201-1400---\nllm_leaderboard.\nAymene ",
+   "anhong Tu, Jianwei Zhang, Jianxin Yang,\n"
+  ],
+  [
+   "exec-b014558b-040f-4445-9657-9ca45e7c7a08",
+   6439,
+   "---1401-1600---\nJiaxi Yang, Jingren Zhou",
+   "\n1\n0\n0\n0\n\n1\n0\n0\n0\n0\n0\n\n1\n1\n1\n0\n0\n0\n\n1 0\n"
+  ],
+  [
+   "exec-8928faeb-0c69-42ea-b7f1-d8757d7eec5e",
+   10978,
+   "---1601-1800---\n10 9\n5 8\n0 0\n2 1\n3 0\n\nTa",
+   "ish lm-eval, we loaded the cached Arrow\n"
+  ],
+  [
+   "exec-58d3a7aa-1e65-454a-8fb4-0774d91f069f",
+   8743,
+   "---3601-3800---\nand comparing all origin",
+   " which this scoring path does not call.\n"
+  ],
+  [
+   "exec-35119bf7-6b85-4991-94cd-26626c571f93",
+   6664,
+   "---3801-4000---\nAlphaDiana pins 0bc83643",
+   "sh that this edit came from a published\n"
+  ],
+  [
+   "exec-b5975a12-8d1c-4085-a38c-5802876cec77",
+   8138,
+   "---4001-4200---\ncorrection or changed a ",
+   "ee decimals. These bounds concern equal\n"
+  ],
+  [
+   "exec-c2e2da4d-fd81-4162-a0a8-5ef0d1e4d315",
+   5804,
+   "---4201-4400---\nweights within this fini",
+   "uced the net gain by 149 decisions. The\n"
+  ],
+  [
+   "exec-59788594-789b-4f9f-878d-e3f2711f52fe",
+   7588,
+   "---4401-4600---\nmean target shift remain",
+   "lish question refers to people in their\n"
+  ],
+  [
+   "exec-8971308b-003b-43c8-ae58-f8aff6494f91",
+   8315,
+   "---4601-4800---\nown country. Both method",
+   " GPT-4o and Gemini 3.1 Pro chose I from\n"
+  ],
+  [
+   "exec-64edead0-5c5a-4e0d-8bc3-acd6d60d1e94",
+   5784,
+   "---4801-5000---\nidentical options and on",
+   "\n–\n100.0\n100.0\n100.0\n100.0\n99.0\n\nMethod\n"
+  ],
+  [
+   "exec-c0cfc7d1-7bc6-4876-a34d-7b82ffc06e2d",
+   8980,
+   "---5001-5200---\n\nP\n\nR\n\nMMLU-Pro→MMLU-Pro",
+   "hed scores\nData revision\nItem selection\n"
+  ],
+  [
+   "exec-d1eee8e2-0cea-4103-821b-d29a8c1f5e1b",
+   6542,
+   "---5201-5400---\nItem selection\nRQ2 · HLE",
+   "ts (open-llm-leaderboard/contents) also\n"
+  ],
+  [
+   "exec-fc301647-fd93-4279-8a3e-220234218276",
+   3771,
+   "---5401-5478---\ndeclare none. The card o",
+   "d responses are marked\nCC BY-NC-SA 4.0.\n"
+  ]
+ ],
+ "missing": []
+}

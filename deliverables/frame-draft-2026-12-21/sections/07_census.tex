@@ -1,0 +1,57 @@
+\section{Inclusion, Revisions and Copies}
+\label{sec:res-x}
+
+\subsection{HLE filtering and key replacement}
+\label{sec:hle}
+
+On Redux, the filter acted upstream, in the copy that lm-eval loads. On Humanity's Last Exam (HLE, \citealp{phan2025hle}) it acts inside the task. The third-party HLE-Verified audit \citep{zhai2026hleverified} sorts all 2,500 questions into 668 Gold, 1,143 Revision and 689 Uncertain. By default \href{https://github.com/UKGovernmentBEIS/inspect_evals/blob/4a585c76ec67397e99b6331ef4aad1dd2060bb74/src/inspect_evals/hle/README.md#L102-L105}{Inspect Evals} keeps only the Gold questions. \href{https://github.com/google-deepmind/gbench/blob/0a796535c5f3ca7dcc185b14a86b4d885f26005b/gbench/third_party/eval_suites/humanitys_last_exam.py#L211-L258}{gbench} loads all 2,500 with no limit or sharding. Both request the same HLE revision and grade against its original answers.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+ & Questions & Accuracy\\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Questions loaded}}\\
+gbench, no limit or sharding & 2,500 & --\\
+Inspect Evals, filter off & 2,500 & --\\
+Inspect Evals, default & 668 & --\\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Saved ZenMux verdicts, text only}}\\
+All questions & 2,158 & 6.26\\
+Gold questions & 575 & 11.06\\
+\bottomrule
+\end{tabular*}
+\caption{One HLE revision under the Gold filter. Accuracy (\%) is the mean over 42 configurations with verdicts fixed. We applied the filter retrospectively.}
+\label{tab:hle}
+\end{table}
+
+\paragraph{Switching the filter off.}
+On the same snapshot, gbench returned 2,500 questions and Inspect Evals 668 (Table~\ref{tab:hle}). Turning off the Gold filter restored all 2,500 in gbench's order, with identical questions, options and references.
+
+\paragraph{Effect on saved verdicts.}
+We applied the Gold filter to the archived ZenMux verdicts (Appendix~\ref{app:hle}). Across 42 eligible configurations, restricting the 2,158 text questions to the 575 Gold items raised mean accuracy from 6.26\% to 11.06\% ($+4.80$ points). Forty gained and two lost.
+
+\paragraph{Effect of replacing keys.}
+For RQ2, we separately rescored saved ZenMux choices on 89 unchanged multiple-choice questions with revised keys. Letter matching gave 283 original and 2,177 revised credits. With all other grades fixed, this added 2.09 points on average over the full text set. Two other ways of extracting choices gave $+2.08$ and $+0.97$ points. Each method reversed 43 to 59 of 861 configuration pairs, but only 11 pairs reversed under all three (Table~\ref{tab:hle-rank}).
+
+\paragraph{Two graders on the same choices.}
+\href{https://github.com/mlfoundations/evalchemy/blob/70ede69c0f132dfb31877357f5a1043a33abad8a/eval/chat_benchmarks/HLE/eval_instruct.py#L239-L251}{Evalchemy} loads the original HLE, and AlphaDiana's \href{https://github.com/tmlr-group/AlphaDiana/blob/1ae085fc2bbf0303608b7130ca55af0d48493d34/alphadiana/benchmarks/hle/verified.py#L20-L21}{\texttt{hle\_verified} task} loads HLE-Verified. Both match letters on multiple-choice items. Given the same saved letters, they disagreed on 2,460 of 3,738 grades for the 89 items and on none of the 16,548 grades for 394 questions with unchanged keys. Unlike the Redux graders, they read different repositories. Here the choice of data source sets the key.
+
+\subsection{Data revisions in MMLU-Pro}
+\label{sec:pro}
+MMLU-Pro maintainers edited keys in place \citep{wang2024mmlupro}. On item 3011, GPT-4o and Gemini 3.1 Pro chose I from identical options. Only Gemini earned credit. Item 6308 reverses the outcome (Table~\ref{tab:pro-pairs}).
+
+Of 12,032 IDs, 11,387 have identical questions and ordered choices across the two revisions. Fourteen of those IDs have different keys. Lighteval pins a 2024 revision. EvalScope's Hugging Face loader leaves the revision open and can reuse cached data. Both graders agreed on all 138 choices within each revision. Switching revisions changed which choice earned credit on all 14 items for both graders. In a controlled test, EvalScope reused the earlier keys from a populated cache even when the later data were available. A fresh cache yielded the later keys.
+
+\paragraph{Which keys enter reported scores?} Of 48 public prediction archives, 47 matched all 14 edited inputs. We found the earlier keys in 46 and the later keys in one. We reproduced two TIGER-Lab leaderboard scores and all 14 subject scores per model from archived responses (Appendix~\ref{app:pro}). GPT-4o scored 74.68\% (8,985/12,032) with the earlier keys. Changing only those 14 keys adds ten correct answers and costs three, raising accuracy to 74.73\%. Gemini scored 91.16\% (10,957/12,020) with the later keys. Reverting them changes 11 grades but adds just one correct answer. Gemini's score still rounds to 91.16\%. The net shifts are small because only 14 keys changed and gains partly offset losses. The archives establish a difference in keys but do not identify the original commands or harnesses.
+
+\subsection{Disputed questions in LoCoMo}
+\label{sec:locomo}
+
+LoCoMo tests memory of long conversations \citep{maharana2024locomo}. A \href{https://github.com/dial481/locomo-audit/tree/ded8d0f08903d72b5a5eeda4fee5ced76126e7bc}{community audit} disputed 99 of the 1,540 questions scored in categories 1--4. \href{https://github.com/feather-store/feather/blob/1d2aee838f8bd78bffb9d440ba0c6e443a818ef1/bench/locomo.py#L1195-L1226}{Feather's \texttt{sound} mode} excludes them. \href{https://github.com/EverMind-AI/EverOS/blob/4a023623d8b4dc6c239b722b0010d5af05d433e7/benchmarks/run.py#L2641-L2654}{EverOS} keeps them and asks a model judge to reassess the saved answers against revised references. Applying the exclusion to ten configurations from three other archives, with each judgment fixed, raised mean accuracy from 74.10\% to 76.93\% ($+2.83$ points, Appendix~\ref{app:locomo}). The excluded questions had received credit in 32.93\% of cases.
+
+\subsection{What a copy contains}
+\label{sec:copies}
+
+A file can establish that a question is absent. When it contains two answer fields, the file alone cannot tell us which one a grader reads. We audited 129 copies and data files of seven benchmark families (Appendix~\ref{app:copies}). Of 52 entries created after their family reference dates, five were built from the updates. Of the other 47, 31 preserve every inspected record. One inherits three matching keys. A match in another depends on an uncertain Arabic alignment (Table~\ref{tab:outcomes}). Only five of the 47 verifiably postdate a downloadable error correction, all in GSM8K. These counts describe files. The task traces in \S\ref{sec:grader-results} establish what was scored.

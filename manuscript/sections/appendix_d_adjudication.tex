@@ -1,0 +1,38 @@
+\section{LLM Adjudication of the Corrections}
+\label{app:adj}
+\paragraph{Conditional key selection.}
+Both adjudicators endorse \AdjCons{} of \ErrRelabel{} proposed replacements (95\% CI \AdjConsLo--\AdjConsHi\%, agreement \AdjAgree\%, Cohen's $\kappa=\AdjKappa$ \citep{cohen1960kappa}). A tie-breaker from the same family as one adjudicator adds \AdjTie{} for a total of \AdjUpheld{}. These votes define interventions for Appendix~\ref{app:details}. They do not establish correctness or determine any grading target in Section~\ref{sec:results}.
+
+\paragraph{Choice of adjudicators.} GPQA Diamond provides a benchmark for using GPT-5.3-Codex as a cross-domain adjudicator. Like our adjudication task, this benchmark asks a model to distinguish a correct answer from plausible alternatives on expert-written questions in biology, chemistry and physics. At \texttt{xhigh} reasoning effort, Codex scored 91.5\% on GPQA Diamond and 42.5\% on Humanity's Last Exam, which tests knowledge across a broader range of disciplines \citep{artificialanalysis2026codex}. Pairing Codex with Claude Haiku also gave us judgments from two model families. At the \texttt{low} effort used in our study, Codex retained the published key on \HardCodexPub{} of \HardN{} Redux-ok control items when the alternative was the distractor most often chosen by the strongest third of leaderboard models.
+
+\paragraph{Protocol.} Each of the \ErrRelabel{} wrong-key items and \HardN{} control items (Redux-ok items drawn with a fixed seed, with the published key paired with a random other option) is sent once to each adjudicator with the prompt below (\texttt{code/adjudicate.py}). A seeded coin per item, shared by all adjudicators, decides which candidate is ``reviewer 1''. Options keep their source order because some MMLU options refer to others by letter. Claude Haiku~5.5 runs at the default (medium) effort, gpt-5.3-codex through the Responses API at reasoning effort low, and Claude Sonnet~5.5 (medium) only on wrong-key items where the two disagree. We parse the verdict from the JSON reply (or, if LaTeX escapes break the JSON, from its \texttt{verdict} field). The final verdict is the shared verdict if the two agree, otherwise Sonnet's if it matches one of them, and otherwise \emph{unresolved}.
+\begin{scriptsize}
+\begin{verbatim}
+Below is a multiple-choice question from an exam
+benchmark. Two reviewers disagree about which
+option is the correct answer: reviewer 1 says
+option {r1}, reviewer 2 says option {r2}.
+Using your own expertise, decide which reviewer
+is right.
+Subject: {subject}  Question: {question}  {options}
+Reply with only a JSON object, no other text:
+{"verdict": "1" | "2" | "neither" | "both",
+ "confidence": <integer 1-5>,
+ "reason": "<one sentence>"}
+Use "neither" if neither proposed option is correct
+or the question cannot be answered as written, and
+"both" if both proposed options are equally
+defensible.
+\end{verbatim}
+\end{scriptsize}
+\paragraph{Results.} On the wrong-key items, Haiku upholds \AdjHaikuUp{} corrections and gpt-5.3-codex \AdjCodexUp. They agree on \AdjAgree\% ($\kappa{=}\AdjKappa$, over the three verdicts used, since neither model answered \emph{both}), and both uphold \AdjCons. Sonnet, from Haiku's family, breaks the \AdjDisagree{} disagreements and sides with ``upheld'' on \AdjSonnetUp{} of them. It was called on \AdjSonnetCalls{} items because a first, stricter JSON parser had produced more apparent disagreements, but we counted its verdict only where the two parsed responses disagreed. The final sensitivity set has \AdjUpheld{} upheld, \AdjRejected{} rejected, \AdjNeither{} neither and \AdjUnres{} unresolved. On the control items, Haiku picks the published key \AdjCtlHaiku\% of the time and gpt-5.3-codex \AdjCtlCodex\% ($\kappa{=}\AdjCtlKappa$).
+
+\paragraph{Hard control.} On \HardN{} other randomly sampled Redux-ok items, we pair the published key with the distractor chosen most often by the strongest third of leaderboard models. The adjudicators keep the published key on \HardHaikuPub{} and \HardCodexPub{} of \HardN{} items, choose the distractor on \HardHaikuDis{} and \HardCodexDis, and both choose it on \HardBothDis{} ($\kappa{=}\HardKappa$). The control presents less disagreement between published keys and strong models than the proposed corrections do: strong models prefer its distractors with mean share \HardStrongShare\% (median \HardStrongMedian\%), against a mean of \AnaWGStrongFix\% for Redux's corrected keys. Restricted to the \HardStrongN{} items with share $\geq$50\%, Haiku picks the distractor on \HardStrongHaiku, gpt-5.3-codex on \HardStrongCodex, and both on \HardStrongBoth{} (95\% CI up to \HardStrongBothHi\%). This small subset cannot estimate how often both adjudicators would endorse an incorrect proposal among the \AdjCons{} agreed changes.
+
+\paragraph{Memorisation test.} Each model answers the wrong-key and hard-control questions without seeing either proposal. We present the options once in their original order and once with the published key moved to a different letter. On the wrong-key items, Haiku picks the published key on \MemoHOrigPub{} of \ErrRelabel{} in source order and \MemoHPermPub{} with options permuted (gpt-5.3-codex: \MemoXOrigPub{} and \MemoXPermPub), and the corrected key on \MemoHOrigCor{} and \MemoHPermCor{} (\MemoXOrigCor{} and \MemoXPermCor). \MemoHSame{} and \MemoXSame{} answers name the same option in both orders. On the hard-control items, the published key is chosen on \MemoHHardPermPub{} (Haiku) and \MemoXHardPermPub{} (gpt-5.3-codex) of \HardN{} with permuted options, and \MemoHHardSame{} and \MemoXHardSame{} answers name the same option in both orders. The permutation test addresses memorisation of MMLU's published letters only. Adjudicators that had memorised Redux's annotation content could follow it under permutation too \citep{sainz2023contamination,xu2024contamination}.
+
+\paragraph{Agreement with leaderboard models is not independent evidence.} On the agreed corrections, leaderboard models pick the corrected key \CsPicksFix{} times and the published one \CsPicksOrig. The overlap suggests that selecting proposals by model preference could yield a similar set. We therefore do not use model agreement, or the rise of $\rho$(accuracy, gain) from \RhoRelabel{} to \CsRhoX{} with the agreed set, as evidence that the corrections are right.
+
+Adjudication used \CallsTotal{} API calls in total, costing US\$\CostAnthropic{} for the Anthropic models and US\$\CostCodex{} for gpt-5.3-codex at its list price (US\$1.75/14 per million input/output tokens, with reasoning tokens counted as output). Verdicts with one-sentence reasons are in \texttt{results/adjudication*.csv}.
+
+\paragraph{Test exposure.} We sent items with our own controls and permutations. \href{https://developers.openai.com/api/docs/guides/your-data}{OpenAI} and \href{https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training}{Anthropic} exclude API data from training by default. Both require input rights. We cannot verify historical account settings or rule out later contamination.

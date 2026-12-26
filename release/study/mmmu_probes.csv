@@ -1,0 +1,17 @@
+id,set,input_letter,before_iv,before_sg,after_iv_shipped,after_sg,after_iv_if_refreshed,after_sg_control
+validation_Art_Theory_4,amended,A,0,0,0,0,0,0
+validation_Art_Theory_4,amended,B,1,1,1,0,0,0
+validation_Art_Theory_4,amended,C,0,0,0,1,1,1
+validation_Art_Theory_4,amended,D,0,0,0,0,0,0
+validation_Design_15,amended,A,1,1,1,0,0,0
+validation_Design_15,amended,B,0,0,0,1,1,1
+validation_Design_15,amended,C,0,0,0,0,0,0
+validation_Design_15,amended,D,0,0,0,0,0,0
+validation_Art_Theory_1,control,A,0,0,0,0,0,0
+validation_Art_Theory_1,control,B,1,1,1,1,1,1
+validation_Art_Theory_1,control,C,0,0,0,0,0,0
+validation_Art_Theory_1,control,D,0,0,0,0,0,0
+validation_Design_1,control,A,0,0,0,0,0,0
+validation_Design_1,control,B,0,0,0,0,0,0
+validation_Design_1,control,C,1,1,1,1,1,1
+validation_Design_1,control,D,0,0,0,0,0,0

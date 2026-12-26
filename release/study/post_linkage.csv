@@ -1,0 +1,48 @@
+family,copy,method,id_content_relinks
+mmlu,CohereForAI/Global-MMLU,id,2
+mmlu,CohereForAI/Global-MMLU-Lite,id,0
+mmlu,EC-DGT-AI/EU-MMLU,id,0
+mmlu,MBZUAI/human_translated_arabic_mmlu,embedding,0
+mmlu,OVHaiLLM/MMLU_ru,embedding,0
+mmlu,baber/multilingual_mmlu,id,2
+mmlu,personal copy 20,text,0
+mmlu,personal copy 22,text,0
+mmlu,li-lab/MMLU-ProX,transitive,0
+mmlu,li-lab/MMLU-ProX-Lite,transitive,0
+mmlu,personal copy 25,text,0
+mmlu,personal copy 29,text,0
+mmlu,openai/MMMLU,position,0
+mmlu,sarvamai/mmlu-indic (en),text,0
+mmlu,personal copy 15,text,0
+mmlu,INSAIT-Institute/rit-mmlu,position,0
+mmlu,LumiOpen/opengpt-x_mmlux,position,0
+mmlu,personal copy 16,text,0
+mmlu,PromptEval/MMLU_multi_prompt_v0,text,0
+mmlu,akanepajs/mmlux-research,position,0
+mmlu,personal copy 19,text,0
+mmlu,personal copy 23,text,0
+mmlu,llamastack/mmlu_cot,text,0
+mmlu,personal copy 26,text,0
+mmlu,personal copy 27,text,0
+mmlu,personal copy 28,text,0
+mmlu,personal copy 30,text,0
+gsm8k,ai4bharat/indic-gsm8k,text,0
+gsm8k,cs-giung/clean-gsm8k-aug,text,0
+gsm8k,personal copy 3,text,0
+gsm8k,personal copy 5,id,0
+gsm8k,personal copy 6,text,0
+gsm8k,sarvamai/gsm8k-indic,text,0
+gsm8k,verl-team/gsm8k-v0.4.1,id,0
+gsm8k,whynlp/gsm8k-aug,text,0
+gsm8k,personal copy 9,text,0
+gsm8k,zen-E/GSM8k-Aug,text,0
+gsm8k,zhuzilin/gsm8k,text,0
+hellaswag,allenai/hellaswag,id,0
+humaneval,codeparrot/instructhumaneval,id,0
+humaneval,ellamind/humaneval-multilingual,id,0
+humaneval,personal copy 12,entry_point,0
+mbpp,JetBrains-Research/mbpp-c,id,0
+mbpp,personal copy 13,id,0
+mbpp,ellamind/mbpp-multilingual,id,0
+mbpp,taufeeque/mbpp-hardcode,id,0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,id,0

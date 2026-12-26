@@ -1,0 +1,44 @@
+\section{Isolating Two Scoring Decisions}
+\label{sec:setup}
+
+\subsection{Predictions held fixed}
+
+We started with a convenience list of 76 Open LLM Leaderboard v1 models \citep{beeching2023openllm}. Four lacked a qualifying run and three repositories were unavailable (Appendix~\ref{app:terms}). For the remaining \NOLBModels{}, we use archived five-shot MMLU outputs from 2023--24. We take the first maximum log likelihood in A--D order and weight items equally. The published keys reproduce archived subject accuracies.
+
+We hold each choice fixed to isolate scoring. Changing the prompt, decoding or answer parser could also change the response.
+
+\subsection{Two contrasts and a control}
+
+\paragraph{Selection.}
+Write $U$ for the full Redux set, $O$ for the unflagged subset and $P$ for the published keys. We compute
+\[
+ \Delta^{\mathrm{filter}}_m=a_m(O,P)-a_m(U,P).
+\]
+This compares the English lm-eval filter with lighteval's full item set. Every retained answer is graded alike. If $F=U\setminus O$, the change equals
+\[
+ \frac{|F|}{|U|}\bigl[a_m(O,P)-a_m(F,P)\bigr].
+\]
+Thus filtering can raise or lower the reported score. Its effect depends on how well that model scored on omitted questions relative to retained ones.
+
+\paragraph{Answer acceptance.}
+EvalScope changes the text of 21 sets of choices. An archived letter may point to a different response after a rewrite. We remove those questions from both sides, leaving the common set $C$ of 5,679. For EvalScope targets $E$ the comparison is
+\[
+ \Delta^{\mathrm{target}}_m=a_m(C,E)-a_m(C,P).
+\]
+For each disjoint type of change $g$, count the responses that start earning credit ($G_{mg}$) and those that lose it ($L_{mg}$). Its contribution in percentage points is
+\[
+ d_{mg}=\frac{100}{|C|}(G_{mg}-L_{mg}).
+\]
+We check that the contributions sum to $\Delta^{\mathrm{target}}_m$ for every model. Their sum of gains and losses also gives the number of decisions that differ, even when the two directions cancel in the overall score.
+
+\paragraph{Control.}
+All three tasks retain $O$ and assign its published targets. We require the same item-level verdict for each of the 69 predictions on each of these 5,330 questions. A difference would indicate a problem with the alignment or our reconstruction.
+
+\paragraph{Summary statistics.}
+We report mean signed and maximum absolute changes across models in percentage points. Among 2,346 pairs we count a reversal only when the unrounded score differences have opposite signs. We describe this panel because models share questions and related checkpoints may share errors.
+
+\paragraph{Additional checks.}
+We bound the effect of the 21 rewrites by assigning them all zero or all one per model. Separately, we repeat both contrasts excluding rows where the question or any ordered option differs between canonical MMLU and Redux after NFKC normalisation and whitespace collapsing. We also vary the subjects and models included (Appendix~\ref{app:panel}).
+
+\paragraph{Analysis history.}
+We began by tracing corrections across benchmark copies. We added the scoring comparisons, gain--loss decomposition, input checks, four-choice probes and a random-key baseline retrospectively. The comparisons use the answers that each grader accepts, regardless of whether the proposed correction is valid.

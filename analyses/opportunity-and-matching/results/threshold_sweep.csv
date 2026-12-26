@@ -1,0 +1,239 @@
+population,rule,theta,carriers,n
+Post,wrong-key,0.0,5,47
+Post,wrong-key,0.01,4,47
+Post,wrong-key,0.02,3,47
+Post,wrong-key,0.03,2,47
+Post,wrong-key,0.033,1,47
+Post,wrong-key,0.05,1,47
+Post,wrong-key,0.1,1,47
+Post,wrong-key,0.2,1,47
+Post,wrong-key,0.21,1,47
+Post,wrong-key,0.25,1,47
+Post,wrong-key,0.3,1,47
+Post,wrong-key,0.5,1,47
+Post,wrong-key,0.75,1,47
+Post,wrong-key,0.9,1,47
+Post,wrong-key,0.925,1,47
+Post,wrong-key,0.93,1,47
+Post,wrong-key,0.95,0,47
+Post,all records,0.0,5,47
+Post,all records,0.01,3,47
+Post,all records,0.02,2,47
+Post,all records,0.03,2,47
+Post,all records,0.033,1,47
+Post,all records,0.05,1,47
+Post,all records,0.1,1,47
+Post,all records,0.2,1,47
+Post,all records,0.21,1,47
+Post,all records,0.25,1,47
+Post,all records,0.3,1,47
+Post,all records,0.5,1,47
+Post,all records,0.75,1,47
+Post,all records,0.9,1,47
+Post,all records,0.925,1,47
+Post,all records,0.93,0,47
+Post,all records,0.95,0,47
+Post: annotation_only,wrong-key,0.0,4,27
+Post: annotation_only,wrong-key,0.01,3,27
+Post: annotation_only,wrong-key,0.02,3,27
+Post: annotation_only,wrong-key,0.03,2,27
+Post: annotation_only,wrong-key,0.033,1,27
+Post: annotation_only,wrong-key,0.05,1,27
+Post: annotation_only,wrong-key,0.1,1,27
+Post: annotation_only,wrong-key,0.2,1,27
+Post: annotation_only,wrong-key,0.21,1,27
+Post: annotation_only,wrong-key,0.25,1,27
+Post: annotation_only,wrong-key,0.3,1,27
+Post: annotation_only,wrong-key,0.5,1,27
+Post: annotation_only,wrong-key,0.75,1,27
+Post: annotation_only,wrong-key,0.9,1,27
+Post: annotation_only,wrong-key,0.925,1,27
+Post: annotation_only,wrong-key,0.93,1,27
+Post: annotation_only,wrong-key,0.95,0,27
+Post: annotation_only,all records,0.0,4,27
+Post: annotation_only,all records,0.01,2,27
+Post: annotation_only,all records,0.02,2,27
+Post: annotation_only,all records,0.03,2,27
+Post: annotation_only,all records,0.033,1,27
+Post: annotation_only,all records,0.05,1,27
+Post: annotation_only,all records,0.1,1,27
+Post: annotation_only,all records,0.2,1,27
+Post: annotation_only,all records,0.21,1,27
+Post: annotation_only,all records,0.25,1,27
+Post: annotation_only,all records,0.3,1,27
+Post: annotation_only,all records,0.5,1,27
+Post: annotation_only,all records,0.75,1,27
+Post: annotation_only,all records,0.9,1,27
+Post: annotation_only,all records,0.925,1,27
+Post: annotation_only,all records,0.93,0,27
+Post: annotation_only,all records,0.95,0,27
+Post: training_format,wrong-key,0.0,0,6
+Post: training_format,wrong-key,0.01,0,6
+Post: training_format,wrong-key,0.02,0,6
+Post: training_format,wrong-key,0.03,0,6
+Post: training_format,wrong-key,0.033,0,6
+Post: training_format,wrong-key,0.05,0,6
+Post: training_format,wrong-key,0.1,0,6
+Post: training_format,wrong-key,0.2,0,6
+Post: training_format,wrong-key,0.21,0,6
+Post: training_format,wrong-key,0.25,0,6
+Post: training_format,wrong-key,0.3,0,6
+Post: training_format,wrong-key,0.5,0,6
+Post: training_format,wrong-key,0.75,0,6
+Post: training_format,wrong-key,0.9,0,6
+Post: training_format,wrong-key,0.925,0,6
+Post: training_format,wrong-key,0.93,0,6
+Post: training_format,wrong-key,0.95,0,6
+Post: training_format,all records,0.0,0,6
+Post: training_format,all records,0.01,0,6
+Post: training_format,all records,0.02,0,6
+Post: training_format,all records,0.03,0,6
+Post: training_format,all records,0.033,0,6
+Post: training_format,all records,0.05,0,6
+Post: training_format,all records,0.1,0,6
+Post: training_format,all records,0.2,0,6
+Post: training_format,all records,0.21,0,6
+Post: training_format,all records,0.25,0,6
+Post: training_format,all records,0.3,0,6
+Post: training_format,all records,0.5,0,6
+Post: training_format,all records,0.75,0,6
+Post: training_format,all records,0.9,0,6
+Post: training_format,all records,0.925,0,6
+Post: training_format,all records,0.93,0,6
+Post: training_format,all records,0.95,0,6
+Post: downloadable_release,wrong-key,0.0,1,14
+Post: downloadable_release,wrong-key,0.01,1,14
+Post: downloadable_release,wrong-key,0.02,0,14
+Post: downloadable_release,wrong-key,0.03,0,14
+Post: downloadable_release,wrong-key,0.033,0,14
+Post: downloadable_release,wrong-key,0.05,0,14
+Post: downloadable_release,wrong-key,0.1,0,14
+Post: downloadable_release,wrong-key,0.2,0,14
+Post: downloadable_release,wrong-key,0.21,0,14
+Post: downloadable_release,wrong-key,0.25,0,14
+Post: downloadable_release,wrong-key,0.3,0,14
+Post: downloadable_release,wrong-key,0.5,0,14
+Post: downloadable_release,wrong-key,0.75,0,14
+Post: downloadable_release,wrong-key,0.9,0,14
+Post: downloadable_release,wrong-key,0.925,0,14
+Post: downloadable_release,wrong-key,0.93,0,14
+Post: downloadable_release,wrong-key,0.95,0,14
+Post: downloadable_release,all records,0.0,1,14
+Post: downloadable_release,all records,0.01,1,14
+Post: downloadable_release,all records,0.02,0,14
+Post: downloadable_release,all records,0.03,0,14
+Post: downloadable_release,all records,0.033,0,14
+Post: downloadable_release,all records,0.05,0,14
+Post: downloadable_release,all records,0.1,0,14
+Post: downloadable_release,all records,0.2,0,14
+Post: downloadable_release,all records,0.21,0,14
+Post: downloadable_release,all records,0.25,0,14
+Post: downloadable_release,all records,0.3,0,14
+Post: downloadable_release,all records,0.5,0,14
+Post: downloadable_release,all records,0.75,0,14
+Post: downloadable_release,all records,0.9,0,14
+Post: downloadable_release,all records,0.925,0,14
+Post: downloadable_release,all records,0.93,0,14
+Post: downloadable_release,all records,0.95,0,14
+Post: files demonstrably later,wrong-key,0.0,5,44
+Post: files demonstrably later,wrong-key,0.01,4,44
+Post: files demonstrably later,wrong-key,0.02,3,44
+Post: files demonstrably later,wrong-key,0.03,2,44
+Post: files demonstrably later,wrong-key,0.033,1,44
+Post: files demonstrably later,wrong-key,0.05,1,44
+Post: files demonstrably later,wrong-key,0.1,1,44
+Post: files demonstrably later,wrong-key,0.2,1,44
+Post: files demonstrably later,wrong-key,0.21,1,44
+Post: files demonstrably later,wrong-key,0.25,1,44
+Post: files demonstrably later,wrong-key,0.3,1,44
+Post: files demonstrably later,wrong-key,0.5,1,44
+Post: files demonstrably later,wrong-key,0.75,1,44
+Post: files demonstrably later,wrong-key,0.9,1,44
+Post: files demonstrably later,wrong-key,0.925,1,44
+Post: files demonstrably later,wrong-key,0.93,1,44
+Post: files demonstrably later,wrong-key,0.95,0,44
+Post: files demonstrably later,all records,0.0,5,44
+Post: files demonstrably later,all records,0.01,3,44
+Post: files demonstrably later,all records,0.02,2,44
+Post: files demonstrably later,all records,0.03,2,44
+Post: files demonstrably later,all records,0.033,1,44
+Post: files demonstrably later,all records,0.05,1,44
+Post: files demonstrably later,all records,0.1,1,44
+Post: files demonstrably later,all records,0.2,1,44
+Post: files demonstrably later,all records,0.21,1,44
+Post: files demonstrably later,all records,0.25,1,44
+Post: files demonstrably later,all records,0.3,1,44
+Post: files demonstrably later,all records,0.5,1,44
+Post: files demonstrably later,all records,0.75,1,44
+Post: files demonstrably later,all records,0.9,1,44
+Post: files demonstrably later,all records,0.925,1,44
+Post: files demonstrably later,all records,0.93,0,44
+Post: files demonstrably later,all records,0.95,0,44
+"Post: downloadable_release, files demonstrably later",wrong-key,0.0,1,12
+"Post: downloadable_release, files demonstrably later",wrong-key,0.01,1,12
+"Post: downloadable_release, files demonstrably later",wrong-key,0.02,0,12
+"Post: downloadable_release, files demonstrably later",wrong-key,0.03,0,12
+"Post: downloadable_release, files demonstrably later",wrong-key,0.033,0,12
+"Post: downloadable_release, files demonstrably later",wrong-key,0.05,0,12
+"Post: downloadable_release, files demonstrably later",wrong-key,0.1,0,12
+"Post: downloadable_release, files demonstrably later",wrong-key,0.2,0,12
+"Post: downloadable_release, files demonstrably later",wrong-key,0.21,0,12
+"Post: downloadable_release, files demonstrably later",wrong-key,0.25,0,12
+"Post: downloadable_release, files demonstrably later",wrong-key,0.3,0,12
+"Post: downloadable_release, files demonstrably later",wrong-key,0.5,0,12
+"Post: downloadable_release, files demonstrably later",wrong-key,0.75,0,12
+"Post: downloadable_release, files demonstrably later",wrong-key,0.9,0,12
+"Post: downloadable_release, files demonstrably later",wrong-key,0.925,0,12
+"Post: downloadable_release, files demonstrably later",wrong-key,0.93,0,12
+"Post: downloadable_release, files demonstrably later",wrong-key,0.95,0,12
+"Post: downloadable_release, files demonstrably later",all records,0.0,1,12
+"Post: downloadable_release, files demonstrably later",all records,0.01,1,12
+"Post: downloadable_release, files demonstrably later",all records,0.02,0,12
+"Post: downloadable_release, files demonstrably later",all records,0.03,0,12
+"Post: downloadable_release, files demonstrably later",all records,0.033,0,12
+"Post: downloadable_release, files demonstrably later",all records,0.05,0,12
+"Post: downloadable_release, files demonstrably later",all records,0.1,0,12
+"Post: downloadable_release, files demonstrably later",all records,0.2,0,12
+"Post: downloadable_release, files demonstrably later",all records,0.21,0,12
+"Post: downloadable_release, files demonstrably later",all records,0.25,0,12
+"Post: downloadable_release, files demonstrably later",all records,0.3,0,12
+"Post: downloadable_release, files demonstrably later",all records,0.5,0,12
+"Post: downloadable_release, files demonstrably later",all records,0.75,0,12
+"Post: downloadable_release, files demonstrably later",all records,0.9,0,12
+"Post: downloadable_release, files demonstrably later",all records,0.925,0,12
+"Post: downloadable_release, files demonstrably later",all records,0.93,0,12
+"Post: downloadable_release, files demonstrably later",all records,0.95,0,12
+Other,wrong-key,0.0,15,120
+Other,wrong-key,0.01,11,120
+Other,wrong-key,0.02,7,120
+Other,wrong-key,0.03,5,120
+Other,wrong-key,0.033,3,120
+Other,wrong-key,0.05,3,120
+Other,wrong-key,0.1,2,120
+Other,wrong-key,0.2,2,120
+Other,wrong-key,0.21,1,120
+Other,wrong-key,0.25,1,120
+Other,wrong-key,0.3,1,120
+Other,wrong-key,0.5,1,120
+Other,wrong-key,0.75,1,120
+Other,wrong-key,0.9,1,120
+Other,wrong-key,0.925,1,120
+Other,wrong-key,0.93,1,120
+Other,wrong-key,0.95,0,120
+Other,all records,0.0,15,120
+Other,all records,0.01,8,120
+Other,all records,0.02,5,120
+Other,all records,0.03,5,120
+Other,all records,0.033,3,120
+Other,all records,0.05,3,120
+Other,all records,0.1,2,120
+Other,all records,0.2,2,120
+Other,all records,0.21,2,120
+Other,all records,0.25,2,120
+Other,all records,0.3,1,120
+Other,all records,0.5,1,120
+Other,all records,0.75,1,120
+Other,all records,0.9,1,120
+Other,all records,0.925,1,120
+Other,all records,0.93,0,120
+Other,all records,0.95,0,120

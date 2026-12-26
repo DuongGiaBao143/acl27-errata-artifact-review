@@ -1,0 +1,36 @@
+\section{Discussion and Conclusion}
+\label{sec:discussion}
+
+\paragraph{What a revision leaves open.}
+Table~\ref{tab:decisions} shows each decision varying across tasks that cite the same benchmark. To make a score comparable, report the retained IDs, accepted answers and aggregation rule alongside the revision and harness commit.
+
+\begin{center}
+\begin{tcolorbox}[colback=answerblue,colframe=answerborder,boxrule=.4pt,arc=2mm,left=4pt,right=4pt,top=4pt,bottom=4pt]
+\footnotesize
+\textbf{Example reporting entry for the target contrast}\\[2pt]
+\textbf{Data.} MMLU-Redux 2.0, source revision \texttt{372ea425}, matched ModelScope snapshot.\\
+\textbf{Task.} EvalScope \texttt{fb61a8dd}. Scoring inputs, SHA-256 prefix \texttt{8d6bd0485f81}.\\
+\textbf{Items.} Exclude 21 option rewrites, retain 5,679 questions.\\
+\textbf{Credit.} Use 100 replacement keys, 30 multiple-target sets and the remaining published keys.\\
+\textbf{Predictions.} Archived five-shot MMLU choices from lm-eval, scored by item micro-accuracy.
+\end{tcolorbox}
+\end{center}
+
+An end-to-end run also requires the prompt, decoding and answer extraction settings.
+
+\paragraph{Locating a disagreement.}
+Compare the retained IDs first, then the question and ordered options of shared items. Set rewrites aside unless fresh predictions are available. Score the remaining choices under a common key, then vary the accepted answers and count gains and losses. If targets agree, check extraction and aggregation.
+
+\paragraph{When a judge assigns credit.}
+For open-ended answers, record the reference, judge version and prompt alongside each verdict. If the disputed items are excluded, a reader can recompute the score from the original verdicts. If the reference changes, run the same judge on the saved responses with both references and repeat the original condition. This control shows how often verdicts change under a fixed reference.
+
+\paragraph{Reproducing the comparisons.}
+Appendix~\ref{app:terms} gives the commands, access requirements and a map from each comparison to its evidence (Table~\ref{tab:evidence-map}).
+
+\paragraph{Comparing two scores.}
+Qwen scored lower with EvalScope than with Lighteval even though EvalScope's grading rule gave more credit on both sets of fixed choices. Here the score gap alone gives the wrong direction for the grading effect.
+
+\paragraph{Limits of the audit.}
+The probes establish which answers receive credit, not whether a replacement is valid. \tool{} only flags discrepancies in copies for review (Appendix~\ref{app:triage}).
+
+In the opening example, the loaded copy determines whether the question counts. The answer field determines whether choice B earns a point.

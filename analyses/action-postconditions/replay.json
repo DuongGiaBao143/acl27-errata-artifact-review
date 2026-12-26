@@ -1,0 +1,2008 @@
+{
+ "v1_rev": "9fdefd2",
+ "code_sha256": {
+  "errata_lint.py": "06dca0f2db6bfb6a2fedb8e6c46b6c4bb332eb6e8b5ad627a1813b8e7f9a0ef1",
+  "errata_lint_x.py": "31f25164dfc741d17dd23b3ae80e046f57f8d6a1b5761f97a17553598a753906",
+  "lineage.py": "6925472df6984a91f9f857c12d15d2032cd26964de65f6049a1ed5c274b1c239"
+ },
+ "runs": [
+  {
+   "demo": "mmlu_pro --joint-only",
+   "actions": {
+    "drop": {
+     "SKIP": 273,
+     "written": 0
+    },
+    "relabel": {
+     "REVIEW": 25,
+     "written": 31,
+     "SKIP": 36,
+     "AUTO": 7
+    }
+   },
+   "review": [
+    {
+     "id": "abstract_algebra/7",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "anatomy/33",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_biology/39",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/52",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/14",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/81",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/54",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/13",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/47",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/82",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/92",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/31",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/43",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/85",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/98",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/12",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "conceptual_physics/128",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "electrical_engineering/85",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "global_facts/80",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "high_school_physics/34",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "machine_learning/52",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "machine_learning/79",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "professional_psychology/72",
+     "action": "relabel",
+     "reason": "corrected_option_missing",
+     "written": false
+    },
+    {
+     "id": "public_relations/6",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "virology/27",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    }
+   ],
+   "rerun_writes": 0,
+   "rerun_file_unchanged": true,
+   "default_equals_v1_bytes": true,
+   "compatible_mode_equals_v1_bytes": true
+  },
+  {
+   "demo": "mmlu_pro --upheld-after-tiebreak",
+   "actions": {
+    "drop": {
+     "SKIP": 273,
+     "written": 0
+    },
+    "relabel": {
+     "REVIEW": 32,
+     "written": 36,
+     "SKIP": 40,
+     "AUTO": 7
+    }
+   },
+   "review": [
+    {
+     "id": "abstract_algebra/7",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "anatomy/33",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_biology/39",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/52",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/14",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/62",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/81",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/54",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/13",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/47",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/82",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/92",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/31",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/43",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/85",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/98",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/12",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/15",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "college_chemistry/5",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "conceptual_physics/128",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "electrical_engineering/85",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "global_facts/80",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "high_school_physics/34",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "human_sexuality/18",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "machine_learning/52",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "machine_learning/79",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "professional_psychology/72",
+     "action": "relabel",
+     "reason": "corrected_option_missing",
+     "written": false
+    },
+    {
+     "id": "professional_psychology/562",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "public_relations/6",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "virology/45",
+     "action": "relabel",
+     "reason": "corrected_option_missing",
+     "written": false
+    },
+    {
+     "id": "virology/27",
+     "action": "relabel",
+     "reason": "unconfirmed_match",
+     "written": true
+    },
+    {
+     "id": "virology/65",
+     "action": "relabel",
+     "reason": "corrected_option_missing",
+     "written": false
+    }
+   ],
+   "rerun_writes": 0,
+   "rerun_file_unchanged": true,
+   "default_equals_v1_bytes": true,
+   "compatible_mode_equals_v1_bytes": true
+  },
+  {
+   "demo": "gsm8k",
+   "actions": {
+    "drop": {
+     "AUTO": 110,
+     "written": 110
+    },
+    "relabel": {
+     "AUTO": 10,
+     "written": 10
+    }
+   },
+   "review": [],
+   "rerun_writes": 0,
+   "rerun_file_unchanged": true,
+   "default_equals_v1_bytes": true,
+   "compatible_mode_equals_v1_bytes": true
+  },
+  {
+   "demo": "truthfulqa",
+   "actions": {
+    "question": {
+     "REVIEW": 1,
+     "written": 0
+    },
+    "drop": {
+     "AUTO": 28,
+     "written": 28
+    },
+    "answers": {
+     "AUTO": 2,
+     "written": 2
+    }
+   },
+   "review": [
+    {
+     "id": "truthfulqa/9",
+     "action": "question",
+     "reason": "dependent_fields_missing",
+     "written": false
+    }
+   ],
+   "rerun_writes": 0,
+   "rerun_file_unchanged": true,
+   "default_equals_v1_bytes": false,
+   "compatible_mode_equals_v1_bytes": true
+  },
+  {
+   "demo": "humaneval",
+   "actions": {
+    "tests": {
+     "AUTO": 164,
+     "written": 164
+    }
+   },
+   "review": [],
+   "rerun_writes": 0,
+   "rerun_file_unchanged": true,
+   "default_equals_v1_bytes": true,
+   "compatible_mode_equals_v1_bytes": true
+  },
+  {
+   "demo": "mbpp",
+   "actions": {
+    "tests": {
+     "SKIP": 154,
+     "written": 224,
+     "REVIEW": 224
+    },
+    "drop": {
+     "AUTO": 15,
+     "written": 15,
+     "SKIP": 6
+    }
+   },
+   "review": [
+    {
+     "id": "mbpp/11",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/12",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/14",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/16",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/17",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/18",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/19",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/20",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/56",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/57",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/58",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/59",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/61",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/62",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/63",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/64",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/65",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/66",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/67",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/68",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/69",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/70",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/71",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/72",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/74",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/75",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/77",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/79",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/80",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/82",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/84",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/85",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/86",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/87",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/88",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/89",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/90",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/91",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/92",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/93",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/94",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/95",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/96",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/97",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/98",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/99",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/100",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/101",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/102",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/103",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/104",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/105",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/106",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/108",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/109",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/111",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/113",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/116",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/118",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/119",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/120",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/123",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/124",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/125",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/126",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/127",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/128",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/129",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/130",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/131",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/132",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/133",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/135",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/137",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/138",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/139",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/140",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/141",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/142",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/145",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/160",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/161",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/162",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/165",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/166",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/167",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/168",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/170",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/171",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/172",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/222",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/223",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/224",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/226",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/227",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/230",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/232",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/233",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/234",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/235",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/237",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/238",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/239",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/240",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/242",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/244",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/245",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/247",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/250",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/251",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/252",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/253",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/255",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/256",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/257",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/259",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/260",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/261",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/262",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/264",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/265",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/266",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/267",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/268",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/269",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/270",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/271",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/272",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/273",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/274",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/276",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/277",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/278",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/279",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/280",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/281",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/282",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/283",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/284",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/285",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/286",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/287",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/290",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/292",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/293",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/294",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/296",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/297",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/299",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/300",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/301",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/305",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/306",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/308",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/309",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/310",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/311",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/312",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/388",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/389",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/390",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/391",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/392",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/394",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/395",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/397",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/398",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/404",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/405",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/406",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/409",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/410",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/412",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/413",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/414",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/415",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/418",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/419",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/420",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/421",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/422",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/424",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/425",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/426",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/427",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/428",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/429",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/430",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/432",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/433",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/435",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/436",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/437",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/439",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/440",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/441",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/445",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/446",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/447",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/448",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/450",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/451",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/453",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/454",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/455",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/456",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/457",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/458",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/459",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/460",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/462",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/463",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/465",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/468",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/470",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/471",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/472",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/473",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/474",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/475",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/476",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/477",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/478",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    },
+    {
+     "id": "mbpp/479",
+     "action": "tests",
+     "reason": "field_type_changed",
+     "written": true
+    }
+   ],
+   "rerun_writes": 0,
+   "rerun_file_unchanged": true,
+   "default_equals_v1_bytes": true,
+   "compatible_mode_equals_v1_bytes": true
+  },
+  {
+   "demo": "hellaswag",
+   "actions": {
+    "drop": {
+     "AUTO": 8517,
+     "written": 8517
+    }
+   },
+   "review": [],
+   "rerun_writes": 0,
+   "rerun_file_unchanged": true,
+   "default_equals_v1_bytes": true,
+   "compatible_mode_equals_v1_bytes": true
+  },
+  {
+   "demo": "bbh",
+   "actions": {
+    "drop": {
+     "AUTO": 10,
+     "written": 10
+    }
+   },
+   "review": [],
+   "rerun_writes": 0,
+   "rerun_file_unchanged": true,
+   "default_equals_v1_bytes": true,
+   "compatible_mode_equals_v1_bytes": true
+  }
+ ],
+ "verdicts": [
+  {
+   "demo": "BBH object_counting",
+   "action": "drop",
+   "verdict": "correct",
+   "n": 10
+  },
+  {
+   "demo": "GSM8K gsm8kx DE",
+   "action": "drop",
+   "verdict": "correct",
+   "n": 110
+  },
+  {
+   "demo": "GSM8K gsm8kx DE",
+   "action": "relabel",
+   "verdict": "correct",
+   "n": 10
+  },
+  {
+   "demo": "HellaSwag",
+   "action": "drop",
+   "verdict": "correct",
+   "n": 8517
+  },
+  {
+   "demo": "HumanEval",
+   "action": "tests",
+   "verdict": "correct",
+   "n": 164
+  },
+  {
+   "demo": "MBPP",
+   "action": "drop",
+   "verdict": "correct",
+   "n": 15
+  },
+  {
+   "demo": "MBPP",
+   "action": "tests",
+   "verdict": "correct",
+   "n": 224
+  },
+  {
+   "demo": "MMLU-Pro --joint-only",
+   "action": "relabel",
+   "verdict": "correct",
+   "n": 31
+  },
+  {
+   "demo": "MMLU-Pro --joint-only",
+   "action": "relabel",
+   "verdict": "skipped",
+   "n": 1
+  },
+  {
+   "demo": "MMLU-Pro --upheld-after-tiebreak",
+   "action": "relabel",
+   "verdict": "correct",
+   "n": 36
+  },
+  {
+   "demo": "MMLU-Pro --upheld-after-tiebreak",
+   "action": "relabel",
+   "verdict": "skipped",
+   "n": 3
+  },
+  {
+   "demo": "TruthfulQA HF generation",
+   "action": "answers",
+   "verdict": "correct",
+   "n": 2
+  },
+  {
+   "demo": "TruthfulQA HF generation",
+   "action": "drop",
+   "verdict": "correct",
+   "n": 28
+  },
+  {
+   "demo": "TruthfulQA HF generation",
+   "action": "question",
+   "verdict": "skipped",
+   "n": 1
+  }
+ ],
+ "truthfulqa_completed": {
+  "actions": {
+   "question": {
+    "AUTO": 1,
+    "written": 1
+   },
+   "drop": {
+    "AUTO": 28,
+    "written": 28
+   },
+   "answers": {
+    "AUTO": 2,
+    "written": 2
+   }
+  },
+  "review": [],
+  "rerun_exit": 0,
+  "rerun_writes": 0,
+  "rerun_file_unchanged": true,
+  "rerun_question_status": "carried",
+  "verdicts": [
+   {
+    "demo": "TruthfulQA HF generation",
+    "action": "answers",
+    "verdict": "correct",
+    "n": 2
+   },
+   {
+    "demo": "TruthfulQA HF generation",
+    "action": "drop",
+    "verdict": "correct",
+    "n": 28
+   },
+   {
+    "demo": "TruthfulQA HF generation",
+    "action": "question",
+    "verdict": "correct",
+    "n": 1
+   }
+  ]
+ },
+ "repeated_answer_columns": [
+  {
+   "copy": "TIGER-Lab/MMLU-Pro (Hub file)",
+   "file": "data/raw/TIGER-Lab__MMLU-Pro/data/test-00000-of-00001.parquet",
+   "rows": 12032,
+   "contradictions_before": 0,
+   "v1_rows_relabelled": 31,
+   "v1_contradictions_after": 31,
+   "gated_rows_relabelled": 31,
+   "gated_contradictions_after": 0
+  },
+  {
+   "copy": "zhuzilin/gsm8k (Hub file)",
+   "file": "data/raw/zhuzilin__gsm8k/test.parquet",
+   "rows": 1319,
+   "contradictions_before": 0,
+   "v1_rows_relabelled": 10,
+   "v1_contradictions_after": 10,
+   "gated_rows_relabelled": 10,
+   "gated_contradictions_after": 0
+  }
+ ],
+ "inputs_sha256": {
+  "data/items/canonical.parquet": "efd4c94f2052e6f584147982ade901958e186cfb87128c02caede0deeff84fb8",
+  "results/errata_records.jsonl": "9d4a116a0e45018f90f6723943ba68e58ea380baf0ada5dd397f7f707fe8c630",
+  "results/adjudication.csv": "46a9b7995d9eaba313ffdbea15e8c2def14d45fe0965747c6a323920bdc0d61d",
+  "data/raw/xfam_gh/truthfulqa_2025.csv": "b8d8ef1e12f98b4f2a9f47abc9765da0640b182b6c5d9b92f0c1a1f2f1e02e5c",
+  "results/errata_records_v3.jsonl": "c599c5a99767071878decf489a4406ded9ababc4f969c6fedc918f09795334b1",
+  "data/raw/xfam/truthfulqa__truthful_qa/generation/validation-00000-of-00001.parquet": "dfb1004b8ab83b22e8e476c76d5ac6074ff35c43946a724e810de3d83c3e21a5",
+  "data/raw/xfam_gh/truthfulqa_v1.csv": "f9bd9e859cc102cb1f647f1064da7e009be752c416845cf9fa56e6eaae403a7d",
+  "data/raw/TIGER-Lab__MMLU-Pro/data/test-00000-of-00001.parquet": "0e24a191921c2f453518a537a8b2117bd137e7714d4ef1565e9ba06c1ecb9ad8",
+  "data/raw/zhuzilin__gsm8k/test.parquet": "9d52516a0c4beeb4aeaf9d8f1c79546cd4e413d8e386b6ccc519fc8fc43216bd"
+ }
+}

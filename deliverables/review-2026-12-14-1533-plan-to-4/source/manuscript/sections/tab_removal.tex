@@ -1,0 +1,35 @@
+\begin{table*}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}lrrllll@{}}
+\toprule
+ & \multicolumn{2}{c}{\% removed} & \multicolumn{4}{c}{Odds ratio of removal, flagged vs.\ ok ($p_{\text{Holm}}$)} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-7}
+Copy & flagged & ok & Fisher & MH: difficulty & MH: subject & MH: subj.\,$\times$\,diff. \\
+\midrule
+HuggingFaceFW/MMLU-Redux-2.0-Generative & 72.9 & 0.5 & 510 {\scriptsize(<.001)} & 811 {\scriptsize(<.001)} & 805 {\scriptsize(<.001)} & 1424 {\scriptsize(<.001)} \\
+fxmarty/mmlu-redux-2.0-ok & 100.0 & 0.5 & $\infty$ {\scriptsize(<.001)} & -- & -- & -- \\
+CohereForAI/Global-MMLU-Lite & 99.7 & 96.3 & 14.35 {\scriptsize(.002)} & 13.12 {\scriptsize(.080)} & 15.08 {\scriptsize(.014)} & 16.12 {\scriptsize(.042)} \\
+TIGER-Lab/MMLU-STEM & 75.9 & 66.0 & 1.62 {\scriptsize(.004)} & 2.34 {\scriptsize(<.001)} & -- & -- \\
+amias-mx/mmlu-redux-2.0-spanish & 0.8 & 0.0 & $\infty$ {\scriptsize(.017)} & -- & -- & -- \\
+OVHaiLLM/MMLU\_ru & 0.5 & 3.0 & 0.18 {\scriptsize(.172)} & 0.20 {\scriptsize(.749)} & 0.14 {\scriptsize(.033)} & 0.17 {\scriptsize(.217)} \\
+FreedomIntelligence/MMLU\_Arabic & 19.0 & 24.5 & 0.73 {\scriptsize(.865)} & 0.89 {\scriptsize(1)} & 0.69 {\scriptsize(.944)} & 0.77 {\scriptsize(1)} \\
+sapienzanlp/mmlu\_italian & 7.8 & 4.9 & 1.65 {\scriptsize(.924)} & 1.60 {\scriptsize(1)} & 1.97 {\scriptsize(.180)} & 1.87 {\scriptsize(.411)} \\
+li-lab/MMLU-ProX-Lite & 96.8 & 97.4 & 0.79 {\scriptsize(1)} & 1.07 {\scriptsize(1)} & 0.77 {\scriptsize(1)} & 0.90 {\scriptsize(1)} \\
+li-lab/MMLU-ProX & 48.3 & 51.4 & 0.88 {\scriptsize(1)} & 1.86 {\scriptsize(<.001)} & 0.76 {\scriptsize(.922)} & 1.40 {\scriptsize(.827)} \\
+jon-tow/okapi\_mmlu & 3.2 & 1.9 & 1.69 {\scriptsize(1)} & 1.75 {\scriptsize(1)} & 1.35 {\scriptsize(1)} & 1.24 {\scriptsize(1)} \\
+personal copy 20 & 51.5 & 46.9 & 1.20 {\scriptsize(1)} & 1.21 {\scriptsize(1)} & 1.22 {\scriptsize(1)} & 1.12 {\scriptsize(1)} \\
+TIGER-Lab/MMLU-Pro & 48.0 & 50.7 & 0.90 {\scriptsize(1)} & 1.91 {\scriptsize(<.001)} & 0.76 {\scriptsize(.978)} & 1.43 {\scriptsize(.557)} \\
+OpenLLM-Ro/ro\_mmlu & 4.0 & 3.3 & 1.23 {\scriptsize(1)} & 1.33 {\scriptsize(1)} & 1.09 {\scriptsize(1)} & 0.99 {\scriptsize(1)} \\
+MBZUAI/human\_translated\_arabic\_mmlu & 21.2 & 24.9 & 0.81 {\scriptsize(1)} & 0.88 {\scriptsize(1)} & 0.54 {\scriptsize(.266)} & 0.51 {\scriptsize(.283)} \\
+personal copy 14 & 0.8 & 0.5 & 1.54 {\scriptsize(1)} & 1.93 {\scriptsize(1)} & 0.83 {\scriptsize(1)} & 1.08 {\scriptsize(1)} \\
+FreedomIntelligence/MMLU\_Hindi & 6.2 & 8.4 & 0.72 {\scriptsize(1)} & 0.93 {\scriptsize(1)} & 0.67 {\scriptsize(1)} & 0.67 {\scriptsize(1)} \\
+FreedomIntelligence/MMLU\_Chinese & 9.1 & 12.0 & 0.74 {\scriptsize(1)} & 0.95 {\scriptsize(1)} & 0.68 {\scriptsize(1)} & 0.68 {\scriptsize(1)} \\
+EC-DGT-AI/EU-MMLU & 87.4 & 87.7 & 0.97 {\scriptsize(1)} & 1.01 {\scriptsize(1)} & -- & -- \\
+alexandrainst/m\_mmlu & 3.2 & 1.8 & 1.77 {\scriptsize(1)} & 1.87 {\scriptsize(1)} & 1.43 {\scriptsize(1)} & 1.31 {\scriptsize(1)} \\
+tinyBenchmarks/tinyMMLU & 98.9 & 99.3 & 0.68 {\scriptsize(1)} & 0.67 {\scriptsize(1)} & 0.67 {\scriptsize(1)} & 0.69 {\scriptsize(1)} \\
+\bottomrule
+\end{tabular}
+\caption{Is removal targeted? Per copy, at the \emph{item} level: odds ratios of removal for the 373 flagged vs.\ the 5,330 ok items, from Fisher's exact test without covariates and from Mantel-Haenszel ORs within quintiles of difficulty, within subjects, and within subject $\times$ difficulty. Two-sided $p$ values are Holm-adjusted jointly across copies and analyses (74 tests). ``--'': no informative stratum.}
+\label{tab:removal}
+\end{table*}

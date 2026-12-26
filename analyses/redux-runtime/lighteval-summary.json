@@ -1,0 +1,16 @@
+{
+  "actual_repos": [
+    "edinburgh-dawg/mmlu-redux-2.0"
+  ],
+  "subjects": 57,
+  "raw": 5700,
+  "docs": 5700,
+  "paired_subject_question_gold": 5700,
+  "unpaired": 0,
+  "constant_A_hits": 1298,
+  "native_metrics": {
+    "pass@k:k=1": 0.22771929824561413,
+    "acc": 0.22771929824561413
+  },
+  "annotated_wrong_key": 106
+}

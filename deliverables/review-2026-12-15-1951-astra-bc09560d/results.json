@@ -1,0 +1,125 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "paper_sha256": "bc09560da7db467c052a37afdbc164e1d52d82acdd6db6ca909ead0b9f6cf8a6",
+  "same_input_as_sonnet": true,
+  "same_rubric_and_profiles": true,
+  "reviewers": [
+    {
+      "reviewer": 1,
+      "chat": "chat_5575ead7-e712-8c4a-d5ef-bb0377fd1fcc",
+      "ref": "msg_4fb803b2",
+      "path": "review-r1.md",
+      "scores": {
+        "OVERALL_MERIT": 3,
+        "REVIEWER_EXPERTISE": 4,
+        "NOVELTY": 3,
+        "TECHNICAL_SOUNDNESS": 4,
+        "EVALUATION": 4,
+        "PRESENTATION": 4,
+        "RELEVANCE_TO_ACL": 5,
+        "P_ACCEPT": 0.39
+      }
+    },
+    {
+      "reviewer": 2,
+      "chat": "chat_f50b1903-fa33-c6b3-0f4c-e9775f44e86f",
+      "ref": "msg_6413da91",
+      "path": "review-r2.md",
+      "scores": {
+        "OVERALL_MERIT": 3,
+        "REVIEWER_EXPERTISE": 4,
+        "NOVELTY": 3,
+        "TECHNICAL_SOUNDNESS": 4,
+        "EVALUATION": 4,
+        "PRESENTATION": 4,
+        "RELEVANCE_TO_ACL": 5,
+        "P_ACCEPT": 0.43
+      }
+    },
+    {
+      "reviewer": 3,
+      "chat": "chat_07a9ca7a-7efb-926f-77f6-de7b94fe3e6c",
+      "ref": "msg_2080958c",
+      "path": "review-r3.md",
+      "scores": {
+        "OVERALL_MERIT": 3,
+        "REVIEWER_EXPERTISE": 4,
+        "NOVELTY": 3,
+        "TECHNICAL_SOUNDNESS": 4,
+        "EVALUATION": 4,
+        "PRESENTATION": 4,
+        "RELEVANCE_TO_ACL": 5,
+        "P_ACCEPT": 0.4
+      }
+    }
+  ],
+  "means": {
+    "OVERALL_MERIT": 3,
+    "REVIEWER_EXPERTISE": 4,
+    "NOVELTY": 3,
+    "TECHNICAL_SOUNDNESS": 4,
+    "EVALUATION": 4,
+    "PRESENTATION": 4,
+    "RELEVANCE_TO_ACL": 5,
+    "P_ACCEPT": 0.40666666666666673
+  },
+  "sonnet_means": {
+    "OVERALL_MERIT": 2.6666666666666665,
+    "REVIEWER_EXPERTISE": 3.3333333333333335,
+    "NOVELTY": 3,
+    "TECHNICAL_SOUNDNESS": 3.3333333333333335,
+    "EVALUATION": 3,
+    "PRESENTATION": 2,
+    "RELEVANCE_TO_ACL": 4,
+    "P_ACCEPT": 0.3
+  },
+  "delta_astra_minus_sonnet": {
+    "OVERALL_MERIT": 0.3333333333333335,
+    "REVIEWER_EXPERTISE": 0.6666666666666665,
+    "NOVELTY": 0,
+    "TECHNICAL_SOUNDNESS": 0.6666666666666665,
+    "EVALUATION": 1,
+    "PRESENTATION": 2,
+    "RELEVANCE_TO_ACL": 1,
+    "P_ACCEPT": 0.10666666666666674
+  },
+  "overall_expertise_weighted": 3,
+  "overall_range": 0,
+  "champions": 0,
+  "strong_rejects": 0,
+  "heuristic_before_champion_rule": "borderline",
+  "heuristic_after_champion_rule": "likely reject (mock rubric only)",
+  "flags": [
+    {
+      "ids": [
+        "R1-C1"
+      ],
+      "category": "reasonable",
+      "resolution": "Appendix A explicitly defines the historical >50% decision, but Appendix C uses formula-positive without pointing to it."
+    },
+    {
+      "ids": [
+        "R1-C2",
+        "R2-C2",
+        "R3-C1"
+      ],
+      "category": "confirmed",
+      "resolution": "Historical subset-aware minimum-survivor classification is used without defining the <5 cutoff and eligibility conditions in the manuscript."
+    },
+    {
+      "ids": [
+        "R2-C1"
+      ],
+      "category": "reasonable",
+      "resolution": "14 minus raw placebo mean 10.185 is 3.815. The reported 3.869 is the separate joint-bootstrap mean. The estimate and interval need an explicit definition."
+    },
+    {
+      "ids": [
+        "R3-C2"
+      ],
+      "category": "reasonable",
+      "resolution": "Table 29 does not name or link to all seven stored values. The verifier and release README identify the stored inputs."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Do Benchmark Corrections Propagate? Tracing Published Fixes from Dataset Copies to Grading Decisions",
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "venue": "ACL 2027 main custom round 1",
+  "pages": 41,
+  "lines": 5478,
+  "chunk": 200,
+  "sha256": {
+    "brief-r1.txt": "74879a6162403567f6bd51a4c8434111a8ceeb5ae9923bfd31f07a1dc0dafc4d",
+    "brief-r2.txt": "60eb005402c518143a1b5385fcfec58c99e73c55b6fdd89c894adf4d0f46b352",
+    "brief-r3.txt": "a54ef5898c9afb0e53a79e48e6ba64c18da81300e5422255261e3aadce891aaf",
+    "build.log": "a48fd5f7d55245e63463c9c7985d510891bdd0a409f73659ad77c23bde5a3d5b",
+    "clean.pdf": "fc606c25f245033d63173c3489c61f1e89152d08538ce1fa6aaaf08a99ef0bfa",
+    "paper.txt": "08c94712a3b697b69e870a50894716b09dbe3fc1550bdea4a704698f2daebde7",
+    "submitted.pdf": "89d766ff4abbaf16fed364348572c5fc8d50a8b63ace53b4800d546f2bd3b295"
+  },
+  "route": "codex-d5511f3b48"
+}

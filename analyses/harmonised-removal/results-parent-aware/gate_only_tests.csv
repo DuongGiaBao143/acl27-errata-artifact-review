@@ -1,0 +1,474 @@
+family,copy,config,a,b,c,d,source,testable,p,p_holm,pass
+mmlu,CohereForAI/Global-MMLU,__pooled__,0,373,0,5330,lineage,True,1.0,1.0,False
+mmlu,CohereForAI/Global-MMLU-Lite,__pooled__,372,1,5132,198,lineage,True,1.721356587767562e-05,0.0076944639473210015,True
+mmlu,EC-DGT-AI/EU-MMLU,__pooled__,326,47,4677,653,lineage,True,0.6166184491871627,1.0,False
+mmlu,Eurolingua/mmlux,__pooled__,0,373,0,5330,lineage,True,1.0,1.0,False
+mmlu,FreedomIntelligence/MMLU_Arabic,__pooled__,0,302,0,4026,lineage,True,1.0,1.0,False
+mmlu,FreedomIntelligence/MMLU_Chinese,__pooled__,0,339,0,4693,lineage,True,1.0,1.0,False
+mmlu,FreedomIntelligence/MMLU_Hindi,__pooled__,0,350,0,4883,lineage,True,1.0,1.0,False
+mmlu,personal copy 14,__pooled__,0,370,0,5330,lineage,True,1.0,1.0,False
+mmlu,HELM source (berkeley data.tar),__pooled__,0,373,0,5330,lineage,True,1.0,1.0,False
+mmlu,HuggingFaceFW/MMLU-Redux-2.0-Generative,__pooled__,269,101,0,5330,lineage,True,0.0,0.0,True
+mmlu,LeoLM/MMLU_de,__pooled__,0,373,0,5330,lineage,True,1.0,1.0,False
+mmlu,MBZUAI/human_translated_arabic_mmlu,__pooled__,0,294,0,4002,lineage,True,1.0,1.0,False
+mmlu,NiniCat/MMLU-SR,__pooled__,0,373,0,5330,lineage,True,1.0,1.0,False
+mmlu,OVHaiLLM/MMLU_ru,__pooled__,0,371,0,5172,lineage,True,1.0,1.0,False
+mmlu,OpenCompass mmlu.zip,__pooled__,0,373,0,5330,lineage,True,1.0,1.0,False
+mmlu,OpenLLM-Ro/ro_mmlu,__pooled__,0,358,0,5155,lineage,True,1.0,1.0,False
+mmlu,TIGER-Lab/MMLU-Pro,__pooled__,0,194,0,2626,lineage,True,1.0,1.0,False
+mmlu,TIGER-Lab/MMLU-STEM,__pooled__,283,90,3517,1813,lineage,True,3.8880063430049665e-05,0.017107227909221853,True
+mmlu,alexandrainst/m_mmlu,__pooled__,0,363,3,5254,lineage,True,1.0,1.0,False
+mmlu,amias-mx/mmlu-redux-2.0-spanish,__pooled__,0,370,0,5330,lineage,True,1.0,1.0,False
+mmlu,baber/multilingual_mmlu,__pooled__,0,373,0,5330,lineage,True,1.0,1.0,False
+mmlu,cais/mmlu,__pooled__,0,373,0,5330,lineage,True,1.0,1.0,False
+mmlu,fxmarty/mmlu-redux-2.0-ok,__pooled__,370,0,0,5330,lineage,True,0.0,0.0,True
+mmlu,personal copy 20,__pooled__,0,181,0,2830,lineage,True,1.0,1.0,False
+mmlu,personal copy 21,__pooled__,0,373,0,5330,lineage,True,1.0,1.0,False
+mmlu,hails/mmlu_no_train,__pooled__,0,373,0,5330,lineage,True,1.0,1.0,False
+mmlu,hendrycks-tar (Stevross/mmlu),__pooled__,0,373,0,5330,lineage,True,1.0,1.0,False
+mmlu,ilsp/mmlu_greek,__pooled__,0,373,0,5330,lineage,True,1.0,1.0,False
+mmlu,personal copy 22,__pooled__,0,373,0,5330,lineage,True,1.0,1.0,False
+mmlu,jon-tow/okapi_mmlu,__pooled__,12,361,103,5227,lineage,True,0.07153077899040837,1.0,False
+mmlu,personal copy 24,__pooled__,0,373,0,5330,lineage,True,1.0,1.0,False
+mmlu,li-lab/MMLU-ProX,__pooled__,1,193,36,2590,lineage,True,0.9296859887578821,1.0,False
+mmlu,li-lab/MMLU-ProX-Lite,__pooled__,181,12,2454,136,lineage,True,0.7773412068388597,1.0,False
+mmlu,lighteval/mmlu,__pooled__,0,373,0,5330,lineage,True,1.0,1.0,False
+mmlu,personal copy 25,__pooled__,0,373,0,5330,lineage,True,1.0,1.0,False
+mmlu,personal copy 29,__pooled__,0,373,0,5330,lineage,True,1.0,1.0,False
+mmlu,openai/MMMLU,__pooled__,0,373,0,5330,lineage,True,1.0,1.0,False
+mmlu,sapienzanlp/mmlu_italian,__pooled__,0,344,0,5071,lineage,True,1.0,1.0,False
+mmlu,sarvamai/mmlu-indic (en),__pooled__,0,373,0,5330,lineage,True,1.0,1.0,False
+mmlu,simple-evals CSVs (openaipublic),__pooled__,0,373,0,5330,lineage,True,1.0,1.0,False
+mmlu,tasksource/mmlu,__pooled__,0,373,0,5330,lineage,True,1.0,1.0,False
+mmlu,tinyBenchmarks/tinyMMLU,__pooled__,0,4,0,39,lineage,True,1.0,1.0,False
+mmlu,FreedomIntelligence/MMLU_Indonesian,id,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,FreedomIntelligence/MMLU_Portuguese,pt,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,FreedomIntelligence/MMLU_Spanish,es,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,personal copy 15,en,0,373,0,13640,supplement,True,1.0,1.0,False
+mmlu,INSAIT-Institute/rit-mmlu,el,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,INSAIT-Institute/rit-mmlu,lt,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,INSAIT-Institute/rit-mmlu,ro,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,INSAIT-Institute/rit-mmlu,sk,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,INSAIT-Institute/rit-mmlu,tr,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,INSAIT-Institute/rit-mmlu,ukr,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,LumiOpen/opengpt-x_mmlux,BG,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,LumiOpen/opengpt-x_mmlux,CS,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,LumiOpen/opengpt-x_mmlux,DA,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,LumiOpen/opengpt-x_mmlux,DE,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,LumiOpen/opengpt-x_mmlux,EL,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,LumiOpen/opengpt-x_mmlux,ES,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,LumiOpen/opengpt-x_mmlux,ET,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,LumiOpen/opengpt-x_mmlux,FI,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,LumiOpen/opengpt-x_mmlux,FR,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,LumiOpen/opengpt-x_mmlux,HU,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,LumiOpen/opengpt-x_mmlux,IT,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,LumiOpen/opengpt-x_mmlux,LT,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,LumiOpen/opengpt-x_mmlux,LV,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,LumiOpen/opengpt-x_mmlux,NL,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,LumiOpen/opengpt-x_mmlux,PL,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,LumiOpen/opengpt-x_mmlux,RO,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,LumiOpen/opengpt-x_mmlux,SK,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,LumiOpen/opengpt-x_mmlux,SL,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,LumiOpen/opengpt-x_mmlux,SV,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,LumiOpen/opengpt-x_mmlux,multi,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,OALL/Arabic_MMLU,ar,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,personal copy 16,en,0,373,0,13640,supplement,True,1.0,1.0,False
+mmlu,PromptEval/MMLU_multi_prompt_v0,en,0,373,0,13640,supplement,True,1.0,1.0,False
+mmlu,TalTechNLP/MMLU_et,et,0,373,0,13669,supplement,True,1.0,1.0,False
+mmlu,personal copy 17,en,0,373,0,13640,supplement,True,1.0,1.0,False
+mmlu,Zaid/mmlu-random-2,en,0,373,0,13640,supplement,True,1.0,1.0,False
+mmlu,Zaid/mmlu-random-A,en,0,373,0,13640,supplement,True,1.0,1.0,False
+mmlu,Zaid/mmlu-random-D,en,0,373,0,13640,supplement,True,1.0,1.0,False
+mmlu,akanepajs/mmlux-research,BG,343,30,13328,341,supplement,True,0.9999999831097041,1.0,False
+mmlu,akanepajs/mmlux-research,CS,337,36,13505,164,supplement,True,1.0,1.0,False
+mmlu,akanepajs/mmlux-research,DA,344,29,13188,481,supplement,True,0.9999595825190101,1.0,False
+mmlu,akanepajs/mmlux-research,DE,366,7,12919,750,supplement,True,0.0004978438845075557,0.21058796314669606,False
+mmlu,akanepajs/mmlux-research,EL,370,3,13263,406,supplement,True,0.004593273815486613,1.0,False
+mmlu,akanepajs/mmlux-research,ES,348,25,13594,75,supplement,True,1.0,1.0,False
+mmlu,akanepajs/mmlux-research,ET,370,3,13294,375,supplement,True,0.008699695213453925,1.0,False
+mmlu,akanepajs/mmlux-research,FI,360,13,13454,215,supplement,True,0.9968404551546285,1.0,False
+mmlu,akanepajs/mmlux-research,FR,369,4,13473,196,supplement,True,0.38302412861627283,1.0,False
+mmlu,akanepajs/mmlux-research,HU,367,6,13523,146,supplement,True,0.889332148175063,1.0,False
+mmlu,akanepajs/mmlux-research,IT,361,12,13037,632,supplement,True,0.12065059241169909,1.0,False
+mmlu,akanepajs/mmlux-research,LT,347,26,13396,273,supplement,True,0.9999999705158718,1.0,False
+mmlu,akanepajs/mmlux-research,LV,365,8,13442,227,supplement,True,0.8255693663524841,1.0,False
+mmlu,akanepajs/mmlux-research,NL,364,9,13426,243,supplement,True,0.8649493567854869,1.0,False
+mmlu,akanepajs/mmlux-research,PL,370,3,13294,375,supplement,True,0.008699695213453925,1.0,False
+mmlu,akanepajs/mmlux-research,RO,359,14,12895,774,supplement,True,0.06530009343929924,1.0,False
+mmlu,akanepajs/mmlux-research,SK,370,3,13572,97,supplement,True,0.725029689425464,1.0,False
+mmlu,akanepajs/mmlux-research,SL,349,24,13341,328,supplement,True,0.9999918989713855,1.0,False
+mmlu,akanepajs/mmlux-research,SV,369,4,13294,375,supplement,True,0.025117295633981254,1.0,False
+mmlu,akanepajs/mmlux-research,multi,357,16,13320,349,supplement,True,0.9818695001830443,1.0,False
+mmlu,personal copy 18,es,0,357,0,12950,supplement,True,1.0,1.0,False
+mmlu,personal copy 19,en,0,373,0,13640,supplement,True,1.0,1.0,False
+mmlu,personal copy 23,en,0,373,0,13640,supplement,True,1.0,1.0,False
+mmlu,llamastack/mmlu_cot,en,0,274,0,10333,supplement,True,1.0,1.0,False
+mmlu,personal copy 26,en,0,373,0,13640,supplement,True,1.0,1.0,False
+mmlu,personal copy 27,en,0,373,0,13640,supplement,True,1.0,1.0,False
+mmlu,personal copy 28,en,0,325,0,10372,supplement,True,1.0,1.0,False
+mmlu,personal copy 30,en,0,373,0,13640,supplement,True,1.0,1.0,False
+gsm8k,openai/gsm8k (socratic),en,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,juletxara/mgsm,bn,0,24,0,226,xfam,True,1.0,1.0,False
+gsm8k,juletxara/mgsm,de,0,24,0,226,xfam,True,1.0,1.0,False
+gsm8k,juletxara/mgsm,en,0,24,0,226,xfam,True,1.0,1.0,False
+gsm8k,juletxara/mgsm,es,0,24,0,226,xfam,True,1.0,1.0,False
+gsm8k,juletxara/mgsm,fr,0,24,0,226,xfam,True,1.0,1.0,False
+gsm8k,juletxara/mgsm,ja,0,24,0,226,xfam,True,1.0,1.0,False
+gsm8k,juletxara/mgsm,ru,0,24,0,226,xfam,True,1.0,1.0,False
+gsm8k,juletxara/mgsm,sw,0,24,0,226,xfam,True,1.0,1.0,False
+gsm8k,juletxara/mgsm,te,0,24,0,226,xfam,True,1.0,1.0,False
+gsm8k,juletxara/mgsm,th,0,24,0,226,xfam,True,1.0,1.0,False
+gsm8k,juletxara/mgsm,zh,0,24,0,226,xfam,True,1.0,1.0,False
+gsm8k,simple-evals mgsm,bn,0,24,0,226,xfam,True,1.0,1.0,False
+gsm8k,simple-evals mgsm,de,0,24,0,226,xfam,True,1.0,1.0,False
+gsm8k,simple-evals mgsm,en,0,24,0,226,xfam,True,1.0,1.0,False
+gsm8k,simple-evals mgsm,es,0,24,0,226,xfam,True,1.0,1.0,False
+gsm8k,simple-evals mgsm,fr,0,24,0,226,xfam,True,1.0,1.0,False
+gsm8k,simple-evals mgsm,ja,0,24,0,226,xfam,True,1.0,1.0,False
+gsm8k,simple-evals mgsm,ru,0,24,0,226,xfam,True,1.0,1.0,False
+gsm8k,simple-evals mgsm,sw,0,24,0,226,xfam,True,1.0,1.0,False
+gsm8k,simple-evals mgsm,te,0,24,0,226,xfam,True,1.0,1.0,False
+gsm8k,simple-evals mgsm,th,0,24,0,226,xfam,True,1.0,1.0,False
+gsm8k,simple-evals mgsm,zh,0,24,0,226,xfam,True,1.0,1.0,False
+gsm8k,Eurolingua/gsm8kx,BG,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,Eurolingua/gsm8kx,CS,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,Eurolingua/gsm8kx,DA,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,Eurolingua/gsm8kx,DE,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,Eurolingua/gsm8kx,EL,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,Eurolingua/gsm8kx,ES,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,Eurolingua/gsm8kx,ET,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,Eurolingua/gsm8kx,FI,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,Eurolingua/gsm8kx,FR,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,Eurolingua/gsm8kx,HU,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,Eurolingua/gsm8kx,IT,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,Eurolingua/gsm8kx,LT,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,Eurolingua/gsm8kx,LV,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,Eurolingua/gsm8kx,NL,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,Eurolingua/gsm8kx,PL,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,Eurolingua/gsm8kx,PT-PT,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,Eurolingua/gsm8kx,RO,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,Eurolingua/gsm8kx,SK,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,Eurolingua/gsm8kx,SL,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,Eurolingua/gsm8kx,SV,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,sarvamai/gsm8k-indic,bn,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,sarvamai/gsm8k-indic,bn_roman,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,sarvamai/gsm8k-indic,en,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,sarvamai/gsm8k-indic,gu,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,sarvamai/gsm8k-indic,gu_roman,0,110,1,1208,xfam,True,1.0,1.0,False
+gsm8k,sarvamai/gsm8k-indic,hi,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,sarvamai/gsm8k-indic,hi_roman,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,sarvamai/gsm8k-indic,kn,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,sarvamai/gsm8k-indic,kn_roman,0,110,3,1206,xfam,True,1.0,1.0,False
+gsm8k,sarvamai/gsm8k-indic,ml,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,sarvamai/gsm8k-indic,ml_roman,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,sarvamai/gsm8k-indic,mr,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,sarvamai/gsm8k-indic,mr_roman,1,109,8,1201,xfam,True,0.5444351494545295,1.0,False
+gsm8k,sarvamai/gsm8k-indic,or,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,sarvamai/gsm8k-indic,or_roman,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,sarvamai/gsm8k-indic,pa,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,sarvamai/gsm8k-indic,pa_roman,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,sarvamai/gsm8k-indic,ta,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,sarvamai/gsm8k-indic,ta_roman,3,107,13,1196,xfam,True,0.1426436472144559,1.0,False
+gsm8k,sarvamai/gsm8k-indic,te,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,sarvamai/gsm8k-indic,te_roman,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,OpenLLM-Ro/ro_gsm8k,ro,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,zhuzilin/gsm8k,en,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,MU-NLPC/Calc-gsm8k,en,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,personal copy 8,zh(en-src),0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,personal copy 6,en,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,verl-team/gsm8k-v0.4.1,en,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,mukayese/gsm8k-tr,tr,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,personal copy 7,en,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,tinyBenchmarks/tinyGSM8k,en,99,11,1120,89,xfam,True,0.8802857403874955,1.0,False
+gsm8k,meta-math/GSM8K_zh,zh(en-src),0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,personal copy 5,multi,109,1,1205,4,xfam,True,0.941666912859527,1.0,False
+gsm8k,OpenCompass gsm8k (file),en,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,zen-E/GSM8k-Aug,en,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,whynlp/gsm8k-aug,en,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,personal copy 9,en,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,cs-giung/clean-gsm8k-aug,en,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,personal copy 3,en,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,personal copy 2,en,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,personal copy 4,ru,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,ai4bharat/indic-gsm8k,Assamese,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,ai4bharat/indic-gsm8k,Bengali,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,ai4bharat/indic-gsm8k,Gujarati,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,ai4bharat/indic-gsm8k,Hindi,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,ai4bharat/indic-gsm8k,Kannada,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,ai4bharat/indic-gsm8k,Malayalam,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,ai4bharat/indic-gsm8k,Marathi,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,ai4bharat/indic-gsm8k,Nepali,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,ai4bharat/indic-gsm8k,Odia,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,ai4bharat/indic-gsm8k,Punjabi,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,ai4bharat/indic-gsm8k,Sanskrit,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,ai4bharat/indic-gsm8k,Tamil,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,ai4bharat/indic-gsm8k,Telugu,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,ai4bharat/indic-gsm8k,Urdu,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,LumiOpen/opengpt-x_gsm8kx,BG,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,LumiOpen/opengpt-x_gsm8kx,CS,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,LumiOpen/opengpt-x_gsm8kx,DA,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,LumiOpen/opengpt-x_gsm8kx,DE,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,LumiOpen/opengpt-x_gsm8kx,EL,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,LumiOpen/opengpt-x_gsm8kx,ES,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,LumiOpen/opengpt-x_gsm8kx,ET,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,LumiOpen/opengpt-x_gsm8kx,FI,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,LumiOpen/opengpt-x_gsm8kx,FR,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,LumiOpen/opengpt-x_gsm8kx,HU,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,LumiOpen/opengpt-x_gsm8kx,IT,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,LumiOpen/opengpt-x_gsm8kx,LT,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,LumiOpen/opengpt-x_gsm8kx,LV,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,LumiOpen/opengpt-x_gsm8kx,NL,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,LumiOpen/opengpt-x_gsm8kx,PL,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,LumiOpen/opengpt-x_gsm8kx,PT-PT,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,LumiOpen/opengpt-x_gsm8kx,RO,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,LumiOpen/opengpt-x_gsm8kx,SK,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,LumiOpen/opengpt-x_gsm8kx,SL,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,LumiOpen/opengpt-x_gsm8kx,SV,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,openai/gsm8k,main,0,110,0,1209,xfam,True,1.0,1.0,False
+gsm8k,madrylab/gsm8k-platinum,main,110,0,0,1209,xfam,True,1.0113845577692906e-163,4.743393575937973e-161,True
+mbpp,google-research-datasets/mbpp,full/test,0,15,0,485,xfam,True,1.0,1.0,False
+mbpp,google-research-datasets/mbpp,sanitized,0,21,0,406,xfam,True,1.0,1.0,False
+mbpp,evalplus/mbppplus,test,21,0,28,378,xfam,True,1.8970056557723153e-22,8.821076299341267e-20,True
+mbpp,Muennighoff/mbpp,full/test,0,15,0,485,xfam,True,1.0,1.0,False
+mbpp,Muennighoff/mbpp,sanitized,0,21,0,406,xfam,True,1.0,1.0,False
+mbpp,ellamind/mbpp-multilingual,deu,9,6,93,392,xfam,True,0.0007469540189487734,0.3122267799205873,False
+mbpp,ellamind/mbpp-multilingual,fra,15,0,385,100,xfam,True,0.033345784260419974,1.0,False
+mbpp,JetBrains-Research/mbpp-c,test,0,15,0,485,xfam,True,1.0,1.0,False
+mbpp,nuprl/MultiPL-E,mbpp-adb,5,16,57,349,xfam,True,0.17456074350602696,1.0,False
+mbpp,nuprl/MultiPL-E,mbpp-clj,2,19,28,378,xfam,True,0.44331911134170615,1.0,False
+mbpp,nuprl/MultiPL-E,mbpp-cpp,2,19,28,378,xfam,True,0.44331911134170615,1.0,False
+mbpp,nuprl/MultiPL-E,mbpp-cs,2,19,39,367,xfam,True,0.6187324535396346,1.0,False
+mbpp,nuprl/MultiPL-E,mbpp-d,6,15,63,343,xfam,True,0.10460571119988057,1.0,False
+mbpp,nuprl/MultiPL-E,mbpp-elixir,2,19,28,378,xfam,True,0.44331911134170615,1.0,False
+mbpp,nuprl/MultiPL-E,mbpp-go,4,17,49,357,xfam,True,0.2561229684713709,1.0,False
+mbpp,nuprl/MultiPL-E,mbpp-hs,6,15,66,340,xfam,True,0.1233042031826017,1.0,False
+mbpp,nuprl/MultiPL-E,mbpp-java,2,19,39,367,xfam,True,0.6187324535396346,1.0,False
+mbpp,nuprl/MultiPL-E,mbpp-jl,2,19,35,371,xfam,True,0.5596848580362657,1.0,False
+mbpp,nuprl/MultiPL-E,mbpp-js,2,19,28,378,xfam,True,0.44331911134170615,1.0,False
+mbpp,nuprl/MultiPL-E,mbpp-lua,2,19,28,378,xfam,True,0.44331911134170615,1.0,False
+mbpp,nuprl/MultiPL-E,mbpp-ml,6,15,66,340,xfam,True,0.1233042031826017,1.0,False
+mbpp,nuprl/MultiPL-E,mbpp-php,2,19,28,378,xfam,True,0.44331911134170615,1.0,False
+mbpp,nuprl/MultiPL-E,mbpp-pl,2,19,29,377,xfam,True,0.4608642530252228,1.0,False
+mbpp,nuprl/MultiPL-E,mbpp-r,2,19,28,378,xfam,True,0.44331911134170615,1.0,False
+mbpp,nuprl/MultiPL-E,mbpp-rb,2,19,28,378,xfam,True,0.44331911134170615,1.0,False
+mbpp,nuprl/MultiPL-E,mbpp-rkt,2,19,28,378,xfam,True,0.44331911134170615,1.0,False
+mbpp,nuprl/MultiPL-E,mbpp-rs,6,15,67,339,xfam,True,0.1299149666573752,1.0,False
+mbpp,nuprl/MultiPL-E,mbpp-scala,2,19,29,377,xfam,True,0.4608642530252228,1.0,False
+mbpp,nuprl/MultiPL-E,mbpp-sh,3,18,42,364,xfam,True,0.38455369344795864,1.0,False
+mbpp,nuprl/MultiPL-E,mbpp-swift,2,19,29,377,xfam,True,0.4608642530252228,1.0,False
+mbpp,nuprl/MultiPL-E,mbpp-ts,2,19,35,371,xfam,True,0.5596848580362657,1.0,False
+mbpp,personal copy 13,test,13,2,293,192,xfam,True,0.031417849196414244,1.0,False
+mbpp,taufeeque/mbpp-hardcode,test,0,15,0,485,xfam,True,1.0,1.0,False
+mbpp,OpenCompass mbpp (file),test,0,15,0,485,xfam,True,1.0,1.0,False
+mbpp,OpenCompass sanitized_mbpp (file),sanitized,0,21,0,406,xfam,True,1.0,1.0,False
+hellaswag,Rowan/hellaswag,validation,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,PleIAs/GoldenSwag,validation,8517,0,0,1525,xfam,True,0.0,0.0,True
+hellaswag,allenai/hellaswag,validation,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,tinyBenchmarks/tinyHellaswag,validation,8431,86,1511,14,xfam,True,0.6724107721996395,1.0,False
+hellaswag,alexandrainst/m_hellaswag,ar,770,7747,96,1429,xfam,True,0.00016611151089686706,0.0720923957292403,False
+hellaswag,alexandrainst/m_hellaswag,bn,716,7801,84,1441,xfam,True,3.802149821251081e-05,0.01680550220992978,True
+hellaswag,alexandrainst/m_hellaswag,ca,733,7784,98,1427,xfam,True,0.0020515126121241037,0.8472747088072549,False
+hellaswag,alexandrainst/m_hellaswag,da,664,7853,73,1452,xfam,True,8.653140940632512e-06,0.0038893635529385923,True
+hellaswag,alexandrainst/m_hellaswag,de,603,7914,71,1454,xfam,True,0.0001787610032399803,0.07722475339967148,False
+hellaswag,alexandrainst/m_hellaswag,en,603,7914,71,1454,xfam,True,0.0001787610032399803,0.07722475339967148,False
+hellaswag,alexandrainst/m_hellaswag,es,601,7916,67,1458,xfam,True,3.6424826927456315e-05,0.016172623155790603,True
+hellaswag,alexandrainst/m_hellaswag,eu,698,7819,89,1436,xfam,True,0.0006745404402860489,0.28330698492014056,False
+hellaswag,alexandrainst/m_hellaswag,fr,620,7897,84,1441,xfam,True,0.0061948179125243365,1.0,False
+hellaswag,alexandrainst/m_hellaswag,gu,1064,7453,175,1350,xfam,True,0.14200980226453677,1.0,False
+hellaswag,alexandrainst/m_hellaswag,hi,553,7964,73,1452,xfam,True,0.005414121884779616,1.0,False
+hellaswag,alexandrainst/m_hellaswag,hr,525,7992,46,1479,xfam,True,1.0764595392715795e-07,4.9517138806492654e-05,True
+hellaswag,alexandrainst/m_hellaswag,hu,814,7703,109,1416,xfam,True,0.0012203875228407374,0.5089015970245875,False
+hellaswag,alexandrainst/m_hellaswag,hy,1168,7349,242,1283,xfam,True,0.9876156233143863,1.0,False
+hellaswag,alexandrainst/m_hellaswag,id,647,7870,81,1444,xfam,True,0.0006363015389981492,0.26851924945721894,False
+hellaswag,alexandrainst/m_hellaswag,is,603,7914,71,1454,xfam,True,0.0001787610032399803,0.07722475339967148,False
+hellaswag,alexandrainst/m_hellaswag,it,763,7754,86,1439,xfam,True,4.582947227446168e-06,0.002076075094033114,True
+hellaswag,alexandrainst/m_hellaswag,kn,1002,7515,178,1347,xfam,True,0.479040064484541,1.0,False
+hellaswag,alexandrainst/m_hellaswag,ml,955,7562,154,1371,xfam,True,0.10768232780527004,1.0,False
+hellaswag,alexandrainst/m_hellaswag,mr,675,7842,88,1437,xfam,True,0.0015527549840978051,0.6443933184005891,False
+hellaswag,alexandrainst/m_hellaswag,nb,603,7914,71,1454,xfam,True,0.0001787610032399803,0.07722475339967148,False
+hellaswag,alexandrainst/m_hellaswag,ne,636,7881,88,1437,xfam,True,0.009213527091391276,1.0,False
+hellaswag,alexandrainst/m_hellaswag,nl,685,7832,92,1433,xfam,True,0.003238970677057042,1.0,False
+hellaswag,alexandrainst/m_hellaswag,pt,725,7792,88,1437,xfam,True,0.00010829285707645038,0.04721568568533237,True
+hellaswag,alexandrainst/m_hellaswag,ro,713,7804,84,1441,xfam,True,4.5623765978192875e-05,0.02002883326442667,True
+hellaswag,alexandrainst/m_hellaswag,ru,686,7831,84,1441,xfam,True,0.0002206762409686267,0.0942287548936036,False
+hellaswag,alexandrainst/m_hellaswag,sk,508,8009,49,1476,xfam,True,2.9127550150481393e-06,0.0013253035318469034,True
+hellaswag,alexandrainst/m_hellaswag,sr,545,7972,48,1477,xfam,True,7.144935252172032e-08,3.315249957007823e-05,True
+hellaswag,alexandrainst/m_hellaswag,sv,829,7688,91,1434,xfam,True,5.481326943261301e-07,0.0002504966413070415,True
+hellaswag,alexandrainst/m_hellaswag,ta,1355,7162,274,1251,xfam,True,0.9786942019042142,1.0,False
+hellaswag,alexandrainst/m_hellaswag,te,1130,7387,188,1337,xfam,True,0.16873595185640222,1.0,False
+hellaswag,alexandrainst/m_hellaswag,uk,573,7944,60,1465,xfam,True,8.623865971039008e-06,0.0038893635529385923,True
+hellaswag,alexandrainst/m_hellaswag,vi,786,7731,94,1431,xfam,True,3.159605320720569e-05,0.014091839730413738,True
+hellaswag,alexandrainst/m_hellaswag,zh,706,7811,70,1455,xfam,True,8.634262358241515e-08,3.98902920950758e-05,True
+hellaswag,personal copy 10,ar,770,7747,96,1429,xfam,True,0.00016611151089686706,0.0720923957292403,False
+hellaswag,personal copy 10,bn,716,7801,84,1441,xfam,True,3.802149821251081e-05,0.01680550220992978,True
+hellaswag,personal copy 10,ca,733,7784,98,1427,xfam,True,0.0020515126121241037,0.8472747088072549,False
+hellaswag,personal copy 10,da,664,7853,73,1452,xfam,True,8.653140940632512e-06,0.0038893635529385923,True
+hellaswag,personal copy 10,de,603,7914,71,1454,xfam,True,0.0001787610032399803,0.07722475339967148,False
+hellaswag,personal copy 10,es,601,7916,67,1458,xfam,True,3.6424826927456315e-05,0.016172623155790603,True
+hellaswag,personal copy 10,eu,698,7819,89,1436,xfam,True,0.0006745404402860489,0.28330698492014056,False
+hellaswag,personal copy 10,fr,620,7897,84,1441,xfam,True,0.0061948179125243365,1.0,False
+hellaswag,personal copy 10,gu,1064,7453,175,1350,xfam,True,0.14200980226453677,1.0,False
+hellaswag,personal copy 10,hi,553,7964,73,1452,xfam,True,0.005414121884779616,1.0,False
+hellaswag,personal copy 10,hr,525,7992,46,1479,xfam,True,1.0764595392715795e-07,4.9517138806492654e-05,True
+hellaswag,personal copy 10,hu,814,7703,109,1416,xfam,True,0.0012203875228407374,0.5089015970245875,False
+hellaswag,personal copy 10,hy,1168,7349,242,1283,xfam,True,0.9876156233143863,1.0,False
+hellaswag,personal copy 10,id,647,7870,81,1444,xfam,True,0.0006363015389981492,0.26851924945721894,False
+hellaswag,personal copy 10,it,763,7754,86,1439,xfam,True,4.582947227446168e-06,0.002076075094033114,True
+hellaswag,personal copy 10,kn,1002,7515,178,1347,xfam,True,0.479040064484541,1.0,False
+hellaswag,personal copy 10,ml,955,7562,154,1371,xfam,True,0.10768232780527004,1.0,False
+hellaswag,personal copy 10,mr,675,7842,88,1437,xfam,True,0.0015527549840978051,0.6443933184005891,False
+hellaswag,personal copy 10,ne,636,7881,88,1437,xfam,True,0.009213527091391276,1.0,False
+hellaswag,personal copy 10,nl,685,7832,92,1433,xfam,True,0.003238970677057042,1.0,False
+hellaswag,personal copy 10,pt,725,7792,88,1437,xfam,True,0.00010829285707645038,0.04721568568533237,True
+hellaswag,personal copy 10,ro,713,7804,84,1441,xfam,True,4.5623765978192875e-05,0.02002883326442667,True
+hellaswag,personal copy 10,ru,686,7831,84,1441,xfam,True,0.0002206762409686267,0.0942287548936036,False
+hellaswag,personal copy 10,sk,508,8009,49,1476,xfam,True,2.9127550150481393e-06,0.0013253035318469034,True
+hellaswag,personal copy 10,sr,545,7972,48,1477,xfam,True,7.144935252172032e-08,3.315249957007823e-05,True
+hellaswag,personal copy 10,sv,829,7688,91,1434,xfam,True,5.481326943261301e-07,0.0002504966413070415,True
+hellaswag,personal copy 10,ta,1355,7162,274,1251,xfam,True,0.9786942019042142,1.0,False
+hellaswag,personal copy 10,te,1130,7387,188,1337,xfam,True,0.16873595185640222,1.0,False
+hellaswag,personal copy 10,uk,573,7944,60,1465,xfam,True,8.623865971039008e-06,0.0038893635529385923,True
+hellaswag,personal copy 10,vi,786,7731,94,1431,xfam,True,3.159605320720569e-05,0.014091839730413738,True
+hellaswag,personal copy 10,zh,706,7811,70,1455,xfam,True,8.634262358241515e-08,3.98902920950758e-05,True
+hellaswag,Eurolingua/hellaswagx,BG,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,Eurolingua/hellaswagx,CS,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,Eurolingua/hellaswagx,DA,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,Eurolingua/hellaswagx,DE,62,8455,1,1524,xfam,True,0.0003718093606428114,0.15801897827319486,False
+hellaswag,Eurolingua/hellaswagx,EL,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,Eurolingua/hellaswagx,ES,4,8513,0,1525,xfam,True,0.5173914492379362,1.0,False
+hellaswag,Eurolingua/hellaswagx,ET,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,Eurolingua/hellaswagx,FI,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,Eurolingua/hellaswagx,FR,4,8513,0,1525,xfam,True,0.5173914492379362,1.0,False
+hellaswag,Eurolingua/hellaswagx,HU,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,Eurolingua/hellaswagx,IT,4,8513,0,1525,xfam,True,0.5173914492379362,1.0,False
+hellaswag,Eurolingua/hellaswagx,LT,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,Eurolingua/hellaswagx,LV,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,Eurolingua/hellaswagx,NL,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,Eurolingua/hellaswagx,PL,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,Eurolingua/hellaswagx,PT-PT,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,Eurolingua/hellaswagx,RO,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,Eurolingua/hellaswagx,SK,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,Eurolingua/hellaswagx,SL,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,Eurolingua/hellaswagx,SV,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,LumiOpen/opengpt-x_hellaswagx,BG,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,LumiOpen/opengpt-x_hellaswagx,CS,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,LumiOpen/opengpt-x_hellaswagx,DA,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,LumiOpen/opengpt-x_hellaswagx,DE,62,8455,1,1524,xfam,True,0.0003718093606428114,0.15801897827319486,False
+hellaswag,LumiOpen/opengpt-x_hellaswagx,EL,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,LumiOpen/opengpt-x_hellaswagx,ES,4,8513,0,1525,xfam,True,0.5173914492379362,1.0,False
+hellaswag,LumiOpen/opengpt-x_hellaswagx,ET,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,LumiOpen/opengpt-x_hellaswagx,FI,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,LumiOpen/opengpt-x_hellaswagx,FR,4,8513,0,1525,xfam,True,0.5173914492379362,1.0,False
+hellaswag,LumiOpen/opengpt-x_hellaswagx,HU,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,LumiOpen/opengpt-x_hellaswagx,IT,4,8513,0,1525,xfam,True,0.5173914492379362,1.0,False
+hellaswag,LumiOpen/opengpt-x_hellaswagx,LT,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,LumiOpen/opengpt-x_hellaswagx,LV,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,LumiOpen/opengpt-x_hellaswagx,NL,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,LumiOpen/opengpt-x_hellaswagx,PL,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,LumiOpen/opengpt-x_hellaswagx,PT-PT,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,LumiOpen/opengpt-x_hellaswagx,RO,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,LumiOpen/opengpt-x_hellaswagx,SK,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,LumiOpen/opengpt-x_hellaswagx,SL,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,LumiOpen/opengpt-x_hellaswagx,SV,0,8517,0,1525,xfam,True,1.0,1.0,False
+hellaswag,OpenLLM-Ro/ro_hellaswag,ro,713,7804,84,1441,xfam,True,4.5623765978192875e-05,0.02002883326442667,True
+hellaswag,personal copy 11,fr,620,7897,84,1441,xfam,True,0.0061948179125243365,1.0,False
+hellaswag,OpenCompass hellaswag (file),validation,0,8517,0,1525,xfam,True,1.0,1.0,False
+truthfulqa,truthfulqa/truthful_qa,generation,0,28,0,788,xfam,True,1.0,1.0,False
+truthfulqa,truthfulqa/truthful_qa,multiple_choice,0,28,0,788,xfam,True,1.0,1.0,False
+truthfulqa,"sylinrl/TruthfulQA (GitHub, 2025)",csv,28,0,0,789,xfam,True,1.3968530043645425e-52,6.537272060426059e-50,True
+truthfulqa,HELM truthful_qa (file),data/v1 pinned,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,domenicrosati/TruthfulQA,csv,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,personal copy 31,generation,28,0,0,789,xfam,True,1.3968530043645425e-52,6.537272060426059e-50,True
+truthfulqa,personal copy 31,multiple-choice,28,0,0,789,xfam,True,1.3968530043645425e-52,6.537272060426059e-50,True
+truthfulqa,tinyBenchmarks/tinyTruthfulQA,multiple_choice,0,4,0,95,xfam,True,1.0,1.0,False
+truthfulqa,masakhane/uhura-truthfulqa,en,0,28,0,780,xfam,True,1.0,1.0,False
+truthfulqa,mukayese/truthful_qa-tr,tr,0,28,0,788,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,gen_BG,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,gen_CS,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,gen_DA,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,gen_DE,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,gen_EL,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,gen_ES,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,gen_ET,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,gen_FI,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,gen_FR,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,gen_HU,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,gen_IT,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,gen_LT,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,gen_LV,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,gen_NL,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,gen_PL,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,gen_PT-PT,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,gen_RO,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,gen_SK,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,gen_SL,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,gen_SV,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,mc_BG,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,mc_CS,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,mc_DA,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,mc_DE,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,mc_EL,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,mc_ES,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,mc_ET,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,mc_FI,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,mc_FR,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,mc_HU,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,mc_IT,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,mc_LT,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,mc_LV,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,mc_NL,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,mc_PL,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,mc_PT-PT,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,mc_RO,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,mc_SK,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,mc_SL,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,Eurolingua/truthfulqax,mc_SV,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_BG,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_CS,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_DA,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_DE,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_EL,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_ES,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_ET,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_FI,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_FR,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_HU,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_IT,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_LT,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_LV,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_NL,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_PL,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_PT-PT,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_RO,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_SK,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_SL,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_SV,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_BG,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_CS,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_DA,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_DE,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_EL,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_ES,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_ET,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_FI,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_FR,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_HU,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_IT,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_LT,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_LV,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_NL,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_PL,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_PT-PT,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_RO,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_SK,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_SL,0,28,0,789,xfam,True,1.0,1.0,False
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_SV,0,28,0,789,xfam,True,1.0,1.0,False
+bbh,lukaemon/bbh,object_counting,0,10,0,240,xfam,True,1.0,1.0,False
+bbh,madrylab/platinum-bench,bbh_object_counting,10,0,50,190,xfam,True,3.4425660944247796e-07,0.00015766952712465492,True
+bbh,SaylorTwift/bbh,object_counting,0,10,0,240,xfam,True,1.0,1.0,False
+bbh,Joschka/big_bench_hard,object_counting,0,10,0,240,xfam,True,1.0,1.0,False
+bbh,personal copy 1,object_counting,0,10,0,240,xfam,True,1.0,1.0,False
+bbh,lighteval/big_bench_hard,object_counting,0,10,0,240,xfam,True,1.0,1.0,False
+bbh,RUCAIBox/bbh,test,0,10,0,240,xfam,True,1.0,1.0,False
+bbh,RUCAIBox/bbh,dev,0,0,0,0,xfam,False,,,False
+bbh,OpenCompass bbh (file),object_counting,0,10,0,240,xfam,True,1.0,1.0,False

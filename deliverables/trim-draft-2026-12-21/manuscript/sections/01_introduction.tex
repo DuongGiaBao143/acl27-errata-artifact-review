@@ -1,0 +1,59 @@
+\section{Introduction}
+\label{sec:intro}
+
+A model solves $12/18=x/9$ and chooses 6 (B). Does it earn a point? The published MMLU key for this question is 4 (A) \citep{hendrycks2021mmlu}. MMLU-Redux~2.0 \citep{gema2025mmluredux} records B in \texttt{correct\_answer} and keeps A in \texttt{answer}. The archived five-shot prediction of Yi-1.5-34B favours B. Applying three policies for the English Redux benchmark to that same choice produces three outcomes (Figure~\ref{fig:example}).
+
+\begin{figure}[t]
+\centering
+\setlength{\fboxsep}{5pt}
+\colorbox{answerblue}{\parbox{.925\columnwidth}{\centering
+\small\textbf{One Redux item, one prediction}\\[2pt]
+$12/18=x/9$\quad Model selects B ($x=6$)\\
+\texttt{answer} = A \quad \texttt{correct\_answer} = B}}
+\par\smallskip
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lccc@{}}
+\toprule
+& lighteval & EvalScope & lm-eval EN\\
+\midrule
+Rule & Keep A & Accept B & Exclude\\
+Credit & $0$ & $1$ & ---\\
+Items counted & $1$ & $1$ & $0$\\
+\bottomrule
+\end{tabular*}
+\caption{Three ways to handle the same correction. An exclusion changes the denominator. The example applies each rule to one archived choice. Appendix~\ref{app:item-trace} traces the item to its source.}
+\label{fig:example}
+\end{figure}
+
+The two fields disagree, and the file does not say which one counts. The evaluation framework decides that in its own code. We follow corrections into three open ones: Lighteval, EvalScope \citep{evalscope2025} and lm-eval, the Language Model Evaluation Harness \citep{gao2024harness}. In our audit, Lighteval and EvalScope loaded byte-identical Redux files and still credited different answers on all 100 questions with a single proposed replacement. English lm-eval hides these cases altogether, because its copy of the data omits the questions.
+
+A correction can therefore take effect, or fail to, at three points. A task (a named evaluation configuration in one framework) loads a data \emph{revision}, \emph{counts} some of its questions and \emph{credits} a set of answers for each. A dataset name does not tell a reader what happened at any of them. Table~\ref{tab:decisions} shows how much each one moved accuracy in the cases we studied.
+
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}llr@{}}
+\toprule
+Benchmark & Change applied & $\Delta$ Acc.\ (pp)\\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Which revision is loaded}}\\
+MMLU-Pro & 14 later keys, GPT-4o & $+0.06$\\
+MMLU-Pro & 14 later keys, Gemini 3.1 Pro & $-0.01$\\
+\multicolumn{3}{@{}l}{\emph{Which questions count}}\\
+Redux & Drop 370 flagged questions & $+1.37$\\
+HLE & Keep 575 verified of 2,158 & $+4.80$\\
+LoCoMo & Drop 99 disputed questions & $+2.83$\\
+\multicolumn{3}{@{}l}{\emph{Which answers earn credit}}\\
+Redux & 100 replaced keys & $+0.61$\\
+Redux & 30 multiple-answer sets & $+0.16$\\
+HLE & 89 revised keys & $+0.97$ to $+2.09$\\
+\bottomrule
+\end{tabular*}
+\caption{Change in accuracy (percentage points) when we apply each change ourselves to fixed predictions or verdicts, so no row compares two published scores. Rows that drop questions also reflect how hard those questions are. MMLU-Pro rows are single models and the others are means. The two HLE rows are separate measurements on different questions. The HLE key range covers three ways of extracting the answer.}
+\label{tab:decisions}
+\end{table}
+
+We ask two questions. \textbf{RQ1:} where does a published change reach a grading decision? We pin each task's code, trace items through its loader and filters, and on Redux test every choice A--D in each grader. \textbf{RQ2:} how much do those decisions change scores? We hold predictions fixed and change one thing at a time, first the questions counted and then the answers accepted. We use \NOLBModels{} models and repeat both comparisons on 100 more.
+
+Redux is the only case we found where two graders credit different answers on the same file (Appendix~\ref{app:second-case}). The other benchmarks test the revision and inclusion decisions. We also release item-level checks and \tool{}, which flags possible discrepancies in data copies for review.

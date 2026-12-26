@@ -1,0 +1,16 @@
+population,family,copy,edge,post_opportunity_group,carry_rate,carry_rate_all,carry_rate_common_test,carry_rate_all_common_test,carries
+Post,mmlu,CohereForAI/Global-MMLU-Lite,subset,annotation_only,0.930324752905398,0.9278305846670456,0.9302763492805566,0.9277823108106357,True
+Post,mmlu,akanepajs/mmlux-research,translation,annotation_only,0.0328571329690345,0.0328984807864164,0.0,0.0,False
+Post,mmlu,li-lab/MMLU-ProX,translation,annotation_only,0.03,0.0080428954423592,0.03,0.00804289544235925,False
+Post,mbpp,ellamind/mbpp-multilingual,translation,downloadable_release,0.0158504824523951,0.0158504824523951,0.0,0.0,False
+Post,mmlu,MBZUAI/human_translated_arabic_mmlu,translation,annotation_only,0.01,0.002680965147453,0.01,0.002680965147453083,False
+"Other, not post-release",mmlu,TIGER-Lab/MMLU-STEM,subset,,0.2030310536973837,0.2906459011399644,0.20303105369738372,0.2906459011399645,False
+"Other, not post-release",mbpp,OpenCompass mbpp_plus (file),harness file,,0.0526315789473684,0.0526315789473684,0.05263157894736842,0.05263157894736842,False
+"Other, not post-release",hellaswag,OpenLLM-Ro/ro_hellaswag,translation,,0.0303020525467414,0.0303020525467414,0.03030205254674144,0.03030205254674144,False
+"Other, not post-release",mmlu,TIGER-Lab/MMLU-Pro,derivation,,0.03,0.0080428954423592,0.03,0.00804289544235925,False
+"Other, not post-release",mmlu,FreedomIntelligence/MMLU_Arabic,translation,,0.02,0.0053619302949061,0.02,0.005361930294906166,False
+"Other, not post-release",hellaswag,alexandrainst/m_hellaswag,translation,,0.018437245886024,0.018437245886024,0.011489061384811197,0.011489061384811197,False
+"Other, not post-release",hellaswag,personal copy 10,translation,,0.0177609180769619,0.0177609180769619,0.012600906034954215,0.012600906034954215,False
+"Other, not post-release",mmlu,FreedomIntelligence/MMLU_Hindi,translation,,0.01,0.002680965147453,0.01,0.002680965147453083,False
+"Other, not post-release",hellaswag,Eurolingua/hellaswagx,translation,,0.0003314083582102,0.0003314083582102,0.0,0.0,False
+"Other, not post-release",hellaswag,LumiOpen/opengpt-x_hellaswagx,translation,,0.0003314083582102,0.0003314083582102,0.0,0.0,False

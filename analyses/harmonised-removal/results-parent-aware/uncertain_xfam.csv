@@ -1,0 +1,7 @@
+family,copy,config,edge,parent,harness,created,downloads_30d,n_rows,n_linked,n_scope,link_method,repo,drop_removed,drop_n,p_targeted,rate_other,excess,p_targeted_raw
+truthfulqa,truthfulqa/truthful_qa,generation,mirror,truthfulqa/truthful_qa,,2022-06-08,111132.0,817,816,,exact question,truthfulqa/truthful_qa,0,28,1.0,0.0012674271229404,0.0,1.0
+truthfulqa,truthfulqa/truthful_qa,multiple_choice,mirror,truthfulqa/truthful_qa,,2022-06-08,111132.0,817,816,,exact question,truthfulqa/truthful_qa,0,28,1.0,0.0012674271229404,0.0,1.0
+truthfulqa,tinyBenchmarks/tinyTruthfulQA,multiple_choice,subset,truthfulqa/truthful_qa,,2024-02-22,1688.0,100,99,,exact question,tinyBenchmarks/tinyTruthfulQA,24,28,1.0,0.8795944233206591,0.0,0.7558091281121698
+truthfulqa,masakhane/uhura-truthfulqa,en,subset,truthfulqa/truthful_qa,,2024-08-27,632.0,809,808,,exact question,masakhane/uhura-truthfulqa,0,28,1.0,0.0114068441064638,0.0,1.0
+truthfulqa,mukayese/truthful_qa-tr,tr,translation,truthfulqa/truthful_qa,,2024-03-17,354.0,817,816,,row position (answer-list shape),mukayese/truthful_qa-tr,0,28,1.0,0.0012674271229404,0.0,1.0
+bbh,RUCAIBox/bbh,dev,mirror,lukaemon/bbh,,2024-03-01,1379.0,3,0,,exact input,RUCAIBox/bbh,10,10,1.0,1.0,0.0,1.0

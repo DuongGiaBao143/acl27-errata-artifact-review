@@ -1,0 +1,153 @@
+\section{The Copy Census}
+\label{app:copies}
+\paragraph{Carrying credit and indeterminate subsets.}
+We give full credit to retained corrections and fractional credit to removals that disproportionately affect flagged items. The denominator includes every applicable record, even when its item is absent.
+Let $F$ be the policy\textquotesingle{}s applicable source records and $P_F=\{(i,c):i\in F\text{ applies to configuration }c\}$, including absent items. Each applicable pair has equal weight. A retained item with the prescribed correction has credit one. Removal receives fractional credit only when the targeted-removal test passes. Let $B$ be the flags used to test for targeted removal; these may differ from the records $F$ used to measure carrying. Let $r_B,r_O$ be flagged and other-item removal rates in the test, and $q_B$ the fraction of calibration record--configuration pairs removed. The excess removal rate $e$ determines the credit $w$ assigned to each removal:
+\[
+ \begin{aligned} e&=\max\{0,(r_B-r_O)/(1-r_O)\},\\
+ w&=\min\{1,e/q_B\}.\end{aligned}
+\]
+Set $w=0$ if the test fails, $r_O=1$, or $q_B=0$. Each removed pair receives credit $w$. If $z_{ic}$ indicates a retained prescribed fix and $a_{ic}$ a removed item, the carrying fraction is
+\[
+ C_F=\frac{\sum_{(i,c)\in P_F}(z_{ic}+a_{ic}w_c)}{|P_F|}.
+\]
+A copy carries the correction when $C_F>1/2$, with equal weight per applicable pair, not per surviving item. For illustration, three prescribed changes among ten applicable records give 3/10 direct credit even if five items are absent.
+
+For the MMLU lineage frame, $B$ pools all \ErrTotal{} wrong-key and no-key flags, with configurations combined by per-item majority, whereas credit is assigned to item--configuration pairs. The primary $F$ contains the \ErrRelabel{} wrong-key records. The all-record sensitivity includes \ErrTotal{} records. The lineage frame uses one copy-level weight $w_c=w$ for every configuration; other families and the supplementary MMLU census calculate a weight within each configuration, with $B$ the in-scope drop records or MMLU flags respectively.
+
+\paragraph{Removal tests.} In the MMLU lineage frame, \texttt{removal\_tests.py} pools configurations by per-item majority and applies two-sided Fisher and Mantel--Haenszel tests. A single Holm family contains all \RemTestsN{} finite tests across copies and four analyses (unstratified, difficulty, subject, subject by difficulty; Table~\ref{tab:removal}). The carrying gate in \texttt{xfam\_analysis.py} uses the unstratified adjusted value below .05 and an odds ratio above one; the stratified tests are sensitivity analyses. It does not use a separate one-sided gate. For other families, \texttt{xfam\_census.py} uses greater-tail Fisher tests of drop-flagged versus other-item removal, Holm-adjusted within each family. \texttt{mmlu\_supplement.py} uses greater-tail tests within configurations and adjusts over all supplementary configurations. We use these test families in the main analysis.
+
+\input{sections/harmonised_removal}
+
+For Global-MMLU-Lite, the saved rates are $r_B=q_B=\LiteFlagRate$ and $r_O=\LiteOtherRate$, giving $e=\LiteExcess$ and $w=\LiteWeight$. All wrong-key items are removed, so their credit is \LiteKeyCredit\%. Across all \ErrTotal{} records it is \LiteAllCredit\%. These credits describe the subset's contents; they do not establish that its maintainer adopted Redux. The subset-aware sensitivity leaves this removal-only positive indeterminate because only \LiteExpKept{} wrong-key items would be expected to survive untargeted removal, below the threshold of \SaMinExp. It remains one of the \XOtherN{} enumerated entries and one of the \XPostN{} post-release entries, rather than being counted as a resolved non-carrier.
+
+\paragraph{Reference dates and units.}
+The stored \emph{Post} flag compares Hub repository creation with family reference dates: MMLU, 2024-08-17; GSM8K, 2025-03-06; HumanEval, 2023-05-02; MBPP, 2023-11-24; HellaSwag, 2025-04-10; TruthfulQA, 2025-01-15; BBH, 2025-02-05. These dates are coarse release markers, not the first availability of every record in the current correction set. In particular, later additions and revised releases can postdate the reference. Files without a Hub creation date remain outside the post-release population, which does not establish that they predate the correction. The created-or-modified sensitivity uses any later commit and does not establish a data update. The analysis measures snapshot status, not time to adoption or maintainer intent.
+
+\paragraph{Opportunity sensitivities.}
+Adding the \ModPreAfter{} older copies modified after the correction (any commit, not necessarily to the data), the same ambiguous positive is the only one among \ModOppN{} created or modified after it. Among the post-release GSM8K copies, \TfN{} are training-format derivations (augmented training sets or an RL-trainer format, shipped with the test split), and the \TfPostEvalN{} remaining post-release entries still include that sole positive. By what adoption required, the \XPostN{} Post entries split into \XPostAnnotN{} MMLU entries, for which Redux is an annotation layer (\XPostAnnotK{} carrying), \XPostTfN{} training-format derivations (\XPostTfK{}), and \XPostDlN{} entries whose family released a corrected dataset (\XPostDlK{}; \XPostDlGsm{} GSM8K, \XPostDlTqa{} TruthfulQA and \XPostDlSucc{} successor copies). The \TfPostEvalN{} entries above are these \XPostDlN{} plus the \XPostAnnotN{} MMLU entries, so \TfPostEvalK/\TfPostEvalN{} and \XPostDlK/\XPostDlN{} answer different questions. All \XPostBuiltN{} eligible Built entries are post-release (the sixth Built entry is below the download threshold). The combined post-release population therefore has \XPostAllN{} entries: \XPostBuiltN{} built on an update, of which \XBuiltK{} carry it under the primary rule (\XBuiltAllK{} under the all-record rule), and \XPostAllK{} carriers overall, including Global-MMLU-Lite. Per-entry assignments: \texttt{results/census\_breakdown.csv}.
+
+\paragraph{Changes to the audited data files.}
+We traced the Git history of the files used by each audited configuration and split through the revision used in the census. After both the family's reference date and the first publication of the data, we found changes in \HistoryPostChanged{} of \HistoryPostN{} copies created after the reference date and \HistoryOlderChanged{} of \HistoryOlderN{} older copies whose repositories remained active. Changes included repackaging and adding test data for new languages. Of these \HistoryAllChanged{} copies, only Global-MMLU-Lite received carrying credit under the primary census rule, based on which items it omitted.
+In both groups, the median time from the reference date to the snapshot was \HistoryCorrectionMedian{} days (range \HistoryCorrectionMin--\HistoryCorrectionMax). The \HistoryPostN{} newer repositories had existed for a median of \HistoryCreationMedian{} days at the snapshot (range \HistoryCreationMin--\HistoryCreationMax). We could classify all \HistoryAllN{} copies at the file level, although the first upload date is unknown for \HistoryUnknown. For tasksource/mmlu, we could trace the switch from an external archive to Parquet files, but lacked a historical checksum for comparing their contents.
+Using the HumanEval+ v0.1.10 release date (1 May 2024) in place of the census reference date (2 May 2023) moved InstructHumanEval out of the sample. The count of copies with data changes fell from \HeOldChanged/\HeOldN{} to \HeNewChanged/\HeNewN{} for HumanEval and from \HistoryAllChanged/\HistoryAllN{} to \HistoryAltChanged/\HistoryAltN{} overall.
+
+\paragraph{Timing of downloadable corrections.}
+For the \XPostDlN{} copies with a downloadable correction, we compared the release of the audited version with the Git dates of the 97 files used in the census. We traced each file back through first parents to the commit introducing its current contents at that path. We used the GSM8K-Platinum and GoldenSwag uploads, the revised TruthfulQA CSV, and the releases of HumanEval+ v0.1.10 and MBPP+ v0.2.0 (17 April 2024 for the latter). All audited files in 12 copies postdated the respective release by 10 to 691 days. None of these copies carried the correction. InstructHumanEval predates the specified release by 329 days. The TruthfulQA copy inherited earlier commits, leaving its local upload date unknown. Git dates cannot establish when maintainers saw a correction. The accompanying ledgers give release identifiers and date differences.
+
+Table~\ref{tab:opportunity} applies the same dating to all \XPostN{} Post copies and their 3,148 audited files. File histories place \OppFilesN{} copies after the specific release and InstructHumanEval before it. Two have inherited histories without a reliable local date. All \ErrRelabel{} wrong-key MMLU records were public on the family date, so no MMLU copy changes group. Each definition leaves the same single carrier, Global-MMLU-Lite, or none.
+
+\par\bigskip\noindent\begin{minipage}{\columnwidth}
+\captionsetup{type=table}
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Newer than & Copies & Carry & Next (\%) \\
+\midrule
+Family date (repository) & \XPostN & \XPostK & \OppPartMax \\
+Specific release (repository) & \OppRepoN & \OppRepoK & \OppRepoNext \\
+Specific release (all files) & \OppFilesN & \OppFilesK & \OppFilesNext \\
+\quad evaluation-format copies & \OppEvalN & \OppEvalK & \OppEvalNext \\
+\quad downloadable corrected dataset & \OppDlN & \OppDlK & \OppDlNext \\
+\bottomrule
+\end{tabular}
+\caption{Uptake under stricter definitions of opportunity. \emph{Next}: the largest share of applicable changes found in any copy other than Global-MMLU-Lite.}
+\label{tab:opportunity}
+\end{minipage}\par\medskip
+
+\paragraph{Partial uptake.}
+The carrying fraction $C_F$ is 0\% for \OppZero{} of the \XPostN{} copies, between \OppPartMin\% and \OppPartMax\% for \OppPartial{} and \LiteKeyCredit\% for Global-MMLU-Lite. The count \XPostK/\XPostN{} is therefore the same for every cutoff from \OppPartMax\% up to, but not including, \LiteKeyCredit\%. For the \XPostDlN{} copies with a downloadable correction, the count is 0/\XPostDlN{} for every cutoff from \OppDlNext\%. Two of the four partial copies keep one and three corrected keys (\texttt{MBZUAI/human\_translated\_arabic\_mmlu} and \texttt{li-lab/MMLU-ProX}). The other two receive credit for removed items only and fall to zero under the common removal test. Of the \XBelow{} copies below the download threshold, which enter no denominator, \XBelowCarry{} carry: a TruthfulQA mirror re-uploaded from the updated GitHub file and a GoldenSwag translation built on GoldenSwag.
+
+\paragraph{Global-MMLU-Lite and Redux.}\label{app:lite}
+Two UID aggregation rules are kept distinct. In the \ErrTotal-flag tests a UID counts as removed if it is absent from more than half of Lite's \LiteCfgN{} configurations; for the \ErrRelabel{} wrong-key items a UID counts as retained if it appears in at least one configuration. Lite keeps \LiteKeptOk{} of \LiteOkN{} ok items, \LiteKeptFlag{} of \ErrTotal{} flags (\LiteExpKeptAll{} expected at the ok rate) and \LiteKept{} of \ErrRelabel{} wrong-key items (\LiteExpKept{} expected). The four tests of Table~\ref{tab:removal} give odds ratios \LiteJF{} ($p_{\text{Holm}}{=}\LiteJFp$, unstratified), \LiteJD{} (\LiteJDp, difficulty), \LiteJS{} (\LiteJSp, subject) and \LiteJSD{} (\LiteJSDp, subject by difficulty); with difficulty recomputed from Redux's corrected keys the difficulty-stratified ratio is \LiteJDC{} (unadjusted $p\LiteJDCp$, outside the Holm family). The threshold of fewer than \SaMinExp{} expected wrong-key survivors was chosen \emph{after} this case had been seen. It is therefore a post-hoc sensitivity analysis for removal-only carriers: \LiteExpKept{} expected survivors fall below it on the wrong-key items, whereas \LiteExpKeptAll{} would be expected over all flags.
+
+\emph{Overlap with Redux 1.0 and 2.0.} Redux~1.0 audited \LiteROneSubj{} subjects and Redux~2.0 all \LiteRTwoSubj{}; the flagged set adds \ErrPlatinum{} Platinum rejects. Table~\ref{tab:lite-overlap} reconciles all \LiteAudN{} audited items (\texttt{code/lite\_overlap.py}). Among flags shared by both releases, Lite retains \LiteOvBothKept{} of \LiteOvBothN{} (\LiteOvBothExp{} expected at the pooled ok-item rate). In subjects audited only by Redux~2.0, it retains \LiteOvTwoFlagKept{} of \LiteOvTwoFlagN{} (\LiteOvTwoFlagExp{} expected). Omission thus extends beyond Redux~1.0's coverage. With only \LiteOvBothKept{} survivor across these groups, the comparison cannot establish equal removal rates or identify which source the curators used.
+
+\emph{Released metadata.} Neither the Lite nor the Global-MMLU card mentions Redux or a quality filter. The Lite card states that each language has 200 culturally sensitive and 200 culturally agnostic items, all human-translated or post-edited. All Lite English items come from the \LitePoolN{}-item cultural-annotation pool (\texttt{is\_annotated}). The pool includes \LitePoolFlagK{} of \ErrTotal{} flagged and \LitePoolOkK{} of \LiteOkN{} ok items (Fisher $p{=}\LitePoolP$). Within it Lite keeps \LitePoolKeptFlag{} flagged item against \LitePoolExp{} expected (descriptive Fisher $p\LitePoolLiteP$). The English Lite split retains \LiteSubjMin{} to \LiteSubjMax{} items per represented subject. The \LiteSubjN{} represented subjects contain all but \LiteSubjFlagOut{} flags, including the subject with the highest observed flag rate in the audited set. The artifact gives counts and denominators for every subject, including those absent from Lite. No released field (\texttt{cultural\_sensitivity\_label}, \texttt{time\_sensitive}, \texttt{required\_knowledge}, \texttt{region}, \texttt{country}) records why an item was excluded. Flagged items are underrepresented even within the annotation pool. Non-random omission is supported; documented Redux adoption is not established. If Global-MMLU filtered the items itself, this would be an uncoordinated parallel repair.
+
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{Kept} & \multicolumn{2}{c}{Wrong-key} \\
+\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Audited items & $n$ & obs. & exp. & $n$ & kept \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{UID in Redux 1.0 and 2.0}} \\
+Flagged by both & \LiteOvBothN & \LiteOvBothKept & \LiteOvBothExp & \LiteOvBothWkN & \LiteOvBothWkKept \\
+Flagged by 1.0 only$^a$ & \LiteOvOnlyOneN & \LiteOvOnlyOneKept & \LiteOvOnlyOneExp & \LiteOvOnlyOneWkN & \LiteOvOnlyOneWkKept \\
+Flagged by 2.0 only & \LiteOvOnlyTwoN & \LiteOvOnlyTwoKept & \LiteOvOnlyTwoExp & \LiteOvOnlyTwoWkN & \LiteOvOnlyTwoWkKept \\
+ok in both & \LiteOvOkBothN & \LiteOvOkBothKept & \LiteOvOkBothExp & \LiteOvOkBothWkN & \LiteOvOkBothWkKept \\
+\multicolumn{6}{@{}l}{\emph{Redux 1.0 subject, no joined row}} \\
+Flagged by 2.0 & \LiteOvSubjFlagN & \LiteOvSubjFlagKept & \LiteOvSubjFlagExp & \LiteOvSubjFlagWkN & \LiteOvSubjFlagWkKept \\
+ok in 2.0 & \LiteOvSubjOkN & \LiteOvSubjOkKept & \LiteOvSubjOkExp & \LiteOvSubjOkWkN & \LiteOvSubjOkWkKept \\
+\multicolumn{6}{@{}l}{\emph{Subject audited by Redux 2.0 only}} \\
+Flagged & \LiteOvTwoFlagN & \LiteOvTwoFlagKept & \LiteOvTwoFlagExp & \LiteOvTwoFlagWkN & \LiteOvTwoFlagWkKept \\
+ok & \LiteOvTwoOkN & \LiteOvTwoOkKept & \LiteOvTwoOkExp & \LiteOvTwoOkWkN & \LiteOvTwoOkWkKept \\
+\midrule
+Platinum reject & \LiteOvPlatN & \LiteOvPlatKept & \LiteOvPlatExp & \LiteOvPlatWkN & \LiteOvPlatWkKept \\
+\bottomrule
+\end{tabular}
+\caption{Global-MMLU-Lite by Redux audit scope. \emph{Kept}: retained under the majority rule (absent from at most half of the configurations); \emph{exp.}: expected at the ok-item rate (\LiteKeptOk/\LiteOkN). \emph{Wrong-key}: items with a proposed key, kept if present in any configuration. $^a$Withdrawn: ok in 2.0, so counted as ok items in the removal tests. Rows sum to \LiteAudN{} items and \ErrTotal{} flags.}
+\label{tab:lite-overlap}
+\end{table}
+
+\paragraph{Selection.} We queried the Hugging Face Hub API for datasets matching ``mmlu'' sorted by downloads (top 200, 2026-11-10). We kept a dataset if (i) it is a copy, subset, translation or derivative of the MMLU \emph{test} split (not native-language MMLU-style benchmarks such as CMMLU or ArabicMMLU, and not prediction dumps), (ii) it has $\geq$300 downloads or is referenced by a harness task, and (iii) its files can be read without executing a repository loading script. We added the data files that harness code fetches directly: the Berkeley tarball (HELM), OpenCompass's \texttt{mmlu.zip}, and simple-evals' CSVs (English, zh, fr, sw). All Hub snapshots are pinned by commit hash in \texttt{data/manifest.json}. Harness repositories were read at lm-evaluation-harness \texttt{d6de816}, lighteval \texttt{b97a653}, OpenCompass \texttt{75175f3}, simple-evals \texttt{652c89d} and HELM \texttt{63754d0}, and EvalScope \texttt{fb61a8d} (for the other families, its adapters were read at the same commit).
+
+\paragraph{End-to-end grading check.} We ran both pinned Redux tasks on CPU with a predictor that always chose A. Lighteval marked \RuntimeLightHits{} of \HpEvN answers correct and EvalScope marked \RuntimeScopeHits{} of \HpEvN correct. Lighteval loaded \texttt{edinburgh-dawg/mmlu-redux-2.0}. EvalScope requested \texttt{AI-ModelScope/mmlu-redux-2.0}. After a network timeout, the complete run used cached splits and a local snapshot fetched from ModelScope. All \RuntimeSubjects{} subject files matched their Hugging Face counterparts by SHA-256. A separate run loaded and graded all \RuntimeMacroN{} high-school macroeconomics items directly from ModelScope.
+
+\paragraph{Annotation retention versus application.} Four of the six Redux-built artefacts retain or use its annotations: the ok-only filter, the generative copy, the Spanish copy and EvalScope. The Spanish copy preserves \texttt{error\_type} and \texttt{correct\_answer}, but its harness grades \texttt{answer}; retaining annotations does not establish that they affect scores.
+
+\paragraph{What reached the grader.} Lighteval used \texttt{answer} for all \HpEvN{} items. On the \ErrRelabel{} proposed key changes, always choosing A scored \RuntimePubA/\ErrRelabel{} under the published keys and \RuntimeFixedA/\ErrRelabel{} under EvalScope's targets. An earlier replay on raw Arrow records applied \ArrowApplied{} changes. The \ArrowMissed{} replacements encoded as numeric zero (option A) failed the adapter's truth test. The runtime loader supplied the string \texttt{"0"} in all \ArrowMissed{} cases. Likewise, macroeconomics row 25 (zero-based) reached the adapter as \texttt{"3"} and was graded against D; the raw integer raised an exception in replay. EvalScope accepted multiple options on \EvMulti{} items and changed option text on \EvRewrite. Of \ErrNonOk{} Redux-flagged items, \EvPubOnly{} retained only the published target and the original choices (Table~\ref{tab:harness}). The three Platinum rejects fall outside Redux. Across the \NOLBModels{} archived models, changing only the keys on the \ErrRelabel{} relabelled items shifted accuracy on those items by a mean of \RuntimeKeyMean{} points (range $\RuntimeKeyMin$ to $\RuntimeKeyMax$). These items were selected for key changes. After text normalisation, \ErrMatchedFuzzy{} Redux items differ from the canonical prompts used to collect predictions.
+
+\begin{tcolorbox}[colback=answerblue,colframe=answerborder,boxrule=0.4pt,arc=2mm,left=5pt,right=5pt,top=5pt,bottom=5pt,boxsep=0pt]
+\small\raggedright
+\textbf{One correction from source to score.}\phantomsection\label{app:item-trace}
+In elementary mathematics, Redux~2.0 row~78 and \texttt{lighteval/mmlu} test row~342 match the same MMLU item exactly, including option order (indices start at zero). Redux pairs \texttt{answer} A with \texttt{correct\_answer} B, whereas lighteval's MMLU adapter reads its gold index from the mirror's \texttt{answer} field.
+
+\smallskip
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccc@{}}
+\toprule
+Mirror & \texttt{answer} & Yi-1.5-34B & Score \\
+\midrule
+Before patch & A (4) & B (6) & 0 \\
+After patch & B (6) & B (6) & 1 \\
+\bottomrule
+\end{tabular*}
+
+\smallskip
+Both adjudicators supported the change. With \verb|--joint-only| and \verb|--fix-mode relabel|, \tool{} changed only the key on this row (record \texttt{EP-MMLU-00097}). We took Yi-1.5-34B's highest-likelihood choice from the five-shot \texttt{lm-eval} results archived by Open LLM Leaderboard~v1. We scored that choice in Python against each value of \texttt{answer}. We did not rerun the model or lighteval. We selected this example to illustrate a score change.
+\end{tcolorbox}
+
+\paragraph{Lineage per copy.} Table~\ref{tab:allcopies} lists every copy with the lineage evidence used. \emph{documented}: an id field naming the source item, accepted only after the key-agreement audit. \emph{row-position}: validated positional correspondence (MMMLU, MMLU-SR). \emph{cascade}: content matching. \emph{transitive}: MMLU-ProX$\rightarrow$MMLU-Pro via \texttt{question\_id\_src}, composed with the MMLU-Pro$\rightarrow$MMLU cascade. Copies that ship the English source next to the translation (Italian, Greek, German community translations) are linked on the English side. Translations without usable ids are linked by the full cascade at the frozen $\tau$ (Table~\ref{tab:allcopies}), and those we could not link are listed in Limitations.
+
+\input{sections/tab_harness}
+
+\paragraph{Lineage edges.} Table~\ref{tab:edges} follows the corrections along each documented lineage edge. \emph{Key fidelity} (\%) is the share of shared wrong-key items whose key state (published, corrected, other) the copy keeps from its parent. Two subset edges (tinyMMLU, Global-MMLU-Lite) share no wrong-key item with their parent. \emph{Fixes in} counts the corrections available at the parent for items the copy keeps, as a key or, for Redux, as an annotation (\ErrRelabel{} per edge), and \emph{out} counts those that arrive as a key or by targeted removal. (+$n$) marks fixes introduced on the edge, and \emph{DL 30\,d} gives the Hub downloads of the copies in the last 30 days. The Redux row holds the four Hub copies built on Redux and the lighteval and EvalScope adapters, which have their own label logic (Table~\ref{tab:xfam} counts them under \emph{Built} and \emph{Fix}).
+
+\paragraph{Flagged items per copy.} Table~\ref{tab:copies} counts the flagged items in each copy as (item, configuration) pairs (configurations per copy: Table~\ref{tab:allcopies}). \emph{\% live} is the share of wrong-key pairs that still carry the published (wrong) key or another non-corrected key, and \emph{fwd} counts the pairs with the corrected key. \emph{\% kept} is the share of no-key pairs with the published key (the item is simply still there), and \emph{\% rm.} is the share of flagged / ok items without a descendant (tests in Table~\ref{tab:removal}). Undocumented translations linked by the embedding cascade carry the matcher's error rates. Figure~\ref{fig:prop} shows the same statuses per copy, using the lineage frame\textquotesingle{}s descriptive groups. These differ from the census edge types: for example, Global-MMLU-Lite appears with translations here but is classified as a subset in Figure~\ref{fig:xfam}.
+
+\paragraph{Targeted removal.} Table~\ref{tab:removal} tests, per copy, whether flagged items are removed more often than ok items. Configurations are pooled by per-item majority, so its rates differ from the pair-level rates of Tables~\ref{tab:copies} and~\ref{tab:allcopies}. Difficulty is the share of \NOLBModels{} leaderboard models answering correctly \emph{under the published key}, so a wrong-key item looks harder partly because it is wrong. No analysis was pre-specified, so all four are shown. A stratum is uninformative when, for example, MMLU-STEM drops whole subjects.
+
+\paragraph{Cross-family census and the candidate log.} For GSM8K, HumanEval, MBPP, HellaSwag, TruthfulQA and BBH we applied the rule of \S\ref{sec:copies} to the top 60 Hub results for each family's name (2026-11-19, snapshots pinned in \texttt{data/xfam/manifest.json}). We added the data files that OpenCompass, HELM and simple-evals download (checked against the md5 sums in OpenCompass's dataset registry), and linked every harness task to the data it loads, with the configuration line as evidence (\texttt{code/xfam\_census.py}).
+
+For MMLU we applied the same rule to a re-run of the top-200 query. Eligible repositories outside the lineage frame above are linked by exact text (English) or by row position within subject, accepted only where the copy's key agrees with MMLU's on at least 95\% of unflagged rows (\texttt{code/mmlu\_supplement.py}). Once a configuration passes this check, flagged rows remain linked irrespective of their keys. In the lineage frame, documented-id links likewise retain key mismatches for status classification; known Chinese and Korean reorderings are re-linked by content. One unrepaired Spanish EU-MMLU subject is excluded after the anchor audit. The supplementary repositories enter the census of \S\ref{sec:res-x} but not the lineage analysis of \S\ref{sec:res-mmlu}.
+
+We added known derivatives that the name search missed, including tinyBenchmarks subsets, MGSM \citep{shi2023mgsm}, MultiPL-E and InstructHumanEval. The census also covers MMLU-SR \citep{wang2024mmlusr}, HumanEvalPack \citep{muennighoff2024octopack}, HumanEval-X \citep{zheng2023codegeex}, EU20's mmlux \citep{thellmann2024eu20} and MMMLU \citep{openai2024mmmlu}. Every candidate with $\geq$300 downloads, and every census copy, has a decision and a reason in \texttt{results/xfam\_candidates.csv} (Table~\ref{tab:candidates}). A configuration of the original repository (e.g.\ GSM8K's \texttt{socratic}) is part of the original, and a copy whose configurations have different edge types (HumanEvalPack's Python configuration is a mirror, its other languages are programming-language translations) is split. Table~\ref{tab:xfam-copies} lists every copy and task, without naming personal copies with under 1,000 downloads. Table~\ref{tab:redux-consumers} in \S\ref{sec:res-mmlu} reports credit for the \ErrRelabel{} proposed keys and for all \ErrTotal{} records. The latter includes \ErrNonRel{} proposed drops, covering no-key flags and Platinum rejects. We credit targeted removal only to the extent that it exceeds the removal rate for other items.
+
+\input{sections/tab_edges}
+\input{sections/tab_candidates}
+\input{sections/tab_allcopies}
+\input{sections/tab_families}
+\input{sections/tab_xfam_copies}
+
+\begin{figure*}[p]
+\centering
+\includegraphics[width=\textwidth]{figures/propagation.pdf}
+\caption{Status of the known errata in every traced copy (share of (erratum, configuration) pairs), grouped by kind of copy. Orange: published key still present. Dark orange: key changed to another option. Grey: item absent. Blue: corrected key. Black ticks: removal rate of ok items in the same copy (stratified tests in Table~\ref{tab:removal}). The last group are undocumented translations linked by the embedding cascade.}
+\label{fig:prop}
+\end{figure*}
+
+\input{sections/tab_removal}

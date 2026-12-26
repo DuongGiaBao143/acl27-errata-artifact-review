@@ -1,0 +1,53 @@
+copy,repo,family,edge,created,post_release,group,carries,carries_all
+CohereForAI/Global-MMLU,CohereForAI/Global-MMLU,mmlu,translation,2024-12-01,True,annotation_only,False,False
+CohereForAI/Global-MMLU-Lite,CohereForAI/Global-MMLU-Lite,mmlu,subset,2024-12-12,True,annotation_only,True,True
+EC-DGT-AI/EU-MMLU,EC-DGT-AI/EU-MMLU,mmlu,translation,2026-07-17,True,annotation_only,False,False
+Grigory70/mmlu,Grigory70/mmlu,mmlu,mirror,2026-04-27,True,annotation_only,False,False
+INSAIT-Institute/rit-mmlu,INSAIT-Institute/rit-mmlu,mmlu,translation,2026-06-22,True,annotation_only,False,False
+LumiOpen/opengpt-x_mmlux,LumiOpen/opengpt-x_mmlux,mmlu,translation,2025-02-18,True,annotation_only,False,False
+MBZUAI/human_translated_arabic_mmlu,MBZUAI/human_translated_arabic_mmlu,mmlu,translation,2024-09-17,True,annotation_only,False,False
+OVHaiLLM/MMLU_ru,OVHaiLLM/MMLU_ru,mmlu,translation,2025-10-07,True,annotation_only,False,False
+Priya678910/mmlu,Priya678910/mmlu,mmlu,mirror,2026-09-14,True,annotation_only,False,False
+PromptEval/MMLU_multi_prompt_v0,PromptEval/MMLU_multi_prompt_v0,mmlu,derivation,2024-11-26,True,annotation_only,False,False
+akanepajs/mmlux-research,akanepajs/mmlux-research,mmlu,translation,2024-10-31,True,annotation_only,False,False
+baber/multilingual_mmlu,baber/multilingual_mmlu,mmlu,re-upload,2024-09-17,True,annotation_only,False,False
+flunardelli/mmlu,flunardelli/mmlu,mmlu,mirror,2024-11-24,True,annotation_only,False,False
+giovanivaldrighi/mmlu,giovanivaldrighi/mmlu,mmlu,subset,2025-10-01,True,annotation_only,False,False
+jadeyang12/mmlu,jadeyang12/mmlu,mmlu,mirror,2026-05-19,True,annotation_only,False,False
+jiedabawang/mmlu,jiedabawang/mmlu,mmlu,mirror,2025-12-15,True,annotation_only,False,False
+li-lab/MMLU-ProX,li-lab/MMLU-ProX,mmlu,translation,2025-03-13,True,annotation_only,False,False
+li-lab/MMLU-ProX-Lite,li-lab/MMLU-ProX-Lite,mmlu,subset,2025-05-18,True,annotation_only,False,False
+llamastack/mmlu_cot,llamastack/mmlu_cot,mmlu,derivation,2025-03-04,True,annotation_only,False,False
+navitrix/mmlu,navitrix/mmlu,mmlu,mirror,2026-05-15,True,annotation_only,False,False
+nthngdy/mmlu_olmo3_contamination,nthngdy/mmlu_olmo3_contamination,mmlu,subset,2025-12-17,True,annotation_only,False,False
+nthngdy/mmlu_olmo_contamination,nthngdy/mmlu_olmo_contamination,mmlu,subset,2025-04-25,True,annotation_only,False,False
+nthngdy/mmlu_olmo_decontaminated,nthngdy/mmlu_olmo_decontaminated,mmlu,subset,2025-04-25,True,annotation_only,False,False
+nthngdy/mmlu_shuffled,nthngdy/mmlu_shuffled,mmlu,mirror,2025-04-24,True,annotation_only,False,False
+openai/MMMLU,openai/MMMLU,mmlu,translation,2024-09-13,True,annotation_only,False,False
+sarvamai/mmlu-indic (en),sarvamai/mmlu-indic,mmlu,mirror,2024-10-23,True,annotation_only,False,False
+zzzzzzzk/mmlu,zzzzzzzk/mmlu,mmlu,mirror,2026-08-31,True,annotation_only,False,False
+ellamind/gsm8k-platinum-multilingual,ellamind/gsm8k-platinum-multilingual,gsm8k,built on correction,2026-02-23,True,built_on_update,True,True
+Green-Sky/mmlu-redux-2.0-for-llama.cpp,Green-Sky/mmlu-redux-2.0-for-llama.cpp,mmlu,built on correction,2026-04-10,True,built_on_update,False,False
+HuggingFaceFW/MMLU-Redux-2.0-Generative,HuggingFaceFW/MMLU-Redux-2.0-Generative,mmlu,built on correction,2025-12-30,True,built_on_update,False,True
+amias-mx/mmlu-redux-2.0-spanish,amias-mx/mmlu-redux-2.0-spanish,mmlu,built on correction,2025-02-13,True,built_on_update,False,False
+fxmarty/mmlu-redux-2.0-ok,fxmarty/mmlu-redux-2.0-ok,mmlu,built on correction,2025-11-17,True,built_on_update,True,True
+ai4bharat/indic-gsm8k,ai4bharat/indic-gsm8k,gsm8k,translation,2026-09-22,True,downloadable_release,False,False
+eddie-OB/gsm8k-multilingual-reasoning,eddie-OB/gsm8k-multilingual-reasoning,gsm8k,translation,2026-01-19,True,downloadable_release,False,False
+pss0204/gsm8k_test,pss0204/gsm8k_test,gsm8k,mirror,2025-04-25,True,downloadable_release,False,False
+sarvamai/gsm8k-indic,sarvamai/gsm8k-indic,gsm8k,translation,2025-05-23,True,downloadable_release,False,False
+zhuzilin/gsm8k,zhuzilin/gsm8k,gsm8k,mirror,2025-07-25,True,downloadable_release,False,False
+allenai/hellaswag,allenai/hellaswag,hellaswag,mirror,2025-09-08,True,downloadable_release,False,False
+codeparrot/instructhumaneval,codeparrot/instructhumaneval,humaneval,derivation,2023-06-06,True,downloadable_release,False,False
+ellamind/humaneval-multilingual,ellamind/humaneval-multilingual,humaneval,translation,2026-03-09,True,downloadable_release,False,False
+iNeil77/HumanEval-XL,iNeil77/HumanEval-XL,humaneval,translation,2024-09-15,True,downloadable_release,False,False
+JetBrains-Research/mbpp-c,JetBrains-Research/mbpp-c,mbpp,derivation,2025-03-14,True,downloadable_release,False,False
+MUsama100/MBPP-Extended-3104,MUsama100/MBPP-Extended-3104,mbpp,derivation,2024-04-27,True,downloadable_release,False,False
+ellamind/mbpp-multilingual,ellamind/mbpp-multilingual,mbpp,translation,2026-03-09,True,downloadable_release,False,False
+taufeeque/mbpp-hardcode,taufeeque/mbpp-hardcode,mbpp,derivation,2025-10-14,True,downloadable_release,False,False
+LumiOpen/opengpt-x_truthfulqax,LumiOpen/opengpt-x_truthfulqax,truthfulqa,translation,2025-02-20,True,downloadable_release,False,False
+cs-giung/clean-gsm8k-aug,cs-giung/clean-gsm8k-aug,gsm8k,derivation,2026-07-31,True,training_format,False,False
+cs-giung/clean-gsm8k-aug-nl,cs-giung/clean-gsm8k-aug-nl,gsm8k,derivation,2026-07-31,True,training_format,False,False
+verl-team/gsm8k-v0.4.1,verl-team/gsm8k-v0.4.1,gsm8k,derivation,2025-06-28,True,training_format,False,False
+whynlp/gsm8k-aug,whynlp/gsm8k-aug,gsm8k,derivation,2025-06-22,True,training_format,False,False
+whynlp/gsm8k-aug-nl,whynlp/gsm8k-aug-nl,gsm8k,derivation,2025-06-22,True,training_format,False,False
+zen-E/GSM8k-Aug,zen-E/GSM8k-Aug,gsm8k,derivation,2025-04-08,True,training_format,False,False

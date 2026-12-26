@@ -1,0 +1,117 @@
+\subsection{Which program tests determine credit?}
+\label{app:mbpp}
+
+\paragraph{Scope.}
+We investigated test selection after inspecting the tasks in our inventory. MBPP+ is a stricter successor to MBPP, so our question here is whether two tasks that both specify the successor apply the same tests. This comparison is separate from the search for competing answer keys in Appendix~\ref{app:second-case}.
+
+\paragraph{Snapshot and Qwen archives.}
+We supplied both grading paths with the 378 records in the same \href{https://huggingface.co/datasets/evalplus/mbppplus/tree/b2d74c91837c3f2a20c1299ae98133cbe7cfa077}{\texttt{evalplus/mbppplus} test file} (revision \texttt{b2d74c91}). Of these, 350 have three ordinary assertions and 28 have more. All have an additional \texttt{test} field. In each of three public Qwen archives from one uploader, we matched all 378 task IDs and checked that the final problem in each prompt contained the question and every ordinary assertion. Prompts matched across archives. The archive labels in Table~\ref{tab:mbpp} refer to \href{https://huggingface.co/datasets/rasdani/mbppplus_Qwen3-1.7B/tree/39389bf163f9a7e27b1dc87417cdf58560fa27a2}{Qwen3-1.7B}, \href{https://huggingface.co/datasets/rasdani/mbppplus_git-diff-Qwen-1.7B/tree/6bdafbcfff187c6b90fe19cd5a402f0ca1ceb848}{git-diff Qwen-1.7B} and \href{https://huggingface.co/datasets/rasdani/mbppplus_git-diff-Qwen-4B/tree/cb53d91596027e7b358168b1ca4fbf282e3aadf8}{git-diff Qwen-4B}. The 1,134 pairs reuse problems and sometimes programs. They describe these archives, with no assumption of independent draws.
+
+\paragraph{Qwen extraction.}
+We took the first fenced Python block containing a function definition after the final reasoning delimiter in \texttt{gpt\_completion}. In its absence we took the first matching code block or the remaining response. We retained malformed answers. We separately used the stored \texttt{generation} verbatim. Some stored strings contain only assertions. In the first archive, 182 of 378 lacked a function definition under our pattern. We applied each extraction once per response and passed identical code to both grading paths.
+
+\paragraph{Six further archives.}
+After the Qwen replay, we fixed a second set of archives and selection rules before scoring them. Each covers the same 378 problems. For Claude Haiku 4.5, Gemini 2.5 Flash-Lite and GPT-4o mini, we used the \href{https://github.com/hruthik25/test-verified-cascades/tree/13f625ce4f748a95a7880c1e53ad9f1d47834bc0/bench/results/evalplus}{greedy solutions}. For Kimi-K2 and DeepSeek-V3.1, we used the sole \href{https://github.com/Yujun-Lu/llm-codegen-error-taxonomy/tree/40d38d45e6e64fd34b181f296cdf787f1f4b3708/results/evalplus/mbpp/non-thinking}{non-thinking solution} per problem. We took these five sets of programs verbatim. Their EvalPlus data identifier matches a companion file with the same problem IDs and first assertion. The question matches literally for 360 problems and after removing URLs for the other 18.
+
+For the \href{https://huggingface.co/datasets/RL-Forgetting-Experiments-3/coding-sft-mbppplus-evals/tree/2742e23ee87e3d4897e952e9afb84301891b54d7}{Llama 3B SFT archive} at step 13, we took the first of 160 responses per problem in file order and applied the Qwen extraction rule. Each prompt contained the question and first assertion. We used no archived scores to select programs. Prompts vary across sources. Each comparison holds the selected program fixed. We give each archive equal weight within its group.
+
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Archive & LM & ES & Lost & Gained & $\Delta$ (pp)\\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Qwen responses, common extraction}}\\
+Qwen3-1.7B & 315 & 264 & 51 & 0 & $-13.49$\\
+git-diff 1.7B & 285 & 237 & 48 & 0 & $-12.70$\\
+git-diff 4B & 348 & 295 & 54 & 1 & $-14.02$\\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Same Qwen responses, stored extractions}}\\
+Qwen3-1.7B & 169 & 153 & 16 & 0 & $-4.23$\\
+git-diff 1.7B & 280 & 234 & 46 & 0 & $-12.17$\\
+git-diff 4B & 296 & 263 & 34 & 1 & $-8.73$\\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Six additional archives}}\\
+Haiku 4.5 & 346 & 294 & 52 & 0 & $-13.76$\\
+Flash-Lite 2.5 & 344 & 297 & 47 & 0 & $-12.43$\\
+GPT-4o mini & 325 & 277 & 48 & 0 & $-12.70$\\
+Kimi-K2 & 342 & 283 & 59 & 0 & $-15.61$\\
+DeepSeek-V3.1 & 334 & 276 & 58 & 0 & $-15.34$\\
+Llama 3B SFT & 237 & 205 & 32 & 0 & $-8.47$\\
+\bottomrule
+\end{tabular*}
+\caption{Programs passing lm-eval (LM) and EvalScope (ES) on the same 378 MBPP+ problems per row. Losses and gains follow the change from LM to ES. The first two groups differ only in how we extract code. The last group covers six further archives.}
+\label{tab:mbpp}
+\end{table}
+
+\paragraph{Executing the graders.}
+The \href{https://github.com/EleutherAI/lm-evaluation-harness/blob/d6de81643928d653435c431bae19945d41d32520/lm_eval/tasks/mbpp/mbpp_plus.yaml}{lm-eval task} (\texttt{d6de8164}) inherits its target template from MBPP. We called \texttt{process\_results} and \texttt{pass\_at\_1} with \href{https://huggingface.co/spaces/evaluate-metric/code_eval/tree/b9bbd07a81faa38c020f938c01bfdcbf035b7f9b}{\texttt{code\_eval}} (\texttt{b9bbd07a}, three seconds). In \href{https://github.com/modelscope/evalscope/blob/fb61a8ddb4127e56162873d3c3bf1a6293e68ea1/evalscope/benchmarks/mbppplus/mbppplus_adapter.py}{EvalScope} (\texttt{fb61a8dd}) we called \texttt{record\_to\_sample} and \texttt{match\_score} (60 seconds). We routed execution to local Docker workers. Each program ran in a fresh process with Python 3.11.18 and NumPy 1.26.4, without network access or host mounts. We checked the hashes of the submitted program and the program with tests for each condition. This tests scoring on saved responses under controlled execution.
+
+\paragraph{Execution control and repeats.}
+Table~\ref{tab:mbpp} covers $12\times378=4{,}536$ rows. Other program sets, references and controls add 2,523. Deduplicating the 7,059 rows by problem and program leaves 5,376 executions per condition and repeat.
+
+Our first isolated lm-eval worker omitted the NumPy import that \texttt{code\_eval} performs before forking. An import probe failed in all six workers and passed in all six after preloading NumPy. We reran the full lm-eval arm three times with this correction. Each time, only GPT-4o mini on problem 721 changed from fail to pass. We report the corrected grades throughout. The three EvalScope conditions ran in separate processes and were unaffected.
+
+The corrected lm-eval repeats and the three previously recorded repeats of each EvalScope condition agreed within condition on every verdict and failure reason. Each repeat index covers 28,236 ledger verdicts. On one laptop, six parallel containers (one CPU and 512\,MiB each) took 55--58 seconds for lm-eval and 436--477 seconds for EvalScope. Runtime and hash seed were fixed.
+
+\paragraph{Adding tests in stages on Qwen.}
+With the common extraction, the first three assertions reproduced all 1,134 lm-eval verdicts inside EvalScope. Adding the remaining ordinary assertions and test imports increased passes from 948 to 950. Four programs gained credit and two lost it. Adding the augmented suite then removed 154 credits, including three of those four gains. Thus 151 of the original passes were lost at this last step. Of those, 111 failed assertions across 58 distinct problems, 38 raised other errors or exited unsuccessfully, and two timed out. Removing both timeouts leaves 151 losses and one gain overall on 1,132 pairs.
+
+The fourth ordinary assertion on problem 787 explains the other two losses, both for the same program. On problem 98 the tests call \texttt{math.isclose}. The supplied import resolved a missing name, accounting for the only gain between graders.
+
+\paragraph{An example from the archives.}
+On problem 118 all three Qwen archives supplied the same function using \texttt{s.split()}. It passes the three ordinary tests. The fourth input in the augmented suite is the empty string. The function returns an empty list, but the test expects a list containing one empty string. The reference uses an explicit space separator and passes all four conditions. We selected this example after scoring.
+
+\paragraph{Qwen sensitivity.}
+Excluding the three problems shown as demonstrations (IDs 3, 4 and 6) gave changes of $-13.60$, $-12.80$ and $-14.13$ points in table order. The dataset reference programs passed all four conditions on 373 problems. Restricting to those problems gave $-13.40$, $-12.60$ and $-13.94$ points. We also checked six public Qwen2.5-Coder-Instruct response sets for the original MBPP. Each contained 500 problems. Of 224 shared IDs, 83 matched the trimmed question and the first three ordinary assertions in all six sets. On these 498 pairs, credit fell from 359 to 326 ($-6.63$ points). These responses came from a different benchmark version and do not enter Table~\ref{tab:mbpp}.
+
+\paragraph{Isolating the augmented tests in the six additional archives.}
+The first three assertions reproduced all 2,268 lm-eval verdicts in EvalScope. Adding imports and the remaining ordinary tests raised passes from 1,928 to 1,929. On problem 300, the DeepSeek-V3.1 program gained a missing name but then overflowed on an augmented test. Adding the augmented tests cost 297 passes within EvalScope, leaving 1,632. The net loss against lm-eval was 296 across 100 problems, with no gains.
+
+Of the 296 losses, 203 failed assertions across 68 problems, 80 failed for other reasons and 13 timed out. All six archives lost credit on 15 problems. The three greedy archives lost 147 passes over 1,134 pairs ($-12.96$ points). Across all six, restricting to the 360 literal matches gave $-12.55$ points and to the 373 reference-pass problems gave $-12.73$. Excluding 15 pairs with timeouts and one with a missing dependency left 2,252 pairs ($-12.57$ points).
+
+\paragraph{Do repeated solutions explain the drop?}
+In a post hoc check, we counted each distinct problem and program combination once within each group, matching program bytes exactly. With the common extraction on Qwen, 949 distinct pairs remained. Moving from lm-eval to EvalScope lost 137 passes and gained one ($-14.33$ points). The six further archives retained 2,187 distinct pairs, with 292 losses and no gains ($-13.35$ points). Losses spanned 79 and 100 problems, respectively. The ten problems with the most losses in each group accounted for 30 of 137 and 60 of 292 losses. Both drops persisted when repeated solutions received a single vote.
+
+\paragraph{Order of the archives.}
+In a post hoc comparison, two of the 15 pairs of archives reversed order. Haiku led Flash-Lite by two passes under lm-eval and trailed by three under EvalScope. DeepSeek-V3.1 led GPT-4o mini by nine and trailed by one. Both reversals remained after excluding the same ten problems from all six archives for timeouts or missing dependencies. On the 373 problems where the reference passed throughout, DeepSeek-V3.1 and GPT-4o mini tied under EvalScope. These comparisons describe the archived programs under the two rules.
+
+\paragraph{Other checks.}
+We report DeepSeek-V3.1 in thinking mode and DeepSeek-Coder 1.3B Base separately in the release. The latter passed only two problems under either grader. We also keep 507 responses from four model subsets of a best-of-$k$ archive separate. None enters the six-archive comparison.
+
+\paragraph{Three graders on two Plus benchmarks.}
+We paired the same three greedy archives on both benchmarks. We froze one program per archive and problem, including malformed answers. On MBPP+ we applied the OpenCompass answer parser once for all graders. Four solutions changed beyond trimming whitespace. Neither lm-eval nor EvalScope changed a verdict relative to the corrected verbatim replay. On HumanEval+ all three paths prepended the common prompt to the archived complete solution, so a second definition can replace the first. We bypassed generation and free-form response extraction.
+
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Pair & Lost & Gained & Differ & IDs & $\Delta$ (pp)\\
+\midrule
+\multicolumn{6}{@{}l}{\emph{MBPP+, 1,134 programs on 378 problems}}\\
+LM to ES & 147 & 0 & 147 & 70 & $-12.96$\\
+LM to OC & 168 & 11 & 179 & 84 & $-13.84$\\
+ES to OC & 21 & 11 & 32 & 16 & $-0.88$\\
+\midrule
+\multicolumn{6}{@{}l}{\emph{HumanEval+, 492 programs on 164 problems}}\\
+LM to ES & 0 & 12 & 12 & 5 & $+2.44$\\
+LM to OC & 3 & 9 & 12 & 5 & $+1.22$\\
+ES to OC & 6 & 0 & 6 & 2 & $-1.22$\\
+\bottomrule
+\end{tabular*}
+\caption{Paired grades on three greedy archives. LM denotes lm-eval, ES EvalScope and OC OpenCompass with EvalPlus 0.2.1. The last three columns give disagreements, distinct problems affected and the change in pass rate (second minus first). Rows share programs.}
+\label{tab:plus-pairs}
+\end{table}
+
+\paragraph{What did we execute?}
+We used the two HF grading paths above, with \texttt{build\_predictions} for lm-eval on HumanEval+. We ran the scoring methods of the OpenCompass \href{https://github.com/open-compass/opencompass/blob/75175f30cb5c086dbe3aa2a3dadc82e7ffa7b577/opencompass/datasets/mbpp.py}{MBPP} and \href{https://github.com/open-compass/opencompass/blob/75175f30cb5c086dbe3aa2a3dadc82e7ffa7b577/opencompass/datasets/humaneval.py}{HumanEval} evaluators at \texttt{75175f30} on matched IDs. The linked fork expects a mapping where these methods supply a namespace. We therefore used compatible upstream \href{https://github.com/evalplus/evalplus/tree/ae747121ca8e4bf52b432f75da15cf6ab8dee89a}{EvalPlus 0.2.1}. Its MBPP+ v0.1.0 data cover 399 problems. We checked the first assertion on all 378 shared IDs. On HumanEval+ we matched all 164 prompts and entry points between v0.1.9 and the HF file (\texttt{d32357cf}). The three graders need not have identical tests.
+
+\paragraph{Running a test versus counting it.}
+On MBPP+, OpenCompass credited 858 programs that passed the extra tests. Requiring both groups to pass on the very same executions, as EvalPlus does, would credit 851. The seven differences span six problems. EvalScope accepted two of those seven, so the aggregation rule alone cannot explain all 32 ES--OC disagreements in Table~\ref{tab:plus-pairs}.
+
+On HumanEval+, OpenCompass required both groups to pass. It rejected all three solutions on each of problems 21 and 39 after an extra test failed. EvalScope accepted all six. In contrast, lm-eval and EvalScope executed byte-identical scripts on all 492 programs. Every disagreement fell among the 14 lm-eval timeouts. The two paths agreed on the other 478. Their limits were three and 300 seconds, respectively, and their execution environments also differed. This is a diagnostic comparison, not a controlled change of timeout alone.
+
+\paragraph{Why the import control matters.}
+The initial isolated lm-eval worker passed none of the 492 HumanEval+ programs. The test code imports NumPy on 163 of 164 problems. Preloading it restored 417 passes without changing a single script. We excluded the initial worker's verdicts from Table~\ref{tab:plus-pairs}.

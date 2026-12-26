@@ -1,0 +1,1406 @@
+{
+ "mmlu:mmlu": [
+  {
+   "id": "cais/mmlu",
+   "downloads": 576302,
+   "created": "2022-03-02 23:29:22+00:00",
+   "modified": "2024-03-08 20:36:26+00:00",
+   "sha": "c30699e8356da336a370243923dbaf21066bb9fe"
+  },
+  {
+   "id": "TIGER-Lab/MMLU-Pro",
+   "downloads": 417913,
+   "created": "2024-05-08 13:36:21+00:00",
+   "modified": "2026-05-02 06:26:05+00:00",
+   "sha": "b189ec765aa7ed75c8acfea42df31fdae71f97be"
+  },
+  {
+   "id": "edinburgh-dawg/mmlu-redux-2.0",
+   "downloads": 63515,
+   "created": "2024-08-17 01:23:03+00:00",
+   "modified": "2025-02-25 14:49:10+00:00",
+   "sha": "372ea425445d51e1ba1188c56e5e893f8138621f"
+  },
+  {
+   "id": "hails/mmlu_no_train",
+   "downloads": 62482,
+   "created": "2023-10-31 17:25:54+00:00",
+   "modified": "2025-07-13 15:22:30+00:00",
+   "sha": "b2e1ec9aa795adafe68e8e983248dbd4b52a1c60"
+  },
+  {
+   "id": "CohereLabs/Global-MMLU",
+   "downloads": 40653,
+   "created": "2024-12-01 22:45:59+00:00",
+   "modified": "2025-08-14 20:12:53+00:00",
+   "sha": "0e619dbeb34206cd48705a1a0ea7fb21cae09993"
+  },
+  {
+   "id": "tasksource/mmlu",
+   "downloads": 35154,
+   "created": "2023-02-01 10:20:16+00:00",
+   "modified": "2026-10-16 07:59:34+00:00",
+   "sha": "3631b9bdbf8709d1ec3292625cc839e5b5448018"
+  },
+  {
+   "id": "CohereLabs/Global-MMLU-Lite",
+   "downloads": 19331,
+   "created": "2024-12-12 12:50:53+00:00",
+   "modified": "2026-06-08 19:21:47+00:00",
+   "sha": "36c2fd756f19ccf13a9a96c8e53ccecc02192b8b"
+  },
+  {
+   "id": "li-lab/MMLU-ProX",
+   "downloads": 16966,
+   "created": "2025-03-13 07:38:50+00:00",
+   "modified": "2025-08-26 06:02:39+00:00",
+   "sha": "8e6106a6c6ce1c5027e66cc338143cf997b2aa09"
+  },
+  {
+   "id": "lighteval/mmlu",
+   "downloads": 11612,
+   "created": "2023-05-16 09:39:28+00:00",
+   "modified": "2025-08-13 12:48:14+00:00",
+   "sha": "31d46ab06e6934bb0d95f6918668716d1db6f921"
+  },
+  {
+   "id": "gililior/mmlu-prox-eval-predictions",
+   "downloads": 10499,
+   "created": "2026-06-16 11:04:08+00:00",
+   "modified": "2026-06-17 11:42:59+00:00",
+   "sha": "7ed529332cc75dfa3700ee35cbfb802d54f779a3"
+  },
+  {
+   "id": "PromptEval/PromptEval_MMLU_full",
+   "downloads": 9064,
+   "created": "2024-06-04 02:04:07+00:00",
+   "modified": "2024-06-07 05:40:35+00:00",
+   "sha": "c38a4ee89ee74ad149f3bd9b4978a719b40abe2b"
+  },
+  {
+   "id": "Brench/MMLU-Pro-CoT-Train-43K",
+   "downloads": 6630,
+   "created": "2025-02-27 13:12:54+00:00",
+   "modified": "2025-02-27 13:13:01+00:00",
+   "sha": "591757a91c9172cd8c29ac4d3f746b176913f317"
+  },
+  {
+   "id": "ilsp/mmlu_greek",
+   "downloads": 6338,
+   "created": "2024-04-01 14:53:41+00:00",
+   "modified": "2024-05-20 12:36:54+00:00",
+   "sha": "5185752b1015abb6bb96c6ed7e860b92a194484a"
+  },
+  {
+   "id": "lukaemon/mmlu",
+   "downloads": 5453,
+   "created": "2023-02-02 00:42:27+00:00",
+   "modified": "2024-03-04 21:42:02+00:00",
+   "sha": "3a1c98f4e1d967346d5f6e0024b8c416acbb2927"
+  },
+  {
+   "id": "Enxin/Video-MMLU",
+   "downloads": 4889,
+   "created": "2025-03-16 13:49:28+00:00",
+   "modified": "2025-05-12 18:43:08+00:00",
+   "sha": "f626a2e2fa6411ecc06be176c31501f1fc700d15"
+  },
+  {
+   "id": "alexandrainst/m_mmlu",
+   "downloads": 4577,
+   "created": "2023-12-27 20:56:17+00:00",
+   "modified": "2024-03-11 07:52:21+00:00",
+   "sha": "18e6c8e65b2010a9819fcd8152718b17f8c551a7"
+  },
+  {
+   "id": "3ae3ae3ae/mmlu-prox-lite-evals",
+   "downloads": 4436,
+   "created": "2026-10-10 03:49:35+00:00",
+   "modified": "2026-10-14 03:38:27+00:00",
+   "sha": "691773a72b353486961d40e99a6c5cbe31c89c43"
+  },
+  {
+   "id": "li-lab/MMLU-ProX-Lite",
+   "downloads": 4399,
+   "created": "2025-05-18 04:25:37+00:00",
+   "modified": "2025-08-26 06:02:41+00:00",
+   "sha": "e82aafb9460529687d3c7e51b401d8dd1dd309dd"
+  },
+  {
+   "id": "TIGER-Lab/mmlu_pro_leaderboard_submission",
+   "downloads": 4387,
+   "created": "2024-05-19 14:21:48+00:00",
+   "modified": "2026-03-11 11:09:34+00:00",
+   "sha": "4623b7c68d2276218d487464b0608dc978f4b301"
+  },
+  {
+   "id": "Stevross/mmlu",
+   "downloads": 4350,
+   "created": "2023-07-11 11:58:20+00:00",
+   "modified": "2023-07-11 12:04:33+00:00",
+   "sha": "66cd19290bc9800f4ef4accc440a047c6b81dd0b"
+  },
+  {
+   "id": "Eurolingua/mmlux",
+   "downloads": 3939,
+   "created": "2023-12-08 13:43:57+00:00",
+   "modified": "2025-05-20 06:29:22+00:00",
+   "sha": "7fb62cf05c1ce9ea550dbfd2ea6c145204344882"
+  },
+  {
+   "id": "microsoft/MMLU-CF",
+   "downloads": 3508,
+   "created": "2024-11-21 06:02:06+00:00",
+   "modified": "2025-01-08 08:01:02+00:00",
+   "sha": "c25b89a968a2062e422dd96ddf0fe3387507f0dd"
+  },
+  {
+   "id": "edinburgh-dawg/mmlu-redux",
+   "downloads": 3248,
+   "created": "2024-06-04 17:10:52+00:00",
+   "modified": "2025-02-09 02:46:07+00:00",
+   "sha": "3720db6aeb3d019de48bf37916c1a54074ff4997"
+  },
+  {
+   "id": "fxmarty/mmlu-redux-2.0-ok",
+   "downloads": 3173,
+   "created": "2025-11-17 10:49:14+00:00",
+   "modified": "2025-11-17 11:38:51+00:00",
+   "sha": "8dd06e599d20d57e83b590d497c95869a2d18781"
+  },
+  {
+   "id": "TIGER-Lab/MMLU-STEM",
+   "downloads": 3172,
+   "created": "2024-01-15 16:45:00+00:00",
+   "modified": "2024-06-20 03:37:16+00:00",
+   "sha": "78a4b40757f31688d00426d1372dbbc6070d33a8"
+  },
+  {
+   "id": "PRHW/loom-benchmark-mmlu-pro",
+   "downloads": 2821,
+   "created": "2026-07-09 20:47:19+00:00",
+   "modified": "2026-07-09 21:22:20+00:00",
+   "sha": "a1329b2a74c8df683e4cab4c6c7439daf95aec1c"
+  },
+  {
+   "id": "kz919/mmlu-auxiliary-train-auto-labelled",
+   "downloads": 2653,
+   "created": "2024-01-31 13:55:43+00:00",
+   "modified": "2024-01-31 20:38:46+00:00",
+   "sha": "442ec3744b956533c9c1d69d0c9cc955fc0e062f"
+  },
+  {
+   "id": "FreedomIntelligence/MMLU_Portuguese",
+   "downloads": 2617,
+   "created": "2023-07-24 05:48:20+00:00",
+   "modified": "2023-08-06 08:06:57+00:00",
+   "sha": "8074f661be5ed331f11b0f19b2c7d3c1a5f08133"
+  },
+  {
+   "id": "FreedomIntelligence/MMLU_Chinese",
+   "downloads": 2142,
+   "created": "2023-07-24 05:11:32+00:00",
+   "modified": "2023-08-06 08:04:11+00:00",
+   "sha": "8190970ed3cbd255c8fbeb6884b695d1175e9fb1"
+  },
+  {
+   "id": "PromptEval/PromptEval_MMLU_correctness",
+   "downloads": 2016,
+   "created": "2024-06-04 00:02:28+00:00",
+   "modified": "2024-06-07 15:11:31+00:00",
+   "sha": "1639d5ea14c362f6964f260ae81bd903af760187"
+  },
+  {
+   "id": "UW-Madison-Lee-Lab/MMLU-Pro-CoT-Train-Labeled",
+   "downloads": 2007,
+   "created": "2025-02-08 23:17:09+00:00",
+   "modified": "2025-02-08 23:31:20+00:00",
+   "sha": "540d077215d9c230a5a07d3cfdc5c8127afb70e2"
+  },
+  {
+   "id": "andresnowak/mmlu-auxiliary-train-10-choices",
+   "downloads": 1930,
+   "created": "2025-06-01 10:20:22+00:00",
+   "modified": "2025-06-15 13:14:21+00:00",
+   "sha": "7a42340cfac665c6bb9a2d2f9208784374f55bb5"
+  },
+  {
+   "id": "jon-tow/okapi_mmlu",
+   "downloads": 1679,
+   "created": "2023-10-23 22:18:44+00:00",
+   "modified": "2025-05-09 02:54:51+00:00",
+   "sha": "8d7eedb1462c7e310b566d776bb159eb5d627b20"
+  },
+  {
+   "id": "FreedomIntelligence/MMLU_Arabic",
+   "downloads": 1607,
+   "created": "2023-07-24 05:15:02+00:00",
+   "modified": "2023-08-06 08:03:32+00:00",
+   "sha": "b89ff6f7eb689c078f4340779f416f5f79e87cf4"
+  },
+  {
+   "id": "Zaid/mmlu-random-2",
+   "downloads": 1602,
+   "created": "2024-07-15 16:05:43+00:00",
+   "modified": "2024-07-15 16:46:57+00:00",
+   "sha": "7d5b72b085a77d7fd2a753935d582ef8356b3e85"
+  },
+  {
+   "id": "HPAI-BSC/MMLU-medical-cot-llama31",
+   "downloads": 1584,
+   "created": "2024-07-22 10:34:44+00:00",
+   "modified": "2025-11-18 11:04:21+00:00",
+   "sha": "ea43a4a2d6ffe080a35ae82cc124995d7ee7cd0d"
+  },
+  {
+   "id": "EC-DGT-AI/EU-MMLU",
+   "downloads": 1474,
+   "created": "2026-07-17 14:53:03+00:00",
+   "modified": "2026-09-29 07:56:13+00:00",
+   "sha": "6bf04b0030783b3c9074c8d59416ff761962568a"
+  },
+  {
+   "id": "malhajar/mmlu_tr-v0.2",
+   "downloads": 1429,
+   "created": "2024-04-24 18:57:18+00:00",
+   "modified": "2024-04-25 18:03:49+00:00",
+   "sha": "f845929ed35fdb971ddd2cb8769c0122486d4c8e"
+  },
+  {
+   "id": "Portuguese-MMLU/mmlu-pt-knowledge-annotated",
+   "downloads": 1428,
+   "created": "2026-10-12 23:23:20+00:00",
+   "modified": "2026-10-12 23:23:22+00:00",
+   "sha": "f1de965417ec68d01d0dd1205984b6c72131b995"
+  },
+  {
+   "id": "Zaid/mmlu-random-D",
+   "downloads": 1397,
+   "created": "2024-07-15 17:46:44+00:00",
+   "modified": "2024-07-15 17:51:01+00:00",
+   "sha": "c29de27dc26764f39655c8af86e171708775a932"
+  },
+  {
+   "id": "akanepajs/mmlux-research",
+   "downloads": 1382,
+   "created": "2024-10-31 20:56:48+00:00",
+   "modified": "2024-10-31 20:57:33+00:00",
+   "sha": "d81cb94b16378af8730477a6af64e63aed7f64e5"
+  },
+  {
+   "id": "LumiOpen/opengpt-x_mmlux",
+   "downloads": 1320,
+   "created": "2025-02-18 16:37:27+00:00",
+   "modified": "2025-02-18 16:06:21+00:00",
+   "sha": "d4a99431a363e01cf9cba368b6ed0217cde7425e"
+  },
+  {
+   "id": "tokyotech-llm/MMLU-ProX-Japanese",
+   "downloads": 1283,
+   "created": "2025-05-24 14:03:39+00:00",
+   "modified": "2025-08-18 05:56:32+00:00",
+   "sha": "2048f94d16f2f211f3b28282bbda6a888cf887ab"
+  },
+  {
+   "id": "dnarso/v100-ds-mmlu",
+   "downloads": 1250,
+   "created": "2026-04-09 08:50:02+00:00",
+   "modified": "2026-04-09 08:59:11+00:00",
+   "sha": "c623cca70eea2ddc094262405940b2c13f56aeaf"
+  },
+  {
+   "id": "Zaid/mmlu-random-A",
+   "downloads": 1226,
+   "created": "2024-07-15 17:04:23+00:00",
+   "modified": "2024-07-15 17:35:25+00:00",
+   "sha": "da6a311d623aee0c4933f0e81d7c319ecfee182d"
+  },
+  {
+   "id": "NiniCat/MMLU-SR",
+   "downloads": 1156,
+   "created": "2024-05-09 23:45:14+00:00",
+   "modified": "2025-05-15 06:42:06+00:00",
+   "sha": "2c0b9096737078969a0af2b548e0f7682271fff1"
+  },
+  {
+   "id": "Q-bert/mmlu-turkish",
+   "downloads": 1147,
+   "created": "2023-11-22 19:02:32+00:00",
+   "modified": "2023-11-22 19:44:00+00:00",
+   "sha": "85cd6f8b79ab238f98a190b9fb3ed6b093e8a933"
+  },
+  {
+   "id": "FreedomIntelligence/MMLU_Hindi",
+   "downloads": 1128,
+   "created": "2023-07-24 05:33:53+00:00",
+   "modified": "2023-08-06 08:05:15+00:00",
+   "sha": "93fc550a8c8a046cc0cd769a6f01d41ac740d060"
+  },
+  {
+   "id": "marlosb/mmlu-pt",
+   "downloads": 1105,
+   "created": "2026-02-25 19:05:03+00:00",
+   "modified": "2026-03-06 16:59:29+00:00",
+   "sha": "4e493c96cfb4d25a7592c3c198c339a117bc94cc"
+  },
+  {
+   "id": "baber/multilingual_mmlu",
+   "downloads": 1056,
+   "created": "2024-09-17 11:31:42+00:00",
+   "modified": "2024-09-17 12:49:25+00:00",
+   "sha": "b2eb948a54de1b7d95b771802a924ac8d9fc9bc5"
+  },
+  {
+   "id": "FreedomIntelligence/MMLU_Spanish",
+   "downloads": 1051,
+   "created": "2023-07-24 05:50:46+00:00",
+   "modified": "2023-08-06 08:07:13+00:00",
+   "sha": "1a70c4272d49d942164d3ad62d90b9d4773e65bb"
+  },
+  {
+   "id": "JaeWooShin/qwen3-14b-mmlupro-lcb-bbh",
+   "downloads": 960,
+   "created": "2026-10-02 09:08:08+00:00",
+   "modified": "2026-10-02 10:55:45+00:00",
+   "sha": "28c7205a06022f79cc739c7bb3a9502d8568da81"
+  },
+  {
+   "id": "OALL/Arabic_MMLU",
+   "downloads": 959,
+   "created": "2024-02-16 18:17:40+00:00",
+   "modified": "2024-09-05 07:13:12+00:00",
+   "sha": "6cff7fb8aa93bdc6e02d663a5a4406cbb0e02179"
+  },
+  {
+   "id": "tokyotech-llm/MMLU-Pro-English",
+   "downloads": 943,
+   "created": "2025-06-26 02:17:52+00:00",
+   "modified": "2025-08-18 05:57:11+00:00",
+   "sha": "f01b5f10dd36f60e121f17a45793ad9f2d15bc45"
+  },
+  {
+   "id": "Green-Sky/mmlu-redux-2.0-for-llama.cpp",
+   "downloads": 926,
+   "created": "2026-04-10 11:29:06+00:00",
+   "modified": "2026-04-10 11:34:59+00:00",
+   "sha": "438137cdb482a387bc67693ed489b3a9216d84a8"
+  },
+  {
+   "id": "ankner/mmlu-pro-CoT",
+   "downloads": 878,
+   "created": "2025-03-25 23:49:51+00:00",
+   "modified": "2025-03-26 00:23:59+00:00",
+   "sha": "1166965d7a4b9ae3c7c7ccd99a3a60e0e7321430"
+  },
+  {
+   "id": "malhajar/mmlu-tr",
+   "downloads": 803,
+   "created": "2024-03-04 19:20:03+00:00",
+   "modified": "2024-03-05 09:44:21+00:00",
+   "sha": "59c82187defaf60654c9f6cf021afcd4511b2cd1"
+  },
+  {
+   "id": "OpenLLM-Ro/ro_mmlu",
+   "downloads": 802,
+   "created": "2024-06-28 12:21:24+00:00",
+   "modified": "2026-06-04 20:07:18+00:00",
+   "sha": "70e006f31000bbd61a343afe6d2e6eafb460b26b"
+  },
+  {
+   "id": "llamastack/mmlu_cot",
+   "downloads": 800,
+   "created": "2025-03-04 10:30:35+00:00",
+   "modified": "2025-04-21 21:30:09+00:00",
+   "sha": "2eb3119839fb193fed7197c2d0063c917b11ec31"
+  },
+  {
+   "id": "jadeyang12/mmlu",
+   "downloads": 797,
+   "created": "2026-05-19 07:18:13+00:00",
+   "modified": "2026-05-19 07:18:13+00:00",
+   "sha": "caa55e582030123358f0006050e1375e34a8f472"
+  },
+  {
+   "id": "sarvamai/mmlu-indic",
+   "downloads": 780,
+   "created": "2024-10-23 09:10:05+00:00",
+   "modified": "2025-05-23 09:13:30+00:00",
+   "sha": "cb8b47d03c971b20b7b43a051f6bf1d54ae801e8"
+  },
+  {
+   "id": "hirundo-io/mmlu-pro-multi-choice",
+   "downloads": 720,
+   "created": "2026-02-10 07:39:09+00:00",
+   "modified": "2026-02-10 08:27:16+00:00",
+   "sha": "ea6af3b5066f8fa5cf53cc0035af62325e859f42"
+  },
+  {
+   "id": "NLPCoreTeam/mmlu_ru",
+   "downloads": 718,
+   "created": "2023-06-22 16:25:12+00:00",
+   "modified": "2023-06-28 19:21:48+00:00",
+   "sha": "ff746aff2276802a8b0596b7aa381c6a49db978e"
+  },
+  {
+   "id": "hishab/titulm-bangla-mmlu",
+   "downloads": 690,
+   "created": "2025-01-30 18:17:39+00:00",
+   "modified": "2025-06-08 03:25:25+00:00",
+   "sha": "f47523f6d5ffdc2201a1438ac2facdb0ca5e7af2"
+  },
+  {
+   "id": "Mumon/mmlu-pro-self-cot-deepseek-r1",
+   "downloads": 683,
+   "created": "2025-02-14 04:35:01+00:00",
+   "modified": "2025-02-14 06:04:45+00:00",
+   "sha": "e1c5c6b1fbb56763b8b73a3998e0fa2eec81927d"
+  },
+  {
+   "id": "nthngdy/mmlu_olmo_contamination",
+   "downloads": 671,
+   "created": "2025-04-25 13:56:18+00:00",
+   "modified": "2025-04-25 14:23:35+00:00",
+   "sha": "2168005902443c2d26a1d3fb1d73cdf02ceebd77"
+  },
+  {
+   "id": "lmarena-ai/PPE-MMLU-Pro-Best-of-K",
+   "downloads": 669,
+   "created": "2024-09-22 22:08:49+00:00",
+   "modified": "2024-10-22 07:59:56+00:00",
+   "sha": "d3a309b95d5a3a34efdd2b01a9e3ee10565bf0c7"
+  },
+  {
+   "id": "Portuguese-MMLU/mmlu-pt-deduplicated",
+   "downloads": 657,
+   "created": "2026-10-12 23:22:49+00:00",
+   "modified": "2026-10-12 23:23:04+00:00",
+   "sha": "546481a94661d2ddd7812aa8743012653ecb59bb"
+  },
+  {
+   "id": "Portuguese-MMLU/mmlu-pt-undergraduate",
+   "downloads": 648,
+   "created": "2026-10-12 23:23:28+00:00",
+   "modified": "2026-10-12 23:29:30+00:00",
+   "sha": "3ba5f94ede04ec7385f5733a5c47f84c88a75ef4"
+  },
+  {
+   "id": "tokyotech-llm/MMLU-ProX-English",
+   "downloads": 646,
+   "created": "2025-06-04 13:30:50+00:00",
+   "modified": "2025-08-18 05:57:29+00:00",
+   "sha": "48715befa56941706abbd992dfdef617fcc05dc2"
+  },
+  {
+   "id": "nthngdy/mmlu_shuffled",
+   "downloads": 626,
+   "created": "2025-04-24 13:48:49+00:00",
+   "modified": "2025-04-24 14:09:00+00:00",
+   "sha": "fdb6bdaff57cc1f3b9061723fd2c2533c3301317"
+  },
+  {
+   "id": "NYTK/hu-mmlu",
+   "downloads": 624,
+   "created": "2026-02-11 14:13:02+00:00",
+   "modified": "2026-02-11 14:39:35+00:00",
+   "sha": "e57dc51d917a800a26aa966fa6fc01416a9337d7"
+  },
+  {
+   "id": "LeoLM/MMLU_de",
+   "downloads": 606,
+   "created": "2023-06-03 22:07:16+00:00",
+   "modified": "2024-01-03 01:11:10+00:00",
+   "sha": "7c0606470421fb47c6690b055af9d43414f7862e"
+  },
+  {
+   "id": "neuralmagic/mmlu_pt",
+   "downloads": 603,
+   "created": "2024-10-23 00:51:06+00:00",
+   "modified": "2024-10-23 00:51:12+00:00",
+   "sha": "074bea9499865c8f19d6a1b60a0c576e195043e5"
+  },
+  {
+   "id": "navitrix/mmlu",
+   "downloads": 590,
+   "created": "2026-05-15 01:24:52+00:00",
+   "modified": "2026-05-15 01:24:53+00:00",
+   "sha": "3bdd25ca7718d97ba05d1eed2f7d92a53083dfab"
+  },
+  {
+   "id": "nthngdy/mmlu_olmo_decontaminated",
+   "downloads": 582,
+   "created": "2025-04-25 15:25:38+00:00",
+   "modified": "2025-10-13 21:21:41+00:00",
+   "sha": "7ce38280cac07465a179977b60a23328db3fa662"
+  },
+  {
+   "id": "Portuguese-MMLU/mmlu-pt-revised",
+   "downloads": 582,
+   "created": "2026-10-12 23:23:16+00:00",
+   "modified": "2026-10-12 23:23:19+00:00",
+   "sha": "e6c0d499d8090c427c22a302aa0b0042aaf96f63"
+  },
+  {
+   "id": "jiedabawang/mmlu",
+   "downloads": 573,
+   "created": "2025-12-15 13:41:10+00:00",
+   "modified": "2025-12-15 13:41:11+00:00",
+   "sha": "7e1b52225368fea25c1b0fdd977566583696ba8a"
+  },
+  {
+   "id": "Zaid/mmlu-random-1",
+   "downloads": 572,
+   "created": "2024-07-15 16:05:32+00:00",
+   "modified": "2024-07-15 16:42:41+00:00",
+   "sha": "dbe58ce39ecf69dbb181b9a0f28cbd5753b7d839"
+  },
+  {
+   "id": "arcee-globe/Arabic_MMLU-10percent",
+   "downloads": 524,
+   "created": "2024-08-13 16:35:29+00:00",
+   "modified": "2024-08-13 18:29:00+00:00",
+   "sha": "db79a5dc13375d462e555677b668b756845f1e91"
+  },
+  {
+   "id": "MBZUAI/human_translated_arabic_mmlu",
+   "downloads": 522,
+   "created": "2024-09-17 13:58:01+00:00",
+   "modified": "2024-09-17 14:00:36+00:00",
+   "sha": "5ed7830fd678cfa6f2d7f0a1a13a4e1a1fa422ac"
+  },
+  {
+   "id": "HuggingFaceFW/MMLU-Redux-2.0-Generative",
+   "downloads": 500,
+   "created": "2025-12-30 15:18:54+00:00",
+   "modified": "2025-12-30 15:47:49+00:00",
+   "sha": "5ffb10a6d4b7e91feba51cf26ebeda0d8b3d47f5"
+  },
+  {
+   "id": "mistralai/mmlu_speech",
+   "downloads": 496,
+   "created": "2025-07-15 05:04:22+00:00",
+   "modified": "2025-07-15 14:59:08+00:00",
+   "sha": "caaed083a6ce7375f92cd51ecb33bed1e68457eb"
+  },
+  {
+   "id": "JRQi/Global-MMLU-emb",
+   "downloads": 481,
+   "created": "2024-12-11 15:53:54+00:00",
+   "modified": "2025-11-12 13:20:23+00:00",
+   "sha": "fcedd4fbf604301bd4885085fc86573710ef5ac0"
+  },
+  {
+   "id": "mmlu-pt/mmlu-pt-undergraduate-full",
+   "downloads": 480,
+   "created": "2026-06-23 00:19:50+00:00",
+   "modified": "2026-06-23 00:19:58+00:00",
+   "sha": "98cc293cd60c3779c2b1da1dd5abb3b47d9dee42"
+  },
+  {
+   "id": "MBZUAI-LLM/Mobile-MMLU",
+   "downloads": 474,
+   "created": "2024-12-16 09:18:33+00:00",
+   "modified": "2024-12-16 13:39:38+00:00",
+   "sha": "f8c113fe45d6def9b0bb913b6d7fe242a3fb6968"
+  },
+  {
+   "id": "zzzzzzzk/mmlu",
+   "downloads": 458,
+   "created": "2026-08-31 09:10:12+00:00",
+   "modified": "2026-08-31 09:10:13+00:00",
+   "sha": "2131903bab4555b6565975b1b379462ca2e28ecd"
+  },
+  {
+   "id": "Priya678910/mmlu",
+   "downloads": 458,
+   "created": "2026-09-14 18:11:38+00:00",
+   "modified": "2026-09-14 18:11:38+00:00",
+   "sha": "e32019d058f9c7e6c54b570e580d1ee954954b32"
+  },
+  {
+   "id": "Brench/MMLU-Pro-CoT-Train-84K",
+   "downloads": 447,
+   "created": "2025-04-23 18:33:51+00:00",
+   "modified": "2025-04-23 18:33:59+00:00",
+   "sha": "856e1e5d80892ba223950fec864e94114369fa94"
+  },
+  {
+   "id": "fair-forward/mmlu-autotranslated",
+   "downloads": 440,
+   "created": "2025-06-30 22:34:26+00:00",
+   "modified": "2025-10-26 20:23:05+00:00",
+   "sha": "6c8ca717cf60c6d644874b1dc242b80bed66ed2e"
+  },
+  {
+   "id": "Green-Sky/mmlu-redux-for-llama.cpp",
+   "downloads": 436,
+   "created": "2026-04-10 10:42:28+00:00",
+   "modified": "2026-04-10 10:46:02+00:00",
+   "sha": "4841da92ab30d6db99b23b7b31d5592555315417"
+  },
+  {
+   "id": "UW-Madison-Lee-Lab/MMLU-Pro-CoT-Eval",
+   "downloads": 421,
+   "created": "2025-02-08 22:50:25+00:00",
+   "modified": "2025-02-08 23:36:02+00:00",
+   "sha": "01e1b9d8cfe423131410d6deb79b977da916522a"
+  },
+  {
+   "id": "alvarobartt/mmlu-okapi-eval-es",
+   "downloads": 405,
+   "created": "2024-02-29 12:55:40+00:00",
+   "modified": "2024-02-29 17:57:41+00:00",
+   "sha": "9460670cf3562b522f5206545f7fcdb67627c883"
+  },
+  {
+   "id": "leafspark/MMLU-Pro-Results",
+   "downloads": 394,
+   "created": "2024-09-20 23:19:32+00:00",
+   "modified": "2024-09-21 16:43:11+00:00",
+   "sha": "a257218df826a184c0b76a301fcb18562355ada8"
+  },
+  {
+   "id": "JudSacr/MMLU-ProX",
+   "downloads": 393,
+   "created": "2026-05-21 12:24:59+00:00",
+   "modified": "2026-05-21 12:25:00+00:00",
+   "sha": "fd14947cc446753cfecd8fc34fe37ff3bc4f415c"
+  },
+  {
+   "id": "CIIRC-NLP/mmlu-cs",
+   "downloads": 384,
+   "created": "2024-05-04 19:36:27+00:00",
+   "modified": "2024-09-03 12:30:52+00:00",
+   "sha": "97b4122c4160c838c21171f92048cb2f99ee3591"
+  },
+  {
+   "id": "recogna-nlp/dpo-mmlu-ptbr",
+   "downloads": 379,
+   "created": "2025-08-09 22:46:45+00:00",
+   "modified": "2025-08-09 22:50:26+00:00",
+   "sha": "2be3257f7713a36e1578ea71e9e142c239ca7518"
+  },
+  {
+   "id": "FreedomIntelligence/MMLU_Indonesian",
+   "downloads": 375,
+   "created": "2023-07-24 05:38:25+00:00",
+   "modified": "2023-08-06 08:05:42+00:00",
+   "sha": "c2773166b459b33e75440f3fb3237f0d6d1886a7"
+  },
+  {
+   "id": "ilsp/MMLU-Pro_greek",
+   "downloads": 375,
+   "created": "2024-08-06 22:04:12+00:00",
+   "modified": "2024-08-06 22:08:59+00:00",
+   "sha": "15c371a1e604fc1b43168d2b613a87027767f7de"
+  },
+  {
+   "id": "guanning-ai/DeepSeek-1.5B_mmlu-pro_16384_train0test8",
+   "downloads": 367,
+   "created": "2025-07-04 10:01:17+00:00",
+   "modified": "2025-07-04 10:27:04+00:00",
+   "sha": "477eb19648ca0944bdcfb3eb9b561fd085cbca50"
+  },
+  {
+   "id": "nthngdy/mmlu_olmo3_contamination",
+   "downloads": 367,
+   "created": "2025-12-17 21:50:47+00:00",
+   "modified": "2025-12-23 18:51:53+00:00",
+   "sha": "8dd46faba55f0f9b5a96c0e49f1e9820487226cf"
+  },
+  {
+   "id": "TalTechNLP/MMLU_et",
+   "downloads": 352,
+   "created": "2024-07-15 13:49:18+00:00",
+   "modified": "2025-04-15 14:54:23+00:00",
+   "sha": "8b5b5c46b57925c703500ae7124cf73982af3186"
+  },
+  {
+   "id": "PromptEval/MMLU_multi_prompt_v0",
+   "downloads": 350,
+   "created": "2024-11-26 16:26:29+00:00",
+   "modified": "2024-11-26 16:54:32+00:00",
+   "sha": "d189a2bd47713142b3c1151d23211af36ce481b2"
+  },
+  {
+   "id": "Grigory70/mmlu",
+   "downloads": 350,
+   "created": "2026-04-27 18:50:22+00:00",
+   "modified": "2026-04-27 18:50:23+00:00",
+   "sha": "1811d693e93e31aa4e6c5089f5e2f5588b7f127c"
+  },
+  {
+   "id": "INSAIT-Institute/rit-mmlu",
+   "downloads": 345,
+   "created": "2026-06-22 18:38:20+00:00",
+   "modified": "2026-06-22 19:03:02+00:00",
+   "sha": "54871dc46b161a1a78773d49f90d1e6365c483c0"
+  },
+  {
+   "id": "flunardelli/mmlu",
+   "downloads": 341,
+   "created": "2024-11-24 13:27:47+00:00",
+   "modified": "2025-02-23 21:45:21+00:00",
+   "sha": "9c10fda41489e87ed90ea3bbcbc2a162c8d2a279"
+  },
+  {
+   "id": "JaeWooShin/llama-3.1-8b-mmlupro-lcb-bbh",
+   "downloads": 326,
+   "created": "2026-10-03 18:00:23+00:00",
+   "modified": "2026-10-03 18:08:11+00:00",
+   "sha": "65fcebe2c8bff6de4be1a774c1e20c6345776419"
+  },
+  {
+   "id": "OVHaiLLM/MMLU_ru",
+   "downloads": 315,
+   "created": "2025-10-07 15:23:22+00:00",
+   "modified": "2025-10-08 07:44:25+00:00",
+   "sha": "8713e8ffffea6be5c1f76f62450156c24e1821bc"
+  },
+  {
+   "id": "MBZUAI/Dialectal-Arabic-MMLU",
+   "downloads": 315,
+   "created": "2025-10-16 02:10:47+00:00",
+   "modified": "2026-09-28 10:16:45+00:00",
+   "sha": "d7ca5ac8dc2bed489ac00bbfaa3656c3a0bd8c85"
+  },
+  {
+   "id": "sjyuxyz/MMLU-Pro-with-subset",
+   "downloads": 311,
+   "created": "2024-06-13 08:54:49+00:00",
+   "modified": "2024-08-05 09:59:01+00:00",
+   "sha": "c27cc639ebf71a887989347103627680cad9972d"
+  },
+  {
+   "id": "SungJoo/mmlu_dgen",
+   "downloads": 302,
+   "created": "2025-02-12 17:48:58+00:00",
+   "modified": "2025-02-12 17:52:01+00:00",
+   "sha": "21eefc0d3b745964497345a50a0e5d6a70d9e1a0"
+  },
+  {
+   "id": "yvvoneL/mmlu",
+   "downloads": 295,
+   "created": "2026-07-14 05:36:51+00:00",
+   "modified": "2026-07-14 05:36:51+00:00",
+   "sha": "ca829a967dc7680890d030a2634e18f164f173c4"
+  },
+  {
+   "id": "neuralmagic/mmlu_it",
+   "downloads": 293,
+   "created": "2024-10-23 01:07:58+00:00",
+   "modified": "2024-10-23 01:08:03+00:00",
+   "sha": "3d78366e74d93e8602e44019f78f66588d449597"
+  },
+  {
+   "id": "saeidasgari/mmlu-pro-plus",
+   "downloads": 292,
+   "created": "2024-09-30 03:21:56+00:00",
+   "modified": "2024-09-30 03:27:10+00:00",
+   "sha": "5ab8db92e18866bfa641c6db990490911e8ef461"
+  },
+  {
+   "id": "PromptEval/MMLU_multi_prompt",
+   "downloads": 291,
+   "created": "2024-12-04 01:40:15+00:00",
+   "modified": "2024-12-04 02:06:13+00:00",
+   "sha": "7fc3ad0f26f06a00edea9c1d3326e7485a2cd6bd"
+  },
+  {
+   "id": "sboughorbel/mmlu_arabic",
+   "downloads": 288,
+   "created": "2023-11-23 09:48:43+00:00",
+   "modified": "2024-01-01 19:45:52+00:00",
+   "sha": "5625f67d5e6235cbc1361695f9ce08f1affbba1d"
+  },
+  {
+   "id": "giuliolovisotto/openai_multilingual_mmlu",
+   "downloads": 283,
+   "created": "2024-10-01 12:29:26+00:00",
+   "modified": "2024-10-09 12:52:16+00:00",
+   "sha": "dae2c0e7bb8de04008820e10be404274146e2b3e"
+  },
+  {
+   "id": "LocalDoc/MMLU-Pro-AZ",
+   "downloads": 279,
+   "created": "2025-10-31 04:13:27+00:00",
+   "modified": "2025-10-31 19:18:16+00:00",
+   "sha": "fe0947eb07917dcad094e9d6cef29c7f476e9fca"
+  },
+  {
+   "id": "multi-domain-reasoning/mmlu",
+   "downloads": 278,
+   "created": "2024-11-08 14:58:46+00:00",
+   "modified": "2024-11-20 22:09:37+00:00",
+   "sha": "766b3a328378266ceac4f50731f8f28c256f0560"
+  },
+  {
+   "id": "SinhalaMMLU-SharedTask/Sinhala-MMLU-SharedTask-Test-Dataset",
+   "downloads": 274,
+   "created": "2026-10-11 18:49:11+00:00",
+   "modified": "2026-10-12 11:01:44+00:00",
+   "sha": "56fb2da50cfcdf0a22bfaee179370eef170fdc98"
+  },
+  {
+   "id": "neuralmagic/mmlu_de",
+   "downloads": 265,
+   "created": "2024-10-23 01:07:13+00:00",
+   "modified": "2024-10-23 01:07:18+00:00",
+   "sha": "e04dea7d9ff1cf9c67c5b9f1207a5a09aa386e2d"
+  },
+  {
+   "id": "averoo/baby_mmlu2",
+   "downloads": 253,
+   "created": "2024-03-19 10:47:06+00:00",
+   "modified": "2024-04-07 19:33:06+00:00",
+   "sha": "34e4f432769726b48190fc9edbc6677fe8ed76a7"
+  },
+  {
+   "id": "neuralmagic/mmlu_hi",
+   "downloads": 252,
+   "created": "2024-10-23 01:06:36+00:00",
+   "modified": "2024-10-23 01:06:41+00:00",
+   "sha": "fff1cde7a52d5d05654548ca3d1f28bf48c013a0"
+  },
+  {
+   "id": "abhayesian/answers-with-reasoning-mmlu-pro",
+   "downloads": 252,
+   "created": "2026-05-01 02:08:58+00:00",
+   "modified": "2026-05-06 00:35:11+00:00",
+   "sha": "1c1cf24fe43af77d3ff4424542210aded7504c01"
+  },
+  {
+   "id": "khalidalt/openai_mmlu_arabic",
+   "downloads": 251,
+   "created": "2024-09-25 04:58:28+00:00",
+   "modified": "2024-09-25 05:16:38+00:00",
+   "sha": "a34080efcab49709d5b398f726a92a99f13d1e76"
+  },
+  {
+   "id": "Megnis/MMLU_dataset_LlaMa_style",
+   "downloads": 246,
+   "created": "2024-03-30 23:01:14+00:00",
+   "modified": "2024-03-30 23:01:26+00:00",
+   "sha": "c36536acd1dfc8cc7965c89eead10ab42f7488ca"
+  },
+  {
+   "id": "lrana/MMLU_ita",
+   "downloads": 242,
+   "created": "2023-07-27 14:03:11+00:00",
+   "modified": "2023-07-27 21:22:21+00:00",
+   "sha": "f933fa363a4a137709233a6472b355bf669cdcf3"
+  },
+  {
+   "id": "amias-mx/mmlu-redux-2.0-spanish",
+   "downloads": 242,
+   "created": "2025-02-13 21:43:54+00:00",
+   "modified": "2025-02-16 20:25:03+00:00",
+   "sha": "fd89d99600684da66c6873ec5007653bd1ba7699"
+  },
+  {
+   "id": "neuralmagic/mmlu_es",
+   "downloads": 239,
+   "created": "2024-10-23 01:07:02+00:00",
+   "modified": "2024-10-23 01:07:07+00:00",
+   "sha": "06880743aee8e7abdb66466c9e5b8bad48172b6d"
+  },
+  {
+   "id": "ai4bharat/indic-mmlu-pro",
+   "downloads": 239,
+   "created": "2026-10-07 19:42:03+00:00",
+   "modified": "2026-10-16 20:02:48+00:00",
+   "sha": "7502b81cc6b3ecf4b9556471aafbc18bd25b61e9"
+  },
+  {
+   "id": "mmlu-pt/mmlu-pt-high-school-full",
+   "downloads": 237,
+   "created": "2026-06-23 00:18:32+00:00",
+   "modified": "2026-06-23 00:18:36+00:00",
+   "sha": "b29d6ca3887d250114b543974fa8845a3143e229"
+  },
+  {
+   "id": "budecosystem/mmlu_cf",
+   "downloads": 227,
+   "created": "2026-07-14 12:07:24+00:00",
+   "modified": "2026-07-14 12:07:37+00:00",
+   "sha": "025615d3c8df4e804df612d3312b2e35357d1a55"
+  },
+  {
+   "id": "JonathanMiddleton/mmlu",
+   "downloads": 225,
+   "created": "2026-03-08 13:50:04+00:00",
+   "modified": "2026-03-08 13:53:09+00:00",
+   "sha": "a840089e04083bb01c6271a323927aeb97d8bdf1"
+  },
+  {
+   "id": "Institute-Disease-Modeling/mmlu-winogrande-afr",
+   "downloads": 222,
+   "created": "2024-12-20 18:16:59+00:00",
+   "modified": "2024-12-20 18:18:20+00:00",
+   "sha": "ffb0cc0f7e388e1bd0795b9566ade39a6a1f0fce"
+  },
+  {
+   "id": "lighteval/okapi_mmlu",
+   "downloads": 222,
+   "created": "2025-03-24 16:36:24+00:00",
+   "modified": "2025-03-24 16:43:48+00:00",
+   "sha": "b3e738ae24d5d96c4b425d4893f377451196cd2e"
+  },
+  {
+   "id": "HYUKI5/cais__mmlu",
+   "downloads": 222,
+   "created": "2026-11-16 06:44:26+00:00",
+   "modified": "2026-11-16 06:44:29+00:00",
+   "sha": "7272e3a6e95559d344fe43df6a45032da5ce25a7"
+  },
+  {
+   "id": "sapienzanlp/mmlu_italian",
+   "downloads": 219,
+   "created": "2024-05-02 11:53:43+00:00",
+   "modified": "2025-12-02 17:18:36+00:00",
+   "sha": "a325da8f58a6417ee0beee3b7f717569621b4518"
+  },
+  {
+   "id": "golden-eaglet/mmlu-ai-benchmark",
+   "downloads": 219,
+   "created": "2026-11-02 16:56:25+00:00",
+   "modified": "2026-11-02 16:56:50+00:00",
+   "sha": "5a9d99b03f3e63d0771bafcb6882b3910e6e98a5"
+  },
+  {
+   "id": "wassname/mmlu_preferences",
+   "downloads": 215,
+   "created": "2024-08-11 23:22:37+00:00",
+   "modified": "2024-09-19 08:03:29+00:00",
+   "sha": "9723d2acad31727302340154bc09b3efcabb0dfe"
+  },
+  {
+   "id": "neuralmagic/mmlu_fr",
+   "downloads": 211,
+   "created": "2024-10-23 01:07:38+00:00",
+   "modified": "2024-10-23 01:07:42+00:00",
+   "sha": "1692978a6ae423daa1356d3466b9e7326feaead6"
+  },
+  {
+   "id": "andyw0lf/mmlu-id",
+   "downloads": 204,
+   "created": "2023-11-08 07:41:05+00:00",
+   "modified": "2023-11-14 08:36:38+00:00",
+   "sha": "75bfada2eacc9e68207a37cd0def679832f30c25"
+  },
+  {
+   "id": "chuang-ma/briteval-v2-mmlu-gd",
+   "downloads": 203,
+   "created": "2026-10-19 17:29:44+00:00",
+   "modified": "2026-10-20 07:01:05+00:00",
+   "sha": "c9d9310898791fc394868031504c6eb9ba970551"
+  },
+  {
+   "id": "ariaattarml/verified-reasoning-o1-gpqa-mmlu-pro",
+   "downloads": 202,
+   "created": "2024-12-08 19:15:48+00:00",
+   "modified": "2024-12-08 19:18:57+00:00",
+   "sha": "b961771060c28f83fa0dd2ee5d9898c638548bd2"
+  },
+  {
+   "id": "allegrolab/testset_mmlu",
+   "downloads": 201,
+   "created": "2025-05-19 21:49:26+00:00",
+   "modified": "2025-06-13 22:02:55+00:00",
+   "sha": "c5b26750efeab779c9f985a269a61eb74f3a48ab"
+  },
+  {
+   "id": "Evan-Lin/speech_mmlu",
+   "downloads": 193,
+   "created": "2025-08-01 05:08:58+00:00",
+   "modified": "2025-08-01 06:25:35+00:00",
+   "sha": "7f614d02070c52d744922c4c685d9ac218637485"
+  },
+  {
+   "id": "ruiyang-medinfo/GlobMed_MMLU-Pro",
+   "downloads": 191,
+   "created": "2025-06-18 13:13:43+00:00",
+   "modified": "2026-01-25 10:34:33+00:00",
+   "sha": "67acfc516d02e4ae8c8b1e11eb88730d943e8565"
+  },
+  {
+   "id": "alibayram/turkish_mmlu",
+   "downloads": 186,
+   "created": "2024-08-26 12:11:26+00:00",
+   "modified": "2025-07-16 04:01:07+00:00",
+   "sha": "30c94d45e29424a074dc754910fb44019284cc91"
+  },
+  {
+   "id": "manzar/Global-MMLU-test",
+   "downloads": 186,
+   "created": "2025-09-17 15:06:47+00:00",
+   "modified": "2025-09-17 15:11:06+00:00",
+   "sha": "76aad66eb16b25e87677a3dd4e6942da96feaa62"
+  },
+  {
+   "id": "Cognitive-Lab/Indic-MMLU",
+   "downloads": 185,
+   "created": "2024-04-02 08:45:21+00:00",
+   "modified": "2024-04-04 14:50:21+00:00",
+   "sha": "cbab752eb3e8e0858c9420611f3d175010e07bc0"
+  },
+  {
+   "id": "ShAIkespear/mmlu_gneissweb_pruned",
+   "downloads": 185,
+   "created": "2025-09-17 19:35:43+00:00",
+   "modified": "2025-09-18 12:39:39+00:00",
+   "sha": "3e5b2f7fd8b3f2a63c1af6de680bd286997ecab0"
+  },
+  {
+   "id": "LFrancis/MMLU-NoOp-Plus",
+   "downloads": 183,
+   "created": "2024-11-30 19:01:34+00:00",
+   "modified": "2025-01-24 12:45:15+00:00",
+   "sha": "57256350896a50f7ab37f78640d93bf8364bc405"
+  },
+  {
+   "id": "FreedomIntelligence/MMLU_French",
+   "downloads": 182,
+   "created": "2023-07-24 05:23:14+00:00",
+   "modified": "2023-08-06 08:04:52+00:00",
+   "sha": "8db93909e48877962de8e0fed12963bba869e605"
+  },
+  {
+   "id": "SaiCharanChetpelly/mmlu-legal-dataset-mcq",
+   "downloads": 182,
+   "created": "2024-08-31 11:05:08+00:00",
+   "modified": "2024-09-02 09:17:36+00:00",
+   "sha": "e1a6ded475bf14ee1a50b274a4187e22c431729f"
+  },
+  {
+   "id": "HYUKI5/CohereLabs__Global-MMLU",
+   "downloads": 181,
+   "created": "2026-11-11 03:05:43+00:00",
+   "modified": "2026-11-12 07:14:34+00:00",
+   "sha": "fbc1e80131f9bcd88cfb45193de1cfb6491285e6"
+  },
+  {
+   "id": "b09902056/global_MMLU_es_reasonings",
+   "downloads": 178,
+   "created": "2026-06-10 11:09:18+00:00",
+   "modified": "2026-06-10 11:09:30+00:00",
+   "sha": "f59e871d4e60587a3b708b2bf7fe9f35a5c9ca59"
+  },
+  {
+   "id": "dongboklee/MMLU-Pro_Llama-3.1-8B-Instruct_gORM_train",
+   "downloads": 177,
+   "created": "2026-07-05 22:42:14+00:00",
+   "modified": "2026-07-05 23:18:39+00:00",
+   "sha": "60fb5c8f5d802afca97fbb7632083dcbec1841a8"
+  },
+  {
+   "id": "LM-Polygraph/mmlu",
+   "downloads": 176,
+   "created": "2024-10-24 16:12:17+00:00",
+   "modified": "2025-07-16 08:45:17+00:00",
+   "sha": "402588e4b12d844eafd0cc16ecfc7d7d2f8cb1c3"
+  },
+  {
+   "id": "mirianfsilva/_multi_prompt_mmlu",
+   "downloads": 176,
+   "created": "2024-11-22 16:15:42+00:00",
+   "modified": "2024-11-22 16:57:45+00:00",
+   "sha": "2a1d463ca14147ddb833b5bec327155d9a3e13cb"
+  },
+  {
+   "id": "chuang-ma/briteval-v2-mmlu-cy",
+   "downloads": 176,
+   "created": "2026-10-19 17:29:26+00:00",
+   "modified": "2026-10-20 07:00:53+00:00",
+   "sha": "c5088a77b4b1262e2e061f2c3b80aef293120462"
+  },
+  {
+   "id": "efederici/MMLU-Pro-ita",
+   "downloads": 175,
+   "created": "2024-05-16 19:04:45+00:00",
+   "modified": "2024-05-17 14:21:48+00:00",
+   "sha": "09f349b9f3de49fc5851ae2cb37f2bc77a5911fb"
+  },
+  {
+   "id": "orai-nlp/MMLU_HT_eu_sample",
+   "downloads": 173,
+   "created": "2024-09-05 16:11:27+00:00",
+   "modified": "2024-10-03 10:45:38+00:00",
+   "sha": "ac6577861b8717c3059a7d670cde1e281b82e764"
+  },
+  {
+   "id": "johnsheng2025/mmlu",
+   "downloads": 172,
+   "created": "2026-06-12 06:54:15+00:00",
+   "modified": "2026-06-12 06:54:15+00:00",
+   "sha": "69d84fd35941497ab67975efad1cf535294a9251"
+  },
+  {
+   "id": "neuralmagic/mmlu_th",
+   "downloads": 170,
+   "created": "2024-10-23 01:07:25+00:00",
+   "modified": "2024-10-23 01:07:30+00:00",
+   "sha": "b0c3e8f84d8b07425e29c9041501181f3b51faaf"
+  },
+  {
+   "id": "baber/mmlu_test",
+   "downloads": 170,
+   "created": "2025-04-16 13:06:16+00:00",
+   "modified": "2025-04-16 13:07:25+00:00",
+   "sha": "ba6feefeb809c63c82804de84f2ee56da1e97458"
+  },
+  {
+   "id": "withmartian/SDS_train_mmlu-pro",
+   "downloads": 170,
+   "created": "2026-03-03 21:56:07+00:00",
+   "modified": "2026-03-04 00:43:08+00:00",
+   "sha": "19d41b6a1f4c161e3174c45405f3ea8c0f64f43f"
+  },
+  {
+   "id": "Polygl0t/MMLU-poly",
+   "downloads": 169,
+   "created": "2025-11-05 14:11:21+00:00",
+   "modified": "2025-11-05 14:12:26+00:00",
+   "sha": "63069b7b0fdc3c3ea417ccffea2745d037f92da3"
+  },
+  {
+   "id": "dougalldeepmind/2026-07-31-qwen36-27b-mmlu-capability-eval",
+   "downloads": 169,
+   "created": "2026-07-31 15:50:27+00:00",
+   "modified": "2026-08-31 18:03:54+00:00",
+   "sha": "4888fe3d025430ea183bd762f7bb3e3ea4c064f5"
+  },
+  {
+   "id": "HYUKI5/alexandrainst__m_mmlu",
+   "downloads": 169,
+   "created": "2026-11-16 06:58:45+00:00",
+   "modified": "2026-11-16 06:58:47+00:00",
+   "sha": "004b8ece59643dd9da524bf35a9729a470ca5156"
+  },
+  {
+   "id": "nthngdy/mmlu_olmo_contaminated",
+   "downloads": 167,
+   "created": "2025-04-25 14:29:01+00:00",
+   "modified": "2025-10-13 21:49:27+00:00",
+   "sha": "6a264c1a808c8706661cb12e89933ad1e09d7915"
+  },
+  {
+   "id": "FreedomIntelligence/MMLU_Deutsch",
+   "downloads": 166,
+   "created": "2023-07-24 05:28:16+00:00",
+   "modified": "2023-08-06 08:04:29+00:00",
+   "sha": "0270da7f1ee8e94d779545d48ec04f861f0d976b"
+  },
+  {
+   "id": "bezir/MMLU-pro-TR",
+   "downloads": 163,
+   "created": "2024-07-15 17:21:26+00:00",
+   "modified": "2024-07-20 23:18:02+00:00",
+   "sha": "e9ca2d4d1bb18bb8307b7f3e0fb55830cba30dc2"
+  },
+  {
+   "id": "leibni/mmlu",
+   "downloads": 163,
+   "created": "2026-04-26 14:18:21+00:00",
+   "modified": "2026-04-26 14:18:22+00:00",
+   "sha": "377d67c0491590156b98c37379659846a134ce83"
+  },
+  {
+   "id": "openeval/mmlu",
+   "downloads": 162,
+   "created": "2024-05-06 04:39:43+00:00",
+   "modified": "2024-05-06 04:42:46+00:00",
+   "sha": "6b3c7cc4b8cefc985fe82a8f5f81e6800056f761"
+  },
+  {
+   "id": "hynky/mmlu_okapi",
+   "downloads": 161,
+   "created": "2024-07-11 08:38:11+00:00",
+   "modified": "2024-07-11 08:40:26+00:00",
+   "sha": "2bcd69b744115a28afcd56a9555690843021c556"
+  },
+  {
+   "id": "denis1699/mmlu_reasoning",
+   "downloads": 160,
+   "created": "2025-08-18 13:28:20+00:00",
+   "modified": "2025-10-24 08:24:13+00:00",
+   "sha": "f95aa7d3ebc0dd29a17723eeb30c95a8543ff834"
+  },
+  {
+   "id": "RyanYr/DAPO-Math-17k-grpo-dapo-qwen3-4B-Base-mbs128-n4_sft_mmlupro",
+   "downloads": 160,
+   "created": "2026-04-27 19:43:49+00:00",
+   "modified": "2026-04-27 22:21:00+00:00",
+   "sha": "960707d80547442ce3c7a52bb201c0485722026a"
+  },
+  {
+   "id": "salmankhanpm/okapi_mmlu",
+   "downloads": 158,
+   "created": "2026-03-06 09:33:11+00:00",
+   "modified": "2026-03-06 09:37:55+00:00",
+   "sha": "f6ef0fa1b482ffb06ddabc4a3c991dbbd71151c9"
+  },
+  {
+   "id": "joey234/mmlu-medical_genetics-neg",
+   "downloads": 157,
+   "created": "2023-04-20 06:48:45+00:00",
+   "modified": "2023-04-20 06:48:49+00:00",
+   "sha": "101a4ddad3dba87be5858f7d8ba044a88511e669"
+  },
+  {
+   "id": "LabARSS/MMLU-Pro-single-token-entropy",
+   "downloads": 157,
+   "created": "2025-05-26 12:59:29+00:00",
+   "modified": "2025-05-26 13:43:03+00:00",
+   "sha": "16c26bd7de4910cd39c5282ad62f2895668b842b"
+  },
+  {
+   "id": "cross-ling-know/mixup-lang-mmlu",
+   "downloads": 156,
+   "created": "2024-06-18 10:02:52+00:00",
+   "modified": "2024-06-29 15:16:21+00:00",
+   "sha": "e8fe8dc0d20945163a7560c106414695378c8797"
+  },
+  {
+   "id": "anaonymous-aad/GenQA_mmlu",
+   "downloads": 154,
+   "created": "2024-06-12 01:27:33+00:00",
+   "modified": "2024-06-12 01:30:00+00:00",
+   "sha": "5822e3e60ca25ceff0b01a00352d59efb47bb8a8"
+  },
+  {
+   "id": "lilacai/lilac-mmlu_professional_law",
+   "downloads": 149,
+   "created": "2023-08-21 03:44:27+00:00",
+   "modified": "2023-09-26 00:14:46+00:00",
+   "sha": "3946870660ac1a52070c4c16f8f31c1c7e63f798"
+  },
+  {
+   "id": "hishab/bangla-mmlu",
+   "downloads": 149,
+   "created": "2025-02-06 07:05:27+00:00",
+   "modified": "2025-06-20 17:51:10+00:00",
+   "sha": "aec24ca889e0d0a9a526406db623912c8263d724"
+  },
+  {
+   "id": "joey234/mmlu-medical_genetics-original-neg-prepend",
+   "downloads": 146,
+   "created": "2023-05-08 05:42:23+00:00",
+   "modified": "2023-05-09 03:49:17+00:00",
+   "sha": "8f3ff3ed28a8b48abe5589d62527188e6368ca7d"
+  },
+  {
+   "id": "joey234/mmlu-medical_genetics",
+   "downloads": 146,
+   "created": "2023-05-19 04:33:33+00:00",
+   "modified": "2023-08-23 04:48:31+00:00",
+   "sha": "4a8de431d54bdfacdf778dc15295e9b4fcb25c11"
+  },
+  {
+   "id": "sam-paech/mmlu-pro-nomath",
+   "downloads": 145,
+   "created": "2024-07-09 06:18:41+00:00",
+   "modified": "2024-07-11 06:58:40+00:00",
+   "sha": "ffc9dd3c23dfa77fd9a2f27b0ab12a15d8fac70a"
+  },
+  {
+   "id": "zake7749/QwQ-mmlu-reasoning-chinese",
+   "downloads": 145,
+   "created": "2025-03-13 11:23:43+00:00",
+   "modified": "2025-03-13 11:30:16+00:00",
+   "sha": "4b8d06f6d568d8fde9d7a2ca7a80f2d178b88201"
+  },
+  {
+   "id": "openlifescienceai/mmlu_clinical_knowledge",
+   "downloads": 143,
+   "created": "2024-03-31 16:06:06+00:00",
+   "modified": "2024-03-31 16:06:11+00:00",
+   "sha": "e15116763fac9a86c1383c9d48428381b3335b22"
+  },
+  {
+   "id": "alibayram/yapay_zeka_turkce_mmlu_liderlik_tablosu",
+   "downloads": 143,
+   "created": "2024-09-23 19:56:21+00:00",
+   "modified": "2025-07-29 21:50:57+00:00",
+   "sha": "c3385bf8eb0883952ff424b18fea5c54daf14b30"
+  },
+  {
+   "id": "bench-temp-2/mmlu-pt-undergraduate",
+   "downloads": 143,
+   "created": "2026-10-08 14:44:24+00:00",
+   "modified": "2026-10-10 22:51:33+00:00",
+   "sha": "026191bef1e9690c0dc118c81ef6ab427d285bf6"
+  },
+  {
+   "id": "joey234/mmlu-medical_genetics-dev",
+   "downloads": 142,
+   "created": "2023-06-01 04:42:03+00:00",
+   "modified": "2023-06-01 04:42:05+00:00",
+   "sha": "1ee1b8a2dd9e8701ce3ff834bf2bab47a4f62b65"
+  },
+  {
+   "id": "joey234/mmlu-medical_genetics-neg-prepend",
+   "downloads": 141,
+   "created": "2023-04-26 01:52:35+00:00",
+   "modified": "2023-08-23 04:48:40+00:00",
+   "sha": "354081fd097d6d3c267d9e947c2a0e15cfe807a3"
+  },
+  {
+   "id": "joey234/mmlu-medical_genetics-original-neg",
+   "downloads": 141,
+   "created": "2023-05-08 05:24:48+00:00",
+   "modified": "2023-05-08 05:24:51+00:00",
+   "sha": "a56aa904f44bb570b550db4cba474232ccffe48f"
+  },
+  {
+   "id": "Cheng98/mmlu",
+   "downloads": 141,
+   "created": "2023-11-29 14:19:34+00:00",
+   "modified": "2023-11-29 23:51:38+00:00",
+   "sha": "7c5ba140d8546753f4f8d4301c176ecda7e35450"
+  },
+  {
+   "id": "se-ok/mmlu-flat",
+   "downloads": 141,
+   "created": "2025-11-11 02:25:10+00:00",
+   "modified": "2025-11-11 02:25:35+00:00",
+   "sha": "fdb4aa652ba92adaafbda99b4cd8ce3d280d04e6"
+  },
+  {
+   "id": "bench-temp-2/mmlu-pt-undergraduate-hard",
+   "downloads": 140,
+   "created": "2026-10-10 19:18:34+00:00",
+   "modified": "2026-10-10 22:53:32+00:00",
+   "sha": "7572aceb8a6240a14d6d7d1d99b223304225beba"
+  },
+  {
+   "id": "snorlax123321/mmlu",
+   "downloads": 140,
+   "created": "2026-11-02 00:38:23+00:00",
+   "modified": "2026-11-02 00:38:24+00:00",
+   "sha": "dda2a14d3967677da6fa058d9bd6e57a404068da"
+  },
+  {
+   "id": "disi-unibo-nlp/MMLU-XT",
+   "downloads": 139,
+   "created": "2026-05-27 10:57:48+00:00",
+   "modified": "2026-11-02 09:31:37+00:00",
+   "sha": "4d51223538d4d264d4a30fdf44d1cb59bc55095c"
+  },
+  {
+   "id": "joey234/mmlu-medical_genetics-verbal-neg-prepend",
+   "downloads": 138,
+   "created": "2023-04-27 02:03:46+00:00",
+   "modified": "2023-04-27 03:21:40+00:00",
+   "sha": "f1b6007bce6bcf6e7efc982b9912a6ec37d55d4f"
+  },
+  {
+   "id": "orion-research/mmlu-pt_BR",
+   "downloads": 138,
+   "created": "2024-09-20 15:30:32+00:00",
+   "modified": "2024-09-20 15:30:34+00:00",
+   "sha": "4c44416dffe00234a08206af4b74b1c4d2feb863"
+  }
+ ],
+ "_accessed": "2026-11-19",
+ "_note": "re-run of the MMLU discovery query (top 200 by downloads) for the per-candidate log; the MMLU census itself was fetched on 2026-11-10"
+}

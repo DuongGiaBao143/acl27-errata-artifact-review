@@ -1,0 +1,46 @@
+{
+  "inputs": {
+    "replay_lineage.py": "06aadf50f2f8e618b530c1e10092fca69d938af13b857501124ad18ee057d8ca",
+    "lineage.py": "6925472df6984a91f9f857c12d15d2032cd26964de65f6049a1ed5c274b1c239",
+    "eval_lineage.py": "b6bde5e4f29a4833f90d18fa104ba27af92b47e90e85776d91873d8eea954d78",
+    "lineage_sweep.py": "d13d9f05ead262fc04074d7ceb7566034d338e4499962821578c8dda31a5f1d2",
+    "results/lineage_tau.json": "1b40304bd98e79d64791eeb6416f46ccfa16293c92dfd3f75f67be44a8116690",
+    "data/items/canonical.parquet": "efd4c94f2052e6f584147982ade901958e186cfb87128c02caede0deeff84fb8",
+    "data/errata/redux2_all.parquet": "140c20e2b2b3bf9ee37690b62f464d0eb7c1ff7b005ea08c4b7764780e05e838",
+    "data/copies/TIGER-Lab__MMLU-Pro.parquet": "e43010f36d8c73a63f0764bf3dca69230482a63066af228642f7912e3c991057",
+    "data/copies/CohereForAI__Global-MMLU.parquet": "dd1feebf445aaef461c3f1fb319fba9ab346c5b5a7c0f2bdf125442dfd6d7411",
+    "data/copies/openai__MMMLU.parquet": "510a150d319d69a837dffdafe70c17d0a0ab2fd8a06ee8f083d572c7091006ae",
+    "data/copies/alexandrainst__m_mmlu.parquet": "827bde365417fab17c05e02712a93cf355987a5e62ae31828deac49b084dff2f",
+    "data/copies/Eurolingua__mmlux.parquet": "54852f2af83b228ae15166d44d36032663377bc3daa4c7fe85ad62cc68256d65",
+    "data/copies/li-lab__MMLU-ProX.parquet": "052bec93438926a447985239c4b898b7b7e795176c9ae8dd20c6259a4acbdd74",
+    "CohereForAI__Global-MMLU_sw_bge-m3.npz": "3f8a7d8b77e3da492319ad6b044257de9a323cc3e68ebc220c666f111514d5b8",
+    "src_redux_bge-m3.npz": "ab76828f7873eab1166695534d4a999d78b55da66bcd169ba85cc18aaa5152d6",
+    "alexandrainst__m_mmlu_zh_bge-m3.npz": "6a7d10bb7b5435577fc26d73128c9295070e2e7d765130e7a06eabd857b11499",
+    "Eurolingua__mmlux_de_bge-m3.npz": "b38e78ee6a3a0a238202cbb6c05e01e54d89f22b2f51bb25dd9f27529816e4c4",
+    "src_pro_bge-m3.npz": "6c832412b83c5ab260499b4507a0b24c2f42703f7c6b0b7ac82afeb1834c7333"
+  },
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
+  "hash_seed": "0",
+  "versions": {
+    "datasketch": "2.0.0",
+    "rapidfuzz": "3.14.7",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "pyarrow": "21.0.0",
+    "pandas": "2.3.3"
+  },
+  "unique_texts": 423585,
+  "new_vectors": 210263,
+  "weights": {
+    "config.json": "26159e7ad065073448460117eb24b7a4572f6f4e78eadff65dc0a11c052449fa",
+    "pytorch_model.bin": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+    "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+    "special_tokens_map.json": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+    "tokenizer.json": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08",
+    "tokenizer_config.json": "a62b2b6784f990259fddef5f16388693a8043be4f69179e6a5257eeb3f9abac4"
+  },
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.22.1",
+  "frozen_vectors_sha256": "8e57bbfb700329f8e7f801d26b905776daacd70fe61acfd1dd47ed174c210aac"
+}

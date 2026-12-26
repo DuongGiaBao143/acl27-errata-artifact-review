@@ -1,0 +1,94 @@
+\section{Results}
+\label{sec:results}
+
+\input{sections/tab_xfam}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/xfam_edges.pdf}
+\caption{Copies carrying their benchmark's correction, by edge type (carrying/total; darker blue: larger share). $^\ast$Ambiguous subset. v$n$: $n$ versioned or pinned defaults. n/a: cannot carry Python tests.}
+\label{fig:xfam}
+\end{figure}
+
+\subsection{Uptake in the observed search frame}
+\label{sec:res-x}
+Table~\ref{tab:xfam} and Figure~\ref{fig:xfam} group copies by family and by relationship to a parent. Uptake is concentrated in artefacts made for a correction: \XBuiltK{} of \XBuiltN{} copies built on one (\emph{Built}) and \XCorrK{} of \XCorrN{} correction-specific tasks, judged from data or label logic (\emph{Fix}). Among the \XPostN{} other post-release copies (\emph{Post}), the planned split gives \XEPostK/\XEPostN{} for error fixes and \XRPostK/\XRPostN{} for successors. Of these, \XPostAnnotN{} copy MMLU, whose Redux annotations a loader must apply (\XPostAnnotK{} carries), and \XPostTfN{} are GSM8K training-format derivations (\XPostTfK{}); the other \XPostDlN{} had a downloadable correction at the census date. None carried it, including the 12 whose audited files demonstrably postdated the specific release by \OppDaysMin{} to \OppDaysMax{} days. If every audited file must postdate the specific release, \OppFilesK{} of \OppFilesN{} copies carries (Table~\ref{tab:opportunity}).
+
+Partial uptake is rare. Of the \XPostN{} copies, \OppZero{} contain none of the changes, \OppPartial{} contain \OppPartMin\% to \OppPartMax\% and one contains \LiteKeyCredit\%. Every cutoff from \OppPartMax\% to just below \LiteKeyCredit\% therefore gives \XPostK/\XPostN{}. Appendices~\ref{app:copies} and~\ref{app:census-breakdown} give further breakdowns.
+
+\textbf{The sole other positive is ambiguous.} The formula credits Global-MMLU-Lite with \LiteCarried\% of the wrong-key fixes, all from removal. This \LiteItems-item subset drops \LiteOkRm\% of ok items, so untargeted removal would keep \LiteExpKeptAll{} of \ErrTotal{} flagged and \LiteExpKept{} of \ErrRelabel{} wrong-key items; it keeps \LiteKeptFlag{} and \LiteKept{} (Poisson $P{=}\LitePZero$). All four odds ratios for targeted removal exceed one, and three of the four tests meet the .05 threshold after adjustment. Neither dataset card identifies Redux as a selection criterion, and the observed omissions do not identify their source (Appendix~\ref{app:lite}). Under the post-hoc subset-aware sensitivity, the \XOtherN{} entries comprise \XSaOtherNonc{} non-carriers and \XSaIndet{} indeterminate case (\XSaPostNonc{} and \XSaIndet{} post-release). No positive has documented attribution.
+
+\textbf{Defaults preserve earlier policies.} None loads corrected data (\emph{Def.}, \XDefK{} of \XDefN). Task versions or commit pins appear in \XDefVer{} tasks (\emph{v}, including \XDefVerZero{} with lighteval's never-bumped \texttt{version=0}). A version label alone need not pin the loaded data. For comparability, updates should arrive through explicit revisions or sibling tasks. Corrected siblings exist for four families; GoldenSwag, the TruthfulQA update and Platinum's BBH fixes have no corrected alternative.
+
+\textbf{Evaluation use.} Swiss AI's public logs record evaluations of all \EeeModels{} models on both the original GSM8K and GSM8K-Platinum (\EeeN{} model--task evaluations; Appendix~\ref{app:eee}).
+
+\textbf{Fork or in place?} Six corrections are new datasets. TruthfulQA's authors instead edited the canonical file on GitHub. The Hugging Face copy, which four of the five harnesses with a TruthfulQA task load, still has \TqaHfRows{} questions, and HELM pins the pre-update GitHub file by commit. No eligible copy has the update: the de-facto root of the dependency graph is a Hub mirror, not the authors' repository.
+
+\textbf{What is lost differs by family.} For HumanEval and MBPP it is test strength: no natural-language translation has augmented tests. Okapi-derived HellaSwag translations lose some of GoldenSwag's excluded items, but none loses most of them. Only artefacts built on GSM8K-Platinum drop its \FxGsmDrop{} rejected items.
+
+\begin{rqanswer}
+No default task loads corrected data. Of \XPostN{} other post-release copies, the sole carrying positive is an ambiguous subset.
+\end{rqanswer}
+
+\subsection{How grading policies change Redux scores}
+\label{sec:res-mmlu}
+With a constant predictor, lighteval and EvalScope \citep{evalscope2025} each graded all \HpEvN{} Redux items. On the \ErrRelabel{} proposed key changes, lighteval used the published key throughout and EvalScope used every proposed replacement (Appendix~\ref{app:copies}). On archived predictions from \NOLBModels{} models, the largest gap (\HpMaxSpread{} percentage points) comes from lighteval versus English lm-eval, which excludes flagged questions. On the \HpComN{} questions left after excluding EvalScope's option rewrites, lighteval and EvalScope differ by \HpComMean{} points on average and up to \HpComMax{} points (Table~\ref{tab:harness-policies}).
+
+\input{sections/tab_harness_policies}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/lineage_graph.pdf}
+\caption{Redux annotations reach grading keys or deletions in \LossReduxCarry{} of \LossReduxEdges{} independent artefacts.}
+\label{fig:graph}
+\end{figure}
+MMLU's lineage frame (\NCopies{} repositories and files, \NConfigs{} configurations) reveals where fixes stop. Figure~\ref{fig:graph} follows Redux's wrong-key fixes along the frame's documented edges, from the original through its mirrors, translations and derivations (per edge in Appendix Table~\ref{tab:edges}). On wrong-key items, copies keep their parent's key state (\LossFid\% of \LossFidN{} shared pairs on \LossFidEdges{} documented edges), as expected of copies that mostly predate Redux. Corrections stored as keys can travel: the one edge whose parent had them (MMLU-Pro$\rightarrow$MMLU-ProX, \LossKeyedCarried{} items) carried them into all of ProX's languages.
+
+\input{sections/tab_redux_consumers}
+Table~\ref{tab:redux-consumers} shows why the two lm-eval tasks differ. The Spanish copy retains Redux's suggestions, but the task grades the published keys. The English task loads a copy that excludes flagged items. Under the primary rule, \XBuiltMMLUK{} of \XBuiltMMLUN{} copies and \XCorrMMLUK{} of \XCorrMMLUN{} tasks carry the update. Counting all \ErrTotal{} records changes which policies qualify. HuggingFaceFW gains credit for dropping no-key items, while EvalScope's \ErrRelabel{} replacements fall below the majority threshold.
+
+\textbf{Copies spread defects of their own.} In MMMLU, \MisZhMoved/\MisZhLinked{} Chinese and \MisKoMoved/\MisKoLinked{} Korean linked world-history rows moved, as reported in 2024 \citep{mmmlu2024discussion13}. Key agreement rises from \MisZhPos\% and \MisKoPos\% by position to \MisZhRelink\% and \MisKoRelink\% by text. Global-MMLU inherits these positions as ids. Across all \PairedSubjects{} subjects, ID-only patching edited \PairedZhPrimaryIdQ{} wrong question per Chinese copy and \PairedKoPrimaryIdQ{} per Korean copy under each policy (Table~\ref{tab:translated-patches}). Our key-free matcher agrees with documented ids on \CenAgree\% of \CenN{} links and covers \CenLinkPct\% of documented items (\CenLinkMin\% in the worst configuration).
+
+\begin{rqanswer}
+Corrections can sit in ignored fields, and inherited row ids can misdirect patches. Loading Redux alone does not specify the grading policy.
+\end{rqanswer}
+
+\subsection{LLM support for MMLU corrections}
+\label{sec:res-adj}
+Both adjudicators uphold \AdjCons{} of the \ErrRelabel{} proposed corrections (95\% CI \AdjConsLo\% to \AdjConsHi\%, agreement \AdjAgree\%, $\kappa{=}\AdjKappa$) and both reject \AdjBothRej. A tie-breaker from Haiku's model family adds \AdjTie{} (a sensitivity set of \AdjUpheld{}, with \AdjRejected{} rejected, \AdjNeither{} neither and \AdjUnres{} unresolved). ``Upheld'' always means the \AdjCons{} that both adjudicators uphold. One rejected correction, \textit{international\_law}/61, is disputed in a public issue \citep{redux2026issue8}.
+
+Appendix~\ref{app:adj} reports the distractor controls and the option-order test. The latter cannot rule out memorisation of Redux's annotations.
+
+\begin{rqanswer}
+Both LLMs support \AdjCons{} of \ErrRelabel{} proposed keys. Their agreement alone cannot establish that those keys are correct.
+\end{rqanswer}
+
+\subsection{Stakes: bounded overall, large locally}
+\label{sec:res-stakes}
+\input{sections/tab_upheld}
+On the English subject-heading prompt, all \NLocalModels{} local models gain less than one percentage point in accuracy when we relabel the \AdjCons{} agreed keys, the \AdjUpheld{} keys supported after tie-breaking, or all \ErrRelabel{} proposed keys (Table~\ref{tab:upheld}).
+
+Relabelling the \AdjCons{} agreed corrections changes at most \AdjCons{} of \MmluSize{} items, so by arithmetic it moves no model's full-MMLU micro-accuracy by more than \CsCeilRel{} points; the maximum observed gain is \CsRelFullMaxX. This bound covers the known fixes; Redux audited \ReduxCoverage\% of MMLU. In a reweighting scenario where each subject's audited error rate holds for the whole subject, the largest change would be \CsRwMaxX; this is an extrapolation, not a bound.
+
+\textsc{Clean} also drops \CsNDrop{} items. Conditional on these models' original correct counts, its largest arithmetic bound is \CsCeilClean{} points (derivation in Appendix~\ref{app:details}), whereas observed gains reach \CsCleanFullMax. A model's 90\% CI lies within $\pm$\EqMargin{} point for \CsEqClean{} of \NOLBModels{} models (largest upper CI limit \CsEqCleanHi). Rankings move little: \textsc{Clean} swaps \CsCleanSw{} of \EqPairs{} model pairs on the Redux subset, against \CsCleanSwPl{} under a difficulty-matched placebo (placebo $p{=}\CsPlCleanP$, excess \CsJExcClean{} pairs with 95\% CI $\CsJExcCleanLo$ to $\CsJExcCleanHi$, at most \CsJExcCleanHiPct\% of pairs).
+Appendix~\ref{app:other-scores} reports results for GSM8K-Platinum and TruthfulQA. A separate probe could not establish whether translation into Chinese or French repaired ambiguous wording (Appendix~\ref{app:translation-probe}).
+
+On \VirSample{} virology questions, changing \VirRelabel{} keys raised mean accuracy by \VirKeyGain{} points across \NOLBModels{} models. Removing \VirDrop{} questions added \VirDropGain{} points. Appendix~\ref{app:human-keys} describes key checks whose origin we could not establish.
+
+\begin{rqanswer}
+Full-MMLU gains reach \CsRelFullMaxX{} points with relabelled keys and \CsCleanFullMax{} with additional drops. Subject and harness effects are larger.
+\end{rqanswer}
+
+\subsection{Patch records and \tool}
+\label{sec:res-lint}
+We compiled \RecN{} patch records across seven families, including \RecWithdrawn{} withdrawals. By default \tool{} only reports discrepancies. On request it writes a candidate copy and marks each edit for automatic use or review (Appendix~\ref{app:triage}).
+
+\textbf{Translations.} On seven translated copies (\BpRequested{} requests, $\tau=\PairedFrozenTau$), the automated reference agreed with \HeldCorrect{} of the linter's \HeldEdits{} edits, flagged \HeldIncorrect{} and left \HeldUnresolved{} unresolved. Direct ID or position joins made \BpIdOriginal{} correct edits. A gate that requires both methods to agree keeps all \GateAuto{} edits and sends \GateReview{} to review, so it adds no precision here. It helps when IDs fail: with stale row numbers the join made \StaleWrong{} wrong edits out of \StaleEdits{}, and the gate made none (Table~\ref{tab:gate}).
+
+Neither method checks meaning. An Italian item changes ``their country'' to other countries, yet both methods and the reference accept its patch. We could not verify the origin of our archived rating forms and do not use them as validation (Appendix~\ref{app:human-transfer}).
+
+\textbf{Components.} With one threshold rule for all systems, \tool{} made \BpBudgetCorrect{} correct and \BpBudgetWrong{} harmful edits. Three encoders, with or without option alignment or subject blocking, made \CmpOtherMin{}--\CmpOtherMax{} and 3--8. After options were permuted, aligned encoders made \CmpPermOtherMin{}--\CmpPermOtherMax{} correct edits of \BpStress{} and \tool{} 504 (Table~\ref{tab:components}).
+
+\textbf{Other families.} HellaSwag drops supply \ActHsPct\% of \DemoEdits{} demonstration edits. Of the other \ActRest{}, \ActRestAgree{} matched the release data. The exception changed a TruthfulQA question but kept its old answers, which the released tool now blocks (Table~\ref{tab:actions}). Table~\ref{tab:tiers} lists what the supplementary archive reproduces.
+
+\begin{rqanswer}
+Patches on translations need review. Matching rows and keys cannot show that a question kept its meaning.
+\end{rqanswer}

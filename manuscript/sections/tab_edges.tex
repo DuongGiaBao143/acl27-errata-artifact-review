@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.34\columnwidth}rrrrr@{}}
+\toprule
+ & & Key & \multicolumn{2}{c}{Fixes} & DL \\
+\cmidrule(lr){4-5}
+Edge type & Edges & fidelity & in & out & 30 d \\
+\midrule
+Mirror, re-upload, harness file & 16 & 100.0 & 0 & 0 & 125k \\
+Subset & 5 & 100.0 & 0 & 0 & 33k \\
+Translation & 9 & 100.0 & 3 & 3 & 84k \\
+Derivation (Pro, SR) & 2 & 98.0 & 0 & 0 (+3) & 420k \\
+Redux copies and adapters & 6 & -- & 600 & 200 & 5k \\
+\bottomrule
+\end{tabular}
+\caption{MMLU: where corrections are lost, per documented lineage edge (parent$\rightarrow$copy). \emph{Key fidelity} (\%): share of shared wrong-key items whose key state (published, corrected, other) the copy keeps from its parent; two subset edges (tinyMMLU, Global-MMLU-Lite) share no wrong-key item with their parent. \emph{Fixes in}: corrections available at the parent for items the copy keeps, as a key or, for Redux, as an annotation (100 per edge); \emph{out}: those that arrive as a key or by targeted removal; (+$n$): fixes introduced on the edge. \emph{DL 30\,d}: Hub downloads of the copies in the last 30 days. The Redux row holds the four Hub copies built on Redux and the lighteval and EvalScope adapters, which have their own label logic (Table~\ref{tab:xfam} counts them under \emph{Built} and \emph{Fix}).}
+\label{tab:edges}
+\end{table}

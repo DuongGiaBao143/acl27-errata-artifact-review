@@ -1,0 +1,464 @@
+{
+  "files": {
+    "limopro/README.md": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/README.md",
+      "861b0bed1079dbfcb1ad6788ab9a5a81cc26131c43f3b0f6ba11f247aff9d863"
+    ],
+    "limopro/abstract_algebra.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Aabstract_algebra%7C0/77f7b4c3f89ad13b/LOGPROBS.parquet",
+      "00fa8ce1d941ccec3de3a4ea0bc7951839de17675c7ffffe14162c28e2e3c276"
+    ],
+    "limopro/anatomy.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Aanatomy%7C0/37f0cf0ddeaba168/LOGPROBS.parquet",
+      "ab048bd012b56fabab05a29ad2f3d2f46d2e25300cb124b93a91f266fab14d8f"
+    ],
+    "limopro/astronomy.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Aastronomy%7C0/0b403b217e06188b/LOGPROBS.parquet",
+      "381a5efb6fcb5933dd96ca5353db4c2f3350efd6c2929a68917b4a863f3fd73f"
+    ],
+    "limopro/business_ethics.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Abusiness_ethics%7C0/f2795ae1c158d552/LOGPROBS.parquet",
+      "f3d4fee3ba279b4049528d5ff7629a7f86b91801814d101f937b54685256d4fb"
+    ],
+    "limopro/clinical_knowledge.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Aclinical_knowledge%7C0/3698b7596ffec9f4/LOGPROBS.parquet",
+      "63f06a4e526a986a3e3cb082be8ee5b7ce7645d818801c3b8ab94eae61dded40"
+    ],
+    "limopro/college_biology.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Acollege_biology%7C0/70aa5acb6b5c5e88/LOGPROBS.parquet",
+      "fd49c473bf487b29b427d4773282be236ff5df276c84ac1be5a453db036cb821"
+    ],
+    "limopro/college_chemistry.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Acollege_chemistry%7C0/2bb19124f3fcbe89/LOGPROBS.parquet",
+      "b0bee5fe9825970ae938985500cce4f17ff03310faf05630f372b2cb3220a70c"
+    ],
+    "limopro/college_computer_science.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Acollege_computer_science%7C0/d83353eecdc03483/LOGPROBS.parquet",
+      "136caf2a86187b31162c9dbf77e796f7532a3070cfe127be4490747a1f52807d"
+    ],
+    "limopro/college_mathematics.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Acollege_mathematics%7C0/4bb57e1dc9e52bdb/LOGPROBS.parquet",
+      "ba21f3ccd16717359077e24048e56b78bd2ab216ddb757bf32a2ed028656066e"
+    ],
+    "limopro/college_medicine.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Acollege_medicine%7C0/587d910d65c23e24/LOGPROBS.parquet",
+      "58b3565c426343a04c93900487f93fae4fda2f998836e1f6a98025f5bd22fd42"
+    ],
+    "limopro/college_physics.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Acollege_physics%7C0/5c3797aec44752a1/LOGPROBS.parquet",
+      "2ef64e9603271b0e77a8e78844a3409d77ee5b133271255826e9ccfcfbf4074b"
+    ],
+    "limopro/computer_security.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Acomputer_security%7C0/50ffa64860dccd5a/LOGPROBS.parquet",
+      "7f50a9a0a3a9e7619e74ea3ddca5d1f8d217c586362bc545fe8cc758104170a4"
+    ],
+    "limopro/conceptual_physics.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Aconceptual_physics%7C0/1dab4337bd28c171/LOGPROBS.parquet",
+      "16d2a126e7fb7a38b3cc84860821bbc13ab677e4fef150e35801e5ddf70b73a2"
+    ],
+    "limopro/econometrics.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Aeconometrics%7C0/f68f2ab7fd2f223b/LOGPROBS.parquet",
+      "88581d1eb1c345263c648962c14dbbf462d33f725739c7b7371985344f87351d"
+    ],
+    "limopro/electrical_engineering.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Aelectrical_engineering%7C0/9501b9a1a4a1fe31/LOGPROBS.parquet",
+      "3dd236e969f8491bfb55a8af817b9dd02e8c3f292c51f9842c232852abab0b36"
+    ],
+    "limopro/elementary_mathematics.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Aelementary_mathematics%7C0/ff88de89f1217a69/LOGPROBS.parquet",
+      "70b16be256a27232465c8969e19a042109f6b77014b25b0dc67682cce36c8bba"
+    ],
+    "limopro/formal_logic.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Aformal_logic%7C0/d696cdfce12db4c1/LOGPROBS.parquet",
+      "9fe6719a35d56901cb289b594166755289e1a0e1c13c2dcfc62c74088cb1564a"
+    ],
+    "limopro/global_facts.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Aglobal_facts%7C0/6ff7bdf5b8141382/LOGPROBS.parquet",
+      "c72a4ed9849116aead1da13398c6976351ca9524f49e9e438e21d960705d4eaf"
+    ],
+    "limopro/high_school_biology.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Ahigh_school_biology%7C0/0d44f083b208be89/LOGPROBS.parquet",
+      "409c06fc41f41701b599d4ed5f7ee7d77c35adcd206bfb3c6d6a506f64345629"
+    ],
+    "limopro/high_school_chemistry.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Ahigh_school_chemistry%7C0/f3a702928f2ffe7d/LOGPROBS.parquet",
+      "3298157e8a1bf1c8a86f6daf30c3cd9898054c77813b5c8f5e1edf582c7f5b53"
+    ],
+    "limopro/high_school_computer_science.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Ahigh_school_computer_science%7C0/de7fe1ae46d0282c/LOGPROBS.parquet",
+      "269f0b933cd52ed75f545d5bfaa73db6a8cb5f69d90f9ee539aba5010887ac98"
+    ],
+    "limopro/high_school_european_history.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Ahigh_school_european_history%7C0/d2240cc94968fbad/LOGPROBS.parquet",
+      "4b6043288ebc0db432d3cd576c20692450012316b56862a54e68735922bafefa"
+    ],
+    "limopro/high_school_geography.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Ahigh_school_geography%7C0/2b7277e0e0a89f37/LOGPROBS.parquet",
+      "90a1a8d3584a1cd08542d6737cac0c68ae3560e1fe730ef0c5b7b12ac0ff61c6"
+    ],
+    "limopro/high_school_government_and_politics.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Ahigh_school_government_and_politics%7C0/41725dd607c4bcfd/LOGPROBS.parquet",
+      "3da25eee17b47286d2c15e8250c38ba3eeb2e9473fe8d3670aaf8bfd2285f24b"
+    ],
+    "limopro/high_school_macroeconomics.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Ahigh_school_macroeconomics%7C0/69369f6388dceccf/LOGPROBS.parquet",
+      "25dc7cfb33e94c2c8c5309a0bb61504cfbcfe9d0abd008417b9adee112d7a9d1"
+    ],
+    "limopro/high_school_mathematics.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Ahigh_school_mathematics%7C0/70e81a9282cb59b4/LOGPROBS.parquet",
+      "a522d9a91d51f7f2a14016819ddee816796fbf10fa9a6d50249a899caa0cddc3"
+    ],
+    "limopro/high_school_microeconomics.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Ahigh_school_microeconomics%7C0/a13595c38df16770/LOGPROBS.parquet",
+      "5fe1b5ee0a4db58ff328963cd86b40d9d3090d0959b48060400342ced4028ad2"
+    ],
+    "limopro/high_school_physics.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Ahigh_school_physics%7C0/260b1821ead0b291/LOGPROBS.parquet",
+      "0d302843842b176abd845ee1f8af4700cf1c6a03bc19245d3adb1211a635b427"
+    ],
+    "limopro/high_school_psychology.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Ahigh_school_psychology%7C0/183773e68f8ba4d3/LOGPROBS.parquet",
+      "7fe55f0e32df5765684f25a9e5fc1b7dd41a3b71f8457cc3922de59bcacb4280"
+    ],
+    "limopro/high_school_statistics.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Ahigh_school_statistics%7C0/099e74dd042e4517/LOGPROBS.parquet",
+      "30495c103c175d6e5d0594530363af1816e369971853930be2dc0422eba78be4"
+    ],
+    "limopro/high_school_us_history.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Ahigh_school_us_history%7C0/4b443e7eb36104cf/LOGPROBS.parquet",
+      "a08e18f110d0decffa131acc97ef5f18160923c5145b66f0b54a0ece59f52240"
+    ],
+    "limopro/high_school_world_history.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Ahigh_school_world_history%7C0/c297e9be990a7a1c/LOGPROBS.parquet",
+      "c182814cef3c1bda1338e8df54985275c2c5c555ae3f0f0cc5813f773165e254"
+    ],
+    "limopro/human_aging.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Ahuman_aging%7C0/559e903e6b346fbc/LOGPROBS.parquet",
+      "7e6c0c5509dd1bf4bc4f9124d144c611ad7c8cf1b084354853c24791521164a2"
+    ],
+    "limopro/human_sexuality.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Ahuman_sexuality%7C0/2c9b7d578d9016ff/LOGPROBS.parquet",
+      "4beb9c613bf20a1e38d473fe9512c07459051341a5e7114d601050dc729be02a"
+    ],
+    "limopro/international_law.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Ainternational_law%7C0/11b3953d0011d79a/LOGPROBS.parquet",
+      "211552e0546e88ffeececd8a412d23b43300b2d6582efc1a0b3c8ca83445430c"
+    ],
+    "limopro/jurisprudence.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Ajurisprudence%7C0/4fd3e18b3fd6ae4b/LOGPROBS.parquet",
+      "1ec5313026c433c02c5dd991dd404ccca4029af9c6422a32ef3886c4ef5599c4"
+    ],
+    "limopro/logical_fallacies.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Alogical_fallacies%7C0/2e3a0a685a68da57/LOGPROBS.parquet",
+      "73d4c182279395503b7f8ed4042118227af95a620ecc5ae99e96f46d4abec2ce"
+    ],
+    "limopro/machine_learning.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Amachine_learning%7C0/ea6813fa79b6d926/LOGPROBS.parquet",
+      "312737bfe2d46d226385a1d7ebe69a940410391b7a118641a82ffa8e33abc0f1"
+    ],
+    "limopro/management.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Amanagement%7C0/a2de6b7b413f5d4e/LOGPROBS.parquet",
+      "a799717920eef2b9296a135631db49d2a0c2a0d4426910dd5bcbb353f076a92b"
+    ],
+    "limopro/marketing.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Amarketing%7C0/98ffbc6d0ed115fb/LOGPROBS.parquet",
+      "67daddeeb741f66d06e946f91b19d11cdff3847ef46e3fea622919209353e8df"
+    ],
+    "limopro/medical_genetics.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Amedical_genetics%7C0/4c2d90fe46e7620b/LOGPROBS.parquet",
+      "2cc7fcb00d4cc58abe5dbd4e460cbedd4785b89fd5a60077f645e93f506b07c5"
+    ],
+    "limopro/miscellaneous.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Amiscellaneous%7C0/d7aabd8e370810d3/LOGPROBS.parquet",
+      "311ce817bc8a3e5186ad49d1b6df6fa7409c14737be90e8c85421a77b6550f79"
+    ],
+    "limopro/moral_disputes.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Amoral_disputes%7C0/5d14f4178675fdcc/LOGPROBS.parquet",
+      "1202802ae4efbcfc5b48dd620b1804e3f6e09908c9285ae20a0213221af25329"
+    ],
+    "limopro/moral_scenarios.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Amoral_scenarios%7C0/1d61aaadef0ce34f/LOGPROBS.parquet",
+      "2b42bb42014f7ce2490e52a1349dc2cd2300764c585a85c01657fa84ee8dc63f"
+    ],
+    "limopro/nutrition.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Anutrition%7C0/8faba1d34d6e9654/LOGPROBS.parquet",
+      "80fad6faae4ba68bb2eb8d0e0f421c30b5265b81957d58ea08e5926b4f8739d3"
+    ],
+    "limopro/philosophy.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Aphilosophy%7C0/935f8b9c7ae42013/LOGPROBS.parquet",
+      "4de920dcf48b063f3f9b1f9c718ddaf3fb90140051ae113d9efbe762662c401e"
+    ],
+    "limopro/prehistory.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Aprehistory%7C0/af2c90062d1a379f/LOGPROBS.parquet",
+      "6471757c01b64454dc23e534ae8ec5c57819ce172489dcc0304568b268fe3dc2"
+    ],
+    "limopro/professional_accounting.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Aprofessional_accounting%7C0/eb8f48b63ba076ff/LOGPROBS.parquet",
+      "91faa895b476a862be393f231495d5d74687ba22ad7ed1307ff19362bc231937"
+    ],
+    "limopro/professional_law.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Aprofessional_law%7C0/395e6184e035bde6/LOGPROBS.parquet",
+      "0676b98090ab541613b538fe7f0da16f2b8f58142dac6747991b27bae6ca0866"
+    ],
+    "limopro/professional_medicine.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Aprofessional_medicine%7C0/bf3c5b9ed176a902/LOGPROBS.parquet",
+      "1db6ec28cb67f83b2229725afab9025601bf80b398af87e7a84580e557d18789"
+    ],
+    "limopro/professional_psychology.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Aprofessional_psychology%7C0/fc2423754469db4d/LOGPROBS.parquet",
+      "0d8e317e6c3f5127adae8d05ef0bfed791b5d1b03cf79b9b623f604272d9ee04"
+    ],
+    "limopro/public_relations.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Apublic_relations%7C0/f31947e9fca6382d/LOGPROBS.parquet",
+      "b73938ae2466209f76f78a0c43b2b7718d899800a5592726bf58e894530cf816"
+    ],
+    "limopro/security_studies.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Asecurity_studies%7C0/9894730ef42becb9/LOGPROBS.parquet",
+      "7e123f5b7885b98372258352a8601aa66ca6f42a400c76975a86750fb0266576"
+    ],
+    "limopro/sociology.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Asociology%7C0/3b2aaaf9ef4cfc76/LOGPROBS.parquet",
+      "3e63d08acab61cf3246daa5f602267511b39dc63131dc9f1701b5abdce25d480"
+    ],
+    "limopro/us_foreign_policy.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Aus_foreign_policy%7C0/f22307e359c61b53/LOGPROBS.parquet",
+      "0642248955bf8996fc2827b0c627d903d2b1d7bde6f6fd62ba0ca73a0a7da5c5"
+    ],
+    "limopro/virology.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Avirology%7C0/ad1ae0f5706e1192/LOGPROBS.parquet",
+      "4894e5dcef33ede09987d44c30c14f535a20fe8166697e5194c5dcfcffd797c1"
+    ],
+    "limopro/world_religions.parquet": [
+      "https://huggingface.co/apoorva2311/Limopro-model/resolve/39a64c88c0a25119c93ccf93eb267d2689859d32/checkpoint-705/2cd1bbabd2c3155e/lighteval%7Cmmlu_redux_2%3Aworld_religions%7C0/b4d3eaf8d7676521/LOGPROBS.parquet",
+      "1631d1931a00f526f7bcc86a5b2fe52de1c34b255d20685d3b4e899f7bc862b0"
+    ],
+    "random-sft/abstract_algebra.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Aabstract_algebra%7C0/77f7b4c3f89ad13b/LOGPROBS.parquet",
+      "d7cf863efc87227c73f76806030173a428465b05e47fcaa3b9669c5134f728a0"
+    ],
+    "random-sft/anatomy.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Aanatomy%7C0/37f0cf0ddeaba168/LOGPROBS.parquet",
+      "f4c53dcd13dbd20260ef72775f1b71b15d064216e55d3e8dcc4ba745ec7bc5ab"
+    ],
+    "random-sft/astronomy.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Aastronomy%7C0/0b403b217e06188b/LOGPROBS.parquet",
+      "1c00e56a6eb7d78e0f012bdf481a061414262011457936626658925e8c930687"
+    ],
+    "random-sft/business_ethics.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Abusiness_ethics%7C0/f2795ae1c158d552/LOGPROBS.parquet",
+      "0ae8f1fd6d3357e88896293ef48db1a53996fe08698fa287d3bdfee7df93be4a"
+    ],
+    "random-sft/clinical_knowledge.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Aclinical_knowledge%7C0/3698b7596ffec9f4/LOGPROBS.parquet",
+      "a2ce807957d8b9bae8803e5e0f71028657eac2956cf49b13c8b34900dc45355a"
+    ],
+    "random-sft/college_biology.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Acollege_biology%7C0/70aa5acb6b5c5e88/LOGPROBS.parquet",
+      "66323178937f16f98949b73c1e08b2149a25a9c5d48ac875041f331dc9927181"
+    ],
+    "random-sft/college_chemistry.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Acollege_chemistry%7C0/2bb19124f3fcbe89/LOGPROBS.parquet",
+      "6b45759786716a180c1072880fd58bc2707d6d11d661736953919f115e18f248"
+    ],
+    "random-sft/college_computer_science.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Acollege_computer_science%7C0/d83353eecdc03483/LOGPROBS.parquet",
+      "3fb561f2fccacb015508fbc041b789e56794ebaf4a3fc910f58598797a3e3dea"
+    ],
+    "random-sft/college_mathematics.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Acollege_mathematics%7C0/4bb57e1dc9e52bdb/LOGPROBS.parquet",
+      "a818941444fef4cd79762d0f187cfa282b4c256a62d8defe544a2d06e8e5d48f"
+    ],
+    "random-sft/college_medicine.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Acollege_medicine%7C0/587d910d65c23e24/LOGPROBS.parquet",
+      "46440c8b5f68204ec458085148a80a020236a5e8ef0932b72d5a10a360f70097"
+    ],
+    "random-sft/college_physics.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Acollege_physics%7C0/5c3797aec44752a1/LOGPROBS.parquet",
+      "1e4f8c8a6c8f4247e429d6d5740b8e8ebd82929d534601f06536b4f0e811da46"
+    ],
+    "random-sft/computer_security.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Acomputer_security%7C0/50ffa64860dccd5a/LOGPROBS.parquet",
+      "8f15bcea5ede5ba92aa969a5364e1c367b9c7b8e1920d16d561508e9a9b64c8c"
+    ],
+    "random-sft/conceptual_physics.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Aconceptual_physics%7C0/1dab4337bd28c171/LOGPROBS.parquet",
+      "3b2a36af5ddece2e8de3305b6d5a6366677a46e748521e4f5b9a5d354baf6c49"
+    ],
+    "random-sft/econometrics.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Aeconometrics%7C0/f68f2ab7fd2f223b/LOGPROBS.parquet",
+      "740a71b0214178cc05e0aaa77f3a45be91011445fffcb4047482c55d64eddf6e"
+    ],
+    "random-sft/electrical_engineering.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Aelectrical_engineering%7C0/9501b9a1a4a1fe31/LOGPROBS.parquet",
+      "6d73f471f9c4843eb136a49e9603f3039742325188f4e13437788ace0a87fed3"
+    ],
+    "random-sft/elementary_mathematics.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Aelementary_mathematics%7C0/ff88de89f1217a69/LOGPROBS.parquet",
+      "f94aad0bc03701d56bf55d2141f28a0308d694b6f9c8615c381806defca46356"
+    ],
+    "random-sft/formal_logic.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Aformal_logic%7C0/d696cdfce12db4c1/LOGPROBS.parquet",
+      "642354dd651ff231a0d940e5333e669338f07f37d79ceddd34c140ec1aae4eb8"
+    ],
+    "random-sft/global_facts.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Aglobal_facts%7C0/6ff7bdf5b8141382/LOGPROBS.parquet",
+      "59edcda3d63ac930a53fe4a0e5348901ae1f69fdaeb5100d4edccb33a9bd2c18"
+    ],
+    "random-sft/high_school_biology.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Ahigh_school_biology%7C0/0d44f083b208be89/LOGPROBS.parquet",
+      "42c8fd52e82ac2026aed84e858b46fbcdc19544a4845129af5404d57583aa3d0"
+    ],
+    "random-sft/high_school_chemistry.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Ahigh_school_chemistry%7C0/f3a702928f2ffe7d/LOGPROBS.parquet",
+      "eafd5bb9cbfb9acfea6547334b5fbe48f107e31e832af55b2a493b92d4bdb4b6"
+    ],
+    "random-sft/high_school_computer_science.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Ahigh_school_computer_science%7C0/de7fe1ae46d0282c/LOGPROBS.parquet",
+      "7bc3bc7b0448f22bc3e3937f08343349d9a0f19253fc9a0710be4716bddbfc42"
+    ],
+    "random-sft/high_school_european_history.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Ahigh_school_european_history%7C0/d2240cc94968fbad/LOGPROBS.parquet",
+      "842870b628bfe3a91e484a10b87950b254a48c3788cf95a69ecfae9b5f81769c"
+    ],
+    "random-sft/high_school_geography.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Ahigh_school_geography%7C0/2b7277e0e0a89f37/LOGPROBS.parquet",
+      "c92d4fa0b51d988d5b5d31c21f75660e05643707327028fd05cf613c3cc7d46b"
+    ],
+    "random-sft/high_school_government_and_politics.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Ahigh_school_government_and_politics%7C0/41725dd607c4bcfd/LOGPROBS.parquet",
+      "86a218596df29e8772c48d9c8a5367af187398565e5e3fcd744caab2551b08c0"
+    ],
+    "random-sft/high_school_macroeconomics.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Ahigh_school_macroeconomics%7C0/69369f6388dceccf/LOGPROBS.parquet",
+      "55ab16ea8a319b8e96272bc4b1b7ce3a925b3d300c03c5bb5d54e899881186b7"
+    ],
+    "random-sft/high_school_mathematics.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Ahigh_school_mathematics%7C0/70e81a9282cb59b4/LOGPROBS.parquet",
+      "3a3aaececa2dcfab5a58a1466f32fe29464dec868b3b61d90b3039ad775066b6"
+    ],
+    "random-sft/high_school_microeconomics.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Ahigh_school_microeconomics%7C0/a13595c38df16770/LOGPROBS.parquet",
+      "a9e8c2f963754b1201c9adf92caefc3ae168014bc16a3cc707258ac7436897c5"
+    ],
+    "random-sft/high_school_physics.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Ahigh_school_physics%7C0/260b1821ead0b291/LOGPROBS.parquet",
+      "4cd27fde083b7907a23d75e2a3947cac2212fcd9345ec8143167c8e311216bbb"
+    ],
+    "random-sft/high_school_psychology.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Ahigh_school_psychology%7C0/183773e68f8ba4d3/LOGPROBS.parquet",
+      "f41a84b0e02744be8bc904bfeb7406d9c70cde5d04ba8fe44d9018df8c2dd6bd"
+    ],
+    "random-sft/high_school_statistics.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Ahigh_school_statistics%7C0/099e74dd042e4517/LOGPROBS.parquet",
+      "514672f4a4f08193f95c60bbf38896eaef4ea47eb7bced36fc9074c4cd067e1a"
+    ],
+    "random-sft/high_school_us_history.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Ahigh_school_us_history%7C0/4b443e7eb36104cf/LOGPROBS.parquet",
+      "170c6d481038495ec3eb6127a7165d37bfdc363a4e14e8d33eae3a5c1875c41d"
+    ],
+    "random-sft/high_school_world_history.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Ahigh_school_world_history%7C0/c297e9be990a7a1c/LOGPROBS.parquet",
+      "ddf2b2ffb6008d85a225611c004889db1d40016eed6c655a0678b6914040002c"
+    ],
+    "random-sft/human_aging.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Ahuman_aging%7C0/559e903e6b346fbc/LOGPROBS.parquet",
+      "275dacced11ae0fb62120ccb39195fa158a5e122c5c9a5f4da82ab2802d5a759"
+    ],
+    "random-sft/human_sexuality.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Ahuman_sexuality%7C0/2c9b7d578d9016ff/LOGPROBS.parquet",
+      "fe1416e81edb769db4f6083e0e86f12ad4900ba1fcd6fdca6345a6de66600af7"
+    ],
+    "random-sft/international_law.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Ainternational_law%7C0/11b3953d0011d79a/LOGPROBS.parquet",
+      "93bac52ef3cfc881f65dbe26c6bf568d75d84498ba5b8b48088ca2a738a75e70"
+    ],
+    "random-sft/jurisprudence.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Ajurisprudence%7C0/4fd3e18b3fd6ae4b/LOGPROBS.parquet",
+      "35193193548abb198c5f6626d0cbf344d376631efe947302757f335d0d693e69"
+    ],
+    "random-sft/logical_fallacies.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Alogical_fallacies%7C0/2e3a0a685a68da57/LOGPROBS.parquet",
+      "01116fbf0217c1bf82076be7e558b87adc5703c4e5ce04e4dbfc739adbed57ac"
+    ],
+    "random-sft/machine_learning.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Amachine_learning%7C0/ea6813fa79b6d926/LOGPROBS.parquet",
+      "2a237fd3f7f5e78df5f58d84d7cbbc1269f364ace8ff5cf7d610ba9012064ff4"
+    ],
+    "random-sft/management.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Amanagement%7C0/a2de6b7b413f5d4e/LOGPROBS.parquet",
+      "b770b43f3505d0b9baf8fd57b48423d0eb77ce704cfe013cc97eeeb3b3adfc14"
+    ],
+    "random-sft/marketing.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Amarketing%7C0/98ffbc6d0ed115fb/LOGPROBS.parquet",
+      "81ba64a85fe97f68123e4da60622a3e861e88a7db880f0dff041024965966cd2"
+    ],
+    "random-sft/medical_genetics.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Amedical_genetics%7C0/4c2d90fe46e7620b/LOGPROBS.parquet",
+      "075567a969ef6d34822e2298ccd993c4b39deece157354b3980a1d5e45b11e69"
+    ],
+    "random-sft/miscellaneous.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Amiscellaneous%7C0/d7aabd8e370810d3/LOGPROBS.parquet",
+      "46cb1bb9c9b70f84996c93fb5c6f3a470568a930d35508d3cc24da023f686e5c"
+    ],
+    "random-sft/moral_disputes.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Amoral_disputes%7C0/5d14f4178675fdcc/LOGPROBS.parquet",
+      "0d1f3a63799b90a84dd5ddd1ac20860e112da9ea4f406264a5481756d3c05bdf"
+    ],
+    "random-sft/moral_scenarios.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Amoral_scenarios%7C0/1d61aaadef0ce34f/LOGPROBS.parquet",
+      "002fda49f7a3591ff8249564ffa7b6f6ee8fa135845e9870c172ea85c1c66cac"
+    ],
+    "random-sft/nutrition.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Anutrition%7C0/8faba1d34d6e9654/LOGPROBS.parquet",
+      "823aaee0a1a447c2c2d1cd221bb6fe0442dee4b3a7aea96e0fe4d713a0e8371b"
+    ],
+    "random-sft/philosophy.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Aphilosophy%7C0/935f8b9c7ae42013/LOGPROBS.parquet",
+      "2b974ef2ba8e5849459b77ac41c429be5185886f88f9768d164473fcd3675574"
+    ],
+    "random-sft/prehistory.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Aprehistory%7C0/af2c90062d1a379f/LOGPROBS.parquet",
+      "37caec4561603505929f13119c0df8011af2973cf6d46be8fd723193a9ceecb5"
+    ],
+    "random-sft/professional_accounting.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Aprofessional_accounting%7C0/eb8f48b63ba076ff/LOGPROBS.parquet",
+      "5f0643fe506fa77d969d213bcf648cb3c4ce1200fc7fb2cabfc81d76b56d7d0f"
+    ],
+    "random-sft/professional_law.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Aprofessional_law%7C0/395e6184e035bde6/LOGPROBS.parquet",
+      "883c3c9c24b04b9cd0cd77c80a0dd46ed1a6ab9f71b0d56dec273512f1576ecc"
+    ],
+    "random-sft/professional_medicine.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Aprofessional_medicine%7C0/bf3c5b9ed176a902/LOGPROBS.parquet",
+      "14c0398c9ce86379f909f5f4d6660773f6e4fd3dd2d9feb65378347d2a2684a9"
+    ],
+    "random-sft/professional_psychology.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Aprofessional_psychology%7C0/fc2423754469db4d/LOGPROBS.parquet",
+      "e5691450ce2ca791405f1d0c09e8ac2d9d0726697bd0024e1037f9045d8a8af2"
+    ],
+    "random-sft/public_relations.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Apublic_relations%7C0/f31947e9fca6382d/LOGPROBS.parquet",
+      "70c6289ce338108c26f00d9da986cbb2cf0b4a3f77c889b86b7bf2b4b6ea512a"
+    ],
+    "random-sft/security_studies.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Asecurity_studies%7C0/9894730ef42becb9/LOGPROBS.parquet",
+      "9d8fdd0b85122f422a929b8f9cb2db5cd290f59c6d99409c9e631e5240c35856"
+    ],
+    "random-sft/sociology.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Asociology%7C0/3b2aaaf9ef4cfc76/LOGPROBS.parquet",
+      "e86a94a86991ef2165241e6658361ab348a949c45a9c7651adf2c99e317a8d0a"
+    ],
+    "random-sft/us_foreign_policy.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Aus_foreign_policy%7C0/f22307e359c61b53/LOGPROBS.parquet",
+      "7e566eabab02597ce2798f9609a410870f25e6b54682818191652d8b359c52c5"
+    ],
+    "random-sft/virology.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Avirology%7C0/ad1ae0f5706e1192/LOGPROBS.parquet",
+      "f39ed8c0bee2c3a770ff70dff00c18dd8163f2351f03d694dd25f0caa41fffef"
+    ],
+    "random-sft/world_religions.parquet": [
+      "https://huggingface.co/apoorva2311/TML-SFT-MODEL/resolve/b548e051eabce37275c39a012bc80d6e1bca028f/checkpoint-100/c3a43bceab6ab1ef/lighteval%7Cmmlu_redux_2%3Aworld_religions%7C0/b4d3eaf8d7676521/LOGPROBS.parquet",
+      "6ecece6dab344294e2542513f999771612946fde2ce996b8f581a42065f5a69e"
+    ]
+  }
+}

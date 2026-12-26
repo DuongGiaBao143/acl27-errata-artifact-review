@@ -1,0 +1,60 @@
+\section{Exploratory Evaluation of V4}
+\label{app:v4-replay}
+
+The main results use the original linter (V1), including the stale answers on TruthfulQA item~9 (Appendix~\ref{app:details}). That failure informed a later version (V4), which can update a question and its answers together. We froze V4 and its multiple-choice adapter before selecting the datasets below. We found no prior use of these datasets in the development records we inspected. We examined the input differences before fixing the comparisons, then ran both versions without further tuning.
+
+\paragraph{What counts as a repair?}
+Each method received the same original and revised questions and answers. We shuffled rows and records (seed 20261214) and matched by text without IDs. A complete repair reproduces all target fields. Abstentions remain in the denominator. This tests how a supplied change propagates. It cannot establish whether the proposed answer is true.
+
+\paragraph{Publisher updates.}
+V1's question handler writes only the question. A lookup baseline copies the full payload when the normalised source question uniquely identifies both a record and a row. It matched V4 throughout Table~\ref{tab:v4-publisher}.
+
+\par\medskip\noindent\begin{minipage}{\columnwidth}
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Update & $n$ & V1 & Lookup & V4 \\
+\midrule
+AA-LCR keys & 16 & 0 & 16 & 16 \\
+Same keys, older copy & 16 & 0 & 15 & 15 \\
+Cumulative changes & 20 & 4 & 20 & 20 \\
+LiveBench Math & 10 & 10 & 10 & 10 \\
+\bottomrule
+\end{tabular*}
+\captionof{table}{Complete edits among $n$ requested changes. The first three rows overlap. Each comparison uses releases from the same publisher.}
+\label{tab:v4-publisher}
+\end{minipage}\par\medskip
+
+\href{https://huggingface.co/datasets/ArtificialAnalysis/AA-LCR/commits/main}{AA-LCR} corrected 16 answers among 100 items (\texttt{bdae010} to \texttt{9a77ef5}). An earlier copy (\texttt{65b2b10}) contained a misencoded apostrophe in item~21. V4 and lookup missed that item when given only the 16 key changes. Comparing the earliest and latest releases directly yielded four wording changes, 15 answer changes and one change to both fields. On that last item, V1 again left a stale answer. V4 and lookup repaired both fields.
+
+On \href{https://huggingface.co/datasets/LiveBench/math}{LiveBench Math} (\texttt{e03b5af} to \texttt{bb66571}), ten of 232 shared IDs changed wording while retaining the answer. All three methods reproduced these updates. V4 left every unrelated row unchanged in each publisher comparison.
+
+\paragraph{Injected multiple-choice errors.}
+We used the full validation splits of \href{https://huggingface.co/datasets/tau/commonsense_qa}{CommonsenseQA} (CQA, \texttt{94630fe}) and \href{https://huggingface.co/datasets/allenai/qasc}{QASC} (\texttt{a34ba20}). We shifted the key one position cyclically or replaced the gold text with a unique marker. Success required restoring the question, every option in order and the original key. In a mixed test, every third row needed rekeying. We protected the others by inserting an unknown local answer or duplicating the destination option.
+
+\par\medskip\noindent\begin{minipage}{\columnwidth}
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Test & Complete/$n$ & Blocked & Wrong \\
+\midrule
+CQA rekey & 1,197/1,221 & 24 & 0 \\
+CQA replace & 1,197/1,221 & 18 & 6 \\
+CQA mixed & 400/407 & 7 & 0 \\
+QASC rekey & 865/926 & 61 & 0 \\
+QASC replace & 865/926 & 61 & 0 \\
+QASC mixed & 287/309 & 22 & 0 \\
+\bottomrule
+\end{tabular*}
+\captionof{table}{V4 on injected errors. The denominator excludes protected rows. A guarded baseline matched V4 in all four rekey and mixed tests.}
+\label{tab:v4-injected}
+\end{minipage}\par\medskip
+
+The guarded baseline requires a unique question, the expected old answer and distinct options. It moves the key to an existing option and cannot replace missing text. Both V4 and this baseline left all 814 CQA and 617 QASC protected rows unchanged. V1 and lookup completed zero multiple-choice repairs. V1 left the options and key untouched. Lookup copied the empty distractor list from the free-response record, changing 814 protected CQA rows and 578 protected QASC rows in the mixed tests.
+
+V4 blocked 24 CQA rekeys with duplicate options. In six of those rows, replacing the gold text left another copy of the intended answer. V4 moved the key there and left the injected marker in place. On QASC, 61 rows shared 29 question texts after normalisation. V4 blocked all 61 in each full test. A second pass changed no rows, leaving all six faulty repairs in place.
+
+\paragraph{When IDs are reused.}
+Across two \href{https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public}{AA-Omniscience} releases (\texttt{4589eb7} and \texttt{e4883ed}), 48 of 513 identical questions moved to different IDs. All 513 retained their answers. Joining by ID alone produced 135 unverified replacements among 600 rows. Given these deliberately unsafe proposals, V4 applied 69 and blocked 66. V1 and lookup applied all 135. These counts measure exposure to faulty links. They provide no estimate of correction precision.
+
+The replay shows that V4 can repair coupled fields, with no observed advantage over the applicable simple baselines. The reviewer package contains V1. The exploratory V4 code and replay are outside that package.

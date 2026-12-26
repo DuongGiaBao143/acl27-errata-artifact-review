@@ -1,0 +1,345 @@
+{
+ "verification": {
+  "configs": 23,
+  "flagged_kept": 1,
+  "flagged_removed": 372,
+  "ok_kept": 198,
+  "ok_removed": 5132,
+  "ok_retention": 0.03714821763602252,
+  "expected_kept_all373": 13.856285178236398,
+  "expected_kept_wrongkey100": 3.714821763602252,
+  "wrongkey_kept_any_config": 0,
+  "tests_74_family": {
+   "overall": {
+    "OR": 14.352299298519096,
+    "p_holm_joint": 0.0019012923504483112
+   },
+   "difficulty": {
+    "OR": 13.117280698939474,
+    "p_holm_joint": 0.08035077038075197
+   },
+   "subject": {
+    "OR": 15.08132495716733,
+    "p_holm_joint": 0.013790924408240446
+   },
+   "subject_x_difficulty": {
+    "OR": 16.118421302775296,
+    "p_holm_joint": 0.04201963363394556
+   }
+  },
+  "n_tests_joint_family": 74,
+  "context_OR_MH_diffcorr": {
+   "OR": 13.710470035640263,
+   "p_unadjusted": 0.0008012307585255114
+  }
+ },
+ "overlap": {
+  "rows": [
+   {
+    "scope": "a",
+    "row": "Shared uid: flagged by 1.0 and 2.0",
+    "n": 274,
+    "flagged_in_paper": 274,
+    "retained": 1,
+    "removed": 273,
+    "expected_retained": 10.178611632270169,
+    "wrongkey_n": 77,
+    "wrongkey_retained": 0,
+    "wrongkey_removed": 77
+   },
+   {
+    "scope": "a",
+    "row": "Shared uid: flagged only by 1.0 (withdrawn in 2.0)",
+    "n": 4,
+    "flagged_in_paper": 0,
+    "retained": 0,
+    "removed": 4,
+    "expected_retained": 0.14859287054409007,
+    "wrongkey_n": 0,
+    "wrongkey_retained": 0,
+    "wrongkey_removed": 0
+   },
+   {
+    "scope": "a",
+    "row": "Shared uid: flagged only by 2.0",
+    "n": 0,
+    "flagged_in_paper": 0,
+    "retained": 0,
+    "removed": 0,
+    "expected_retained": 0.0,
+    "wrongkey_n": 0,
+    "wrongkey_retained": 0,
+    "wrongkey_removed": 0
+   },
+   {
+    "scope": "a",
+    "row": "Shared uid: ok in both",
+    "n": 2702,
+    "flagged_in_paper": 0,
+    "retained": 99,
+    "removed": 2603,
+    "expected_retained": 100.37448405253284,
+    "wrongkey_n": 0,
+    "wrongkey_retained": 0,
+    "wrongkey_removed": 0
+   },
+   {
+    "scope": "b",
+    "row": "Redux-1.0 subject, no joined 1.0 row: flagged by 2.0",
+    "n": 1,
+    "flagged_in_paper": 1,
+    "retained": 0,
+    "removed": 1,
+    "expected_retained": 0.03714821763602252,
+    "wrongkey_n": 0,
+    "wrongkey_retained": 0,
+    "wrongkey_removed": 0
+   },
+   {
+    "scope": "b",
+    "row": "Redux-1.0 subject, no joined 1.0 row: ok in 2.0",
+    "n": 19,
+    "flagged_in_paper": 0,
+    "retained": 0,
+    "removed": 19,
+    "expected_retained": 0.7058161350844279,
+    "wrongkey_n": 0,
+    "wrongkey_retained": 0,
+    "wrongkey_removed": 0
+   },
+   {
+    "scope": "c",
+    "row": "Redux-2.0-only subject: flagged",
+    "n": 95,
+    "flagged_in_paper": 95,
+    "retained": 0,
+    "removed": 95,
+    "expected_retained": 3.529080675422139,
+    "wrongkey_n": 23,
+    "wrongkey_retained": 0,
+    "wrongkey_removed": 23
+   },
+   {
+    "scope": "c",
+    "row": "Redux-2.0-only subject: ok",
+    "n": 2605,
+    "flagged_in_paper": 0,
+    "retained": 99,
+    "removed": 2506,
+    "expected_retained": 96.77110694183865,
+    "wrongkey_n": 0,
+    "wrongkey_retained": 0,
+    "wrongkey_removed": 0
+   },
+   {
+    "scope": "d",
+    "row": "Platinum reject (outside Redux)",
+    "n": 3,
+    "flagged_in_paper": 3,
+    "retained": 0,
+    "removed": 3,
+    "expected_retained": 0.11144465290806754,
+    "wrongkey_n": 0,
+    "wrongkey_retained": 0,
+    "wrongkey_removed": 0
+   }
+  ],
+  "redux1_subjects": [
+   "anatomy",
+   "astronomy",
+   "business_ethics",
+   "clinical_knowledge",
+   "college_chemistry",
+   "college_computer_science",
+   "college_mathematics",
+   "college_medicine",
+   "college_physics",
+   "conceptual_physics",
+   "econometrics",
+   "electrical_engineering",
+   "formal_logic",
+   "global_facts",
+   "high_school_chemistry",
+   "high_school_geography",
+   "high_school_macroeconomics",
+   "high_school_mathematics",
+   "high_school_physics",
+   "high_school_statistics",
+   "high_school_us_history",
+   "human_aging",
+   "logical_fallacies",
+   "machine_learning",
+   "miscellaneous",
+   "philosophy",
+   "professional_accounting",
+   "professional_law",
+   "public_relations",
+   "virology"
+  ],
+  "n_redux1_subjects": 30,
+  "n_redux2_subjects": 57,
+  "redux1_rows_raw": 3000,
+  "redux1_rows_joined": 2980,
+  "redux1_residual_rows": 20,
+  "shared_vs_redux2_only_flags": {
+   "table_retained_removed": [
+    [
+     1,
+     273
+    ],
+    [
+     0,
+     95
+    ]
+   ],
+   "fisher_p_two_sided": 1.0
+  },
+  "ok_retention_in_redux1_subjects": 0.0363302752293578,
+  "ok_retention_in_redux2_only_subjects": 0.03800383877159309
+ },
+ "metadata": {
+  "lite_en_rows": 400,
+  "lite_en_all_annotated": true,
+  "lite_en_labels": {
+   "CS": 200,
+   "CA": 200
+  },
+  "lite_en_subjects": 43,
+  "global_mmlu_en_rows": 14042,
+  "global_mmlu_en_annotated": 2850,
+  "min_lite_items_in_represented_subject": 2,
+  "max_lite_items_in_represented_subject": 42,
+  "global_mmlu_en_labels": {
+   "-": 11192,
+   "CA": 2058,
+   "CS": 792
+  },
+  "global_mmlu_question_matches_canonical": 1.0,
+  "lite_en_membership_vs_majority_status_agreement": 1.0,
+  "audited_annotated": 1713,
+  "flagged_annotated": 107,
+  "flag_vs_annotated": {
+   "table": [
+    [
+     107,
+     266
+    ],
+    [
+     1606,
+     3724
+    ]
+   ],
+   "OR": 0.9327521793275217,
+   "p_two_sided": 0.5990963772504999
+  },
+  "within_pool_flag_vs_in_lite": {
+   "table": [
+    [
+     1,
+     106
+    ],
+    [
+     198,
+     1408
+    ]
+   ],
+   "OR": 0.06708595387840671,
+   "p_two_sided": 3.1477772219973124e-05
+  },
+  "within_pool_expected_flagged_in_lite": 13.191780821917808,
+  "within_pool_by_label": {
+   "CA": {
+    "table": [
+     [
+      0,
+      85
+     ],
+     [
+      96,
+      1134
+     ]
+    ],
+    "OR": 0.0,
+    "p_two_sided": 0.0020324461381475796,
+    "n": 1315,
+    "flagged": 85
+   },
+   "CS": {
+    "table": [
+     [
+      1,
+      21
+     ],
+     [
+      102,
+      274
+     ]
+    ],
+    "OR": 0.12791783380018673,
+    "p_two_sided": 0.021200538546439242,
+    "n": 398,
+    "flagged": 22
+   }
+  },
+  "flagged_in_subjects_absent_from_lite": 63,
+  "ok_in_subjects_absent_from_lite": 1337,
+  "flag_vs_lite_subject": {
+   "table": [
+    [
+     310,
+     63
+    ],
+    [
+     3993,
+     1337
+    ]
+   ],
+   "OR": 1.6476055319030525,
+   "p_two_sided": 0.0002940180780352403
+  },
+  "within_pool_flag_vs_time_sensitive": {
+   "table": [
+    [
+     2,
+     105
+    ],
+    [
+     3,
+     1603
+    ]
+   ],
+   "OR": 10.177777777777777,
+   "p_two_sided": 0.034141112955444516
+  },
+  "within_pool_flag_vs_knowledge_none": {
+   "table": [
+    [
+     85,
+     22
+    ],
+    [
+     1230,
+     376
+    ]
+   ],
+   "OR": 1.181079083518108,
+   "p_two_sided": 0.5556128621043124
+  },
+  "within_pool_label_CS_vs_flag": {
+   "table": [
+    [
+     22,
+     376
+    ],
+    [
+     85,
+     1230
+    ]
+   ],
+   "OR": 0.8466833541927409,
+   "p_two_sided": 0.5556128621043124
+  },
+  "lite_card_mentions_redux": false,
+  "global_mmlu_card_mentions_redux": false
+ }
+}

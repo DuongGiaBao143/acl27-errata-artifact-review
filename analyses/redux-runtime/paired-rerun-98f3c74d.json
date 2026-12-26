@@ -1,0 +1,9 @@
+{
+  "items": 5700,
+  "lighteval_correct": 1298,
+  "evalscope_correct": 1311.0,
+  "checked_relabel_items": 100,
+  "lighteval_correct_on_changes": 26,
+  "evalscope_correct_on_changes": 30,
+  "evalscope_option_rewrites": 21
+}

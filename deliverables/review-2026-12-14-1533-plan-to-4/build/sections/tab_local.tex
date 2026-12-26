@@ -1,0 +1,31 @@
+\begin{table*}[t]
+\centering\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrllrr@{}}
+\toprule
+ & & \multicolumn{4}{c}{English, subject heading} \\
+\cmidrule(l){3-6}
+Model & Orig & $\Delta$Relabel [95\% CI] & $\Delta$Clean [95\% CI] & fixed:orig & $p_{\text{Holm}}$ \\
+\midrule
+Qwen2.5-0.5B-Instruct & 46.9 & +0.37 {\scriptsize[0.00, 0.88]} & +0.95 {\scriptsize[0.40, 1.65]} & 35:14 & 0.005 \\
+Qwen2.5-0.5B & 49.2 & +0.32 {\scriptsize[0.02, 0.72]} & +0.88 {\scriptsize[0.31, 1.59]} & 32:14 & 0.005 \\
+SmolLM2-1.7B-Instruct & 49.8 & +0.46 {\scriptsize[0.07, 1.05]} & +0.84 {\scriptsize[0.34, 1.49]} & 36:10 & $<$0.001 \\
+Qwen2.5-1.5B & 61.9 & +0.53 {\scriptsize[0.09, 1.17]} & +1.46 {\scriptsize[0.79, 2.35]} & 41:11 & $<$0.001 \\
+Qwen2.5-1.5B-Instruct & 62.0 & +0.60 {\scriptsize[0.18, 1.21]} & +1.52 {\scriptsize[0.88, 2.38]} & 42:8 & $<$0.001 \\
+Qwen2.5-3B-Instruct & 67.0 & +0.68 {\scriptsize[0.28, 1.23]} & +1.65 {\scriptsize[1.04, 2.46]} & 44:5 & $<$0.001 \\
+Qwen2.5-7B-Instruct & 73.4 & +0.74 {\scriptsize[0.25, 1.47]} & +1.96 {\scriptsize[1.16, 3.05]} & 50:8 & $<$0.001 \\
+\midrule
+ & & \multicolumn{4}{c}{$\Delta$Clean [95\% CI] in other settings} \\
+\cmidrule(l){3-6}
+Model & & English & MMMLU zh & \multicolumn{2}{l}{MMMLU fr} \\
+\midrule
+Qwen2.5-0.5B-Instruct & & +0.70 {\scriptsize[0.34, 1.15]} & +0.55 {\scriptsize[0.08, 1.17]} & \multicolumn{2}{l}{+0.59 {\scriptsize[0.09, 1.21]}} \\
+SmolLM2-1.7B-Instruct & & +0.84 {\scriptsize[0.37, 1.49]} & +0.39 {\scriptsize[$-$0.07, 0.92]} & \multicolumn{2}{l}{+0.56 {\scriptsize[0.05, 1.26]}} \\
+Qwen2.5-1.5B-Instruct & & +1.51 {\scriptsize[0.90, 2.27]} & +1.16 {\scriptsize[0.55, 2.00]} & \multicolumn{2}{l}{+1.01 {\scriptsize[0.46, 1.67]}} \\
+Qwen2.5-3B-Instruct & & +1.62 {\scriptsize[1.02, 2.43]} & +1.56 {\scriptsize[0.87, 2.52]} & \multicolumn{2}{l}{+1.25 {\scriptsize[0.75, 1.92]}} \\
+Qwen2.5-7B-Instruct & & +1.87 {\scriptsize[1.04, 2.98]} & +1.80 {\scriptsize[0.98, 2.86]} & \multicolumn{2}{l}{+1.39 {\scriptsize[0.76, 2.19]}} \\
+\bottomrule
+\end{tabular}
+\caption{Primary policy (\AdjCons{} agreed relabels). English covers 5,703 items, French 5,703 and Chinese 5,702. Orig: published-key accuracy (\%); $\Delta$: paired change (points), with 95\% subject-cluster CIs. fixed:orig: corrected/published-key choices on the \AdjCons{} relabel items; $p$: Holm-adjusted Monte Carlo test conditional on letter rates. The lower block uses the letter instruction in English and the subject heading for both MMMLU languages. GPU assignments: Appendix~\ref{app:details}.}
+\label{tab:local}
+\end{table*}

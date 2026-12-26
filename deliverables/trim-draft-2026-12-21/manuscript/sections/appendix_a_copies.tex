@@ -1,0 +1,137 @@
+\section{The Copy Census}
+\label{app:copies}
+
+\subsection{Search and post-update examples}
+\label{app:copy-search}
+
+In November 2026 we searched the Hugging Face Hub by family name, taking the top 60 results by downloads per family and 200 for MMLU, and added known derivatives. We required the evaluation split, loading without a custom script and either 300 downloads in 30 days or use by a harness task. We excluded training-only copies and reformulations. Ten translations needed further matching and four lacked usable anchors (Table~\ref{tab:candidates}). Table~\ref{tab:census-units} maps the screening decisions to the eligible inventory. HumanEvalPack and HumanEval-X each contribute a Python mirror and a programming-language translation entry. The sixth Built row is below threshold. The 45 harness-task rows are tallied separately.
+
+\begin{table}[t]
+\centering\footnotesize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lr@{}}
+\toprule
+Stage & Count \\
+\midrule
+Hub decisions marked Included & 127 \\
+\quad Remove originals and update sources & $-12$ \\
+\quad Split two entries by edge type & $+2$ \\
+Eligible Hub copy entries & 117 \\
+\quad Add 4 below-threshold Hub copies & $+4$ \\
+Hub copy rows in the inventory & 121 \\
+\quad Add harness-supplied data-file entries & $+12$ \\
+Copy and file rows in the inventory & 133 \\
+\quad Exclude below-threshold rows & $-4$ \\
+Eligible copy and file entries & 129 \\
+\quad Exclude inapplicable translations & $-4$ \\
+Applicable entries (5 Built and 120 Other) & 125 \\
+\quad Created after the reference date & 52 \\
+\qquad Built & 5 \\
+\qquad Other & 47 \\
+\bottomrule
+\end{tabular*}
+\caption{From candidate decisions to the copy census. Screening counts family--repository pairs, including six originals and six update sources. The inventory counts family, copy and edge-type entries.}
+\label{tab:census-units}
+\end{table}
+
+\paragraph{Retained questions.}
+Of the 47 Other entries, 31 preserve every inspected record. Two contain a key matching a proposal. MMLU-ProX inherits three such keys from MMLU-Pro across 29 languages. The Arabic translation retains 76 published keys, matches one proposal under automated alignment and leaves 23 links unresolved. The Russian translation has one key that differs from both the original and the proposal. A match alone cannot establish that a translator consulted Redux.
+
+\input{sections/tab_outcomes}
+
+\paragraph{Absent questions.}
+The English Redux filter is documented. A multilingual GSM8K copy inherits 110 exclusions from Platinum. Ten Other entries have at least one absence beyond those inherited. Global-MMLU-Lite lacks all 100 questions with proposed replacements. A grader using only this subset cannot score them, regardless of how the subset was selected (see the Global-MMLU-Lite paragraph below).
+
+\paragraph{Timing and scope.}
+Of the 47 Other entries, 27 concern MMLU annotations and six are GSM8K training derivatives that include a test split. Of the remaining 14 with downloadable updates, 12 have all audited files dated after the update. Five concern error corrections, all in GSM8K, with 10 proposed keys and 110 drop records per configuration. Three preserve all inspected records. A fourth omits 119 of 120 records. The fifth has four absences across 2,520 record--configuration pairs. The other seven concern stricter successors to HumanEval, MBPP and HellaSwag. None of the 12 contains a matching edit on a retained item. File dates establish when those file contents appear in Git.
+
+
+\paragraph{Sources and change types.}
+\textbf{Error fixes} revise four existing benchmarks. \textbf{MMLU}: MMLU-Redux~2.0 \citep{gema2025mmluredux} re-annotated \HpEvN{} items and flags \ErrNonOk. Of these, \ErrRelabel{} carry a parseable corrected key (\emph{wrong-key} items) and \ErrDropRedux{} have no single proposed replacement key. We treat the latter and \ErrPlatinum{} additional Platinum rejects as \ErrNonRel{} drop records, called \emph{no-key} records below. Items Redux reviewed without flagging are \emph{ok}. Redux keeps the published key in \texttt{answer} and records the fix in \texttt{correct\_answer}, which its card calls a suggestion. Table~\ref{tab:outcomes} restricts MMLU to the \ErrRelabel{} proposed keys. \textbf{GSM8K} \citep{cobbe2021gsm8k}: GSM8K-Platinum relabels \FxGsmRelabel{} and rejects \FxGsmDrop{} test items \citep{vendrow2025platinum}. \textbf{TruthfulQA}: the authors updated the dataset \emph{in place} on GitHub in January 2025 \citep{lin2022truthfulqa} (commit in Appendix Table~\ref{tab:sources}). We record its error fixes (\FxTqaDrop{} dropped questions, \FxTqaQuestion{} reworded, \FxTqaAnswers{} edited answers), not its new binary-choice format. \textbf{BBH} \citep{suzgun2023bbh}: Platinum rejects \FxBbhDrop{} \texttt{object\_counting} items.
+
+Three updates define stricter \textbf{successor benchmarks}. For these, we check whether copies carry the successor's prescribed changes. \textbf{HumanEval} and \textbf{MBPP}: EvalPlus augments the tests of all \FxHeTests{} HumanEval tasks and of \FxMbTests{} MBPP \citep{austin2021mbpp} tasks, and removes \FxMbDrop{} ill-formed MBPP tasks in MBPP+~v0.2.0 \citep{liu2023evalplus} (\XFixMbpp{} records, \XFixMbppScope{} of them for tasks in MBPP's full test split). \textbf{HellaSwag} \citep{zellers2019hellaswag}: GoldenSwag keeps \HsKept{} of \HsTotal{} validation items after validity filters \citep{chizhov2025hellaswag}, so \FxHsDrop{} are drop records.
+
+\paragraph{Separating the outcomes.}
+Of the 129 audited copies and data files, 125 are applicable. Among 52 entries created after their family reference dates, five were built from the updates. Of the other 47, 31 preserve every inspected record, and only five verifiably postdate a downloadable error correction, all in GSM8K. We examined the 52 applicable copies created after the family reference dates (Table~\ref{tab:outcomes}). For MMLU we inspect the 100 proposed replacements, and elsewhere the specified edits, test changes and drop records in scope. For each record and configuration we distinguish the original state, a matching edit, another edit, an explicit correction filter, an absence inherited from the immediate parent, any remaining confirmed absence, a failed link and an undetermined edit. A drop record still present counts as original under this comparison. An entry can show several outcomes. We count matches by distinct source ID within an entry. MMLU-ProX contributes 87 matches but only three IDs. All three keys already match in the linked MMLU-Pro parent. The Arabic translation matches one proposed key after an embedding-based link and a swap of options A and B. Excluding this link leaves only the three parent matches. MMLU-ProX-Lite inherits one absent ID across 29 configurations. Eight Other entries have unresolved links. A ninth has 120 unassessed TruthfulQA edits across 40 configurations. We retain these in the inventory.
+
+\paragraph{Source evidence.}
+At the audited revisions we screened Hub cards, source files and commit messages for update names and correction terms, then inspected hits in context. Among 47 Other entries we retrieved 45 cards, seven scripts and 1,627 commit records. We found no explicit filter tied to the relevant correction in this screen. In Built, the filtered English Redux card describes removing 370 flagged items, consistent with the complete ordered projection. The multilingual GSM8K card identifies Platinum as its source. The ledgers separate source coverage and outcomes.
+
+\paragraph{Copies and tasks.}
+Table~\ref{tab:xfam-copies} lists 34 default and 11 correction-specific task entries. A single row covers lm-eval TruthfulQA MC1/MC2 and another covers BBH/leaderboard BBH. Table~\ref{tab:harness} truncates per-configuration means to integers. For Okapi the 10,693 live pairs in Table~\ref{tab:allcopies} across 31 configurations give a mean of 344.94 out of 373, displayed as 344. Table~\ref{tab:harness} also maps translations and Pro variants outside the census. For OpenCompass MBPP+, the file lacks 21 of 399 applicable records. The task specifies a Plus evaluator for the remaining 378 problems. We did not execute all 378 tests.
+
+\paragraph{Reference dates and units.}
+The stored \emph{Post} flag compares Hub repository creation with family reference dates: MMLU, 2024-08-17; GSM8K, 2025-03-06; HumanEval, 2023-05-02; MBPP, 2023-11-24; HellaSwag, 2025-04-10; TruthfulQA, 2025-01-15; BBH, 2025-02-05. These dates are coarse release markers, not the first availability of every record in the current correction set. In particular, later additions and revised releases can postdate the reference. Files without a Hub creation date remain outside the post-release population, which does not establish that they predate the correction. The analysis measures snapshot status, not time to adoption or maintainer intent.
+
+\paragraph{Changes to the audited data files.}
+We traced the Git history of the files used by each audited configuration and split through the revision used in the census. After both the family's reference date and the first publication of the data, we found changes in \HistoryPostChanged{} of \HistoryPostN{} copies created after the reference date and \HistoryOlderChanged{} of \HistoryOlderN{} older copies whose repositories remained active. Changes included repackaging and adding test data for new languages.
+Copies of the same family share a reference date, so the interval from that date to our snapshot does not measure a maintainer response time. The \HistoryPostN{} newer repositories had existed for a median of \HistoryCreationMedian{} days at the snapshot (range \HistoryCreationMin--\HistoryCreationMax). We could classify all \HistoryAllN{} copies at the file level, although the first upload date is unknown for \HistoryUnknown. For tasksource/mmlu, we could trace the switch from an external archive to Parquet files, but lacked a historical checksum for comparing their contents.
+Using the HumanEval+ v0.1.10 release date (1 May 2024) in place of the census reference date (2 May 2023) moved InstructHumanEval out of the sample. The count of copies with data changes fell from \HeOldChanged/\HeOldN{} to \HeNewChanged/\HeNewN{} for HumanEval and from \HistoryAllChanged/\HistoryAllN{} to \HistoryAltChanged/\HistoryAltN{} overall.
+
+\paragraph{Timing of downloadable corrections.}
+For the \XPostDlN{} copies with a downloadable update, we compared the release of the audited version with the Git dates of the 97 files used in the census. We traced each file back through first parents to the commit introducing its current contents at that path. We used the GSM8K-Platinum and GoldenSwag uploads, the revised TruthfulQA CSV, and the releases of HumanEval+ v0.1.10 and MBPP+ v0.2.0 (17 April 2024 for the latter). All audited files in 12 copies postdated the respective release by 10 to 691 days. Of seven successor comparisons, four preserve every record and three have absences. We joined the timing and outcome ledgers by family and copy. The two entries outside the 12 are InstructHumanEval, whose files predate the specified release by 329 days, and TruthfulQA, whose inherited Git history leaves its local upload date unknown. Git dates cannot establish when maintainers saw a correction. The accompanying ledgers give release identifiers and date differences.
+
+\paragraph{Global-MMLU-Lite and Redux.}\label{app:lite}
+All 100 questions with proposed replacements are absent across the 23 configurations. The authors describe sampling by subject and cultural sensitivity \citep[Appendix~C]{singh2025globalmmlu}. Of these 100 questions, 66 fall outside the English annotated pool and seven more belong to groups with no draws. We record the absences in Table~\ref{tab:outcomes}. The selected rows alone cannot establish why particular questions were omitted.
+
+\paragraph{Selection.} We queried the Hugging Face Hub API for datasets matching ``mmlu'' sorted by downloads (top 200, 2026-11-10). We kept a dataset if (i) it is a copy, subset, translation or derivative of the MMLU \emph{test} split (not native-language MMLU-style benchmarks such as CMMLU or ArabicMMLU, and not prediction dumps), (ii) it has $\geq$300 downloads or is referenced by a harness task, and (iii) its files can be read without executing a repository loading script. We added the data files that harness code fetches directly: the Berkeley tarball (HELM), OpenCompass's \texttt{mmlu.zip}, and simple-evals' CSVs (English, zh, fr, sw). All Hub snapshots are pinned by commit hash in \texttt{data/manifest.json}. Harness repositories were read at lm-evaluation-harness \texttt{d6de816}, lighteval \texttt{b97a653}, OpenCompass \texttt{75175f3}, simple-evals \texttt{652c89d} and HELM \texttt{63754d0}, and EvalScope \texttt{fb61a8d} (for the other families, its adapters were read at the same commit).
+
+\paragraph{End-to-end grading check.} We ran both pinned Redux tasks on CPU with a predictor that always chose A. Lighteval marked \RuntimeLightHits{} of \HpEvN{} answers correct and EvalScope marked \RuntimeScopeHits{} of \HpEvN{} correct. Lighteval loaded \texttt{edinburgh-dawg/mmlu-redux-2.0}. EvalScope requested \texttt{AI-ModelScope/mmlu-redux-2.0}. After a network timeout, the complete run used cached splits and a local snapshot fetched from ModelScope. All \RuntimeSubjects{} subject files matched their Hugging Face counterparts by SHA-256. A separate run loaded and graded all \RuntimeMacroN{} high-school macroeconomics items directly from ModelScope.
+
+\paragraph{Four-choice verification.} In a post hoc check, we exercised the pinned scoring functions directly. For each item, we gave lighteval a response containing one letter and likelihoods with that choice ranked first. Its likelihood accuracy and pass@1 agreed on all four choices. In EvalScope we sent each letter in the answer format through the prediction filter and scoring function. We matched subject and split index, then checked the source question, ordered options and published key. We reconstructed the expected decisions separately from the source fields. We also compared the observed accepted sets with the targets logged in the end-to-end runs. Both comparisons agreed on every item. For English lm-eval, we loaded the cached Arrow splits through the pinned task configuration. We verified the multiplicity of identical records, passed all four letters through the configured filters and scored each by exact match. No excluded item entered the scorer. These probes test how the tasks score controlled responses. They do not test which responses a model generates.
+
+\paragraph{Multiple answers.} Of 30 items accepting several choices, 22 accept two, three accept three and five accept all four. For one of the five, the annotation lists all four indices. Four professional law annotations instead discuss interpretation without listing indices. EvalScope accepts every choice in these cases. The four account for 149 of the 621 additional credits across archived predictions. Thus some increases reflect the handling of unparseable annotations.
+
+\paragraph{Annotation retention versus application.} Four of the six Redux-built artefacts retain or use its annotations: the ok-only filter, the generative copy, the Spanish copy and EvalScope. The Spanish copy preserves \texttt{error\_type} and \texttt{correct\_answer}, but its harness grades \texttt{answer}; retaining annotations does not establish that they affect scores.
+
+\paragraph{What reached the grader.} Lighteval used \texttt{answer} for all \HpEvN{} items. On the \ErrRelabel{} proposed key changes, always choosing A scored \RuntimePubA/\ErrRelabel{} under the published keys and \RuntimeFixedA/\ErrRelabel{} under EvalScope's targets. An earlier replay on raw Arrow records applied \ArrowApplied{} changes. The \ArrowMissed{} replacements encoded as numeric zero (option A) failed the adapter's truth test. The runtime loader supplied the string \texttt{"0"} in all \ArrowMissed{} cases. Likewise, macroeconomics row 25 (zero-based) reached the adapter as \texttt{"3"} and was graded against D; the raw integer raised an exception in replay. EvalScope accepted multiple options on \EvMulti{} items and changed option text on \EvRewrite. Of \ErrNonOk{} Redux-flagged items, \EvPubOnly{} retained only the published target and the original choices (Table~\ref{tab:harness}). The three Platinum rejects fall outside Redux. Across the \NOLBModels{} archived models, changing only the keys on the \ErrRelabel{} relabelled items shifted accuracy on those items by a mean of \RuntimeKeyMean{} points (range $\RuntimeKeyMin$ to $\RuntimeKeyMax$). These items were selected for key changes. After text normalisation, \ErrMatchedFuzzy{} Redux items differ from the canonical prompts used to collect predictions.
+
+\begin{tcolorbox}[colback=answerblue,colframe=answerborder,boxrule=0.4pt,arc=2mm,left=5pt,right=5pt,top=5pt,bottom=5pt,boxsep=0pt]
+\small\raggedright
+\textbf{One correction from source to score.}\phantomsection\label{app:item-trace}
+In elementary mathematics, Redux~2.0 row~78 and \texttt{lighteval/mmlu} test row~342 match the same MMLU item exactly, including option order (indices start at zero). Redux pairs \texttt{answer} A with \texttt{correct\_answer} B, whereas lighteval's MMLU adapter reads its gold index from the mirror's \texttt{answer} field.
+
+\smallskip
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccc@{}}
+\toprule
+Mirror & \texttt{answer} & Yi-1.5-34B & Score \\
+\midrule
+Before patch & A (4) & B (6) & 0 \\
+After patch & B (6) & B (6) & 1 \\
+\bottomrule
+\end{tabular*}
+
+\smallskip
+The candidate edit changes only the key on this row (record \texttt{EP-MMLU-00097}). We took Yi-1.5-34B's highest-likelihood choice from the five-shot \texttt{lm-eval} results archived by Open LLM Leaderboard~v1. We scored that choice in Python against each value of \texttt{answer}. This example reuses a saved choice. The separate four-choice probe verifies the grader response to B. We selected this example to illustrate a score change.
+\end{tcolorbox}
+
+\paragraph{Lineage per copy.} Table~\ref{tab:allcopies} lists every copy with the lineage evidence used. \emph{documented}: an id field naming the source item, accepted only after the key-agreement audit. \emph{row-position}: validated positional correspondence (MMMLU, MMLU-SR). \emph{cascade}: content matching. \emph{transitive}: MMLU-ProX$\rightarrow$MMLU-Pro via \texttt{question\_id\_src}, composed with the MMLU-Pro$\rightarrow$MMLU cascade. Copies that ship the English source next to the translation (Italian, Greek, German community translations) are linked on the English side. Translations without usable ids are linked by the full cascade at the frozen $\tau$ (Table~\ref{tab:allcopies}), and those we could not link are listed in Limitations.
+
+\input{sections/tab_harness}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/lineage_graph.pdf}
+\caption{The Redux branch distinguishes retaining a published key, replacing it and filtering a question.}
+\label{fig:graph}
+\end{figure}
+We traced MMLU key changes across \NCopies{} repositories and files covering \NConfigs{} configurations. Figure~\ref{fig:graph} counts eight documented translation edges directly from MMLU. Table~\ref{tab:copies} instead groups all translation copies, including those outside this direct lineage. The figure follows Redux's wrong-key fixes along the frame's documented edges, from the original through its mirrors, translations and derivations. Across \LossFidEdges{} documented edges, \LossFid\% of \LossFidN{} shared item--edge pairs retain the parent's key state. This comparison aggregates by edge. In the only case with replacement keys already in the parent, all MMLU-ProX languages retain the three matching MMLU-Pro keys.
+
+\paragraph{Flagged items per copy.} Table~\ref{tab:allcopies} gives counts for each copy. Table~\ref{tab:copies} groups flagged item--configuration pairs by kind of copy. Its \NRelPairs{} present wrong-key pairs count each configuration separately. All four matches among translations occur in the undocumented group (Undoc.$^\dagger$), linked by embeddings. Only the MBZUAI Arabic match falls among the 47 dated Other entries. \emph{\% live} counts the share carrying the published key or another key that differs from the proposal. \emph{fwd} counts pairs with the proposed key. \emph{\% kept} is the share of no-key pairs with the published key, and \emph{\% rm.} is the share of resolved flagged or ok items removed among those present in the parent. Figure~\ref{fig:prop} uses the same descriptive groups. Global-MMLU-Lite appears with translations here and as a subset in Table~\ref{tab:xfam-copies}.
+
+\paragraph{Cross-family census and the candidate log.} For GSM8K, HumanEval, MBPP, HellaSwag, TruthfulQA and BBH we applied the eligibility criteria in Appendix~\ref{app:copy-search} to the top 60 Hub results for each family's name (2026-11-19, snapshots pinned in \texttt{data/xfam/manifest.json}). We added the data files that OpenCompass, HELM and simple-evals download (checked against the md5 sums in OpenCompass's dataset registry), and linked every harness task to the data it loads, with the configuration line as evidence (\texttt{code/xfam\_census.py}).
+
+For MMLU we applied the same rule to a re-run of the top-200 query. Eligible repositories outside the lineage frame above are linked by exact text (English) or by row position within subject, accepted only where the copy's key agrees with MMLU's on at least 95\% of unflagged rows (\texttt{code/mmlu\_supplement.py}). Once a configuration passes this check, flagged rows remain linked irrespective of their keys. In the lineage frame, documented-id links likewise retain key mismatches for status classification; known Chinese and Korean reorderings are re-linked by content. One unrepaired Spanish EU-MMLU subject is excluded after the anchor audit. The supplementary repositories enter the census of \S\ref{sec:res-x} but not the documented-edge analysis in this appendix.
+
+We added known derivatives that the name search missed, including tinyBenchmarks subsets, MGSM \citep{shi2023mgsm}, MultiPL-E and InstructHumanEval. The census also covers MMLU-SR \citep{wang2024mmlusr}, HumanEvalPack \citep{muennighoff2024octopack}, HumanEval-X \citep{zheng2023codegeex}, EU20's mmlux \citep{thellmann2024eu20} and MMMLU \citep{openai2024mmmlu}. Every candidate with $\geq$300 downloads, and every census copy, has a decision and a reason in \texttt{results/xfam\_candidates.csv} (Table~\ref{tab:candidates}). A configuration of the original repository (e.g.\ GSM8K's \texttt{socratic}) is part of the original, and a copy whose configurations have different edge types (HumanEvalPack's Python configuration is a mirror, its other languages are programming-language translations) is split. Table~\ref{tab:xfam-copies} lists every copy and task, without naming personal copies with under 1,000 downloads. The task rows show configurations. Table~\ref{tab:redux-consumers} separately reports the three Redux tasks checked with native graders.
+
+\input{sections/tab_families}
+\input{sections/tab_candidates}
+\input{sections/tab_allcopies}
+\input{sections/tab_xfam_copies}
+
+\begin{figure*}[p]
+\centering
+\includegraphics[width=\textwidth]{figures/propagation.pdf}
+\caption{A missing link need not indicate removal. Bars show flagged item--configuration pairs, excluding known absences inherited from the parent. Pale segments include uncertain parent links. Black ticks mark the removal rate among resolved unflagged items with a confirmed parent. These are descriptive counts of the audited copies. The last group uses the embedding cascade.}
+\label{fig:prop}
+\end{figure*}

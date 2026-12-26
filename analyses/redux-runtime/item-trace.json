@@ -1,0 +1,35 @@
+{
+  "source_id": "elementary_mathematics/342",
+  "patch_id": "EP-MMLU-00097",
+  "content_hash": "7759eb001c7837509025f722714575b6",
+  "question_sha256": "80954bdc3bb2d4eaab25cc68dca6e4b8ff5248f7b99a0435d466da6d6f99e7d3",
+  "zero_based_rows": true,
+  "redux": {
+    "revision": "372ea425445d51e1ba1188c56e5e893f8138621f",
+    "row": 78,
+    "answer": "A",
+    "correct_answer": "B"
+  },
+  "mirror": {
+    "repo": "lighteval/mmlu",
+    "revision": "31d46ab06e6934bb0d95f6918668716d1db6f921",
+    "split": "test",
+    "row": 342,
+    "link": "exact",
+    "answer_before": "A",
+    "answer_after": "B"
+  },
+  "grading_field": "answer",
+  "lighteval_revision": "b97a6533bec22c4184b88526366fdf5d73d502c9",
+  "model": "01-ai/Yi-1.5-34B",
+  "archived_run": "2024-05-16T00-23-07.920103",
+  "log_likelihoods": {
+    "A": -5.406154632568359,
+    "B": -0.031154673546552658,
+    "C": -6.281154632568359,
+    "D": -5.656154632568359
+  },
+  "prediction": "B",
+  "score_before": 0,
+  "score_after": 1
+}

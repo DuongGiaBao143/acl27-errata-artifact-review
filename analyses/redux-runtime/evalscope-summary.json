@@ -1,0 +1,51 @@
+{
+  "items": 5700,
+  "graded": 5700,
+  "native_score": 0.23,
+  "all_predictions_A": true,
+  "correct": 1311.0,
+  "inventory_relabels_applied": 100,
+  "rescued_numeric_zero": [
+    [
+      "computer_security/69",
+      "0",
+      "str"
+    ],
+    [
+      "computer_security/10",
+      "0",
+      "str"
+    ],
+    [
+      "elementary_mathematics/228",
+      "0",
+      "str"
+    ],
+    [
+      "high_school_biology/292",
+      "0",
+      "str"
+    ],
+    [
+      "high_school_european_history/123",
+      "0",
+      "str"
+    ]
+  ],
+  "actual_changed_option_text": 21,
+  "multiple_targets": 30,
+  "direct_macro_graded": 100,
+  "macro25_direct": {
+    "stage": "sample",
+    "q": "9b2895cf22c2c8869e8823b7876620b0072a86be19748b7e9b7e541674e7e930",
+    "published": 3,
+    "annotation": "multiple_correct_answers",
+    "correction_type": "str",
+    "key_annotation": "3",
+    "target": [
+      "D"
+    ],
+    "rewrite": false
+  },
+  "macro25_physical_type": "int"
+}

@@ -1,0 +1,10 @@
+\begin{abstract}
+Changing the grading policy shifts MMLU-Redux accuracy by up to \HpMaxSpread{} percentage points even when model predictions stay fixed.
+We rescore archived predictions from \NOLBModels{} models using the policies of three evaluation harnesses.
+The largest gap arises because lighteval scores all \HpEvN{} questions while the English lm-eval task keeps only the \HpOkN{} unflagged ones.
+The policies also differ in which answers earn credit. For all \ErrRelabel{} proposed key changes, lighteval uses the published answer and EvalScope uses the proposed replacement. After excluding \EvRewrite{} questions whose options EvalScope rewrites, the two policies differ by up to \HpComMax{} points on the same \HpComN{} questions.
+We trace updates through \XCopiesElig{} eligible public copy entries and \XTasks{} evaluation tasks across seven benchmark families.
+None of the \XDefN{} default tasks uses the corresponding update, although four families offer a corrected alternative.
+An anonymous supplementary archive holds a linter that reports discrepancies and proposes candidate patches, text-free study tables and scripts to reconstruct patch records.
+We recommend reporting the data revision, item filter and accepted answers alongside each score.
+\end{abstract}

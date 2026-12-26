@@ -1,0 +1,13 @@
+evidence_status,edits,action,requests,census_edits,edits_in_sampled_strata,n_checked,support,changed_meaning,wrong_key,open,uninspected_row,support_low_pct,support_high_pct,max_design_se_pp,changed_meaning_pct,support_low_per_100_requests,support_high_per_100_requests,changed_meaning_per_1000_requests
+revised_forms_non_independent;provenance_unresolved,id_position_edits,all,2387,2386,2385,110,91,4,0,15,0,84.57,96.08,6.47,3.92,84.53,96.04,39.16
+revised_forms_non_independent;provenance_unresolved,id_position_edits,drop,1911,1910,1905,61,47,3,0,11,0,83.30,95.75,7.86,4.25,83.25,95.70,42.49
+revised_forms_non_independent;provenance_unresolved,id_position_edits,relabel,476,476,470,49,44,1,0,4,0,87.44,97.31,7.94,2.69,87.44,97.31,26.89
+revised_forms_non_independent;provenance_unresolved,v1_0.65_edits,all,2387,2151,2151,83,74,3,0,6,0,87.72,96.89,7.01,3.11,79.04,87.31,27.98
+revised_forms_non_independent;provenance_unresolved,v1_0.65_edits,drop,1911,1720,1720,44,39,2,0,3,0,87.65,96.86,8.52,3.14,78.89,87.18,28.26
+revised_forms_non_independent;provenance_unresolved,v1_0.65_edits,relabel,476,431,431,39,35,1,0,3,0,87.98,97.03,8.18,2.97,79.66,87.86,26.89
+revised_forms_non_independent;provenance_unresolved,consensus_auto_edits,all,2387,2151,2151,83,74,3,0,6,0,87.72,96.89,7.01,3.11,79.04,87.31,27.98
+revised_forms_non_independent;provenance_unresolved,consensus_auto_edits,drop,1911,1720,1720,44,39,2,0,3,0,87.65,96.86,8.52,3.14,78.89,87.18,28.26
+revised_forms_non_independent;provenance_unresolved,consensus_auto_edits,relabel,476,431,431,39,35,1,0,3,0,87.98,97.03,8.18,2.97,79.66,87.86,26.89
+revised_forms_non_independent;provenance_unresolved,consensus_review_id_candidates,all,2387,235,234,27,17,1,0,9,0,55.74,88.65,14.32,11.35,5.49,8.73,11.17
+revised_forms_non_independent;provenance_unresolved,consensus_review_id_candidates,drop,1911,190,185,17,8,1,0,8,0,43.89,85.68,16.83,14.32,4.36,8.52,14.23
+revised_forms_non_independent;provenance_unresolved,consensus_review_id_candidates,relabel,476,45,39,10,9,0,0,1,0,82.22,100.00,31.37,0.00,7.77,9.45,0.00

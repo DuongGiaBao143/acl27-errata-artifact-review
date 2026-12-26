@@ -1,0 +1,47 @@
+{
+  "rows": [
+    154462,
+    154462,
+    14042
+  ],
+  "columns": [
+    [
+      "question",
+      "answer",
+      "choices",
+      "language"
+    ],
+    [
+      "question",
+      "answer",
+      "choices",
+      "language"
+    ],
+    [
+      "question",
+      "answer",
+      "choices"
+    ]
+  ],
+  "language_column": "language",
+  "language_counts": {
+    "en": 14042,
+    "bn": 14042,
+    "gu": 14042,
+    "hi": 14042,
+    "kn": 14042,
+    "ml": 14042,
+    "mr": 14042,
+    "or": 14042,
+    "pa": 14042,
+    "ta": 14042,
+    "te": 14042
+  },
+  "english_counts": [
+    14042,
+    14042,
+    14042
+  ],
+  "english_overlap_start_to_final": 14042,
+  "english_overlap_may_default_to_final": 14042
+}

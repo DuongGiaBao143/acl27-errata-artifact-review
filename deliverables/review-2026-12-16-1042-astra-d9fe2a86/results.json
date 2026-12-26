@@ -1,0 +1,127 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "current": {
+    "OVERALL_MERIT": 3.0,
+    "REVIEWER_EXPERTISE": 4.0,
+    "NOVELTY": 3.0,
+    "TECHNICAL_SOUNDNESS": 4.0,
+    "EVALUATION": 4.0,
+    "PRESENTATION": 4.0,
+    "RELEVANCE_TO_ACL": 5.0,
+    "P_ACCEPT": 0.42,
+    "weighted": 3.0,
+    "spread": 0.0,
+    "champions": 0,
+    "rejects": 0
+  },
+  "previous_astra": {
+    "OVERALL_MERIT": 3,
+    "REVIEWER_EXPERTISE": 4,
+    "NOVELTY": 3,
+    "TECHNICAL_SOUNDNESS": 4,
+    "EVALUATION": 4,
+    "PRESENTATION": 4,
+    "RELEVANCE_TO_ACL": 5,
+    "P_ACCEPT": 0.4066666666666667,
+    "weighted": 3,
+    "spread": 0,
+    "champions": 0,
+    "rejects": 0
+  },
+  "same_pdf_sonnet": {
+    "OVERALL_MERIT": 3.0,
+    "REVIEWER_EXPERTISE": 3.6666666666666665,
+    "NOVELTY": 3.0,
+    "TECHNICAL_SOUNDNESS": 3.3333333333333335,
+    "EVALUATION": 3.0,
+    "PRESENTATION": 3.0,
+    "RELEVANCE_TO_ACL": 4.0,
+    "P_ACCEPT": 0.3,
+    "weighted": 3.0,
+    "spread": 0.0,
+    "champions": 0,
+    "rejects": 0
+  },
+  "reviewers": [
+    {
+      "reviewer": 1,
+      "scores": {
+        "OVERALL_MERIT": 3.0,
+        "REVIEWER_EXPERTISE": 4.0,
+        "NOVELTY": 3.0,
+        "TECHNICAL_SOUNDNESS": 4.0,
+        "EVALUATION": 4.0,
+        "PRESENTATION": 4.0,
+        "RELEVANCE_TO_ACL": 5.0,
+        "P_ACCEPT": 0.45
+      },
+      "weaknesses": [
+        "MAJOR",
+        "MAJOR",
+        "MINOR",
+        "MINOR",
+        "MINOR",
+        "MINOR"
+      ],
+      "questions": 4,
+      "proposals": 3,
+      "issues": [
+        "| C1 | 24, 26 | “We therefore identify the five copies that depend on embedding retrieval in Table 13” | Table 13 labels nine translation entries as “cascade” without distinguishing the five that require embedding retrieval. Figure 4 identifies the undocumented translation group, but the cited table does not provide the stated distinction. |"
+      ],
+      "summary": "The paper investigates how published benchmark corrections affect which questions evaluation frameworks score and which answers receive credit. It demonstrates that three MMLU-Redux configurations implement substantially different grading policies, including two that load identical data files. By rescoring archived predictions from 69 models and an additional panel of 100, the authors separate the effects of filtering questions from changing accepted answers. A controlled checkpoint experiment, reconstructions of public evaluations, and a broader census of benchmark copies provide complementary evidence about the practical consequences of these decisions."
+    },
+    {
+      "reviewer": 2,
+      "scores": {
+        "OVERALL_MERIT": 3.0,
+        "REVIEWER_EXPERTISE": 4.0,
+        "NOVELTY": 3.0,
+        "TECHNICAL_SOUNDNESS": 4.0,
+        "EVALUATION": 4.0,
+        "PRESENTATION": 4.0,
+        "RELEVANCE_TO_ACL": 5.0,
+        "P_ACCEPT": 0.43
+      },
+      "weaknesses": [
+        "MAJOR",
+        "MINOR",
+        "MINOR",
+        "MINOR",
+        "MINOR",
+        "MINOR"
+      ],
+      "questions": 5,
+      "proposals": 3,
+      "issues": [
+        "| C1 | 33 | “9,618 patch records.” | The inventories described on pp. 12–13 sum to 9,614 records: 373 MMLU + 120 GSM8K + 31 TruthfulQA + 10 BBH + 164 HumanEval + 399 MBPP + 8,517 HellaSwag. Four additional records or a different counting convention require explanation. |"
+      ],
+      "summary": "The paper investigates how published benchmark corrections propagate through evaluation data loaders and grading functions, and quantifies their effects on fixed model predictions. Three MMLU-Redux tasks implement substantially different policies for the same 100 proposed answer replacements, including retaining original keys, accepting replacements and excluding questions. Across 69 archived models, changing accepted answers alters 5,680 grading decisions, with a net gain of 3,004 credits, while filtering changes accuracy by up to 2.13 percentage points. Additional experiments examine 100 further models, a controlled Qwen evaluation, public evaluation archives, benchmark revisions and a broader inventory of benchmark copies. The authors propose an item-level auditing and reporting procedure for benchmark maintainers."
+    },
+    {
+      "reviewer": 3,
+      "scores": {
+        "OVERALL_MERIT": 3.0,
+        "REVIEWER_EXPERTISE": 4.0,
+        "NOVELTY": 3.0,
+        "TECHNICAL_SOUNDNESS": 4.0,
+        "EVALUATION": 4.0,
+        "PRESENTATION": 4.0,
+        "RELEVANCE_TO_ACL": 5.0,
+        "P_ACCEPT": 0.38
+      },
+      "weaknesses": [
+        "MAJOR",
+        "MAJOR",
+        "MINOR",
+        "MINOR",
+        "MINOR",
+        "MINOR"
+      ],
+      "questions": 5,
+      "proposals": 3,
+      "issues": [],
+      "summary": "The paper investigates how published benchmark corrections affect the items included in an evaluation and the answers that receive credit. It establishes that three MMLU-Redux evaluation configurations implement substantially different policies, including two that load byte-identical data. Replaying predictions from 69 models and a separate panel of 100 models isolates the effects of filtering and changing accepted answers. Additional experiments reconstruct public scores, examine revision-dependent grading in MMLU-Pro, and investigate correction propagation across benchmark copies. The authors also provide a maintenance tool whose multilingual matching and patching capabilities receive a separate evaluation."
+    }
+  ]
+}

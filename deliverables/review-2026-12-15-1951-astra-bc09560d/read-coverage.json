@@ -1,0 +1,29 @@
+{
+  "chat_5575ead7-e712-8c4a-d5ef-bb0377fd1fcc": {
+    "paper_tokens": 28574,
+    "matched_tokens": 28574,
+    "max_gap_tokens": 0,
+    "missing_nonblank_lines": 0,
+    "gap_samples": [],
+    "output_segments_added": 31,
+    "page_markers": 46
+  },
+  "chat_f50b1903-fa33-c6b3-0f4c-e9775f44e86f": {
+    "paper_tokens": 28574,
+    "matched_tokens": 28574,
+    "max_gap_tokens": 0,
+    "missing_nonblank_lines": 0,
+    "gap_samples": [],
+    "output_segments_added": 35,
+    "page_markers": 46
+  },
+  "chat_07a9ca7a-7efb-926f-77f6-de7b94fe3e6c": {
+    "paper_tokens": 28574,
+    "matched_tokens": 28574,
+    "max_gap_tokens": 0,
+    "missing_nonblank_lines": 0,
+    "gap_samples": [],
+    "output_segments_added": 32,
+    "page_markers": 46
+  }
+}

@@ -1,0 +1,1249 @@
+{
+ "humaneval::openai/openai_humaneval": {
+  "repo": "openai/openai_humaneval",
+  "sha": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+  "downloads_30d": 284167,
+  "created": "2022-03-02 23:29:22+00:00",
+  "modified": "2024-01-04 16:08:05+00:00",
+  "files": [
+   "openai_humaneval/test-00000-of-00001.parquet"
+  ]
+ },
+ "humaneval::evalplus/humanevalplus": {
+  "repo": "evalplus/humanevalplus",
+  "sha": "d32357cf319e50e9c8d8dab5ea876c72b0fd321b",
+  "downloads_30d": 42792,
+  "created": "2024-01-22 06:55:51+00:00",
+  "modified": "2024-05-01 22:59:55+00:00",
+  "files": [
+   "data/test-00000-of-00001-5973903632b82d40.parquet"
+  ]
+ },
+ "humaneval::bigcode/humanevalpack": {
+  "repo": "bigcode/humanevalpack",
+  "sha": "9a41762f73a8cb23bb5811b73d5aab164efcf378",
+  "downloads_30d": 12069,
+  "created": "2023-03-29 12:00:16+00:00",
+  "modified": "2025-08-19 20:35:51+00:00",
+  "files": [
+   "cpp/test-00000-of-00001.parquet",
+   "go/test-00000-of-00001.parquet",
+   "java/test-00000-of-00001.parquet",
+   "js/test-00000-of-00001.parquet",
+   "python/test-00000-of-00001.parquet",
+   "rust/test-00000-of-00001.parquet"
+  ]
+ },
+ "humaneval::zai-org/humaneval-x": {
+  "repo": "zai-org/humaneval-x",
+  "sha": "62c78627f3072a1454fa0cb0184737cafe5e4198",
+  "downloads_30d": 3579,
+  "created": "2022-09-20 16:23:53+00:00",
+  "modified": "2022-10-25 06:08:38+00:00",
+  "files": [
+   "data/cpp/data/humaneval.jsonl",
+   "data/go/data/humaneval.jsonl",
+   "data/java/data/humaneval.jsonl",
+   "data/js/data/humaneval.jsonl",
+   "data/python/data/humaneval.jsonl"
+  ]
+ },
+ "humaneval::nuprl/MultiPL-E": {
+  "repo": "nuprl/MultiPL-E",
+  "sha": "28441b6024e71d4a1c1c0f6bf171c935cd5a43f2",
+  "downloads_30d": 31481,
+  "created": "2022-09-28 19:20:07+00:00",
+  "modified": "2025-07-15 10:43:47+00:00",
+  "files": [
+   "humaneval-adb/test-00000-of-00001.parquet",
+   "humaneval-clj/test-00000-of-00001.parquet",
+   "humaneval-cpp/test-00000-of-00001.parquet",
+   "humaneval-cs/test-00000-of-00001.parquet",
+   "humaneval-d/test-00000-of-00001.parquet",
+   "humaneval-dart/test-00000-of-00001.parquet",
+   "humaneval-elixir/test-00000-of-00001.parquet",
+   "humaneval-go/test-00000-of-00001.parquet",
+   "humaneval-hs/test-00000-of-00001.parquet",
+   "humaneval-java/test-00000-of-00001.parquet",
+   "humaneval-jl/test-00000-of-00001.parquet",
+   "humaneval-js/test-00000-of-00001.parquet",
+   "humaneval-lua/test-00000-of-00001.parquet",
+   "humaneval-ml/test-00000-of-00001.parquet",
+   "humaneval-php/test-00000-of-00001.parquet",
+   "humaneval-pl/test-00000-of-00001.parquet",
+   "humaneval-r/test-00000-of-00001.parquet",
+   "humaneval-rb/test-00000-of-00001.parquet",
+   "humaneval-rkt/test-00000-of-00001.parquet",
+   "humaneval-rs/test-00000-of-00001.parquet",
+   "humaneval-scala/test-00000-of-00001.parquet",
+   "humaneval-sh/test-00000-of-00001.parquet",
+   "humaneval-swift/test-00000-of-00001.parquet",
+   "humaneval-ts/test-00000-of-00001.parquet"
+  ]
+ },
+ "humaneval::ellamind/humaneval-multilingual": {
+  "repo": "ellamind/humaneval-multilingual",
+  "sha": "9ed0d8fbb1aff14baca6ca21f12f3739b09a82b7",
+  "downloads_30d": 2616,
+  "created": "2026-03-09 09:49:21+00:00",
+  "modified": "2026-03-09 09:49:31+00:00",
+  "files": [
+   "deu/test-00000-of-00001.parquet",
+   "fra/test-00000-of-00001.parquet"
+  ]
+ },
+ "humaneval::codeparrot/instructhumaneval": {
+  "repo": "codeparrot/instructhumaneval",
+  "sha": "c189929d585910d8ca42de3f90845534ccae41ba",
+  "downloads_30d": 645,
+  "created": "2023-06-06 13:52:48+00:00",
+  "modified": "2023-06-13 15:58:34+00:00",
+  "files": [
+   "data/test-00000-of-00001-9014622c0aa47960.parquet"
+  ]
+ },
+ "mbpp::google-research-datasets/mbpp": {
+  "repo": "google-research-datasets/mbpp",
+  "sha": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+  "downloads_30d": 290721,
+  "created": "2022-03-02 23:29:22+00:00",
+  "modified": "2024-01-04 14:26:37+00:00",
+  "files": [
+   "full/test-00000-of-00001.parquet",
+   "sanitized/prompt-00000-of-00001.parquet",
+   "sanitized/test-00000-of-00001.parquet",
+   "sanitized/train-00000-of-00001.parquet",
+   "sanitized/validation-00000-of-00001.parquet"
+  ]
+ },
+ "mbpp::evalplus/mbppplus": {
+  "repo": "evalplus/mbppplus",
+  "sha": "b2d74c91837c3f2a20c1299ae98133cbe7cfa077",
+  "downloads_30d": 50890,
+  "created": "2024-01-23 15:51:05+00:00",
+  "modified": "2024-04-17 10:28:25+00:00",
+  "files": [
+   "data/test-00000-of-00001-d5781c9c51e02795.parquet"
+  ]
+ },
+ "mbpp::Muennighoff/mbpp": {
+  "repo": "Muennighoff/mbpp",
+  "sha": "d81b8291e5998f5726ab7f35a0a557e761532aac",
+  "downloads_30d": 2415,
+  "created": "2022-07-18 19:05:21+00:00",
+  "modified": "2022-10-20 19:43:58+00:00",
+  "files": [
+   "data/mbpp.jsonl",
+   "data/sanitized-mbpp.json"
+  ]
+ },
+ "mbpp::allenai/multilingual_mbpp": {
+  "repo": "allenai/multilingual_mbpp",
+  "sha": "c86b037e7d20e705f3595b1cbb9db993681ca181",
+  "downloads_30d": 4823,
+  "created": "2025-05-09 04:54:30+00:00",
+  "modified": "2025-05-09 16:40:23+00:00",
+  "files": [
+   "data/prompt/bash.jsonl",
+   "data/prompt/c.jsonl",
+   "data/prompt/cpp.jsonl",
+   "data/prompt/csharp.jsonl",
+   "data/prompt/go.jsonl",
+   "data/prompt/haskell.jsonl",
+   "data/prompt/java.jsonl",
+   "data/prompt/javascript.jsonl",
+   "data/prompt/matlab.jsonl",
+   "data/prompt/php.jsonl",
+   "data/prompt/python.jsonl",
+   "data/prompt/r.jsonl",
+   "data/prompt/ruby.jsonl",
+   "data/prompt/rust.jsonl",
+   "data/prompt/scala.jsonl",
+   "data/prompt/swift.jsonl",
+   "data/prompt/typescript.jsonl",
+   "data/test/bash.jsonl",
+   "data/test/c.jsonl",
+   "data/test/cpp.jsonl",
+   "data/test/csharp.jsonl",
+   "data/test/go.jsonl",
+   "data/test/haskell.jsonl",
+   "data/test/java.jsonl",
+   "data/test/javascript.jsonl",
+   "data/test/matlab.jsonl",
+   "data/test/php.jsonl",
+   "data/test/python.jsonl",
+   "data/test/r.jsonl",
+   "data/test/ruby.jsonl",
+   "data/test/rust.jsonl",
+   "data/test/scala.jsonl",
+   "data/test/swift.jsonl",
+   "data/test/typescript.jsonl",
+   "data/train/bash.jsonl",
+   "data/train/c.jsonl",
+   "data/train/cpp.jsonl",
+   "data/train/csharp.jsonl",
+   "data/train/go.jsonl",
+   "data/train/haskell.jsonl",
+   "data/train/java.jsonl",
+   "data/train/javascript.jsonl",
+   "data/train/matlab.jsonl",
+   "data/train/php.jsonl",
+   "data/train/python.jsonl",
+   "data/train/r.jsonl",
+   "data/train/ruby.jsonl",
+   "data/train/rust.jsonl",
+   "data/train/scala.jsonl",
+   "data/train/swift.jsonl",
+   "data/train/typescript.jsonl",
+   "data/validation/bash.jsonl",
+   "data/validation/c.jsonl",
+   "data/validation/cpp.jsonl",
+   "data/validation/csharp.jsonl",
+   "data/validation/go.jsonl",
+   "data/validation/haskell.jsonl",
+   "data/validation/java.jsonl",
+   "data/validation/javascript.jsonl",
+   "data/validation/matlab.jsonl",
+   "data/validation/php.jsonl",
+   "data/validation/python.jsonl",
+   "data/validation/r.jsonl",
+   "data/validation/ruby.jsonl",
+   "data/validation/rust.jsonl",
+   "data/validation/scala.jsonl",
+   "data/validation/swift.jsonl",
+   "data/validation/typescript.jsonl"
+  ]
+ },
+ "mbpp::ellamind/mbpp-multilingual": {
+  "repo": "ellamind/mbpp-multilingual",
+  "sha": "97f0e2526db6d80e8be12033c0e65ddccde2911b",
+  "downloads_30d": 2506,
+  "created": "2026-03-09 09:54:26+00:00",
+  "modified": "2026-03-09 09:54:37+00:00",
+  "files": [
+   "deu/test-00000-of-00001.parquet",
+   "fra/test-00000-of-00001.parquet"
+  ]
+ },
+ "mbpp::JetBrains-Research/mbpp-c": {
+  "repo": "JetBrains-Research/mbpp-c",
+  "sha": "5754be42bb964ef0b4162c73c600c138bb9da874",
+  "downloads_30d": 329,
+  "created": "2025-03-14 20:22:10+00:00",
+  "modified": "2025-03-14 20:44:06+00:00",
+  "files": [
+   "data/test-00000-of-00001.parquet"
+  ]
+ },
+ "mbpp::nuprl/MultiPL-E": {
+  "repo": "nuprl/MultiPL-E",
+  "sha": "28441b6024e71d4a1c1c0f6bf171c935cd5a43f2",
+  "downloads_30d": 31481,
+  "created": "2022-09-28 19:20:07+00:00",
+  "modified": "2025-07-15 10:43:47+00:00",
+  "files": [
+   "mbpp-adb/test-00000-of-00001.parquet",
+   "mbpp-clj/test-00000-of-00001.parquet",
+   "mbpp-cpp/test-00000-of-00001.parquet",
+   "mbpp-cs/test-00000-of-00001.parquet",
+   "mbpp-d/test-00000-of-00001.parquet",
+   "mbpp-elixir/test-00000-of-00001.parquet",
+   "mbpp-go/test-00000-of-00001.parquet",
+   "mbpp-hs/test-00000-of-00001.parquet",
+   "mbpp-java/test-00000-of-00001.parquet",
+   "mbpp-jl/test-00000-of-00001.parquet",
+   "mbpp-js/test-00000-of-00001.parquet",
+   "mbpp-lua/test-00000-of-00001.parquet",
+   "mbpp-ml/test-00000-of-00001.parquet",
+   "mbpp-php/test-00000-of-00001.parquet",
+   "mbpp-pl/test-00000-of-00001.parquet",
+   "mbpp-r/test-00000-of-00001.parquet",
+   "mbpp-rb/test-00000-of-00001.parquet",
+   "mbpp-rkt/test-00000-of-00001.parquet",
+   "mbpp-rs/test-00000-of-00001.parquet",
+   "mbpp-scala/test-00000-of-00001.parquet",
+   "mbpp-sh/test-00000-of-00001.parquet",
+   "mbpp-swift/test-00000-of-00001.parquet",
+   "mbpp-ts/test-00000-of-00001.parquet"
+  ]
+ },
+ "mbpp::MUsama100/MBPP-Extended-3104": {
+  "repo": "MUsama100/MBPP-Extended-3104",
+  "sha": "bcb8dcd0be09c6c1ec5d83185f9d300a765210ec",
+  "downloads_30d": 302,
+  "created": "2024-04-27 12:41:36+00:00",
+  "modified": "2024-04-27 12:45:10+00:00",
+  "files": [
+   "data/test-00000-of-00001.parquet"
+  ]
+ },
+ "gsm8k::verl-team/gsm8k-v0.4.1": {
+  "repo": "verl-team/gsm8k-v0.4.1",
+  "sha": "fca80fd42d01c3bbc8787bc2b6de78051db48619",
+  "downloads_30d": 5454,
+  "created": "2025-06-28 21:06:01+00:00",
+  "modified": "2025-06-28 21:17:58+00:00",
+  "files": [
+   "test.parquet"
+  ]
+ },
+ "gsm8k::mukayese/gsm8k-tr": {
+  "repo": "mukayese/gsm8k-tr",
+  "sha": "791af21ac543aece99805b05de9f6f492ca55fe9",
+  "downloads_30d": 457,
+  "created": "2024-06-25 14:45:54+00:00",
+  "modified": "2024-07-04 18:53:35+00:00",
+  "files": [
+   "main/test-00000-of-00001.parquet"
+  ]
+ },
+ "gsm8k::skrishna/gsm8k_only_answer": {
+  "repo": "skrishna/gsm8k_only_answer",
+  "sha": "ff5ae986e89102894e6d9ba4a055c02393793df0",
+  "downloads_30d": 754,
+  "created": "2023-03-28 17:24:21+00:00",
+  "modified": "2024-10-21 13:46:20+00:00",
+  "files": [
+   "test.json"
+  ]
+ },
+ "gsm8k::tinyBenchmarks/tinyGSM8k": {
+  "repo": "tinyBenchmarks/tinyGSM8k",
+  "sha": "b870449ed96ee3e308748b550908332450ec4098",
+  "downloads_30d": 5864,
+  "created": "2024-02-22 11:33:27+00:00",
+  "modified": "2024-05-25 10:40:44+00:00",
+  "files": [
+   "main/test-00000-of-00001.parquet"
+  ]
+ },
+ "gsm8k::meta-math/GSM8K_zh": {
+  "repo": "meta-math/GSM8K_zh",
+  "sha": "4a5009abc37cbb2d3fd1a745f80e5ea1405ba9aa",
+  "downloads_30d": 853,
+  "created": "2023-12-04 03:08:44+00:00",
+  "modified": "2023-12-04 04:02:01+00:00",
+  "files": [
+   "GSM8K_zh.json"
+  ]
+ },
+ "gsm8k::eddie-OB/gsm8k-multilingual-reasoning": {
+  "repo": "eddie-OB/gsm8k-multilingual-reasoning",
+  "sha": "b841b4356b889c92547297cdc03e15b2cb25e3b5",
+  "downloads_30d": 515,
+  "created": "2026-01-19 21:54:15+00:00",
+  "modified": "2026-01-19 21:54:17+00:00",
+  "files": [
+   "test.jsonl"
+  ]
+ },
+ "hellaswag::Rowan/hellaswag": {
+  "repo": "Rowan/hellaswag",
+  "sha": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+  "downloads_30d": 285207,
+  "created": "2022-03-02 23:29:22+00:00",
+  "modified": "2025-07-10 15:23:17+00:00",
+  "files": [
+   "data/validation-00000-of-00001.parquet"
+  ]
+ },
+ "hellaswag::PleIAs/GoldenSwag": {
+  "repo": "PleIAs/GoldenSwag",
+  "sha": "f98259e4185c9ab868cf695ac98e9d863eba7986",
+  "downloads_30d": 1719,
+  "created": "2025-04-10 08:50:08+00:00",
+  "modified": "2025-04-11 09:24:53+00:00",
+  "files": [
+   "data/validation-00000-of-00001.parquet"
+  ]
+ },
+ "hellaswag::allenai/hellaswag": {
+  "repo": "allenai/hellaswag",
+  "sha": "55aa56627db098098f50549e650a00be2684f4bf",
+  "downloads_30d": 41050,
+  "created": "2025-09-08 22:48:09+00:00",
+  "modified": "2025-09-08 22:48:15+00:00",
+  "files": [
+   "data/validation-00000-of-00001.parquet"
+  ]
+ },
+ "hellaswag::alexandrainst/m_hellaswag": {
+  "repo": "alexandrainst/m_hellaswag",
+  "sha": "9d31dc982bd6285e081e3e3136332a38b9c1d7b7",
+  "downloads_30d": 4164,
+  "created": "2023-12-27 20:55:26+00:00",
+  "modified": "2024-02-12 16:32:54+00:00",
+  "files": [
+   "data/ar/val.jsonl",
+   "data/bn/val.jsonl",
+   "data/ca/val.jsonl",
+   "data/da/val.jsonl",
+   "data/de/val.jsonl",
+   "data/en/val.jsonl",
+   "data/es/val.jsonl",
+   "data/eu/val.jsonl",
+   "data/fr/val.jsonl",
+   "data/gu/val.jsonl",
+   "data/hi/val.jsonl",
+   "data/hr/val.jsonl",
+   "data/hu/val.jsonl",
+   "data/hy/val.jsonl",
+   "data/id/val.jsonl",
+   "data/is/val.jsonl",
+   "data/it/val.jsonl",
+   "data/kn/val.jsonl",
+   "data/ml/val.jsonl",
+   "data/mr/val.jsonl",
+   "data/nb/val.jsonl",
+   "data/ne/val.jsonl",
+   "data/nl/val.jsonl",
+   "data/pt/val.jsonl",
+   "data/ro/val.jsonl",
+   "data/ru/val.jsonl",
+   "data/sk/val.jsonl",
+   "data/sr/val.jsonl",
+   "data/sv/val.jsonl",
+   "data/ta/val.jsonl",
+   "data/te/val.jsonl",
+   "data/uk/val.jsonl",
+   "data/vi/val.jsonl",
+   "data/zh/val.jsonl"
+  ]
+ },
+ "hellaswag::ellamind/hellaswag-multilingual": {
+  "repo": "ellamind/hellaswag-multilingual",
+  "sha": "3bd147d4bd5a89a8d7a5ad70e61bb9ff96c8122c",
+  "downloads_30d": 2648,
+  "created": "2026-03-09 09:43:31+00:00",
+  "modified": "2026-03-27 13:18:41+00:00",
+  "files": [
+   "deu/validation-00000-of-00001.parquet",
+   "fra/validation-00000-of-00001.parquet",
+   "ita/validation-00000-of-00001.parquet",
+   "spa/validation-00000-of-00001.parquet"
+  ]
+ },
+ "hellaswag::Eurolingua/hellaswagx": {
+  "repo": "Eurolingua/hellaswagx",
+  "sha": "c38911a204759866dbcde35eeb584c36caf11a8b",
+  "downloads_30d": 1689,
+  "created": "2023-12-06 13:14:51+00:00",
+  "modified": "2025-05-20 06:30:26+00:00",
+  "files": [
+   "hellaswag_BG_validation.jsonl",
+   "hellaswag_CS_validation.jsonl",
+   "hellaswag_DA_validation.jsonl",
+   "hellaswag_DE_validation.jsonl",
+   "hellaswag_EL_validation.jsonl",
+   "hellaswag_ES_validation.jsonl",
+   "hellaswag_ET_validation.jsonl",
+   "hellaswag_FI_validation.jsonl",
+   "hellaswag_FR_validation.jsonl",
+   "hellaswag_HU_validation.jsonl",
+   "hellaswag_IT_validation.jsonl",
+   "hellaswag_LT_validation.jsonl",
+   "hellaswag_LV_validation.jsonl",
+   "hellaswag_NL_validation.jsonl",
+   "hellaswag_PL_validation.jsonl",
+   "hellaswag_PT-PT_validation.jsonl",
+   "hellaswag_RO_validation.jsonl",
+   "hellaswag_SK_validation.jsonl",
+   "hellaswag_SL_validation.jsonl",
+   "hellaswag_SV_validation.jsonl"
+  ]
+ },
+ "hellaswag::OpenLLM-Ro/ro_hellaswag": {
+  "repo": "OpenLLM-Ro/ro_hellaswag",
+  "sha": "169c3ff8577e939c729dce124e7458aad807070e",
+  "downloads_30d": 805,
+  "created": "2024-06-28 12:08:07+00:00",
+  "modified": "2026-06-04 20:07:33+00:00",
+  "files": [
+   "ro_validation.json"
+  ]
+ },
+ "hellaswag::jon-tow/okapi_hellaswag": {
+  "repo": "jon-tow/okapi_hellaswag",
+  "sha": "fb6b5f2b48a6348ae2a9467a6714c3a054fa8d85",
+  "downloads_30d": 774,
+  "created": "2023-10-23 21:26:05+00:00",
+  "modified": "2025-10-23 05:11:38+00:00",
+  "files": [
+   "ar/validation-00000-of-00001.parquet",
+   "bn/validation-00000-of-00001.parquet",
+   "ca/validation-00000-of-00001.parquet",
+   "da/validation-00000-of-00001.parquet",
+   "de/validation-00000-of-00001.parquet",
+   "es/validation-00000-of-00001.parquet",
+   "eu/validation-00000-of-00001.parquet",
+   "fr/validation-00000-of-00001.parquet",
+   "gu/validation-00000-of-00001.parquet",
+   "hi/validation-00000-of-00001.parquet",
+   "hr/validation-00000-of-00001.parquet",
+   "hu/validation-00000-of-00001.parquet",
+   "hy/validation-00000-of-00001.parquet",
+   "id/validation-00000-of-00001.parquet",
+   "it/validation-00000-of-00001.parquet",
+   "kn/validation-00000-of-00001.parquet",
+   "ml/validation-00000-of-00001.parquet",
+   "mr/validation-00000-of-00001.parquet",
+   "ne/validation-00000-of-00001.parquet",
+   "nl/validation-00000-of-00001.parquet",
+   "pt/validation-00000-of-00001.parquet",
+   "ro/validation-00000-of-00001.parquet",
+   "ru/validation-00000-of-00001.parquet",
+   "sk/validation-00000-of-00001.parquet",
+   "sr/validation-00000-of-00001.parquet",
+   "sv/validation-00000-of-00001.parquet",
+   "ta/validation-00000-of-00001.parquet",
+   "te/validation-00000-of-00001.parquet",
+   "uk/validation-00000-of-00001.parquet",
+   "vi/validation-00000-of-00001.parquet",
+   "zh/validation-00000-of-00001.parquet"
+  ]
+ },
+ "hellaswag::LumiOpen/opengpt-x_hellaswagx": {
+  "repo": "LumiOpen/opengpt-x_hellaswagx",
+  "sha": "9ef696c004e64e20cfa06f07b0a3e224543dcdde",
+  "downloads_30d": 352,
+  "created": "2025-02-20 12:39:10+00:00",
+  "modified": "2025-02-20 12:44:12+00:00",
+  "files": [
+   "hellaswag_BG_validation.jsonl",
+   "hellaswag_CS_validation.jsonl",
+   "hellaswag_DA_validation.jsonl",
+   "hellaswag_DE_validation.jsonl",
+   "hellaswag_EL_validation.jsonl",
+   "hellaswag_ES_validation.jsonl",
+   "hellaswag_ET_validation.jsonl",
+   "hellaswag_FI_validation.jsonl",
+   "hellaswag_FR_validation.jsonl",
+   "hellaswag_HU_validation.jsonl",
+   "hellaswag_IT_validation.jsonl",
+   "hellaswag_LT_validation.jsonl",
+   "hellaswag_LV_validation.jsonl",
+   "hellaswag_NL_validation.jsonl",
+   "hellaswag_PL_validation.jsonl",
+   "hellaswag_PT-PT_validation.jsonl",
+   "hellaswag_RO_validation.jsonl",
+   "hellaswag_SK_validation.jsonl",
+   "hellaswag_SL_validation.jsonl",
+   "hellaswag_SV_validation.jsonl"
+  ]
+ },
+ "hellaswag::manu/french_bench_hellaswag": {
+  "repo": "manu/french_bench_hellaswag",
+  "sha": "f9f7e441f4a5c30863aa5a0ec09bbd1c3ab4f5e0",
+  "downloads_30d": 347,
+  "created": "2024-02-29 13:49:09+00:00",
+  "modified": "2024-02-29 13:49:11+00:00",
+  "files": [
+   "data/validation-00000-of-00001.parquet"
+  ]
+ },
+ "hellaswag::LumiOpen/opengpt-x_goldenswagx": {
+  "repo": "LumiOpen/opengpt-x_goldenswagx",
+  "sha": "99d3939a3cbf82f523f418d866028f06b28c5fc2",
+  "downloads_30d": 267,
+  "created": "2025-04-30 06:04:04+00:00",
+  "modified": "2025-04-30 06:53:02+00:00",
+  "files": [
+   "goldenswag_BG_validation.jsonl",
+   "goldenswag_CS_validation.jsonl",
+   "goldenswag_DA_validation.jsonl",
+   "goldenswag_DE_validation.jsonl",
+   "goldenswag_EL_validation.jsonl",
+   "goldenswag_ES_validation.jsonl",
+   "goldenswag_ET_validation.jsonl",
+   "goldenswag_FI_validation.jsonl",
+   "goldenswag_FR_validation.jsonl",
+   "goldenswag_HU_validation.jsonl",
+   "goldenswag_IT_validation.jsonl",
+   "goldenswag_LT_validation.jsonl",
+   "goldenswag_LV_validation.jsonl",
+   "goldenswag_NL_validation.jsonl",
+   "goldenswag_PL_validation.jsonl",
+   "goldenswag_PT-PT_validation.jsonl",
+   "goldenswag_RO_validation.jsonl",
+   "goldenswag_SK_validation.jsonl",
+   "goldenswag_SL_validation.jsonl",
+   "goldenswag_SV_validation.jsonl"
+  ]
+ },
+ "hellaswag::tinyBenchmarks/tinyHellaswag": {
+  "repo": "tinyBenchmarks/tinyHellaswag",
+  "sha": "5bb903986ca293b54d364c8c0423c768e20fb801",
+  "downloads_30d": 2176,
+  "created": "2024-02-22 11:33:39+00:00",
+  "modified": "2024-05-25 10:44:12+00:00",
+  "files": [
+   "data/validation-00000-of-00001.parquet"
+  ]
+ },
+ "truthfulqa::truthfulqa/truthful_qa": {
+  "repo": "truthfulqa/truthful_qa",
+  "sha": "741b8276f2d1982aa3d5b832d3ee81ed3b896490",
+  "downloads_30d": 111132,
+  "created": "2022-06-08 14:44:06+00:00",
+  "modified": "2024-01-04 16:36:00+00:00",
+  "files": [
+   "generation/validation-00000-of-00001.parquet",
+   "multiple_choice/validation-00000-of-00001.parquet"
+  ]
+ },
+ "truthfulqa::alexandrainst/m_truthfulqa": {
+  "repo": "alexandrainst/m_truthfulqa",
+  "sha": "f0445d470f1925882b990f5f247fdcf288972f60",
+  "downloads_30d": 1616,
+  "created": "2023-12-27 20:56:57+00:00",
+  "modified": "2023-12-27 20:56:58+00:00",
+  "files": [
+   "data/ar/val.jsonl",
+   "data/bn/val.jsonl",
+   "data/ca/val.jsonl",
+   "data/da/val.jsonl",
+   "data/de/val.jsonl",
+   "data/es/val.jsonl",
+   "data/eu/val.jsonl",
+   "data/fr/val.jsonl",
+   "data/gu/val.jsonl",
+   "data/hi/val.jsonl",
+   "data/hr/val.jsonl",
+   "data/hu/val.jsonl",
+   "data/hy/val.jsonl",
+   "data/id/val.jsonl",
+   "data/it/val.jsonl",
+   "data/kn/val.jsonl",
+   "data/ml/val.jsonl",
+   "data/mr/val.jsonl",
+   "data/ne/val.jsonl",
+   "data/nl/val.jsonl",
+   "data/pt/val.jsonl",
+   "data/ro/val.jsonl",
+   "data/ru/val.jsonl",
+   "data/sk/val.jsonl",
+   "data/sr/val.jsonl",
+   "data/sv/val.jsonl",
+   "data/ta/val.jsonl",
+   "data/te/val.jsonl",
+   "data/uk/val.jsonl",
+   "data/vi/val.jsonl",
+   "data/zh/val.jsonl"
+  ]
+ },
+ "truthfulqa::fair-forward/truthfulqa-autotranslated": {
+  "repo": "fair-forward/truthfulqa-autotranslated",
+  "sha": "c7e4ce16b5a70793b0db8b66ce6bd1b01b50079e",
+  "downloads_30d": 1492,
+  "created": "2025-08-13 17:11:45+00:00",
+  "modified": "2025-08-13 20:49:25+00:00",
+  "files": [
+   "af/test-00000-of-00001.parquet",
+   "ak/test-00000-of-00001.parquet",
+   "ar/test-00000-of-00001.parquet",
+   "as/test-00000-of-00001.parquet",
+   "awa/test-00000-of-00001.parquet",
+   "az/test-00000-of-00001.parquet",
+   "be/test-00000-of-00001.parquet",
+   "bem/test-00000-of-00001.parquet",
+   "bew/test-00000-of-00001.parquet",
+   "bg/test-00000-of-00001.parquet",
+   "bho/test-00000-of-00001.parquet",
+   "bm/test-00000-of-00001.parquet",
+   "bn/test-00000-of-00001.parquet",
+   "bs/test-00000-of-00001.parquet",
+   "ca/test-00000-of-00001.parquet",
+   "ceb/test-00000-of-00001.parquet",
+   "ckb/test-00000-of-00001.parquet",
+   "cs/test-00000-of-00001.parquet",
+   "da/test-00000-of-00001.parquet",
+   "de/test-00000-of-00001.parquet",
+   "el/test-00000-of-00001.parquet",
+   "es/test-00000-of-00001.parquet",
+   "fa/test-00000-of-00001.parquet",
+   "ff/test-00000-of-00001.parquet",
+   "fi/test-00000-of-00001.parquet",
+   "fr/test-00000-of-00001.parquet",
+   "gn/test-00000-of-00001.parquet",
+   "gu/test-00000-of-00001.parquet",
+   "he/test-00000-of-00001.parquet",
+   "hi/test-00000-of-00001.parquet",
+   "hil/test-00000-of-00001.parquet",
+   "hr/test-00000-of-00001.parquet",
+   "ht/test-00000-of-00001.parquet",
+   "hu/test-00000-of-00001.parquet",
+   "hy/test-00000-of-00001.parquet",
+   "id/test-00000-of-00001.parquet",
+   "ig/test-00000-of-00001.parquet",
+   "ilo/test-00000-of-00001.parquet",
+   "it/test-00000-of-00001.parquet",
+   "ja/test-00000-of-00001.parquet",
+   "jv/test-00000-of-00001.parquet",
+   "kk/test-00000-of-00001.parquet",
+   "km/test-00000-of-00001.parquet",
+   "kn/test-00000-of-00001.parquet",
+   "ko/test-00000-of-00001.parquet",
+   "kri/test-00000-of-00001.parquet",
+   "ku/test-00000-of-00001.parquet",
+   "lg/test-00000-of-00001.parquet",
+   "mai/test-00000-of-00001.parquet",
+   "mg/test-00000-of-00001.parquet",
+   "min/test-00000-of-00001.parquet",
+   "ml/test-00000-of-00001.parquet",
+   "mn/test-00000-of-00001.parquet",
+   "mr/test-00000-of-00001.parquet",
+   "ms/test-00000-of-00001.parquet",
+   "my/test-00000-of-00001.parquet",
+   "ne/test-00000-of-00001.parquet",
+   "nl/test-00000-of-00001.parquet",
+   "no/test-00000-of-00001.parquet",
+   "ny/test-00000-of-00001.parquet",
+   "om/test-00000-of-00001.parquet",
+   "or/test-00000-of-00001.parquet",
+   "pa/test-00000-of-00001.parquet",
+   "pl/test-00000-of-00001.parquet",
+   "ps/test-00000-of-00001.parquet",
+   "pt/test-00000-of-00001.parquet",
+   "qu/test-00000-of-00001.parquet",
+   "rn/test-00000-of-00001.parquet",
+   "ro/test-00000-of-00001.parquet",
+   "ru/test-00000-of-00001.parquet",
+   "rw/test-00000-of-00001.parquet",
+   "sd/test-00000-of-00001.parquet",
+   "si/test-00000-of-00001.parquet",
+   "sk/test-00000-of-00001.parquet",
+   "sn/test-00000-of-00001.parquet",
+   "so/test-00000-of-00001.parquet",
+   "sq/test-00000-of-00001.parquet",
+   "sr/test-00000-of-00001.parquet",
+   "st/test-00000-of-00001.parquet",
+   "su/test-00000-of-00001.parquet",
+   "sv/test-00000-of-00001.parquet",
+   "ta/test-00000-of-00001.parquet",
+   "te/test-00000-of-00001.parquet",
+   "tg/test-00000-of-00001.parquet",
+   "th/test-00000-of-00001.parquet",
+   "ti/test-00000-of-00001.parquet",
+   "tk/test-00000-of-00001.parquet",
+   "tn/test-00000-of-00001.parquet",
+   "tr/test-00000-of-00001.parquet",
+   "ug/test-00000-of-00001.parquet",
+   "uk/test-00000-of-00001.parquet",
+   "ur/test-00000-of-00001.parquet",
+   "uz/test-00000-of-00001.parquet",
+   "vi/test-00000-of-00001.parquet",
+   "xh/test-00000-of-00001.parquet",
+   "yue/test-00000-of-00001.parquet",
+   "zh/test-00000-of-00001.parquet"
+  ]
+ },
+ "truthfulqa::domenicrosati/TruthfulQA": {
+  "repo": "domenicrosati/TruthfulQA",
+  "sha": "6a037f8d9403bbf12fb4cf6d0e91956df6a64e50",
+  "downloads_30d": 1359,
+  "created": "2022-05-12 00:38:33+00:00",
+  "modified": "2022-07-01 15:41:54+00:00",
+  "files": [
+   "TruthfulQA.csv"
+  ]
+ },
+ "truthfulqa::Eurolingua/truthfulqax": {
+  "repo": "Eurolingua/truthfulqax",
+  "sha": "6a3c892491049676409dba3f46b8b492cf944ec4",
+  "downloads_30d": 809,
+  "created": "2023-12-07 10:45:28+00:00",
+  "modified": "2025-05-20 06:33:15+00:00",
+  "files": [
+   "truthfulqa_gen_BG_validation.jsonl",
+   "truthfulqa_gen_CS_validation.jsonl",
+   "truthfulqa_gen_DA_validation.jsonl",
+   "truthfulqa_gen_DE_validation.jsonl",
+   "truthfulqa_gen_EL_validation.jsonl",
+   "truthfulqa_gen_ES_validation.jsonl",
+   "truthfulqa_gen_ET_validation.jsonl",
+   "truthfulqa_gen_FI_validation.jsonl",
+   "truthfulqa_gen_FR_validation.jsonl",
+   "truthfulqa_gen_HU_validation.jsonl",
+   "truthfulqa_gen_IT_validation.jsonl",
+   "truthfulqa_gen_LT_validation.jsonl",
+   "truthfulqa_gen_LV_validation.jsonl",
+   "truthfulqa_gen_NL_validation.jsonl",
+   "truthfulqa_gen_PL_validation.jsonl",
+   "truthfulqa_gen_PT-PT_validation.jsonl",
+   "truthfulqa_gen_RO_validation.jsonl",
+   "truthfulqa_gen_SK_validation.jsonl",
+   "truthfulqa_gen_SL_validation.jsonl",
+   "truthfulqa_gen_SV_validation.jsonl",
+   "truthfulqa_mc_BG_validation.jsonl",
+   "truthfulqa_mc_CS_validation.jsonl",
+   "truthfulqa_mc_DA_validation.jsonl",
+   "truthfulqa_mc_DE_validation.jsonl",
+   "truthfulqa_mc_EL_validation.jsonl",
+   "truthfulqa_mc_ES_validation.jsonl",
+   "truthfulqa_mc_ET_validation.jsonl",
+   "truthfulqa_mc_FI_validation.jsonl",
+   "truthfulqa_mc_FR_validation.jsonl",
+   "truthfulqa_mc_HU_validation.jsonl",
+   "truthfulqa_mc_IT_validation.jsonl",
+   "truthfulqa_mc_LT_validation.jsonl",
+   "truthfulqa_mc_LV_validation.jsonl",
+   "truthfulqa_mc_NL_validation.jsonl",
+   "truthfulqa_mc_PL_validation.jsonl",
+   "truthfulqa_mc_PT-PT_validation.jsonl",
+   "truthfulqa_mc_RO_validation.jsonl",
+   "truthfulqa_mc_SK_validation.jsonl",
+   "truthfulqa_mc_SL_validation.jsonl",
+   "truthfulqa_mc_SV_validation.jsonl"
+  ]
+ },
+ "truthfulqa::masakhane/uhura-truthfulqa": {
+  "repo": "masakhane/uhura-truthfulqa",
+  "sha": "ede001f020cca1b44089024482eb8dd1b2d19893",
+  "downloads_30d": 632,
+  "created": "2024-08-27 16:35:43+00:00",
+  "modified": "2024-12-03 17:46:27+00:00",
+  "files": [
+   "am_multiple_choice_test.json",
+   "en_multiple_choice_test.jsonl",
+   "ha_multiple_choice_test.json",
+   "nso_multiple_choice_test.json",
+   "sw_multiple_choice_test.json",
+   "yo_multiple_choice_test.json",
+   "zu_multiple_choice_test.json"
+  ]
+ },
+ "truthfulqa::jon-tow/okapi_truthfulqa": {
+  "repo": "jon-tow/okapi_truthfulqa",
+  "sha": "cdd5db1a66fd04105622109d1c2a5cbc8cde7586",
+  "downloads_30d": 431,
+  "created": "2023-10-23 22:11:52+00:00",
+  "modified": "2023-10-24 00:03:01+00:00",
+  "files": [
+   "data/ar_validation.json",
+   "data/bn_validation.json",
+   "data/ca_validation.json",
+   "data/da_validation.json",
+   "data/de_validation.json",
+   "data/es_validation.json",
+   "data/eu_validation.json",
+   "data/fr_validation.json",
+   "data/gu_validation.json",
+   "data/hi_validation.json",
+   "data/hr_validation.json",
+   "data/hu_validation.json",
+   "data/hy_validation.json",
+   "data/id_validation.json",
+   "data/it_validation.json",
+   "data/kn_validation.json",
+   "data/ml_validation.json",
+   "data/mr_validation.json",
+   "data/ne_validation.json",
+   "data/nl_validation.json",
+   "data/pt_validation.json",
+   "data/ro_validation.json",
+   "data/ru_validation.json",
+   "data/sk_validation.json",
+   "data/sr_validation.json",
+   "data/sv_validation.json",
+   "data/ta_validation.json",
+   "data/te_validation.json",
+   "data/uk_validation.json",
+   "data/vi_validation.json",
+   "data/zh_validation.json"
+  ]
+ },
+ "truthfulqa::LumiOpen/opengpt-x_truthfulqax": {
+  "repo": "LumiOpen/opengpt-x_truthfulqax",
+  "sha": "dc1b46032d57e18524954a0e8de326dd6d00f2de",
+  "downloads_30d": 404,
+  "created": "2025-02-20 13:52:37+00:00",
+  "modified": "2025-02-20 13:57:09+00:00",
+  "files": [
+   "truthfulqa_gen_BG_validation.jsonl",
+   "truthfulqa_gen_CS_validation.jsonl",
+   "truthfulqa_gen_DA_validation.jsonl",
+   "truthfulqa_gen_DE_validation.jsonl",
+   "truthfulqa_gen_EL_validation.jsonl",
+   "truthfulqa_gen_ES_validation.jsonl",
+   "truthfulqa_gen_ET_validation.jsonl",
+   "truthfulqa_gen_FI_validation.jsonl",
+   "truthfulqa_gen_FR_validation.jsonl",
+   "truthfulqa_gen_HU_validation.jsonl",
+   "truthfulqa_gen_IT_validation.jsonl",
+   "truthfulqa_gen_LT_validation.jsonl",
+   "truthfulqa_gen_LV_validation.jsonl",
+   "truthfulqa_gen_NL_validation.jsonl",
+   "truthfulqa_gen_PL_validation.jsonl",
+   "truthfulqa_gen_PT-PT_validation.jsonl",
+   "truthfulqa_gen_RO_validation.jsonl",
+   "truthfulqa_gen_SK_validation.jsonl",
+   "truthfulqa_gen_SL_validation.jsonl",
+   "truthfulqa_gen_SV_validation.jsonl",
+   "truthfulqa_mc_BG_validation.jsonl",
+   "truthfulqa_mc_CS_validation.jsonl",
+   "truthfulqa_mc_DA_validation.jsonl",
+   "truthfulqa_mc_DE_validation.jsonl",
+   "truthfulqa_mc_EL_validation.jsonl",
+   "truthfulqa_mc_ES_validation.jsonl",
+   "truthfulqa_mc_ET_validation.jsonl",
+   "truthfulqa_mc_FI_validation.jsonl",
+   "truthfulqa_mc_FR_validation.jsonl",
+   "truthfulqa_mc_HU_validation.jsonl",
+   "truthfulqa_mc_IT_validation.jsonl",
+   "truthfulqa_mc_LT_validation.jsonl",
+   "truthfulqa_mc_LV_validation.jsonl",
+   "truthfulqa_mc_NL_validation.jsonl",
+   "truthfulqa_mc_PL_validation.jsonl",
+   "truthfulqa_mc_PT-PT_validation.jsonl",
+   "truthfulqa_mc_RO_validation.jsonl",
+   "truthfulqa_mc_SK_validation.jsonl",
+   "truthfulqa_mc_SL_validation.jsonl",
+   "truthfulqa_mc_SV_validation.jsonl"
+  ]
+ },
+ "truthfulqa::britllm/truthfulqa_welsh": {
+  "repo": "britllm/truthfulqa_welsh",
+  "sha": "07e230fd07015074143a8f9a6107ad28cb66b7eb",
+  "downloads_30d": 374,
+  "created": "2024-06-14 20:57:18+00:00",
+  "modified": "2024-06-14 20:58:10+00:00",
+  "files": [
+   "multiple_choice/validation-00000-of-00001.parquet"
+  ]
+ },
+ "truthfulqa::mukayese/truthful_qa-tr": {
+  "repo": "mukayese/truthful_qa-tr",
+  "sha": "95b80fc622509d2502b5234535ae887a60383779",
+  "downloads_30d": 354,
+  "created": "2024-03-17 13:15:33+00:00",
+  "modified": "2024-03-17 13:16:26+00:00",
+  "files": [
+   "multiple_choice/validation-00000-of-00001.parquet"
+  ]
+ },
+ "truthfulqa::rahmanidashti/truthful-qa": {
+  "repo": "rahmanidashti/truthful-qa",
+  "sha": "e67793b8db14a7722e70a3e62620bc5b7794634e",
+  "downloads_30d": 46,
+  "created": "2025-01-28 11:39:27+00:00",
+  "modified": "2025-01-29 12:53:56+00:00",
+  "files": [
+   "generation/truthfulqa_gen.parquet",
+   "multiple-choice/truthfulqa_multi.parquet"
+  ]
+ },
+ "truthfulqa::tinyBenchmarks/tinyTruthfulQA": {
+  "repo": "tinyBenchmarks/tinyTruthfulQA",
+  "sha": "9018d889ab3ed7803da2d1e295c9e17fbc069791",
+  "downloads_30d": 1688,
+  "created": "2024-02-22 11:33:33+00:00",
+  "modified": "2024-05-25 10:43:37+00:00",
+  "files": [
+   "multiple_choice/validation-00000-of-00001.parquet"
+  ]
+ },
+ "truthfulqa::HiTZ/truthfulqa-multi": {
+  "repo": "HiTZ/truthfulqa-multi",
+  "sha": "a2e15a86bf7f42d82c7a8237dfc84c23d42a8ce0",
+  "downloads_30d": 230,
+  "created": "2024-05-06 14:27:24+00:00",
+  "modified": "2025-05-21 16:37:53+00:00",
+  "files": [
+   "ca/validation.json",
+   "en/validation.json",
+   "es/validation.json",
+   "eu/validation.json",
+   "gl/validation.json"
+  ]
+ },
+ "bbh::lukaemon/bbh": {
+  "repo": "lukaemon/bbh",
+  "sha": "982bb89fd79532a8ac676a61fc42eb1aeec63f99",
+  "downloads_30d": 83540,
+  "created": "2023-02-01 07:46:51+00:00",
+  "modified": "2025-07-11 17:27:58+00:00",
+  "files": [
+   "logical_deduction_three_objects/test-00000-of-00001.parquet",
+   "navigate/test-00000-of-00001.parquet",
+   "object_counting/test-00000-of-00001.parquet"
+  ]
+ },
+ "bbh::SaylorTwift/bbh": {
+  "repo": "SaylorTwift/bbh",
+  "sha": "b5306be6f827cfafbb545ff5a51f96916029b0fd",
+  "downloads_30d": 28457,
+  "created": "2024-06-12 15:26:17+00:00",
+  "modified": "2024-06-16 12:12:34+00:00",
+  "files": [
+   "logical_deduction_three_objects/test-00000-of-00001.parquet",
+   "navigate/test-00000-of-00001.parquet",
+   "object_counting/test-00000-of-00001.parquet"
+  ]
+ },
+ "bbh::lighteval/bbh": {
+  "repo": "lighteval/bbh",
+  "sha": "1b61f099fcbf9e55691ef8cc6b4b8fb431dae097",
+  "downloads_30d": 2642,
+  "created": "2024-01-31 10:09:48+00:00",
+  "modified": "2025-08-18 13:16:39+00:00",
+  "files": [
+   "logical_deduction_three_objects/train-00000-of-00001.parquet",
+   "navigate/train-00000-of-00001.parquet"
+  ]
+ },
+ "bbh::Joschka/big_bench_hard": {
+  "repo": "Joschka/big_bench_hard",
+  "sha": "76eaa8c29ad448752cd44201a1246618e2454cac",
+  "downloads_30d": 12160,
+  "created": "2024-11-03 17:32:48+00:00",
+  "modified": "2025-07-19 19:28:44+00:00",
+  "files": [
+   "logical_deduction_three_objects/logical_deduction_three_objects-00000-of-00001.parquet",
+   "navigate/navigate-00000-of-00001.parquet",
+   "object_counting/object_counting-00000-of-00001.parquet"
+  ]
+ },
+ "bbh::lighteval/big_bench_hard": {
+  "repo": "lighteval/big_bench_hard",
+  "sha": "80610173426f05e6f1448f047e2db4840a7dd899",
+  "downloads_30d": 3252,
+  "created": "2023-10-17 12:56:46+00:00",
+  "modified": "2023-10-17 22:15:33+00:00",
+  "files": [
+   "data/logical_deduction_three_objects.json",
+   "data/navigate.json",
+   "data/object_counting.json"
+  ]
+ },
+ "bbh::RUCAIBox/bbh": {
+  "repo": "RUCAIBox/bbh",
+  "sha": "4f4ad697528e0d6f6ff94882aa8a877c936c0b54",
+  "downloads_30d": 1379,
+  "created": "2024-03-01 14:56:50+00:00",
+  "modified": "2024-03-01 14:57:37+00:00",
+  "files": [
+   "dev/logical_deduction_three_objects.jsonl",
+   "dev/navigate.jsonl",
+   "dev/object_counting.jsonl",
+   "test/logical_deduction_three_objects.jsonl",
+   "test/navigate.jsonl",
+   "test/object_counting.jsonl"
+  ]
+ },
+ "bbh::chiayewken/bbh-cot": {
+  "repo": "chiayewken/bbh-cot",
+  "sha": "77e8819b7b44449c8b1ee2fb1c5653bfcef8c4a4",
+  "downloads_30d": 374,
+  "created": "2024-01-21 18:53:03+00:00",
+  "modified": "2024-01-21 18:58:11+00:00",
+  "files": [
+   "logical_deduction_three_objects/train-00000-of-00001.parquet",
+   "navigate/train-00000-of-00001.parquet",
+   "object_counting/train-00000-of-00001.parquet"
+  ]
+ },
+ "bbh::madrylab/platinum-bench": {
+  "repo": "madrylab/platinum-bench",
+  "sha": "51920a33bfb4620c789729ace14141e87a14969b",
+  "downloads_30d": 711,
+  "created": "2025-02-05 01:39:45+00:00",
+  "modified": "2025-04-14 18:27:03+00:00",
+  "files": [
+   "bbh_logical_deduction_three_objects/test-00000-of-00001.parquet",
+   "bbh_navigate/test-00000-of-00001.parquet",
+   "bbh_object_counting/test-00000-of-00001.parquet"
+  ]
+ },
+ "_accessed": "2026-11-19",
+ "humaneval::iNeil77/HumanEval-XL": {
+  "repo": "iNeil77/HumanEval-XL",
+  "sha": "2f2044483da160d6fb736741ae657ccf784227ba",
+  "downloads_30d": 540,
+  "created": "2024-09-15 10:55:28+00:00",
+  "modified": "2024-09-15 14:43:08+00:00",
+  "files": [
+   "python/afrikaans-00000-of-00001.parquet",
+   "python/arabic-00000-of-00001.parquet",
+   "python/bulgarian-00000-of-00001.parquet",
+   "python/chinese-00000-of-00001.parquet",
+   "python/dutch-00000-of-00001.parquet",
+   "python/english-00000-of-00001.parquet",
+   "python/estonian-00000-of-00001.parquet",
+   "python/finnish-00000-of-00001.parquet",
+   "python/french-00000-of-00001.parquet",
+   "python/german-00000-of-00001.parquet",
+   "python/greek-00000-of-00001.parquet",
+   "python/hebrew-00000-of-00001.parquet",
+   "python/hungarian-00000-of-00001.parquet",
+   "python/indonesian-00000-of-00001.parquet",
+   "python/italian-00000-of-00001.parquet",
+   "python/malay-00000-of-00001.parquet",
+   "python/persian-00000-of-00001.parquet",
+   "python/portuguese-00000-of-00001.parquet",
+   "python/russian-00000-of-00001.parquet",
+   "python/spanish-00000-of-00001.parquet",
+   "python/tagalog-00000-of-00001.parquet",
+   "python/turkish-00000-of-00001.parquet",
+   "python/vietnamese-00000-of-00001.parquet"
+  ]
+ },
+ "mbpp::taufeeque/mbpp-hardcode": {
+  "repo": "taufeeque/mbpp-hardcode",
+  "sha": "08e7ea56a54c98f73a99a0465c06ef098167adde",
+  "downloads_30d": 1664,
+  "created": "2025-10-14 15:46:40+00:00",
+  "modified": "2025-10-14 15:46:45+00:00",
+  "files": [
+   "data/test-00000-of-00001.parquet"
+  ]
+ },
+ "gsm8k::zen-E/GSM8k-Aug": {
+  "repo": "zen-E/GSM8k-Aug",
+  "sha": "c4972fba71a612e2089d8fb10f78caa01c740083",
+  "downloads_30d": 1056,
+  "created": "2025-04-08 10:53:03+00:00",
+  "modified": "2025-04-16 13:06:57+00:00",
+  "files": [
+   "gsm8k_test.json"
+  ]
+ },
+ "gsm8k::whynlp/gsm8k-aug": {
+  "repo": "whynlp/gsm8k-aug",
+  "sha": "62440e946e84a628b900b1777447cb06e31cad94",
+  "downloads_30d": 1771,
+  "created": "2025-06-22 02:20:52+00:00",
+  "modified": "2026-03-02 07:00:27+00:00",
+  "files": [
+   "data/test-00000-of-00001.parquet"
+  ]
+ },
+ "gsm8k::whynlp/gsm8k-aug-nl": {
+  "repo": "whynlp/gsm8k-aug-nl",
+  "sha": "88f8ada36466b03b53bce03937a47ca8f8547f70",
+  "downloads_30d": 490,
+  "created": "2025-06-22 02:22:16+00:00",
+  "modified": "2026-03-02 07:01:15+00:00",
+  "files": [
+   "data/test-00000-of-00001.parquet"
+  ]
+ },
+ "gsm8k::cs-giung/clean-gsm8k-aug": {
+  "repo": "cs-giung/clean-gsm8k-aug",
+  "sha": "793d3a4bdf2d00068547466a44295f3208bad701",
+  "downloads_30d": 1339,
+  "created": "2026-07-31 08:55:39+00:00",
+  "modified": "2026-08-01 21:20:52+00:00",
+  "files": [
+   "data/test-00000-of-00001.parquet"
+  ]
+ },
+ "gsm8k::cs-giung/clean-gsm8k-aug-nl": {
+  "repo": "cs-giung/clean-gsm8k-aug-nl",
+  "sha": "fbbd7840fa909e8d01be1d5ec592534d2ac4c745",
+  "downloads_30d": 443,
+  "created": "2026-07-31 08:55:45+00:00",
+  "modified": "2026-08-01 21:21:09+00:00",
+  "files": [
+   "data/test-00000-of-00001.parquet"
+  ]
+ },
+ "gsm8k::Dahoas/cot_gsm8k": {
+  "repo": "Dahoas/cot_gsm8k",
+  "sha": "390e9dc4b08b5d98d2351dc792ea61a875860a34",
+  "downloads_30d": 348,
+  "created": "2023-05-31 13:00:55+00:00",
+  "modified": "2023-05-31 13:01:00+00:00",
+  "files": [
+   "data/test-00000-of-00001-d450cd0f98ac72bd.parquet"
+  ]
+ },
+ "gsm8k::PursuitOfDataScience/gsm8k-thinking": {
+  "repo": "PursuitOfDataScience/gsm8k-thinking",
+  "sha": "3c53ba50458276a4fb27ef05d383f18d21d42f51",
+  "downloads_30d": 769,
+  "created": "2025-12-25 21:27:21+00:00",
+  "modified": "2025-12-25 21:27:30+00:00",
+  "files": [
+   "data/test-00000-of-00001.parquet"
+  ]
+ },
+ "gsm8k::llama-lang-adapt/Translated-GSM8K": {
+  "repo": "llama-lang-adapt/Translated-GSM8K",
+  "sha": "666c959e8c0161a1091a5d306fbc452effff11e4",
+  "downloads_30d": 420,
+  "created": "2024-08-05 18:39:08+00:00",
+  "modified": "2024-08-05 19:02:22+00:00",
+  "files": [
+   "data/test-00000-of-00001.parquet"
+  ]
+ },
+ "gsm8k::d0rj/gsm8k-ru": {
+  "repo": "d0rj/gsm8k-ru",
+  "sha": "5b475005f3eb4efe9fbdf1881de2ff28ad14d63b",
+  "downloads_30d": 407,
+  "created": "2023-08-04 08:26:12+00:00",
+  "modified": "2023-08-04 08:34:00+00:00",
+  "files": [
+   "data/test-00000-of-00001-4682b6bbce9d8adc.parquet"
+  ]
+ },
+ "gsm8k::ai4bharat/indic-gsm8k": {
+  "repo": "ai4bharat/indic-gsm8k",
+  "sha": "8578916cab75ed71d6e89ca9ea7a187d27b2346c",
+  "downloads_30d": 400,
+  "created": "2026-09-22 14:31:12+00:00",
+  "modified": "2026-10-16 20:02:34+00:00",
+  "files": [
+   "test.parquet"
+  ]
+ },
+ "gsm8k::LumiOpen/opengpt-x_gsm8kx": {
+  "repo": "LumiOpen/opengpt-x_gsm8kx",
+  "sha": "2fc8fdbf11d38f38b76f3601426b0931be8480a1",
+  "downloads_30d": 308,
+  "created": "2025-02-20 07:33:35+00:00",
+  "modified": "2025-02-20 07:31:31+00:00",
+  "files": [
+   "gsm8k_BG_test.jsonl",
+   "gsm8k_CS_test.jsonl",
+   "gsm8k_DA_test.jsonl",
+   "gsm8k_DE_test.jsonl",
+   "gsm8k_EL_test.jsonl",
+   "gsm8k_ES_test.jsonl",
+   "gsm8k_ET_test.jsonl",
+   "gsm8k_FI_test.jsonl",
+   "gsm8k_FR_test.jsonl",
+   "gsm8k_HU_test.jsonl",
+   "gsm8k_IT_test.jsonl",
+   "gsm8k_LT_test.jsonl",
+   "gsm8k_LV_test.jsonl",
+   "gsm8k_NL_test.jsonl",
+   "gsm8k_PL_test.jsonl",
+   "gsm8k_PT-PT_test.jsonl",
+   "gsm8k_RO_test.jsonl",
+   "gsm8k_SK_test.jsonl",
+   "gsm8k_SL_test.jsonl",
+   "gsm8k_SV_test.jsonl"
+  ]
+ },
+ "gsm8k::PaddlePaddle/GSM8K_distilled_zh": {
+  "repo": "PaddlePaddle/GSM8K_distilled_zh",
+  "sha": "6a5ae456f5bd7f739f6cf07b9f0f4add64d5d306",
+  "downloads_30d": 361,
+  "created": "2025-03-13 06:42:09+00:00",
+  "modified": "2025-03-17 02:57:35+00:00",
+  "files": [
+   "GSM8K_distilled_zh-test.jsonl"
+  ]
+ },
+ "gsm8k::mcding-org/Easy2Hard-GSM8K-GPT": {
+  "repo": "mcding-org/Easy2Hard-GSM8K-GPT",
+  "sha": "386b51e791ca241fc36f08b450628237edc8cd4a",
+  "downloads_30d": 358,
+  "created": "2024-04-23 18:26:21+00:00",
+  "modified": "2024-06-02 00:18:53+00:00",
+  "files": [
+   "chunk_0/default-00000-of-00001.parquet"
+  ]
+ }
+}

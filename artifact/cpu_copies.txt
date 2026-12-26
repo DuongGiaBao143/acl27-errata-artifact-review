@@ -1,0 +1,37 @@
+cais/mmlu
+hendrycks-tar (Stevross/mmlu)
+hails/mmlu_no_train
+tasksource/mmlu
+lighteval/mmlu
+jadeyang12/mmlu
+navitrix/mmlu
+nthngdy/mmlu_shuffled
+tinyBenchmarks/tinyMMLU
+TIGER-Lab/MMLU-STEM
+NiniCat/MMLU-SR
+fxmarty/mmlu-redux-2.0-ok
+Green-Sky/mmlu-redux-2.0-for-llama.cpp
+HuggingFaceFW/MMLU-Redux-2.0-Generative
+TIGER-Lab/MMLU-Pro
+li-lab/MMLU-ProX
+li-lab/MMLU-ProX-Lite
+openai/MMMLU
+CohereForAI/Global-MMLU
+CohereForAI/Global-MMLU-Lite
+alexandrainst/m_mmlu
+jon-tow/okapi_mmlu
+Eurolingua/mmlux
+baber/multilingual_mmlu
+giuliolovisotto/openai_multilingual_mmlu
+khalidalt/openai_mmlu_arabic
+OpenLLM-Ro/ro_mmlu
+sapienzanlp/mmlu_italian
+ilsp/mmlu_greek
+LeoLM/MMLU_de
+sarvamai/mmlu-indic (en)
+EC-DGT-AI/EU-MMLU
+amias-mx/mmlu-redux-2.0-spanish
+giovanivaldrighi/mmlu
+simple-evals CSVs (openaipublic)
+OpenCompass mmlu.zip
+HELM source (berkeley data.tar)

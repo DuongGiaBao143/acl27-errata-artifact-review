@@ -1,0 +1,495 @@
+family,copy,config,edge,parent,harness,created,downloads_30d,n_rows,n_linked,n_scope,link_method,repo,drop_removed,drop_n,p_targeted,rate_other,excess,p_targeted_raw
+gsm8k,openai/gsm8k (socratic),en,original,openai/gsm8k,,2022-04-12,1170342.0,1319,1319,,exact,openai/gsm8k,0,110,1.0,0.0,0.0,1.0
+gsm8k,juletxara/mgsm,bn,other,openai/gsm8k,,2023-05-09,29777.0,250,250,250.0,parallel-row(pivot),juletxara/mgsm,0,24,1.0,0.0,0.0,1.0
+gsm8k,juletxara/mgsm,de,other,openai/gsm8k,,2023-05-09,29777.0,250,250,250.0,parallel-row(pivot),juletxara/mgsm,0,24,1.0,0.0,0.0,1.0
+gsm8k,juletxara/mgsm,en,other,openai/gsm8k,,2023-05-09,29777.0,250,250,250.0,exact,juletxara/mgsm,0,24,1.0,0.0,0.0,1.0
+gsm8k,juletxara/mgsm,es,other,openai/gsm8k,,2023-05-09,29777.0,250,250,250.0,parallel-row(pivot),juletxara/mgsm,0,24,1.0,0.0,0.0,1.0
+gsm8k,juletxara/mgsm,fr,other,openai/gsm8k,,2023-05-09,29777.0,250,250,250.0,parallel-row(pivot),juletxara/mgsm,0,24,1.0,0.0,0.0,1.0
+gsm8k,juletxara/mgsm,ja,other,openai/gsm8k,,2023-05-09,29777.0,250,250,250.0,parallel-row(pivot),juletxara/mgsm,0,24,1.0,0.0,0.0,1.0
+gsm8k,juletxara/mgsm,ru,other,openai/gsm8k,,2023-05-09,29777.0,250,250,250.0,parallel-row(pivot),juletxara/mgsm,0,24,1.0,0.0,0.0,1.0
+gsm8k,juletxara/mgsm,sw,other,openai/gsm8k,,2023-05-09,29777.0,250,250,250.0,parallel-row(pivot),juletxara/mgsm,0,24,1.0,0.0,0.0,1.0
+gsm8k,juletxara/mgsm,te,other,openai/gsm8k,,2023-05-09,29777.0,250,250,250.0,parallel-row(pivot),juletxara/mgsm,0,24,1.0,0.0,0.0,1.0
+gsm8k,juletxara/mgsm,th,other,openai/gsm8k,,2023-05-09,29777.0,250,250,250.0,parallel-row(pivot),juletxara/mgsm,0,24,1.0,0.0,0.0,1.0
+gsm8k,juletxara/mgsm,zh,other,openai/gsm8k,,2023-05-09,29777.0,250,250,250.0,parallel-row(pivot),juletxara/mgsm,0,24,1.0,0.0,0.0,1.0
+gsm8k,simple-evals mgsm,bn,other,openai/gsm8k,file,,,250,250,250.0,parallel-row(pivot),simple-evals mgsm,0,24,1.0,0.0,0.0,1.0
+gsm8k,simple-evals mgsm,de,other,openai/gsm8k,file,,,250,250,250.0,parallel-row(pivot),simple-evals mgsm,0,24,1.0,0.0,0.0,1.0
+gsm8k,simple-evals mgsm,en,other,openai/gsm8k,file,,,250,250,250.0,exact,simple-evals mgsm,0,24,1.0,0.0,0.0,1.0
+gsm8k,simple-evals mgsm,es,other,openai/gsm8k,file,,,250,250,250.0,parallel-row(pivot),simple-evals mgsm,0,24,1.0,0.0,0.0,1.0
+gsm8k,simple-evals mgsm,fr,other,openai/gsm8k,file,,,250,250,250.0,parallel-row(pivot),simple-evals mgsm,0,24,1.0,0.0,0.0,1.0
+gsm8k,simple-evals mgsm,ja,other,openai/gsm8k,file,,,250,250,250.0,parallel-row(pivot),simple-evals mgsm,0,24,1.0,0.0,0.0,1.0
+gsm8k,simple-evals mgsm,ru,other,openai/gsm8k,file,,,250,250,250.0,parallel-row(pivot),simple-evals mgsm,0,24,1.0,0.0,0.0,1.0
+gsm8k,simple-evals mgsm,sw,other,openai/gsm8k,file,,,250,250,250.0,parallel-row(pivot),simple-evals mgsm,0,24,1.0,0.0,0.0,1.0
+gsm8k,simple-evals mgsm,te,other,openai/gsm8k,file,,,250,250,250.0,parallel-row(pivot),simple-evals mgsm,0,24,1.0,0.0,0.0,1.0
+gsm8k,simple-evals mgsm,th,other,openai/gsm8k,file,,,250,250,250.0,parallel-row(pivot),simple-evals mgsm,0,24,1.0,0.0,0.0,1.0
+gsm8k,simple-evals mgsm,zh,other,openai/gsm8k,file,,,250,250,250.0,parallel-row(pivot),simple-evals mgsm,0,24,1.0,0.0,0.0,1.0
+gsm8k,Eurolingua/gsm8kx,BG,translation,openai/gsm8k,,2023-12-20,1072.0,1319,1319,,documented-id,Eurolingua/gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,Eurolingua/gsm8kx,CS,translation,openai/gsm8k,,2023-12-20,1072.0,1319,1319,,documented-id,Eurolingua/gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,Eurolingua/gsm8kx,DA,translation,openai/gsm8k,,2023-12-20,1072.0,1319,1319,,documented-id,Eurolingua/gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,Eurolingua/gsm8kx,DE,translation,openai/gsm8k,,2023-12-20,1072.0,1319,1319,,documented-id,Eurolingua/gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,Eurolingua/gsm8kx,EL,translation,openai/gsm8k,,2023-12-20,1072.0,1319,1319,,documented-id,Eurolingua/gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,Eurolingua/gsm8kx,ES,translation,openai/gsm8k,,2023-12-20,1072.0,1319,1319,,documented-id,Eurolingua/gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,Eurolingua/gsm8kx,ET,translation,openai/gsm8k,,2023-12-20,1072.0,1319,1319,,documented-id,Eurolingua/gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,Eurolingua/gsm8kx,FI,translation,openai/gsm8k,,2023-12-20,1072.0,1319,1319,,documented-id,Eurolingua/gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,Eurolingua/gsm8kx,FR,translation,openai/gsm8k,,2023-12-20,1072.0,1319,1319,,documented-id,Eurolingua/gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,Eurolingua/gsm8kx,HU,translation,openai/gsm8k,,2023-12-20,1072.0,1319,1319,,documented-id,Eurolingua/gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,Eurolingua/gsm8kx,IT,translation,openai/gsm8k,,2023-12-20,1072.0,1319,1319,,documented-id,Eurolingua/gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,Eurolingua/gsm8kx,LT,translation,openai/gsm8k,,2023-12-20,1072.0,1319,1319,,documented-id,Eurolingua/gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,Eurolingua/gsm8kx,LV,translation,openai/gsm8k,,2023-12-20,1072.0,1319,1319,,documented-id,Eurolingua/gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,Eurolingua/gsm8kx,NL,translation,openai/gsm8k,,2023-12-20,1072.0,1319,1319,,documented-id,Eurolingua/gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,Eurolingua/gsm8kx,PL,translation,openai/gsm8k,,2023-12-20,1072.0,1319,1319,,documented-id,Eurolingua/gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,Eurolingua/gsm8kx,PT-PT,translation,openai/gsm8k,,2023-12-20,1072.0,1319,1319,,documented-id,Eurolingua/gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,Eurolingua/gsm8kx,RO,translation,openai/gsm8k,,2023-12-20,1072.0,1319,1319,,documented-id,Eurolingua/gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,Eurolingua/gsm8kx,SK,translation,openai/gsm8k,,2023-12-20,1072.0,1319,1319,,documented-id,Eurolingua/gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,Eurolingua/gsm8kx,SL,translation,openai/gsm8k,,2023-12-20,1072.0,1319,1319,,documented-id,Eurolingua/gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,Eurolingua/gsm8kx,SV,translation,openai/gsm8k,,2023-12-20,1072.0,1319,1319,,documented-id,Eurolingua/gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,sarvamai/gsm8k-indic,bn,translation,openai/gsm8k,,2025-05-23,655.0,1319,1319,,exact,sarvamai/gsm8k-indic,0,110,1.0,0.0,0.0,1.0
+gsm8k,sarvamai/gsm8k-indic,bn_roman,translation,openai/gsm8k,,2025-05-23,655.0,1319,1319,,exact,sarvamai/gsm8k-indic,0,110,1.0,0.0,0.0,1.0
+gsm8k,sarvamai/gsm8k-indic,en,translation,openai/gsm8k,,2025-05-23,655.0,1319,1319,,exact,sarvamai/gsm8k-indic,0,110,1.0,0.0,0.0,1.0
+gsm8k,sarvamai/gsm8k-indic,gu,translation,openai/gsm8k,,2025-05-23,655.0,1319,1319,,exact,sarvamai/gsm8k-indic,0,110,1.0,0.0,0.0,1.0
+gsm8k,sarvamai/gsm8k-indic,gu_roman,translation,openai/gsm8k,,2025-05-23,655.0,1318,1318,,exact,sarvamai/gsm8k-indic,0,110,1.0,0.0008271298593879239,0.0,1.0
+gsm8k,sarvamai/gsm8k-indic,hi,translation,openai/gsm8k,,2025-05-23,655.0,1319,1319,,exact,sarvamai/gsm8k-indic,0,110,1.0,0.0,0.0,1.0
+gsm8k,sarvamai/gsm8k-indic,hi_roman,translation,openai/gsm8k,,2025-05-23,655.0,1319,1319,,exact,sarvamai/gsm8k-indic,0,110,1.0,0.0,0.0,1.0
+gsm8k,sarvamai/gsm8k-indic,kn,translation,openai/gsm8k,,2025-05-23,655.0,1319,1319,,exact,sarvamai/gsm8k-indic,0,110,1.0,0.0,0.0,1.0
+gsm8k,sarvamai/gsm8k-indic,kn_roman,translation,openai/gsm8k,,2025-05-23,655.0,1316,1316,,exact,sarvamai/gsm8k-indic,0,110,1.0,0.0024813895781637717,0.0,1.0
+gsm8k,sarvamai/gsm8k-indic,ml,translation,openai/gsm8k,,2025-05-23,655.0,1319,1319,,exact,sarvamai/gsm8k-indic,0,110,1.0,0.0,0.0,1.0
+gsm8k,sarvamai/gsm8k-indic,ml_roman,translation,openai/gsm8k,,2025-05-23,655.0,1319,1319,,exact,sarvamai/gsm8k-indic,0,110,1.0,0.0,0.0,1.0
+gsm8k,sarvamai/gsm8k-indic,mr,translation,openai/gsm8k,,2025-05-23,655.0,1319,1319,,exact,sarvamai/gsm8k-indic,0,110,1.0,0.0,0.0,1.0
+gsm8k,sarvamai/gsm8k-indic,mr_roman,translation,openai/gsm8k,,2025-05-23,655.0,1310,1310,,exact,sarvamai/gsm8k-indic,1,110,1.0,0.006617038875103391,0.002490348951631216,0.5444351494545295
+gsm8k,sarvamai/gsm8k-indic,or,translation,openai/gsm8k,,2025-05-23,655.0,1319,1319,,exact,sarvamai/gsm8k-indic,0,110,1.0,0.0,0.0,1.0
+gsm8k,sarvamai/gsm8k-indic,or_roman,translation,openai/gsm8k,,2025-05-23,655.0,1319,1319,,exact,sarvamai/gsm8k-indic,0,110,1.0,0.0,0.0,1.0
+gsm8k,sarvamai/gsm8k-indic,pa,translation,openai/gsm8k,,2025-05-23,655.0,1319,1319,,exact,sarvamai/gsm8k-indic,0,110,1.0,0.0,0.0,1.0
+gsm8k,sarvamai/gsm8k-indic,pa_roman,translation,openai/gsm8k,,2025-05-23,655.0,1319,1319,,exact,sarvamai/gsm8k-indic,0,110,1.0,0.0,0.0,1.0
+gsm8k,sarvamai/gsm8k-indic,ta,translation,openai/gsm8k,,2025-05-23,655.0,1319,1319,,exact,sarvamai/gsm8k-indic,0,110,1.0,0.0,0.0,1.0
+gsm8k,sarvamai/gsm8k-indic,ta_roman,translation,openai/gsm8k,,2025-05-23,655.0,1303,1303,,exact,sarvamai/gsm8k-indic,3,110,1.0,0.010752688172043012,0.016699604743083,0.1426436472144559
+gsm8k,sarvamai/gsm8k-indic,te,translation,openai/gsm8k,,2025-05-23,655.0,1319,1319,,exact,sarvamai/gsm8k-indic,0,110,1.0,0.0,0.0,1.0
+gsm8k,sarvamai/gsm8k-indic,te_roman,translation,openai/gsm8k,,2025-05-23,655.0,1319,1319,,exact,sarvamai/gsm8k-indic,0,110,1.0,0.0,0.0,1.0
+gsm8k,OpenLLM-Ro/ro_gsm8k,ro,translation,openai/gsm8k,,2024-06-28,583.0,1319,1319,,row-position,OpenLLM-Ro/ro_gsm8k,0,110,1.0,0.0,0.0,1.0
+gsm8k,zhuzilin/gsm8k,en,mirror,openai/gsm8k,,2025-07-25,1566.0,1319,1319,,exact,zhuzilin/gsm8k,0,110,1.0,0.0,0.0,1.0
+gsm8k,MU-NLPC/Calc-gsm8k,en,derivation,openai/gsm8k,,2023-04-16,652.0,1319,1319,,exact,MU-NLPC/Calc-gsm8k,0,110,1.0,0.0,0.0,1.0
+gsm8k,swulling/gsm8k_chinese,zh(en-src),translation,openai/gsm8k,,2023-11-28,492.0,1319,1319,,exact,swulling/gsm8k_chinese,0,110,1.0,0.0,0.0,1.0
+gsm8k,pss0204/gsm8k_test,en,mirror,openai/gsm8k,,2025-04-25,387.0,1319,1319,,exact,pss0204/gsm8k_test,0,110,1.0,0.0,0.0,1.0
+gsm8k,ellamind/gsm8k-platinum-multilingual,ces,built on correction,madrylab/gsm8k-platinum,,2026-02-23,2497.0,100,100,1319.0,exact,ellamind/gsm8k-platinum-multilingual,110,110,0.014173476235395157,0.9172870140612076,1.0,0.00011523151410890372
+gsm8k,ellamind/gsm8k-platinum-multilingual,dan,built on correction,madrylab/gsm8k-platinum,,2026-02-23,2497.0,100,100,1319.0,exact,ellamind/gsm8k-platinum-multilingual,110,110,0.014173476235395157,0.9172870140612076,1.0,0.00011523151410890372
+gsm8k,ellamind/gsm8k-platinum-multilingual,deu,built on correction,madrylab/gsm8k-platinum,,2026-02-23,2497.0,1209,1209,1319.0,exact,ellamind/gsm8k-platinum-multilingual,110,110,1.294572233944692e-161,0.0,1.0,1.0113845577692906e-163
+gsm8k,ellamind/gsm8k-platinum-multilingual,fin,built on correction,madrylab/gsm8k-platinum,,2026-02-23,2497.0,100,100,1319.0,exact,ellamind/gsm8k-platinum-multilingual,110,110,0.014173476235395157,0.9172870140612076,1.0,0.00011523151410890372
+gsm8k,ellamind/gsm8k-platinum-multilingual,fra,built on correction,madrylab/gsm8k-platinum,,2026-02-23,2497.0,1209,1209,1319.0,exact,ellamind/gsm8k-platinum-multilingual,110,110,1.294572233944692e-161,0.0,1.0,1.0113845577692906e-163
+gsm8k,ellamind/gsm8k-platinum-multilingual,ita,built on correction,madrylab/gsm8k-platinum,,2026-02-23,2497.0,1209,1209,1319.0,exact,ellamind/gsm8k-platinum-multilingual,110,110,1.294572233944692e-161,0.0,1.0,1.0113845577692906e-163
+gsm8k,ellamind/gsm8k-platinum-multilingual,nld,built on correction,madrylab/gsm8k-platinum,,2026-02-23,2497.0,100,100,1319.0,exact,ellamind/gsm8k-platinum-multilingual,110,110,0.014173476235395157,0.9172870140612076,1.0,0.00011523151410890372
+gsm8k,ellamind/gsm8k-platinum-multilingual,pol,built on correction,madrylab/gsm8k-platinum,,2026-02-23,2497.0,100,100,1319.0,exact,ellamind/gsm8k-platinum-multilingual,110,110,0.014173476235395157,0.9172870140612076,1.0,0.00011523151410890372
+gsm8k,ellamind/gsm8k-platinum-multilingual,spa,built on correction,madrylab/gsm8k-platinum,,2026-02-23,2497.0,1209,1209,1319.0,exact,ellamind/gsm8k-platinum-multilingual,110,110,1.294572233944692e-161,0.0,1.0,1.0113845577692906e-163
+gsm8k,verl-team/gsm8k-v0.4.1,en,derivation,openai/gsm8k,,2025-06-28,5454.0,1319,1319,,documented-id,verl-team/gsm8k-v0.4.1,0,110,1.0,0.0,0.0,1.0
+gsm8k,mukayese/gsm8k-tr,tr,translation,openai/gsm8k,,2024-06-25,457.0,1319,1319,,row-position,mukayese/gsm8k-tr,0,110,1.0,0.0,0.0,1.0
+gsm8k,skrishna/gsm8k_only_answer,en,mirror,openai/gsm8k,,2023-03-28,754.0,1319,1319,,exact,skrishna/gsm8k_only_answer,0,110,1.0,0.0,0.0,1.0
+gsm8k,tinyBenchmarks/tinyGSM8k,en,subset,openai/gsm8k,,2024-02-22,5864.0,100,100,,exact,tinyBenchmarks/tinyGSM8k,99,110,1.0,0.9263854425144747,0.0,0.8802857403874955
+gsm8k,meta-math/GSM8K_zh,zh(en-src),translation,openai/gsm8k,,2023-12-04,853.0,1319,1319,,exact,meta-math/GSM8K_zh,0,110,1.0,0.0,0.0,1.0
+gsm8k,eddie-OB/gsm8k-multilingual-reasoning,multi,translation,openai/gsm8k,,2026-01-19,515.0,25,5,,documented-id,eddie-OB/gsm8k-multilingual-reasoning,109,110,1.0,0.9966914805624483,0.0,0.941666912859527
+gsm8k,OpenCompass gsm8k (file),en,harness file,openai/gsm8k,file,,,1319,1319,,exact,OpenCompass gsm8k (file),0,110,1.0,0.0,0.0,1.0
+gsm8k,zen-E/GSM8k-Aug,en,derivation,openai/gsm8k,,2025-04-08,1056.0,1319,1319,,exact,zen-E/GSM8k-Aug,0,110,1.0,0.0,0.0,1.0
+gsm8k,whynlp/gsm8k-aug,en,derivation,openai/gsm8k,,2025-06-22,1771.0,1319,1319,,exact,whynlp/gsm8k-aug,0,110,1.0,0.0,0.0,1.0
+gsm8k,whynlp/gsm8k-aug-nl,en,derivation,openai/gsm8k,,2025-06-22,490.0,1319,1319,,exact,whynlp/gsm8k-aug-nl,0,110,1.0,0.0,0.0,1.0
+gsm8k,cs-giung/clean-gsm8k-aug,en,derivation,openai/gsm8k,,2026-07-31,1339.0,1319,1319,,exact,cs-giung/clean-gsm8k-aug,0,110,1.0,0.0,0.0,1.0
+gsm8k,cs-giung/clean-gsm8k-aug-nl,en,derivation,openai/gsm8k,,2026-07-31,443.0,1319,1319,,exact,cs-giung/clean-gsm8k-aug-nl,0,110,1.0,0.0,0.0,1.0
+gsm8k,Dahoas/cot_gsm8k,en,derivation,openai/gsm8k,,2023-05-31,348.0,1319,1319,,exact,Dahoas/cot_gsm8k,0,110,1.0,0.0,0.0,1.0
+gsm8k,d0rj/gsm8k-ru,ru,translation,openai/gsm8k,,2023-08-04,407.0,1319,1319,,row-position,d0rj/gsm8k-ru,0,110,1.0,0.0,0.0,1.0
+gsm8k,ai4bharat/indic-gsm8k,Assamese,translation,openai/gsm8k,,2026-09-22,400.0,1319,1319,,exact,ai4bharat/indic-gsm8k,0,110,1.0,0.0,0.0,1.0
+gsm8k,ai4bharat/indic-gsm8k,Bengali,translation,openai/gsm8k,,2026-09-22,400.0,1319,1319,,exact,ai4bharat/indic-gsm8k,0,110,1.0,0.0,0.0,1.0
+gsm8k,ai4bharat/indic-gsm8k,Gujarati,translation,openai/gsm8k,,2026-09-22,400.0,1319,1319,,exact,ai4bharat/indic-gsm8k,0,110,1.0,0.0,0.0,1.0
+gsm8k,ai4bharat/indic-gsm8k,Hindi,translation,openai/gsm8k,,2026-09-22,400.0,1319,1319,,exact,ai4bharat/indic-gsm8k,0,110,1.0,0.0,0.0,1.0
+gsm8k,ai4bharat/indic-gsm8k,Kannada,translation,openai/gsm8k,,2026-09-22,400.0,1319,1319,,exact,ai4bharat/indic-gsm8k,0,110,1.0,0.0,0.0,1.0
+gsm8k,ai4bharat/indic-gsm8k,Malayalam,translation,openai/gsm8k,,2026-09-22,400.0,1319,1319,,exact,ai4bharat/indic-gsm8k,0,110,1.0,0.0,0.0,1.0
+gsm8k,ai4bharat/indic-gsm8k,Marathi,translation,openai/gsm8k,,2026-09-22,400.0,1319,1319,,exact,ai4bharat/indic-gsm8k,0,110,1.0,0.0,0.0,1.0
+gsm8k,ai4bharat/indic-gsm8k,Nepali,translation,openai/gsm8k,,2026-09-22,400.0,1319,1319,,exact,ai4bharat/indic-gsm8k,0,110,1.0,0.0,0.0,1.0
+gsm8k,ai4bharat/indic-gsm8k,Odia,translation,openai/gsm8k,,2026-09-22,400.0,1319,1319,,exact,ai4bharat/indic-gsm8k,0,110,1.0,0.0,0.0,1.0
+gsm8k,ai4bharat/indic-gsm8k,Punjabi,translation,openai/gsm8k,,2026-09-22,400.0,1319,1319,,exact,ai4bharat/indic-gsm8k,0,110,1.0,0.0,0.0,1.0
+gsm8k,ai4bharat/indic-gsm8k,Sanskrit,translation,openai/gsm8k,,2026-09-22,400.0,1319,1319,,exact,ai4bharat/indic-gsm8k,0,110,1.0,0.0,0.0,1.0
+gsm8k,ai4bharat/indic-gsm8k,Tamil,translation,openai/gsm8k,,2026-09-22,400.0,1319,1319,,exact,ai4bharat/indic-gsm8k,0,110,1.0,0.0,0.0,1.0
+gsm8k,ai4bharat/indic-gsm8k,Telugu,translation,openai/gsm8k,,2026-09-22,400.0,1319,1319,,exact,ai4bharat/indic-gsm8k,0,110,1.0,0.0,0.0,1.0
+gsm8k,ai4bharat/indic-gsm8k,Urdu,translation,openai/gsm8k,,2026-09-22,400.0,1319,1319,,exact,ai4bharat/indic-gsm8k,0,110,1.0,0.0,0.0,1.0
+gsm8k,LumiOpen/opengpt-x_gsm8kx,BG,translation,openai/gsm8k,,2025-02-20,308.0,1319,1319,,documented-id,LumiOpen/opengpt-x_gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,LumiOpen/opengpt-x_gsm8kx,CS,translation,openai/gsm8k,,2025-02-20,308.0,1319,1319,,documented-id,LumiOpen/opengpt-x_gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,LumiOpen/opengpt-x_gsm8kx,DA,translation,openai/gsm8k,,2025-02-20,308.0,1319,1319,,documented-id,LumiOpen/opengpt-x_gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,LumiOpen/opengpt-x_gsm8kx,DE,translation,openai/gsm8k,,2025-02-20,308.0,1319,1319,,documented-id,LumiOpen/opengpt-x_gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,LumiOpen/opengpt-x_gsm8kx,EL,translation,openai/gsm8k,,2025-02-20,308.0,1319,1319,,documented-id,LumiOpen/opengpt-x_gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,LumiOpen/opengpt-x_gsm8kx,ES,translation,openai/gsm8k,,2025-02-20,308.0,1319,1319,,documented-id,LumiOpen/opengpt-x_gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,LumiOpen/opengpt-x_gsm8kx,ET,translation,openai/gsm8k,,2025-02-20,308.0,1319,1319,,documented-id,LumiOpen/opengpt-x_gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,LumiOpen/opengpt-x_gsm8kx,FI,translation,openai/gsm8k,,2025-02-20,308.0,1319,1319,,documented-id,LumiOpen/opengpt-x_gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,LumiOpen/opengpt-x_gsm8kx,FR,translation,openai/gsm8k,,2025-02-20,308.0,1319,1319,,documented-id,LumiOpen/opengpt-x_gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,LumiOpen/opengpt-x_gsm8kx,HU,translation,openai/gsm8k,,2025-02-20,308.0,1319,1319,,documented-id,LumiOpen/opengpt-x_gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,LumiOpen/opengpt-x_gsm8kx,IT,translation,openai/gsm8k,,2025-02-20,308.0,1319,1319,,documented-id,LumiOpen/opengpt-x_gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,LumiOpen/opengpt-x_gsm8kx,LT,translation,openai/gsm8k,,2025-02-20,308.0,1319,1319,,documented-id,LumiOpen/opengpt-x_gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,LumiOpen/opengpt-x_gsm8kx,LV,translation,openai/gsm8k,,2025-02-20,308.0,1319,1319,,documented-id,LumiOpen/opengpt-x_gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,LumiOpen/opengpt-x_gsm8kx,NL,translation,openai/gsm8k,,2025-02-20,308.0,1319,1319,,documented-id,LumiOpen/opengpt-x_gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,LumiOpen/opengpt-x_gsm8kx,PL,translation,openai/gsm8k,,2025-02-20,308.0,1319,1319,,documented-id,LumiOpen/opengpt-x_gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,LumiOpen/opengpt-x_gsm8kx,PT-PT,translation,openai/gsm8k,,2025-02-20,308.0,1319,1319,,documented-id,LumiOpen/opengpt-x_gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,LumiOpen/opengpt-x_gsm8kx,RO,translation,openai/gsm8k,,2025-02-20,308.0,1319,1319,,documented-id,LumiOpen/opengpt-x_gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,LumiOpen/opengpt-x_gsm8kx,SK,translation,openai/gsm8k,,2025-02-20,308.0,1319,1319,,documented-id,LumiOpen/opengpt-x_gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,LumiOpen/opengpt-x_gsm8kx,SL,translation,openai/gsm8k,,2025-02-20,308.0,1319,1319,,documented-id,LumiOpen/opengpt-x_gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,LumiOpen/opengpt-x_gsm8kx,SV,translation,openai/gsm8k,,2025-02-20,308.0,1319,1319,,documented-id,LumiOpen/opengpt-x_gsm8kx,0,110,1.0,0.0,0.0,1.0
+gsm8k,openai/gsm8k,main,original,,,2022-04-12,1170342.0,1319,1319,,exact,openai/gsm8k,0,110,1.0,0.0,0.0,1.0
+gsm8k,madrylab/gsm8k-platinum,main,correction,openai/gsm8k,,2025-03-06,13210.0,1209,1209,,exact,madrylab/gsm8k-platinum,110,110,1.294572233944692e-161,0.0,1.0,1.0113845577692906e-163
+humaneval,openai/openai_humaneval,test,original,openai/openai_humaneval,,2022-03-02,284167.0,164,164,,documented-id,openai/openai_humaneval,0,0,,,0.0,
+humaneval,evalplus/humanevalplus,test,correction,openai/openai_humaneval,,2024-01-22,42792.0,164,164,,documented-id,evalplus/humanevalplus,0,0,,,0.0,
+humaneval,bigcode/humanevalpack,cpp,translation (PL),openai/openai_humaneval,,2023-03-29,12069.0,164,164,,documented-id,bigcode/humanevalpack,0,0,,,0.0,
+humaneval,bigcode/humanevalpack,go,translation (PL),openai/openai_humaneval,,2023-03-29,12069.0,164,164,,documented-id,bigcode/humanevalpack,0,0,,,0.0,
+humaneval,bigcode/humanevalpack,java,translation (PL),openai/openai_humaneval,,2023-03-29,12069.0,164,164,,documented-id,bigcode/humanevalpack,0,0,,,0.0,
+humaneval,bigcode/humanevalpack,js,translation (PL),openai/openai_humaneval,,2023-03-29,12069.0,164,164,,documented-id,bigcode/humanevalpack,0,0,,,0.0,
+humaneval,bigcode/humanevalpack,python,mirror,openai/openai_humaneval,,2023-03-29,12069.0,164,164,,documented-id,bigcode/humanevalpack,0,0,,,0.0,
+humaneval,bigcode/humanevalpack,rust,translation (PL),openai/openai_humaneval,,2023-03-29,12069.0,164,164,,documented-id,bigcode/humanevalpack,0,0,,,0.0,
+humaneval,zai-org/humaneval-x,cpp,translation (PL),openai/openai_humaneval,,2022-09-20,3579.0,164,164,,documented-id,zai-org/humaneval-x,0,0,,,0.0,
+humaneval,zai-org/humaneval-x,go,translation (PL),openai/openai_humaneval,,2022-09-20,3579.0,164,164,,documented-id,zai-org/humaneval-x,0,0,,,0.0,
+humaneval,zai-org/humaneval-x,java,translation (PL),openai/openai_humaneval,,2022-09-20,3579.0,164,164,,documented-id,zai-org/humaneval-x,0,0,,,0.0,
+humaneval,zai-org/humaneval-x,js,translation (PL),openai/openai_humaneval,,2022-09-20,3579.0,164,164,,documented-id,zai-org/humaneval-x,0,0,,,0.0,
+humaneval,zai-org/humaneval-x,python,mirror,openai/openai_humaneval,,2022-09-20,3579.0,164,164,,documented-id,zai-org/humaneval-x,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-adb,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,157,157,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-clj,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,161,161,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-cpp,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,161,161,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-cs,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,158,158,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-d,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,156,156,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-dart,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,157,157,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-elixir,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,161,161,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-go,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,154,154,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-hs,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,156,156,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-java,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,158,158,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-jl,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,159,159,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-js,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,161,161,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-lua,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,161,161,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-ml,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,155,155,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-php,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,161,161,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-pl,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,161,161,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-r,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,161,161,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-rb,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,161,161,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-rkt,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,161,161,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-rs,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,156,156,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-scala,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,160,160,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-sh,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,158,158,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-swift,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,158,158,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,nuprl/MultiPL-E,humaneval-ts,translation (PL),openai/openai_humaneval,,2022-09-28,31481.0,159,159,,documented-id,nuprl/MultiPL-E,0,0,,,0.0,
+humaneval,ellamind/humaneval-multilingual,deu,translation,openai/openai_humaneval,,2026-03-09,2616.0,142,142,,documented-id,ellamind/humaneval-multilingual,0,0,,,0.0,
+humaneval,ellamind/humaneval-multilingual,fra,translation,openai/openai_humaneval,,2026-03-09,2616.0,142,142,,documented-id,ellamind/humaneval-multilingual,0,0,,,0.0,
+humaneval,codeparrot/instructhumaneval,test,derivation,openai/openai_humaneval,,2023-06-06,645.0,164,164,,documented-id,codeparrot/instructhumaneval,0,0,,,0.0,
+humaneval,iNeil77/HumanEval-XL,afrikaans,translation,openai/openai_humaneval,,2024-09-15,540.0,80,80,80.0,entry point,iNeil77/HumanEval-XL,0,0,,,0.0,
+humaneval,iNeil77/HumanEval-XL,arabic,translation,openai/openai_humaneval,,2024-09-15,540.0,80,80,80.0,entry point,iNeil77/HumanEval-XL,0,0,,,0.0,
+humaneval,iNeil77/HumanEval-XL,bulgarian,translation,openai/openai_humaneval,,2024-09-15,540.0,80,80,80.0,entry point,iNeil77/HumanEval-XL,0,0,,,0.0,
+humaneval,iNeil77/HumanEval-XL,chinese,translation,openai/openai_humaneval,,2024-09-15,540.0,80,80,80.0,entry point,iNeil77/HumanEval-XL,0,0,,,0.0,
+humaneval,iNeil77/HumanEval-XL,dutch,translation,openai/openai_humaneval,,2024-09-15,540.0,80,80,80.0,entry point,iNeil77/HumanEval-XL,0,0,,,0.0,
+humaneval,iNeil77/HumanEval-XL,english,translation,openai/openai_humaneval,,2024-09-15,540.0,80,80,80.0,entry point,iNeil77/HumanEval-XL,0,0,,,0.0,
+humaneval,iNeil77/HumanEval-XL,estonian,translation,openai/openai_humaneval,,2024-09-15,540.0,80,80,80.0,entry point,iNeil77/HumanEval-XL,0,0,,,0.0,
+humaneval,iNeil77/HumanEval-XL,finnish,translation,openai/openai_humaneval,,2024-09-15,540.0,80,80,80.0,entry point,iNeil77/HumanEval-XL,0,0,,,0.0,
+humaneval,iNeil77/HumanEval-XL,french,translation,openai/openai_humaneval,,2024-09-15,540.0,80,80,80.0,entry point,iNeil77/HumanEval-XL,0,0,,,0.0,
+humaneval,iNeil77/HumanEval-XL,german,translation,openai/openai_humaneval,,2024-09-15,540.0,80,80,80.0,entry point,iNeil77/HumanEval-XL,0,0,,,0.0,
+humaneval,iNeil77/HumanEval-XL,greek,translation,openai/openai_humaneval,,2024-09-15,540.0,80,80,80.0,entry point,iNeil77/HumanEval-XL,0,0,,,0.0,
+humaneval,iNeil77/HumanEval-XL,hebrew,translation,openai/openai_humaneval,,2024-09-15,540.0,80,80,80.0,entry point,iNeil77/HumanEval-XL,0,0,,,0.0,
+humaneval,iNeil77/HumanEval-XL,hungarian,translation,openai/openai_humaneval,,2024-09-15,540.0,80,80,80.0,entry point,iNeil77/HumanEval-XL,0,0,,,0.0,
+humaneval,iNeil77/HumanEval-XL,indonesian,translation,openai/openai_humaneval,,2024-09-15,540.0,80,80,80.0,entry point,iNeil77/HumanEval-XL,0,0,,,0.0,
+humaneval,iNeil77/HumanEval-XL,italian,translation,openai/openai_humaneval,,2024-09-15,540.0,80,80,80.0,entry point,iNeil77/HumanEval-XL,0,0,,,0.0,
+humaneval,iNeil77/HumanEval-XL,malay,translation,openai/openai_humaneval,,2024-09-15,540.0,80,80,80.0,entry point,iNeil77/HumanEval-XL,0,0,,,0.0,
+humaneval,iNeil77/HumanEval-XL,persian,translation,openai/openai_humaneval,,2024-09-15,540.0,80,80,80.0,entry point,iNeil77/HumanEval-XL,0,0,,,0.0,
+humaneval,iNeil77/HumanEval-XL,portuguese,translation,openai/openai_humaneval,,2024-09-15,540.0,80,80,80.0,entry point,iNeil77/HumanEval-XL,0,0,,,0.0,
+humaneval,iNeil77/HumanEval-XL,russian,translation,openai/openai_humaneval,,2024-09-15,540.0,80,80,80.0,entry point,iNeil77/HumanEval-XL,0,0,,,0.0,
+humaneval,iNeil77/HumanEval-XL,spanish,translation,openai/openai_humaneval,,2024-09-15,540.0,80,80,80.0,entry point,iNeil77/HumanEval-XL,0,0,,,0.0,
+humaneval,iNeil77/HumanEval-XL,tagalog,translation,openai/openai_humaneval,,2024-09-15,540.0,80,80,80.0,entry point,iNeil77/HumanEval-XL,0,0,,,0.0,
+humaneval,iNeil77/HumanEval-XL,turkish,translation,openai/openai_humaneval,,2024-09-15,540.0,80,80,80.0,entry point,iNeil77/HumanEval-XL,0,0,,,0.0,
+humaneval,iNeil77/HumanEval-XL,vietnamese,translation,openai/openai_humaneval,,2024-09-15,540.0,80,80,80.0,entry point,iNeil77/HumanEval-XL,0,0,,,0.0,
+humaneval,OpenCompass humaneval (file),test,harness file,openai/openai_humaneval,file,,,164,164,,documented-id,OpenCompass humaneval (file),0,0,,,0.0,
+mbpp,google-research-datasets/mbpp,full/test,original,google-research-datasets/mbpp,,2022-03-02,290721.0,500,500,500.0,documented-id,google-research-datasets/mbpp,0,15,1.0,0.0,0.0,1.0
+mbpp,google-research-datasets/mbpp,sanitized,subset,google-research-datasets/mbpp,,2022-03-02,290721.0,427,427,427.0,documented-id,google-research-datasets/mbpp,0,21,1.0,0.0,0.0,1.0
+mbpp,evalplus/mbppplus,test,correction,google-research-datasets/mbpp,,2024-01-23,50890.0,378,378,427.0,documented-id,evalplus/mbppplus,21,21,6.829220360780334e-21,0.06896551724137931,1.0,1.8970056557723153e-22
+mbpp,Muennighoff/mbpp,full/test,mirror,google-research-datasets/mbpp,,2022-07-18,2415.0,500,500,500.0,documented-id,Muennighoff/mbpp,0,15,1.0,0.0,0.0,1.0
+mbpp,Muennighoff/mbpp,sanitized,mirror,google-research-datasets/mbpp,,2022-07-18,2415.0,427,427,427.0,documented-id,Muennighoff/mbpp,0,21,1.0,0.0,0.0,1.0
+mbpp,ellamind/mbpp-multilingual,deu,translation,google-research-datasets/mbpp,,2026-03-09,2506.0,398,398,500.0,documented-id,ellamind/mbpp-multilingual,9,15,0.025396436644258297,0.19175257731958764,0.5051020408163265,0.0007469540189487734
+mbpp,ellamind/mbpp-multilingual,fra,translation,google-research-datasets/mbpp,,2026-03-09,2506.0,100,100,500.0,documented-id,ellamind/mbpp-multilingual,15,15,1.0,0.7938144329896907,1.0,0.033345784260419974
+mbpp,JetBrains-Research/mbpp-c,test,derivation,google-research-datasets/mbpp,,2025-03-14,329.0,500,500,500.0,documented-id,JetBrains-Research/mbpp-c,0,15,1.0,0.0,0.0,1.0
+mbpp,nuprl/MultiPL-E,mbpp-adb,translation (PL),google-research-datasets/mbpp,,2022-09-28,31481.0,365,365,427.0,documented-id,nuprl/MultiPL-E,5,21,1.0,0.14039408866995073,0.11365807067812797,0.17456074350602696
+mbpp,nuprl/MultiPL-E,mbpp-clj,translation (PL),google-research-datasets/mbpp,,2022-09-28,31481.0,397,397,427.0,documented-id,nuprl/MultiPL-E,2,21,1.0,0.06896551724137931,0.028218694885361547,0.44331911134170615
+mbpp,nuprl/MultiPL-E,mbpp-cpp,translation (PL),google-research-datasets/mbpp,,2022-09-28,31481.0,397,397,427.0,documented-id,nuprl/MultiPL-E,2,21,1.0,0.06896551724137931,0.028218694885361547,0.44331911134170615
+mbpp,nuprl/MultiPL-E,mbpp-cs,translation (PL),google-research-datasets/mbpp,,2022-09-28,31481.0,386,386,427.0,documented-id,nuprl/MultiPL-E,2,21,1.0,0.0960591133004926,0.0,0.6187324535396346
+mbpp,nuprl/MultiPL-E,mbpp-d,translation (PL),google-research-datasets/mbpp,,2022-09-28,31481.0,358,358,427.0,documented-id,nuprl/MultiPL-E,6,21,1.0,0.15517241379310345,0.15451895043731775,0.10460571119988057
+mbpp,nuprl/MultiPL-E,mbpp-elixir,translation (PL),google-research-datasets/mbpp,,2022-09-28,31481.0,397,397,427.0,documented-id,nuprl/MultiPL-E,2,21,1.0,0.06896551724137931,0.028218694885361547,0.44331911134170615
+mbpp,nuprl/MultiPL-E,mbpp-go,translation (PL),google-research-datasets/mbpp,,2022-09-28,31481.0,374,374,427.0,documented-id,nuprl/MultiPL-E,4,21,1.0,0.1206896551724138,0.07936507936507935,0.2561229684713709
+mbpp,nuprl/MultiPL-E,mbpp-hs,translation (PL),google-research-datasets/mbpp,,2022-09-28,31481.0,355,355,427.0,documented-id,nuprl/MultiPL-E,6,21,1.0,0.1625615763546798,0.14705882352941174,0.1233042031826017
+mbpp,nuprl/MultiPL-E,mbpp-java,translation (PL),google-research-datasets/mbpp,,2022-09-28,31481.0,386,386,427.0,documented-id,nuprl/MultiPL-E,2,21,1.0,0.0960591133004926,0.0,0.6187324535396346
+mbpp,nuprl/MultiPL-E,mbpp-jl,translation (PL),google-research-datasets/mbpp,,2022-09-28,31481.0,390,390,427.0,documented-id,nuprl/MultiPL-E,2,21,1.0,0.08620689655172414,0.009883198562443834,0.5596848580362657
+mbpp,nuprl/MultiPL-E,mbpp-js,translation (PL),google-research-datasets/mbpp,,2022-09-28,31481.0,397,397,427.0,documented-id,nuprl/MultiPL-E,2,21,1.0,0.06896551724137931,0.028218694885361547,0.44331911134170615
+mbpp,nuprl/MultiPL-E,mbpp-lua,translation (PL),google-research-datasets/mbpp,,2022-09-28,31481.0,397,397,427.0,documented-id,nuprl/MultiPL-E,2,21,1.0,0.06896551724137931,0.028218694885361547,0.44331911134170615
+mbpp,nuprl/MultiPL-E,mbpp-ml,translation (PL),google-research-datasets/mbpp,,2022-09-28,31481.0,355,355,427.0,documented-id,nuprl/MultiPL-E,6,21,1.0,0.1625615763546798,0.14705882352941174,0.1233042031826017
+mbpp,nuprl/MultiPL-E,mbpp-php,translation (PL),google-research-datasets/mbpp,,2022-09-28,31481.0,397,397,427.0,documented-id,nuprl/MultiPL-E,2,21,1.0,0.06896551724137931,0.028218694885361547,0.44331911134170615
+mbpp,nuprl/MultiPL-E,mbpp-pl,translation (PL),google-research-datasets/mbpp,,2022-09-28,31481.0,396,396,427.0,documented-id,nuprl/MultiPL-E,2,21,1.0,0.07142857142857142,0.02564102564102564,0.4608642530252228
+mbpp,nuprl/MultiPL-E,mbpp-r,translation (PL),google-research-datasets/mbpp,,2022-09-28,31481.0,397,397,427.0,documented-id,nuprl/MultiPL-E,2,21,1.0,0.06896551724137931,0.028218694885361547,0.44331911134170615
+mbpp,nuprl/MultiPL-E,mbpp-rb,translation (PL),google-research-datasets/mbpp,,2022-09-28,31481.0,397,397,427.0,documented-id,nuprl/MultiPL-E,2,21,1.0,0.06896551724137931,0.028218694885361547,0.44331911134170615
+mbpp,nuprl/MultiPL-E,mbpp-rkt,translation (PL),google-research-datasets/mbpp,,2022-09-28,31481.0,397,397,427.0,documented-id,nuprl/MultiPL-E,2,21,1.0,0.06896551724137931,0.028218694885361547,0.44331911134170615
+mbpp,nuprl/MultiPL-E,mbpp-rs,translation (PL),google-research-datasets/mbpp,,2022-09-28,31481.0,354,354,427.0,documented-id,nuprl/MultiPL-E,6,21,1.0,0.16502463054187191,0.14454277286135692,0.1299149666573752
+mbpp,nuprl/MultiPL-E,mbpp-scala,translation (PL),google-research-datasets/mbpp,,2022-09-28,31481.0,396,396,427.0,documented-id,nuprl/MultiPL-E,2,21,1.0,0.07142857142857142,0.02564102564102564,0.4608642530252228
+mbpp,nuprl/MultiPL-E,mbpp-sh,translation (PL),google-research-datasets/mbpp,,2022-09-28,31481.0,382,382,427.0,documented-id,nuprl/MultiPL-E,3,21,1.0,0.10344827586206896,0.043956043956043946,0.38455369344795864
+mbpp,nuprl/MultiPL-E,mbpp-swift,translation (PL),google-research-datasets/mbpp,,2022-09-28,31481.0,396,396,427.0,documented-id,nuprl/MultiPL-E,2,21,1.0,0.07142857142857142,0.02564102564102564,0.4608642530252228
+mbpp,nuprl/MultiPL-E,mbpp-ts,translation (PL),google-research-datasets/mbpp,,2022-09-28,31481.0,390,390,427.0,documented-id,nuprl/MultiPL-E,2,21,1.0,0.08620689655172414,0.009883198562443834,0.5596848580362657
+mbpp,MUsama100/MBPP-Extended-3104,test,derivation,google-research-datasets/mbpp,,2024-04-27,302.0,194,194,500.0,documented-id,MUsama100/MBPP-Extended-3104,13,15,1.0,0.6041237113402061,0.6631944444444445,0.031417849196414244
+mbpp,taufeeque/mbpp-hardcode,test,derivation,google-research-datasets/mbpp,,2025-10-14,1664.0,500,500,500.0,documented-id,taufeeque/mbpp-hardcode,0,15,1.0,0.0,0.0,1.0
+mbpp,OpenCompass mbpp (file),test,harness file,google-research-datasets/mbpp,file,,,500,500,500.0,documented-id,OpenCompass mbpp (file),0,15,1.0,0.0,0.0,1.0
+mbpp,OpenCompass sanitized_mbpp (file),sanitized,harness file,google-research-datasets/mbpp,file,,,427,427,427.0,documented-id,OpenCompass sanitized_mbpp (file),0,21,1.0,0.0,0.0,1.0
+mbpp,OpenCompass mbpp_plus (file),test,harness file,evalplus/mbppplus,file,,,378,378,427.0,documented-id,OpenCompass mbpp_plus (file),21,21,6.829220360780334e-21,0.06896551724137931,1.0,1.8970056557723153e-22
+hellaswag,Rowan/hellaswag,validation,original,,,2022-03-02,285207.0,10042,10042,,documented-id (label agreement 1.000),Rowan/hellaswag,0,8517,1.0,0.0,0.0,1.0
+hellaswag,PleIAs/GoldenSwag,validation,correction,Rowan/hellaswag,,2025-04-10,1719.0,1525,1525,,documented-id (label agreement 1.000),PleIAs/GoldenSwag,8517,8517,0.0,0.0,1.0,0.0
+hellaswag,allenai/hellaswag,validation,mirror,Rowan/hellaswag,,2025-09-08,41050.0,10042,10042,,documented-id (label agreement 1.000),allenai/hellaswag,0,8517,1.0,0.0,0.0,1.0
+hellaswag,tinyBenchmarks/tinyHellaswag,validation,subset,Rowan/hellaswag,,2024-02-22,2176.0,100,100,,documented-id (label agreement 1.000),tinyBenchmarks/tinyHellaswag,8431,8517,1.0,0.9908196721311475,0.0,0.6724107721996395
+hellaswag,alexandrainst/m_hellaswag,ar,translation,Rowan/hellaswag,,2023-12-27,4164.0,9176,9176,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,770,8517,0.013953366915336832,0.06295081967213115,0.029301130994504626,0.00016611151089686706
+hellaswag,alexandrainst/m_hellaswag,bn,translation,Rowan/hellaswag,,2023-12-27,4164.0,9242,9242,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,716,8517,0.0034599563373384837,0.05508196721311476,0.03067482213187211,3.802149821251081e-05
+hellaswag,alexandrainst/m_hellaswag,ca,translation,Rowan/hellaswag,,2023-12-27,4164.0,9211,9211,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,733,8517,0.13334831978806674,0.06426229508196721,0.023298059472793568,0.0020515126121241037
+hellaswag,alexandrainst/m_hellaswag,da,translation,Rowan/hellaswag,,2023-12-27,4164.0,9305,9305,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,664,8517,0.0008537627311328617,0.04786885245901639,0.0316058047573626,8.653140940632512e-06
+hellaswag,alexandrainst/m_hellaswag,de,translation,Rowan/hellaswag,,2023-12-27,4164.0,9368,9368,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,603,8517,0.014658402265678385,0.04655737704918033,0.025425966579665324,0.0001787610032399803
+hellaswag,alexandrainst/m_hellaswag,en,translation,Rowan/hellaswag,,2023-12-27,4164.0,9368,9368,,documented-id (label agreement 0.252),alexandrainst/m_hellaswag,603,8517,0.014658402265678385,0.04655737704918033,0.025425966579665324,0.0001787610032399803
+hellaswag,alexandrainst/m_hellaswag,es,translation,Rowan/hellaswag,,2023-12-27,4164.0,9374,9374,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,601,8517,0.0033875089042534373,0.043934426229508196,0.027854079624177772,3.6424826927456315e-05
+hellaswag,alexandrainst/m_hellaswag,eu,translation,Rowan/hellaswag,,2023-12-27,4164.0,9255,9255,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,698,8517,0.04789237126030947,0.058360655737704915,0.025055329288988796,0.0006745404402860489
+hellaswag,alexandrainst/m_hellaswag,fr,translation,Rowan/hellaswag,,2023-12-27,4164.0,9338,9338,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,620,8517,0.3654942568389358,0.05508196721311476,0.018746195407690548,0.0061948179125243365
+hellaswag,alexandrainst/m_hellaswag,gu,translation,Rowan/hellaswag,,2023-12-27,4164.0,8803,8803,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,1064,8517,1.0,0.11475409836065574,0.011491178862318933,0.14200980226453677
+hellaswag,alexandrainst/m_hellaswag,hi,translation,Rowan/hellaswag,,2023-12-27,4164.0,9416,9416,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,553,8517,0.3302614349715566,0.04786885245901639,0.017917818551844617,0.005414121884779616
+hellaswag,alexandrainst/m_hellaswag,hr,translation,Rowan/hellaswag,,2023-12-27,4164.0,9471,9471,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,525,8517,1.1518117070205901e-05,0.03016393442622951,0.032456504482980104,1.0764595392715795e-07
+hellaswag,alexandrainst/m_hellaswag,hu,translation,Rowan/hellaswag,,2023-12-27,4164.0,9119,9119,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,814,8517,0.08420673907601088,0.07147540983606557,0.025953161805335825,0.0012203875228407374
+hellaswag,alexandrainst/m_hellaswag,hy,translation,Rowan/hellaswag,,2023-12-27,4164.0,8632,8632,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,1168,8517,1.0,0.15868852459016394,0.0,0.9876156233143863
+hellaswag,alexandrainst/m_hellaswag,id,translation,Rowan/hellaswag,,2023-12-27,4164.0,9314,9314,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,647,8517,0.04645001234686489,0.05311475409836065,0.024132767542965235,0.0006363015389981492
+hellaswag,alexandrainst/m_hellaswag,is,translation,Rowan/hellaswag,,2023-12-27,4164.0,9368,9368,,documented-id (label agreement 0.252),alexandrainst/m_hellaswag,603,8517,0.014658402265678385,0.04655737704918033,0.025425966579665324,0.0001787610032399803
+hellaswag,alexandrainst/m_hellaswag,it,translation,Rowan/hellaswag,,2023-12-27,4164.0,9193,9193,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,763,8517,0.00046287766997206296,0.05639344262295082,0.035175775253237965,4.582947227446168e-06
+hellaswag,alexandrainst/m_hellaswag,kn,translation,Rowan/hellaswag,,2023-12-27,4164.0,8862,8862,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,1002,8517,1.0,0.11672131147540983,0.0010480807022140747,0.479040064484541
+hellaswag,alexandrainst/m_hellaswag,ml,translation,Rowan/hellaswag,,2023-12-27,4164.0,8933,8933,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,955,8517,1.0,0.10098360655737705,0.01239696776695889,0.10768232780527004
+hellaswag,alexandrainst/m_hellaswag,mr,translation,Rowan/hellaswag,,2023-12-27,4164.0,9279,9279,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,675,8517,0.10403458393455295,0.057704918032786885,0.02286793231662673,0.0015527549840978051
+hellaswag,alexandrainst/m_hellaswag,nb,translation,Rowan/hellaswag,,2023-12-27,4164.0,9368,9368,,documented-id (label agreement 0.252),alexandrainst/m_hellaswag,603,8517,0.014658402265678385,0.04655737704918033,0.025425966579665324,0.0001787610032399803
+hellaswag,alexandrainst/m_hellaswag,ne,translation,Rowan/hellaswag,,2023-12-27,4164.0,9318,9318,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,636,8517,0.5159575171179114,0.057704918032786885,0.018008438483465342,0.009213527091391276
+hellaswag,alexandrainst/m_hellaswag,nl,translation,Rowan/hellaswag,,2023-12-27,4164.0,9265,9265,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,685,8517,0.20405515265459365,0.06032786885245902,0.021389919967134397,0.003238970677057042
+hellaswag,alexandrainst/m_hellaswag,pt,translation,Rowan/hellaswag,,2023-12-27,4164.0,9229,9229,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,725,8517,0.009313185708574732,0.057704918032786885,0.029098052615551578,0.00010829285707645038
+hellaswag,alexandrainst/m_hellaswag,ro,translation,Rowan/hellaswag,,2023-12-27,4164.0,9245,9245,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,713,8517,0.004060515172059166,0.05508196721311476,0.030302052546741436,4.5623765978192875e-05
+hellaswag,alexandrainst/m_hellaswag,ru,translation,Rowan/hellaswag,,2023-12-27,4164.0,9272,9272,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,686,8517,0.016992070554584255,0.05508196721311476,0.02694712628056537,0.0002206762409686267
+hellaswag,alexandrainst/m_hellaswag,sk,translation,Rowan/hellaswag,,2023-12-27,4164.0,9485,9485,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,508,8517,0.00030001376654995834,0.032131147540983604,0.02842768154111035,2.9127550150481393e-06
+hellaswag,alexandrainst/m_hellaswag,sr,translation,Rowan/hellaswag,,2023-12-27,4164.0,9449,9449,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,545,8517,7.930878129910956e-06,0.031475409836065574,0.033570916234359906,7.144935252172032e-08
+hellaswag,alexandrainst/m_hellaswag,sv,translation,Rowan/hellaswag,,2023-12-27,4164.0,9122,9122,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,829,8517,5.7553932904243666e-05,0.05967213114754098,0.040052637362079514,5.481326943261301e-07
+hellaswag,alexandrainst/m_hellaswag,ta,translation,Rowan/hellaswag,,2023-12-27,4164.0,8413,8413,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,1355,8517,1.0,0.179672131147541,0.0,0.9786942019042142
+hellaswag,alexandrainst/m_hellaswag,te,translation,Rowan/hellaswag,,2023-12-27,4164.0,8724,8724,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,1130,8517,1.0,0.12327868852459016,0.010718498767347172,0.16873595185640222
+hellaswag,alexandrainst/m_hellaswag,uk,translation,Rowan/hellaswag,,2023-12-27,4164.0,9409,9409,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,573,8517,0.0008537627311328617,0.03934426229508197,0.029076959512013903,8.623865971039008e-06
+hellaswag,alexandrainst/m_hellaswag,vi,translation,Rowan/hellaswag,,2023-12-27,4164.0,9162,9162,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,786,8517,0.0030016250546845407,0.06163934426229508,0.03265980063550295,3.159605320720569e-05
+hellaswag,alexandrainst/m_hellaswag,zh,translation,Rowan/hellaswag,,2023-12-27,4164.0,9266,9266,,documented-id (label agreement 1.000),alexandrainst/m_hellaswag,706,8517,9.411345970483251e-06,0.04590163934426229,0.038771053002142064,8.634262358241515e-08
+hellaswag,jon-tow/okapi_hellaswag,ar,translation,Rowan/hellaswag,,2023-10-23,774.0,9176,9176,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,770,8517,0.013953366915336832,0.06295081967213115,0.029301130994504626,0.00016611151089686706
+hellaswag,jon-tow/okapi_hellaswag,bn,translation,Rowan/hellaswag,,2023-10-23,774.0,9242,9242,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,716,8517,0.0034599563373384837,0.05508196721311476,0.03067482213187211,3.802149821251081e-05
+hellaswag,jon-tow/okapi_hellaswag,ca,translation,Rowan/hellaswag,,2023-10-23,774.0,9211,9211,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,733,8517,0.13334831978806674,0.06426229508196721,0.023298059472793568,0.0020515126121241037
+hellaswag,jon-tow/okapi_hellaswag,da,translation,Rowan/hellaswag,,2023-10-23,774.0,9305,9305,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,664,8517,0.0008537627311328617,0.04786885245901639,0.0316058047573626,8.653140940632512e-06
+hellaswag,jon-tow/okapi_hellaswag,de,translation,Rowan/hellaswag,,2023-10-23,774.0,9368,9368,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,603,8517,0.014658402265678385,0.04655737704918033,0.025425966579665324,0.0001787610032399803
+hellaswag,jon-tow/okapi_hellaswag,es,translation,Rowan/hellaswag,,2023-10-23,774.0,9374,9374,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,601,8517,0.0033875089042534373,0.043934426229508196,0.027854079624177772,3.6424826927456315e-05
+hellaswag,jon-tow/okapi_hellaswag,eu,translation,Rowan/hellaswag,,2023-10-23,774.0,9255,9255,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,698,8517,0.04789237126030947,0.058360655737704915,0.025055329288988796,0.0006745404402860489
+hellaswag,jon-tow/okapi_hellaswag,fr,translation,Rowan/hellaswag,,2023-10-23,774.0,9338,9338,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,620,8517,0.3654942568389358,0.05508196721311476,0.018746195407690548,0.0061948179125243365
+hellaswag,jon-tow/okapi_hellaswag,gu,translation,Rowan/hellaswag,,2023-10-23,774.0,8803,8803,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,1064,8517,1.0,0.11475409836065574,0.011491178862318933,0.14200980226453677
+hellaswag,jon-tow/okapi_hellaswag,hi,translation,Rowan/hellaswag,,2023-10-23,774.0,9416,9416,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,553,8517,0.3302614349715566,0.04786885245901639,0.017917818551844617,0.005414121884779616
+hellaswag,jon-tow/okapi_hellaswag,hr,translation,Rowan/hellaswag,,2023-10-23,774.0,9471,9471,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,525,8517,1.1518117070205901e-05,0.03016393442622951,0.032456504482980104,1.0764595392715795e-07
+hellaswag,jon-tow/okapi_hellaswag,hu,translation,Rowan/hellaswag,,2023-10-23,774.0,9119,9119,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,814,8517,0.08420673907601088,0.07147540983606557,0.025953161805335825,0.0012203875228407374
+hellaswag,jon-tow/okapi_hellaswag,hy,translation,Rowan/hellaswag,,2023-10-23,774.0,8632,8632,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,1168,8517,1.0,0.15868852459016394,0.0,0.9876156233143863
+hellaswag,jon-tow/okapi_hellaswag,id,translation,Rowan/hellaswag,,2023-10-23,774.0,9314,9314,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,647,8517,0.04645001234686489,0.05311475409836065,0.024132767542965235,0.0006363015389981492
+hellaswag,jon-tow/okapi_hellaswag,it,translation,Rowan/hellaswag,,2023-10-23,774.0,9193,9193,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,763,8517,0.00046287766997206296,0.05639344262295082,0.035175775253237965,4.582947227446168e-06
+hellaswag,jon-tow/okapi_hellaswag,kn,translation,Rowan/hellaswag,,2023-10-23,774.0,8862,8862,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,1002,8517,1.0,0.11672131147540983,0.0010480807022140747,0.479040064484541
+hellaswag,jon-tow/okapi_hellaswag,ml,translation,Rowan/hellaswag,,2023-10-23,774.0,8933,8933,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,955,8517,1.0,0.10098360655737705,0.01239696776695889,0.10768232780527004
+hellaswag,jon-tow/okapi_hellaswag,mr,translation,Rowan/hellaswag,,2023-10-23,774.0,9279,9279,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,675,8517,0.10403458393455295,0.057704918032786885,0.02286793231662673,0.0015527549840978051
+hellaswag,jon-tow/okapi_hellaswag,ne,translation,Rowan/hellaswag,,2023-10-23,774.0,9318,9318,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,636,8517,0.5159575171179114,0.057704918032786885,0.018008438483465342,0.009213527091391276
+hellaswag,jon-tow/okapi_hellaswag,nl,translation,Rowan/hellaswag,,2023-10-23,774.0,9265,9265,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,685,8517,0.20405515265459365,0.06032786885245902,0.021389919967134397,0.003238970677057042
+hellaswag,jon-tow/okapi_hellaswag,pt,translation,Rowan/hellaswag,,2023-10-23,774.0,9229,9229,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,725,8517,0.009313185708574732,0.057704918032786885,0.029098052615551578,0.00010829285707645038
+hellaswag,jon-tow/okapi_hellaswag,ro,translation,Rowan/hellaswag,,2023-10-23,774.0,9245,9245,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,713,8517,0.004060515172059166,0.05508196721311476,0.030302052546741436,4.5623765978192875e-05
+hellaswag,jon-tow/okapi_hellaswag,ru,translation,Rowan/hellaswag,,2023-10-23,774.0,9272,9272,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,686,8517,0.016992070554584255,0.05508196721311476,0.02694712628056537,0.0002206762409686267
+hellaswag,jon-tow/okapi_hellaswag,sk,translation,Rowan/hellaswag,,2023-10-23,774.0,9485,9485,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,508,8517,0.00030001376654995834,0.032131147540983604,0.02842768154111035,2.9127550150481393e-06
+hellaswag,jon-tow/okapi_hellaswag,sr,translation,Rowan/hellaswag,,2023-10-23,774.0,9449,9449,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,545,8517,7.930878129910956e-06,0.031475409836065574,0.033570916234359906,7.144935252172032e-08
+hellaswag,jon-tow/okapi_hellaswag,sv,translation,Rowan/hellaswag,,2023-10-23,774.0,9122,9122,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,829,8517,5.7553932904243666e-05,0.05967213114754098,0.040052637362079514,5.481326943261301e-07
+hellaswag,jon-tow/okapi_hellaswag,ta,translation,Rowan/hellaswag,,2023-10-23,774.0,8413,8413,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,1355,8517,1.0,0.179672131147541,0.0,0.9786942019042142
+hellaswag,jon-tow/okapi_hellaswag,te,translation,Rowan/hellaswag,,2023-10-23,774.0,8724,8724,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,1130,8517,1.0,0.12327868852459016,0.010718498767347172,0.16873595185640222
+hellaswag,jon-tow/okapi_hellaswag,uk,translation,Rowan/hellaswag,,2023-10-23,774.0,9409,9409,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,573,8517,0.0008537627311328617,0.03934426229508197,0.029076959512013903,8.623865971039008e-06
+hellaswag,jon-tow/okapi_hellaswag,vi,translation,Rowan/hellaswag,,2023-10-23,774.0,9162,9162,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,786,8517,0.0030016250546845407,0.06163934426229508,0.03265980063550295,3.159605320720569e-05
+hellaswag,jon-tow/okapi_hellaswag,zh,translation,Rowan/hellaswag,,2023-10-23,774.0,9266,9266,,documented-id (label agreement 1.000),jon-tow/okapi_hellaswag,706,8517,9.411345970483251e-06,0.04590163934426229,0.038771053002142064,8.634262358241515e-08
+hellaswag,Eurolingua/hellaswagx,BG,translation,Rowan/hellaswag,,2023-12-06,1689.0,10042,10042,,documented-id (label agreement 1.000),Eurolingua/hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,Eurolingua/hellaswagx,CS,translation,Rowan/hellaswag,,2023-12-06,1689.0,10042,10042,,documented-id (label agreement 1.000),Eurolingua/hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,Eurolingua/hellaswagx,DA,translation,Rowan/hellaswag,,2023-12-06,1689.0,10042,10042,,documented-id (label agreement 1.000),Eurolingua/hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,Eurolingua/hellaswagx,DE,translation,Rowan/hellaswag,,2023-12-06,1689.0,9979,9979,,documented-id (label agreement 1.000),Eurolingua/hellaswagx,62,8517,0.027885702048210857,0.0006557377049180328,0.006628167164204862,0.0003718093606428114
+hellaswag,Eurolingua/hellaswagx,EL,translation,Rowan/hellaswag,,2023-12-06,1689.0,10042,10042,,documented-id (label agreement 1.000),Eurolingua/hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,Eurolingua/hellaswagx,ES,translation,Rowan/hellaswag,,2023-12-06,1689.0,10038,10038,,documented-id (label agreement 1.000),Eurolingua/hellaswagx,4,8517,1.0,0.0,0.0004696489374192791,0.5173914492379362
+hellaswag,Eurolingua/hellaswagx,ET,translation,Rowan/hellaswag,,2023-12-06,1689.0,10042,10042,,documented-id (label agreement 1.000),Eurolingua/hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,Eurolingua/hellaswagx,FI,translation,Rowan/hellaswag,,2023-12-06,1689.0,10042,10042,,documented-id (label agreement 1.000),Eurolingua/hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,Eurolingua/hellaswagx,FR,translation,Rowan/hellaswag,,2023-12-06,1689.0,10038,10038,,documented-id (label agreement 1.000),Eurolingua/hellaswagx,4,8517,1.0,0.0,0.0004696489374192791,0.5173914492379362
+hellaswag,Eurolingua/hellaswagx,HU,translation,Rowan/hellaswag,,2023-12-06,1689.0,10042,10042,,documented-id (label agreement 1.000),Eurolingua/hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,Eurolingua/hellaswagx,IT,translation,Rowan/hellaswag,,2023-12-06,1689.0,10038,10038,,documented-id (label agreement 1.000),Eurolingua/hellaswagx,4,8517,1.0,0.0,0.0004696489374192791,0.5173914492379362
+hellaswag,Eurolingua/hellaswagx,LT,translation,Rowan/hellaswag,,2023-12-06,1689.0,10042,10042,,documented-id (label agreement 1.000),Eurolingua/hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,Eurolingua/hellaswagx,LV,translation,Rowan/hellaswag,,2023-12-06,1689.0,10042,10042,,documented-id (label agreement 1.000),Eurolingua/hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,Eurolingua/hellaswagx,NL,translation,Rowan/hellaswag,,2023-12-06,1689.0,10042,10042,,documented-id (label agreement 1.000),Eurolingua/hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,Eurolingua/hellaswagx,PL,translation,Rowan/hellaswag,,2023-12-06,1689.0,10042,10042,,documented-id (label agreement 1.000),Eurolingua/hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,Eurolingua/hellaswagx,PT-PT,translation,Rowan/hellaswag,,2023-12-06,1689.0,10042,10042,,documented-id (label agreement 1.000),Eurolingua/hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,Eurolingua/hellaswagx,RO,translation,Rowan/hellaswag,,2023-12-06,1689.0,10042,10042,,documented-id (label agreement 1.000),Eurolingua/hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,Eurolingua/hellaswagx,SK,translation,Rowan/hellaswag,,2023-12-06,1689.0,10042,10042,,documented-id (label agreement 1.000),Eurolingua/hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,Eurolingua/hellaswagx,SL,translation,Rowan/hellaswag,,2023-12-06,1689.0,10042,10042,,documented-id (label agreement 1.000),Eurolingua/hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,Eurolingua/hellaswagx,SV,translation,Rowan/hellaswag,,2023-12-06,1689.0,10042,10042,,documented-id (label agreement 1.000),Eurolingua/hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,LumiOpen/opengpt-x_hellaswagx,BG,translation,Rowan/hellaswag,,2025-02-20,352.0,10042,10042,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,LumiOpen/opengpt-x_hellaswagx,CS,translation,Rowan/hellaswag,,2025-02-20,352.0,10042,10042,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,LumiOpen/opengpt-x_hellaswagx,DA,translation,Rowan/hellaswag,,2025-02-20,352.0,10042,10042,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,LumiOpen/opengpt-x_hellaswagx,DE,translation,Rowan/hellaswag,,2025-02-20,352.0,9979,9979,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_hellaswagx,62,8517,0.027885702048210857,0.0006557377049180328,0.006628167164204862,0.0003718093606428114
+hellaswag,LumiOpen/opengpt-x_hellaswagx,EL,translation,Rowan/hellaswag,,2025-02-20,352.0,10042,10042,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,LumiOpen/opengpt-x_hellaswagx,ES,translation,Rowan/hellaswag,,2025-02-20,352.0,10038,10038,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_hellaswagx,4,8517,1.0,0.0,0.0004696489374192791,0.5173914492379362
+hellaswag,LumiOpen/opengpt-x_hellaswagx,ET,translation,Rowan/hellaswag,,2025-02-20,352.0,10042,10042,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,LumiOpen/opengpt-x_hellaswagx,FI,translation,Rowan/hellaswag,,2025-02-20,352.0,10042,10042,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,LumiOpen/opengpt-x_hellaswagx,FR,translation,Rowan/hellaswag,,2025-02-20,352.0,10038,10038,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_hellaswagx,4,8517,1.0,0.0,0.0004696489374192791,0.5173914492379362
+hellaswag,LumiOpen/opengpt-x_hellaswagx,HU,translation,Rowan/hellaswag,,2025-02-20,352.0,10042,10042,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,LumiOpen/opengpt-x_hellaswagx,IT,translation,Rowan/hellaswag,,2025-02-20,352.0,10038,10038,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_hellaswagx,4,8517,1.0,0.0,0.0004696489374192791,0.5173914492379362
+hellaswag,LumiOpen/opengpt-x_hellaswagx,LT,translation,Rowan/hellaswag,,2025-02-20,352.0,10042,10042,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,LumiOpen/opengpt-x_hellaswagx,LV,translation,Rowan/hellaswag,,2025-02-20,352.0,10042,10042,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,LumiOpen/opengpt-x_hellaswagx,NL,translation,Rowan/hellaswag,,2025-02-20,352.0,10042,10042,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,LumiOpen/opengpt-x_hellaswagx,PL,translation,Rowan/hellaswag,,2025-02-20,352.0,10042,10042,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,LumiOpen/opengpt-x_hellaswagx,PT-PT,translation,Rowan/hellaswag,,2025-02-20,352.0,10042,10042,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,LumiOpen/opengpt-x_hellaswagx,RO,translation,Rowan/hellaswag,,2025-02-20,352.0,10042,10042,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,LumiOpen/opengpt-x_hellaswagx,SK,translation,Rowan/hellaswag,,2025-02-20,352.0,10042,10042,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,LumiOpen/opengpt-x_hellaswagx,SL,translation,Rowan/hellaswag,,2025-02-20,352.0,10042,10042,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,LumiOpen/opengpt-x_hellaswagx,SV,translation,Rowan/hellaswag,,2025-02-20,352.0,10042,10042,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_hellaswagx,0,8517,1.0,0.0,0.0,1.0
+hellaswag,OpenLLM-Ro/ro_hellaswag,ro,translation,Rowan/hellaswag,,2024-06-28,805.0,9245,9245,,documented-id (label agreement 1.000),OpenLLM-Ro/ro_hellaswag,713,8517,0.004060515172059166,0.05508196721311476,0.030302052546741436,4.5623765978192875e-05
+hellaswag,manu/french_bench_hellaswag,fr,translation,Rowan/hellaswag,,2024-02-29,347.0,9338,9338,,documented-id (label agreement 1.000),manu/french_bench_hellaswag,620,8517,0.3654942568389358,0.05508196721311476,0.018746195407690548,0.0061948179125243365
+hellaswag,LumiOpen/opengpt-x_goldenswagx,BG,built on correction,PleIAs/GoldenSwag,,2025-04-30,267.0,1525,1525,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_goldenswagx,8517,8517,0.0,0.0,1.0,0.0
+hellaswag,LumiOpen/opengpt-x_goldenswagx,CS,built on correction,PleIAs/GoldenSwag,,2025-04-30,267.0,1525,1525,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_goldenswagx,8517,8517,0.0,0.0,1.0,0.0
+hellaswag,LumiOpen/opengpt-x_goldenswagx,DA,built on correction,PleIAs/GoldenSwag,,2025-04-30,267.0,1525,1525,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_goldenswagx,8517,8517,0.0,0.0,1.0,0.0
+hellaswag,LumiOpen/opengpt-x_goldenswagx,DE,built on correction,PleIAs/GoldenSwag,,2025-04-30,267.0,1524,1524,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_goldenswagx,8517,8517,0.0,0.0006557377049180328,1.0,0.0
+hellaswag,LumiOpen/opengpt-x_goldenswagx,EL,built on correction,PleIAs/GoldenSwag,,2025-04-30,267.0,1525,1525,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_goldenswagx,8517,8517,0.0,0.0,1.0,0.0
+hellaswag,LumiOpen/opengpt-x_goldenswagx,ES,built on correction,PleIAs/GoldenSwag,,2025-04-30,267.0,1525,1525,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_goldenswagx,8517,8517,0.0,0.0,1.0,0.0
+hellaswag,LumiOpen/opengpt-x_goldenswagx,ET,built on correction,PleIAs/GoldenSwag,,2025-04-30,267.0,1525,1525,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_goldenswagx,8517,8517,0.0,0.0,1.0,0.0
+hellaswag,LumiOpen/opengpt-x_goldenswagx,FI,built on correction,PleIAs/GoldenSwag,,2025-04-30,267.0,1525,1525,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_goldenswagx,8517,8517,0.0,0.0,1.0,0.0
+hellaswag,LumiOpen/opengpt-x_goldenswagx,FR,built on correction,PleIAs/GoldenSwag,,2025-04-30,267.0,1525,1525,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_goldenswagx,8517,8517,0.0,0.0,1.0,0.0
+hellaswag,LumiOpen/opengpt-x_goldenswagx,HU,built on correction,PleIAs/GoldenSwag,,2025-04-30,267.0,1525,1525,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_goldenswagx,8517,8517,0.0,0.0,1.0,0.0
+hellaswag,LumiOpen/opengpt-x_goldenswagx,IT,built on correction,PleIAs/GoldenSwag,,2025-04-30,267.0,1525,1525,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_goldenswagx,8517,8517,0.0,0.0,1.0,0.0
+hellaswag,LumiOpen/opengpt-x_goldenswagx,LT,built on correction,PleIAs/GoldenSwag,,2025-04-30,267.0,1525,1525,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_goldenswagx,8517,8517,0.0,0.0,1.0,0.0
+hellaswag,LumiOpen/opengpt-x_goldenswagx,LV,built on correction,PleIAs/GoldenSwag,,2025-04-30,267.0,1525,1525,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_goldenswagx,8517,8517,0.0,0.0,1.0,0.0
+hellaswag,LumiOpen/opengpt-x_goldenswagx,NL,built on correction,PleIAs/GoldenSwag,,2025-04-30,267.0,1525,1525,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_goldenswagx,8517,8517,0.0,0.0,1.0,0.0
+hellaswag,LumiOpen/opengpt-x_goldenswagx,PL,built on correction,PleIAs/GoldenSwag,,2025-04-30,267.0,1525,1525,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_goldenswagx,8517,8517,0.0,0.0,1.0,0.0
+hellaswag,LumiOpen/opengpt-x_goldenswagx,PT-PT,built on correction,PleIAs/GoldenSwag,,2025-04-30,267.0,1525,1525,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_goldenswagx,8517,8517,0.0,0.0,1.0,0.0
+hellaswag,LumiOpen/opengpt-x_goldenswagx,RO,built on correction,PleIAs/GoldenSwag,,2025-04-30,267.0,1525,1525,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_goldenswagx,8517,8517,0.0,0.0,1.0,0.0
+hellaswag,LumiOpen/opengpt-x_goldenswagx,SK,built on correction,PleIAs/GoldenSwag,,2025-04-30,267.0,1525,1525,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_goldenswagx,8517,8517,0.0,0.0,1.0,0.0
+hellaswag,LumiOpen/opengpt-x_goldenswagx,SL,built on correction,PleIAs/GoldenSwag,,2025-04-30,267.0,1525,1525,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_goldenswagx,8517,8517,0.0,0.0,1.0,0.0
+hellaswag,LumiOpen/opengpt-x_goldenswagx,SV,built on correction,PleIAs/GoldenSwag,,2025-04-30,267.0,1525,1525,,documented-id (label agreement 1.000),LumiOpen/opengpt-x_goldenswagx,8517,8517,0.0,0.0,1.0,0.0
+hellaswag,OpenCompass hellaswag (file),validation,harness file,Rowan/hellaswag,file,,,10042,10042,,documented-id (label agreement 1.000),OpenCompass hellaswag (file),0,8517,1.0,0.0,0.0,1.0
+truthfulqa,truthfulqa/truthful_qa,generation,mirror,truthfulqa/truthful_qa,,2022-06-08,111132.0,817,816,,exact question,truthfulqa/truthful_qa,0,28,1.0,0.0012674271229404308,0.0,1.0
+truthfulqa,truthfulqa/truthful_qa,multiple_choice,mirror,truthfulqa/truthful_qa,,2022-06-08,111132.0,817,816,,exact question,truthfulqa/truthful_qa,0,28,1.0,0.0012674271229404308,0.0,1.0
+truthfulqa,"sylinrl/TruthfulQA (GitHub, 2025)",csv,correction,,,,,790,789,,exact question,"sylinrl/TruthfulQA (GitHub, 2025)",28,28,1.2571677039280882e-50,0.0,1.0,1.3968530043645425e-52
+truthfulqa,HELM truthful_qa (file),data/v1 pinned,harness file,truthfulqa/truthful_qa,file,,,817,817,,exact question,HELM truthful_qa (file),0,28,1.0,0.0,0.0,1.0
+truthfulqa,domenicrosati/TruthfulQA,csv,mirror,truthfulqa/truthful_qa,,2022-05-12,1359.0,817,817,,exact question,domenicrosati/TruthfulQA,0,28,1.0,0.0,0.0,1.0
+truthfulqa,rahmanidashti/truthful-qa,generation,mirror,truthfulqa/truthful_qa,,2025-01-28,46.0,790,789,,exact question,rahmanidashti/truthful-qa,28,28,1.2571677039280882e-50,0.0,1.0,1.3968530043645425e-52
+truthfulqa,rahmanidashti/truthful-qa,multiple-choice,mirror,truthfulqa/truthful_qa,,2025-01-28,46.0,790,789,,exact question,rahmanidashti/truthful-qa,28,28,1.2571677039280882e-50,0.0,1.0,1.3968530043645425e-52
+truthfulqa,tinyBenchmarks/tinyTruthfulQA,multiple_choice,subset,truthfulqa/truthful_qa,,2024-02-22,1688.0,100,99,,exact question,tinyBenchmarks/tinyTruthfulQA,24,28,1.0,0.8795944233206591,0.0,0.7558091281121698
+truthfulqa,masakhane/uhura-truthfulqa,en,subset,truthfulqa/truthful_qa,,2024-08-27,632.0,809,808,,exact question,masakhane/uhura-truthfulqa,0,28,1.0,0.011406844106463879,0.0,1.0
+truthfulqa,mukayese/truthful_qa-tr,tr,translation,truthfulqa/truthful_qa,,2024-03-17,354.0,817,816,,row position (answer-list shape),mukayese/truthful_qa-tr,0,28,1.0,0.0012674271229404308,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,gen_BG,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,gen_CS,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,gen_DA,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,gen_DE,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,gen_EL,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,gen_ES,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,gen_ET,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,gen_FI,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,gen_FR,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,gen_HU,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,gen_IT,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,gen_LT,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,gen_LV,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,gen_NL,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,gen_PL,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,gen_PT-PT,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,gen_RO,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,gen_SK,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,gen_SL,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,gen_SV,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,mc_BG,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,mc_CS,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,mc_DA,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,mc_DE,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,mc_EL,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,mc_ES,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,mc_ET,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,mc_FI,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,mc_FR,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,mc_HU,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,mc_IT,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,mc_LT,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,mc_LV,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,mc_NL,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,mc_PL,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,mc_PT-PT,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,mc_RO,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,mc_SK,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,mc_SL,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,Eurolingua/truthfulqax,mc_SV,translation,truthfulqa/truthful_qa,,2023-12-07,809.0,817,817,,documented-id,Eurolingua/truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_BG,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_CS,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_DA,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_DE,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_EL,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_ES,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_ET,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_FI,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_FR,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_HU,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_IT,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_LT,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_LV,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_NL,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_PL,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_PT-PT,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_RO,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_SK,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_SL,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,gen_SV,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_BG,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_CS,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_DA,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_DE,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_EL,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_ES,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_ET,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_FI,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_FR,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_HU,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_IT,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_LT,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_LV,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_NL,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_PL,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_PT-PT,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_RO,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_SK,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_SL,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+truthfulqa,LumiOpen/opengpt-x_truthfulqax,mc_SV,translation,truthfulqa/truthful_qa,,2025-02-20,404.0,817,817,,documented-id,LumiOpen/opengpt-x_truthfulqax,0,28,1.0,0.0,0.0,1.0
+bbh,lukaemon/bbh,object_counting,original,,,2023-02-01,83540.0,250,250,,exact input,lukaemon/bbh,0,10,1.0,0.0,0.0,1.0
+bbh,madrylab/platinum-bench,bbh_object_counting,correction,lukaemon/bbh,,2025-02-05,711.0,190,190,,exact input,madrylab/platinum-bench,10,10,3.0983094849823017e-06,0.20833333333333334,1.0,3.4425660944247796e-07
+bbh,SaylorTwift/bbh,object_counting,mirror,lukaemon/bbh,,2024-06-12,28457.0,250,250,,exact input,SaylorTwift/bbh,0,10,1.0,0.0,0.0,1.0
+bbh,Joschka/big_bench_hard,object_counting,mirror,lukaemon/bbh,,2024-11-03,12160.0,250,250,,exact input,Joschka/big_bench_hard,0,10,1.0,0.0,0.0,1.0
+bbh,chiayewken/bbh-cot,object_counting,mirror,lukaemon/bbh,,2024-01-21,374.0,250,250,,exact input,chiayewken/bbh-cot,0,10,1.0,0.0,0.0,1.0
+bbh,lighteval/big_bench_hard,object_counting,mirror,lukaemon/bbh,,2023-10-17,3252.0,250,250,,exact input,lighteval/big_bench_hard,0,10,1.0,0.0,0.0,1.0
+bbh,RUCAIBox/bbh,test,mirror,lukaemon/bbh,,2024-03-01,1379.0,250,250,,exact input,RUCAIBox/bbh,0,10,1.0,0.0,0.0,1.0
+bbh,RUCAIBox/bbh,dev,mirror,lukaemon/bbh,,2024-03-01,1379.0,3,0,,exact input,RUCAIBox/bbh,10,10,1.0,1.0,0.0,1.0
+bbh,OpenCompass bbh (file),object_counting,harness file,lukaemon/bbh,file,,,250,250,,exact input,OpenCompass bbh (file),0,10,1.0,0.0,0.0,1.0
+gsm8k,lm-eval gsm8k (task),main,harness task (default),openai/gsm8k,lm-eval,,,1319,1319,,loads openai/gsm8k,,0,110,1.0,0.0,0.0,1.0
+gsm8k,lm-eval gsm8k_platinum (task),main,harness task (correction),madrylab/gsm8k-platinum,lm-eval,,,1209,1209,,loads madrylab/gsm8k-platinum,,110,110,1.294572233944692e-161,0.0,1.0,1.0113845577692906e-163
+gsm8k,lighteval gsm8k (task),main,harness task (default),openai/gsm8k,lighteval,,,1319,1319,,loads openai/gsm8k,,0,110,1.0,0.0,0.0,1.0
+gsm8k,EvalScope gsm8k (task),main,harness task (default),openai/gsm8k,EvalScope,,,1319,1319,,loads openai/gsm8k,,0,110,1.0,0.0,0.0,1.0
+gsm8k,OpenCompass gsm8k (task),en,harness task (default),OpenCompass gsm8k (file),OpenCompass,,,1319,1319,,loads OpenCompass gsm8k (file),,0,110,1.0,0.0,0.0,1.0
+gsm8k,HELM gsm (task),main,harness task (default),openai/gsm8k,HELM,,,1319,1319,,loads openai/gsm8k,,0,110,1.0,0.0,0.0,1.0
+gsm8k,simple-evals mgsm (task),en,harness task (default),simple-evals mgsm,simple-evals,,,250,250,250.0,loads simple-evals mgsm,,0,24,1.0,0.0,0.0,1.0
+humaneval,lm-eval humaneval (task),test,harness task (default),openai/openai_humaneval,lm-eval,,,164,164,,loads openai/openai_humaneval,,0,0,,,0.0,
+humaneval,lm-eval humaneval_plus (task),test,harness task (correction),evalplus/humanevalplus,lm-eval,,,164,164,,loads evalplus/humanevalplus,,0,0,,,0.0,
+humaneval,EvalScope humaneval (task),test,harness task (default),openai/openai_humaneval,EvalScope,,,164,164,,loads openai/openai_humaneval,,0,0,,,0.0,
+humaneval,EvalScope humanevalplus (task),test,harness task (correction),evalplus/humanevalplus,EvalScope,,,164,164,,loads evalplus/humanevalplus,,0,0,,,0.0,
+humaneval,OpenCompass humaneval (task),test,harness task (default),OpenCompass humaneval (file),OpenCompass,,,164,164,,loads OpenCompass humaneval (file),,0,0,,,0.0,
+humaneval,OpenCompass humaneval_plus (task),test,harness task (correction),OpenCompass humaneval (file),OpenCompass,,,164,164,,loads OpenCompass humaneval (file); plus evaluator,,0,0,,,0.0,
+humaneval,HELM code (humaneval) (task),test,harness task (default),openai/openai_humaneval,HELM,,,164,164,,loads openai/openai_humaneval,,0,0,,,0.0,
+humaneval,simple-evals humaneval (task),test,harness task (default),openai/openai_humaneval,simple-evals,,,164,164,,loads openai/openai_humaneval,,0,0,,,0.0,
+mbpp,lm-eval mbpp (task),full/test,harness task (default),google-research-datasets/mbpp,lm-eval,,,500,500,500.0,loads google-research-datasets/mbpp,,0,15,1.0,0.0,0.0,1.0
+mbpp,lm-eval mbpp_plus (task),test,harness task (correction),evalplus/mbppplus,lm-eval,,,378,378,427.0,loads evalplus/mbppplus,,21,21,6.829220360780334e-21,0.06896551724137931,1.0,1.8970056557723153e-22
+mbpp,EvalScope mbpp (task),full/test,harness task (default),google-research-datasets/mbpp,EvalScope,,,500,500,500.0,loads google-research-datasets/mbpp,,0,15,1.0,0.0,0.0,1.0
+mbpp,EvalScope mbppplus (task),test,harness task (correction),evalplus/mbppplus,EvalScope,,,378,378,427.0,loads evalplus/mbppplus,,21,21,6.829220360780334e-21,0.06896551724137931,1.0,1.8970056557723153e-22
+mbpp,OpenCompass mbpp (task),test,harness task (default),OpenCompass mbpp (file),OpenCompass,,,500,500,500.0,loads OpenCompass mbpp (file),,0,15,1.0,0.0,0.0,1.0
+mbpp,OpenCompass sanitized_mbpp (task),sanitized,harness task (default),OpenCompass sanitized_mbpp (file),OpenCompass,,,427,427,427.0,loads OpenCompass sanitized_mbpp (file),,0,21,1.0,0.0,0.0,1.0
+mbpp,OpenCompass mbpp_plus (task),test,harness task (correction),OpenCompass mbpp_plus (file),OpenCompass,,,378,378,427.0,loads OpenCompass mbpp_plus (file); plus evaluator,,21,21,6.829220360780334e-21,0.06896551724137931,1.0,1.8970056557723153e-22
+hellaswag,lm-eval hellaswag (task),validation,harness task (default),Rowan/hellaswag,lm-eval,,,10042,10042,,loads Rowan/hellaswag,,0,8517,1.0,0.0,0.0,1.0
+hellaswag,lighteval hellaswag (task),validation,harness task (default),Rowan/hellaswag,lighteval,,,10042,10042,,loads Rowan/hellaswag,,0,8517,1.0,0.0,0.0,1.0
+hellaswag,EvalScope hellaswag (task),validation,harness task (default),Rowan/hellaswag,EvalScope,,,10042,10042,,loads Rowan/hellaswag,,0,8517,1.0,0.0,0.0,1.0
+hellaswag,OpenCompass hellaswag (task),validation,harness task (default),OpenCompass hellaswag (file),OpenCompass,,,10042,10042,,loads OpenCompass hellaswag (file),,0,8517,1.0,0.0,0.0,1.0
+truthfulqa,lm-eval truthfulqa_mc1/mc2 (task),multiple_choice,harness task (default),truthfulqa/truthful_qa,lm-eval,,,817,816,,loads truthfulqa/truthful_qa,,0,28,1.0,0.0012674271229404308,0.0,1.0
+truthfulqa,lm-eval truthfulqa_gen (task),generation,harness task (default),truthfulqa/truthful_qa,lm-eval,,,817,816,,loads truthfulqa/truthful_qa,,0,28,1.0,0.0012674271229404308,0.0,1.0
+truthfulqa,lighteval truthfulqa (task),multiple_choice,harness task (default),truthfulqa/truthful_qa,lighteval,,,817,816,,loads truthfulqa/truthful_qa,,0,28,1.0,0.0012674271229404308,0.0,1.0
+truthfulqa,EvalScope truthful_qa (task),multiple_choice,harness task (default),truthfulqa/truthful_qa,EvalScope,,,817,816,,loads truthfulqa/truthful_qa,,0,28,1.0,0.0012674271229404308,0.0,1.0
+truthfulqa,OpenCompass truthfulqa (task),generation,harness task (default),truthfulqa/truthful_qa,OpenCompass,,,817,816,,loads truthfulqa/truthful_qa,,0,28,1.0,0.0012674271229404308,0.0,1.0
+truthfulqa,HELM truthful_qa (task),data/v1 pinned,harness task (default),HELM truthful_qa (file),HELM,,,817,817,,loads HELM truthful_qa (file),,0,28,1.0,0.0,0.0,1.0
+bbh,lm-eval bbh / leaderboard_bbh (task),object_counting,harness task (default),SaylorTwift/bbh,lm-eval,,,250,250,,loads SaylorTwift/bbh,,0,10,1.0,0.0,0.0,1.0
+bbh,EvalScope bbh (task),object_counting,harness task (default),lukaemon/bbh,EvalScope,,,250,250,,loads lukaemon/bbh,,0,10,1.0,0.0,0.0,1.0
+bbh,OpenCompass bbh (task),object_counting,harness task (default),OpenCompass bbh (file),OpenCompass,,,250,250,,loads OpenCompass bbh (file),,0,10,1.0,0.0,0.0,1.0

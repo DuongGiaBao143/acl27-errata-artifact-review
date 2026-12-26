@@ -1,0 +1,4 @@
+# Keep the original review files byte-identical across checkouts.
+* -text whitespace=cr-at-eol,blank-at-eol,blank-at-eof,space-before-tab
+*.pdf binary
+*.png binary

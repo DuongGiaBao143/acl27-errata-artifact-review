@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "kind": "native_loader_checks_before_scorer_fixtures",
+  "base": 2500,
+  "inspect_default": 668,
+  "inspect_excluded": 1832,
+  "inspect_filter_off": 2500,
+  "gbench_no_limit_no_shard": 2500,
+  "preserved_counts": {
+    "image_payload": 342,
+    "question_including_option_order": 2500,
+    "answer_exact_with_whitespace": 2500,
+    "system_prompt": 2500,
+    "category": 2500
+  },
+  "base_ordered_ids_sha256": "e7edf8f5de2d337ce5f85c39a2d1698f9bf2cf18010092ca8b78d8162909645d",
+  "retained_ordered_ids_sha256": "082598edf7ee28613f2962a56fad54ea85bdde624a4080701ab91d142e80a55f",
+  "excluded_ordered_ids_sha256": "e9d2bd541d48bc31485a6e6d503db1c96439aa43e9e5ba546870ad5db024f1cd",
+  "media_header_changes": [
+    {
+      "id": "671f2c7debcbc34ccb44613b",
+      "inspect_sha256": "67acc66867029077987d2f6a27b963f3daabf0ee57dbd5e582775df0552142f3",
+      "gbench_sha256": "96a4ae7d3fa8d488a8ef25848683a3b742f62b04cd6214bf6020d21d1b813339",
+      "payload_identical": true
+    },
+    {
+      "id": "6736d5dc278519f8b1845091",
+      "inspect_sha256": "c87a13773466697b20aec99db5bbda7a643cdd78bb18e79d38c5d6b20a573a08",
+      "gbench_sha256": "c5a4ac12146abaf70758f3b074c99004a89160fead5d8aca41ce28198b29a4d9",
+      "payload_identical": true
+    }
+  ],
+  "controls": {
+    "66eaa401c7a3252f0f3fe535": {
+      "base_index_zero_based": 108,
+      "audit_class": "Gold subset",
+      "inspect_stable_id": "hle_a00f52f1",
+      "question_sha256": "e811573dcf6832b18a5d274bdd4cc0547d5fc7a7bc99237880943e09ae4c140c",
+      "base_answer_sha256": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c",
+      "audit_answer_sha256": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c",
+      "base_question_equals_audit_original": true,
+      "base_answer_equals_audit_original": true,
+      "audit_question_equals_base": true,
+      "audit_answer_equals_base": true,
+      "inspect_default_present": true,
+      "inspect_filter_off_present": true,
+      "gbench_present": true,
+      "filter_off_restores_original_input_and_answer": true
+    },
+    "66ecf59741de2844089fc54b": {
+      "base_index_zero_based": 155,
+      "audit_class": "Revision subset",
+      "inspect_stable_id": "hle_921aed82",
+      "question_sha256": "0d5d3b97a99463449b64d6a857ed1734a4d636182acbd0c3d8e7f1639ce44ee2",
+      "base_answer_sha256": "a9f51566bd6705f7ea6ad54bb9deb449f795582d6529a0e22207b8981233ec58",
+      "audit_answer_sha256": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c",
+      "base_question_equals_audit_original": true,
+      "base_answer_equals_audit_original": true,
+      "audit_question_equals_base": true,
+      "audit_answer_equals_base": false,
+      "inspect_default_present": false,
+      "inspect_filter_off_present": true,
+      "gbench_present": true,
+      "filter_off_restores_original_input_and_answer": true
+    }
+  }
+}

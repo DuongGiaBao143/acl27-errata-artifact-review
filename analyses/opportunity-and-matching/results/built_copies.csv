@@ -1,0 +1,6 @@
+family,copy,created,carry_rate,carry_rate_all,carry_rate_common_test,carry_rate_all_common_test,carries
+mmlu,personal copy 14,2026-04-10,0.0,0.0,0.0,0.0,False
+mmlu,HuggingFaceFW/MMLU-Redux-2.0-Generative,2025-12-30,0.0,0.727792537188152,0.0,0.727792537188152,False
+mmlu,amias-mx/mmlu-redux-2.0-spanish,2025-02-13,0.0,0.0080428954423592,0.0,0.0,False
+mmlu,fxmarty/mmlu-redux-2.0-ok,2025-11-17,1.0,1.0,1.0,1.0,True
+gsm8k,ellamind/gsm8k-platinum-multilingual,2026-02-23,0.9537037037037036,0.9537037037037036,0.4444444444444445,0.4444444444444445,True

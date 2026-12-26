@@ -1,0 +1,9 @@
+﻿dataset,config,policy,threshold,report_records,actual_file_edits,differing_report_records,differing_patch_rows
+CohereForAI/Global-MMLU,zh,primary,0.62,341,322,0,0
+CohereForAI/Global-MMLU,zh,full,0.62,373,352,0,0
+openai/MMMLU,ZH-CN,primary,0.62,341,322,0,0
+openai/MMMLU,ZH-CN,full,0.62,373,352,0,0
+CohereForAI/Global-MMLU,ko,primary,0.62,341,307,0,0
+CohereForAI/Global-MMLU,ko,full,0.62,373,334,0,0
+openai/MMMLU,KO-KR,primary,0.62,341,307,0,0
+openai/MMMLU,KO-KR,full,0.62,373,334,0,0

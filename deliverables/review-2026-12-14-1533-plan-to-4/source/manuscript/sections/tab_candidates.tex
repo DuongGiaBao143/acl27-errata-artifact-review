@@ -1,0 +1,40 @@
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash\leftskip=0.8em\hangindent=0.8em\hangafter=1}p{0.86\columnwidth}r@{}}
+\toprule
+Decision and reason (Hub candidates) & $n$ \\
+\midrule
+\multicolumn{2}{@{}l}{\emph{Reported apart}} \\
+below threshold, no harness reference: reported apart, not in any denominator & 4 \\
+\addlinespace[2pt]
+\multicolumn{2}{@{}l}{\emph{Not linked}} \\
+eligible translation, not linkable with exact text or key-validated row position (needs the GPU cascade); logged, not in the census & 10 \\
+translation without ids, row order differs from the source (not linkable by our anchors) & 4 \\
+\addlinespace[2pt]
+\multicolumn{2}{@{}l}{\emph{Included}} \\
+meets the rule (Hub search, top 60) & 58 \\
+meets the rule (MMLU lineage frame, linked by the full cascade) & 33 \\
+meets the rule (MMLU, linked by exact text or key-validated row position) & 23 \\
+meets the rule (known derivative added by hand: not among the name query's top-60 hits) & 7 \\
+meets the rule (MMLU lineage frame; outside the re-run's top 200) & 5 \\
+the correction itself (fix source, not a copy); fetched directly, not via the name query & 1 \\
+\addlinespace[2pt]
+\multicolumn{2}{@{}l}{\emph{Excluded}} \\
+model predictions, rollouts, hidden states or annotations of model outputs (not a benchmark copy) & 39 \\
+training/SFT data or model outputs built from the train split (not the evaluated split) & 20 \\
+reformulated as a different task (retrieval/embedding, error localisation, sycophancy, vision) & 9 \\
+different modality (speech, video) or a different benchmark that reuses the name & 8 \\
+copy of MMLU-Pro (a derived benchmark); MMLU-Pro and MMLU-ProX are in the census, further MMLU-Pro copies are not followed & 7 \\
+new synthetic items seeded from the benchmark (no item is a copy of a source item) & 7 \\
+loading script only, no data files (the rule requires loading without a custom script) & 5 \\
+earlier release of the correction itself (MMLU-Redux 1.0) or a copy built on it & 2 \\
+same repository under a renamed organisation (an included repo) & 2 \\
+code solutions only, no tests (cannot carry a test fix) & 1 \\
+does not contain the corrected subset (BBH: no object\_counting) & 1 \\
+fetched and checked: its test split holds no item of the evaluated split (drawn from the train split) & 1 \\
+\bottomrule
+\end{tabular}
+\caption{Every Hub search candidate with $\geq$300 downloads in 30 days, and every census copy below that, by decision (\texttt{results/xfam\_candidates.csv} lists each repository).}
+\label{tab:candidates}
+\end{table}

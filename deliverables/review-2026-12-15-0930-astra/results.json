@@ -1,0 +1,188 @@
+{
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "xhigh",
+  "paper_head": "3f2449f942fd98605520dd484c46050f27aa217f",
+  "paper_sha256": "8d6618a46fe3a2bd80e5ebd67f3179e206bea6d575b294e6d6e771c6bb2fa169",
+  "pages": 49,
+  "reviewers": [
+    {
+      "reviewer": 1,
+      "chat": "chat_93f395e4-0cdc-41b8-8f52-e1a9a27d903e",
+      "response_ref": "msg_e32d03c7",
+      "scores": {
+        "OVERALL_MERIT": 3,
+        "REVIEWER_EXPERTISE": 4,
+        "NOVELTY": 3,
+        "TECHNICAL_SOUNDNESS": 4,
+        "EVALUATION": 4,
+        "PRESENTATION": 3,
+        "RELEVANCE_TO_ACL": 5,
+        "P_ACCEPT": 0.43
+      },
+      "path": "review-r1.md"
+    },
+    {
+      "reviewer": 2,
+      "chat": "chat_1ceb9fa5-cec1-3f3e-d448-1d8a24bd3970",
+      "response_ref": "msg_b13da07d",
+      "scores": {
+        "OVERALL_MERIT": 3,
+        "REVIEWER_EXPERTISE": 4,
+        "NOVELTY": 3,
+        "TECHNICAL_SOUNDNESS": 4,
+        "EVALUATION": 4,
+        "PRESENTATION": 3,
+        "RELEVANCE_TO_ACL": 5,
+        "P_ACCEPT": 0.38
+      },
+      "path": "review-r2.md"
+    },
+    {
+      "reviewer": 3,
+      "chat": "chat_bc59be80-5893-8841-b910-292022206614",
+      "response_ref": "msg_51939d20",
+      "scores": {
+        "OVERALL_MERIT": 3,
+        "REVIEWER_EXPERTISE": 4,
+        "NOVELTY": 3,
+        "TECHNICAL_SOUNDNESS": 4,
+        "EVALUATION": 4,
+        "PRESENTATION": 3,
+        "RELEVANCE_TO_ACL": 5,
+        "P_ACCEPT": 0.39
+      },
+      "path": "review-r3.md"
+    }
+  ],
+  "means": {
+    "OVERALL_MERIT": 3,
+    "REVIEWER_EXPERTISE": 4,
+    "NOVELTY": 3,
+    "TECHNICAL_SOUNDNESS": 4,
+    "EVALUATION": 4,
+    "PRESENTATION": 3,
+    "RELEVANCE_TO_ACL": 5,
+    "P_ACCEPT": 0.4000000000000001
+  },
+  "previous_means": {
+    "OVERALL_MERIT": 3,
+    "REVIEWER_EXPERTISE": 4,
+    "NOVELTY": 3,
+    "TECHNICAL_SOUNDNESS": 4,
+    "EVALUATION": 4,
+    "PRESENTATION": 4,
+    "RELEVANCE_TO_ACL": 5,
+    "P_ACCEPT": 0.41333333333333333
+  },
+  "delta": {
+    "OVERALL_MERIT": 0,
+    "REVIEWER_EXPERTISE": 0,
+    "NOVELTY": 0,
+    "TECHNICAL_SOUNDNESS": 0,
+    "EVALUATION": 0,
+    "PRESENTATION": -1,
+    "RELEVANCE_TO_ACL": 0,
+    "P_ACCEPT": -0.013333333333333253
+  },
+  "previous_round": "mock-review-2026-12-14-prose",
+  "overall_expertise_weighted": 3,
+  "overall_range": 0,
+  "champions": 0,
+  "strong_rejects": 0,
+  "heuristic_before_champion_rule": "borderline",
+  "heuristic_after_champion_rule": "likely reject in round 1 (mock rubric only)",
+  "flags": [
+    {
+      "id": "F1",
+      "status": "confirmed",
+      "reviewer_flags": "R1-C1",
+      "pages": [
+        20,
+        39,
+        40
+      ],
+      "issue": "Table 16 aggregates copy types. The individual-copy inventory is Table 15.",
+      "evidence": [
+        "manuscript/sections/appendix_a_copies.tex",
+        "manuscript/sections/tab_families.tex",
+        "manuscript/sections/tab_allcopies.tex"
+      ]
+    },
+    {
+      "id": "F2",
+      "status": "confirmed",
+      "reviewer_flags": "R1-C2; R3-C2",
+      "pages": [
+        28,
+        32
+      ],
+      "issue": "The blanket CPU statement omits RTX 3050 English BGE-M3 embeddings.",
+      "evidence": [
+        "manuscript/sections/appendix_b_details.tex"
+      ]
+    },
+    {
+      "id": "F3",
+      "status": "confirmed",
+      "reviewer_flags": "R3-C1",
+      "pages": [
+        20,
+        38
+      ],
+      "issue": "Table 13 aggregates lineage edges by type.",
+      "evidence": [
+        "manuscript/sections/appendix_a_copies.tex",
+        "manuscript/sections/tab_edges.tex"
+      ]
+    },
+    {
+      "id": "F4",
+      "status": "reasonable",
+      "reviewer_flags": "R2-C1",
+      "pages": [
+        45,
+        46
+      ],
+      "issue": "The stored outputs differ (92.1/95.8 vs. 92.2/95.9). They come from distinct runs. The manuscript leaves the conditions behind the numerical difference unclear.",
+      "evidence": [
+        "artifact/results/lineage_eval.csv",
+        "artifact/results/lineage_tau_curves.csv",
+        "manuscript/sections/tab_lineage_extra.tex",
+        "artifact/code/plot_lineage.py",
+        "artifact/code/make_tables.py"
+      ]
+    },
+    {
+      "id": "F5",
+      "status": "confirmed",
+      "reviewer_flags": "R2-C2",
+      "pages": [
+        44
+      ],
+      "issue": "The manuscript omits the weighting formula behind the three reweighted maxima.",
+      "evidence": [
+        "manuscript/sections/tab_upheld.tex",
+        "artifact/code/upheld.py"
+      ]
+    },
+    {
+      "id": "F6",
+      "status": "confirmed",
+      "reviewer_flags": "R2-C3",
+      "pages": [
+        9,
+        32
+      ],
+      "issue": "The hardware sensitivity check used one model (172/5703), so the unqualified wording in Limitations overstates its scope.",
+      "evidence": [
+        "manuscript/sections/10_limitations.tex",
+        "manuscript/sections/appendix_b_details.tex",
+        "manuscript/sections/numbers.tex"
+      ]
+    }
+  ],
+  "completion_checks": "completion-checks.json",
+  "coordinator_diagnostic": "subject-weight-diagnostic.json",
+  "calibration_rate": 0.2,
+  "include_internal": false
+}

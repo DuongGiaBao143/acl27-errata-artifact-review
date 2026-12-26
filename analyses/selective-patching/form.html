@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Independent assessment</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f5;color:#172d3a;font:16px/1.55 system-ui,sans-serif}main{max-width:1100px;padding:18px;margin:auto}h1{font-size:clamp(22px,3vw,32px);margin:4px 0}h2{font-size:18px;margin:0 0 12px}p{margin:8px 0}.tag,small{font-size:13px;font-weight:700;color:#136657;letter-spacing:.04em}.bar,.pair,.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.bar{justify-content:space-between}.pair{align-items:stretch}.pair>section{flex:1 1 340px;min-width:0}section,details{background:white;border:1px solid #ccd9d7;border-radius:14px;padding:18px;margin:7px 0;overflow-wrap:anywhere}details{font-size:15px}summary{cursor:pointer;font-weight:650}progress{width:100%;height:9px;accent-color:#126b5a}button,select,.file,textarea{border:1px solid #9fbbb6;border-radius:8px;padding:9px 12px;background:white;color:#14483f;font:inherit;max-width:100%}button,.file{cursor:pointer;font-weight:600}button:hover,.file:hover{background:#e3f2ec}button:disabled{opacity:.45;cursor:default}button.primary{background:#116251;color:white}button.primary:hover{background:#164c42}button:focus-visible,select:focus,textarea:focus{outline:3px solid #e89840;outline-offset:2px}.q,.op{white-space:pre-wrap;overflow-wrap:anywhere}.q{font-weight:550}.op{padding:9px 0;border-top:1px solid #e1e9e6}.op b{color:#126b5a;margin-right:10px}.tip{background:#fff3d6;padding:12px;border-radius:10px;white-space:pre-line}label{display:block;font-weight:550;margin:8px 0}select{display:block;margin:4px 0}textarea{width:100%;min-height:74px}input[type=checkbox]{width:18px;height:18px;vertical-align:middle}#msg{font-weight:650;color:#9e3e15;white-space:pre-wrap}#jump{max-width:145px}.bottom{margin:12px 0 35px}.muted{font-size:14px;color:#405965}#fields .row{gap:14px}#fields select{white-space:normal}#forms{scroll-margin-top:10px}
+@media(max-width:640px){main{padding:10px}section,details{padding:12px}.pair{gap:0}.row{gap:6px}button,.file,select{font-size:15px}#fields .row{gap:8px}}
+</style>
+<main>
+<div class="bar"><small id="badge"></small><button id="language">Tiếng Việt</button></div>
+<h1 id="title"></h1>
+<details open id="guide"><summary id="heading"></summary><p id="purpose"></p><p id="rules"></p><p id="instruction"></p><p class="muted" id="privacy"></p></details>
+<div class="bar"><span id="progress"></span><div class="row"><button id="draft"></button><label class="file"><span id="load"></span><input type="file" id="upload" accept=".json" hidden></label></div></div>
+<progress id="meter" value="0"></progress>
+<div id="forms"><div class="bar"><small id="current"></small><div class="row"><button id="missing"></button><select id="jump" aria-label="Item"></select></div></div>
+<div id="pair" class="pair"></div>
+<section><div id="fields"></div><div class="bar"><button id="prev"></button><button id="next" class="primary"></button></div></section></div>
+<section class="bottom"><label><input type="checkbox" id="consent"> <span id="consentText"></span></label>
+<p id="delivery" class="muted"></p><button id="finish" class="primary"></button><p role="status" id="msg"></p></section>
+</main>
+<script type="application/json" id="packet">__PACKET__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), P=JSON.parse($('packet').textContent), I=P.items;
+let vi=false, at=0, dirty=false, answers={}, done=false;
+const tr=(en,vn)=>vi?vn:en, set=(id,s)=>$(id).textContent=s, is1=P.phase==='T1',is2=P.phase==='T2';
+const node=(parent,tag,txt,cls)=>{let n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;parent.append(n);return n};
+const abc=['A','B','C','D'], choices=(codes,en,vn)=>codes.map((c,i)=>[c,(vi?vn:en)[i]]);
+const sol=()=>choices([...abc,'MULTIPLE','NONE','UNSURE'],[...abc,'Multiple correct','None correct','Unsure / missing context'],[...abc,'Nhiều đáp án đúng','Không có đáp án đúng','Chưa rõ / thiếu dữ kiện']);
+const mapOpts=()=>choices([...abc,'MULTIPLE','NONE','UNSURE'],[...abc,'Multiple','Missing','Unsure'],[...abc,'Nhiều','Thiếu','Chưa rõ']);
+function valid(a){
+ if(!a || !a.reason?.trim())return false;
+ if(is1)return ['CHANGED','DIFFERENT','UNSURE'].includes(a.same)||(a.same==='SAME'&&abc.every(k=>mapOpts().some(x=>x[0]===a[k]))&&new Set(abc.map(k=>a[k]).filter(x=>abc.includes(x))).size===abc.filter(k=>abc.includes(a[k])).length);
+ if(is2)return ['APPLY','REJECT','UNSURE'].includes(a.apply)&&['OK','TARGET','MEANING','KEY','DROP','FIELDS','OTHER','UNSURE'].includes(a.issue)&&((a.apply==='APPLY'&&a.issue==='OK')||(a.apply==='UNSURE'&&a.issue==='UNSURE')||(a.apply==='REJECT'&&!['OK','UNSURE'].includes(a.issue)));
+ return sol().some(x=>x[0]===a.answer);
+}
+function update(){
+ const count=I.filter(i=>valid(answers[i.id])).length;
+ $('meter').max=I.length;$('meter').value=count;set('progress',count+' / '+I.length+tr(' complete',' đã xong'));
+ for(let j=0;j<I.length;j++)$('jump').options[j].text=(valid(answers[I[j].id])?'✓ ':'· ')+(j+1);
+}
+function mark(){dirty=true;set('msg','');update()}
+function question(t,label,lang){
+ let box=node($('pair'),'section');node(box,'h2',label);let body=node(box,'div');body.lang=lang;
+ node(body,'p',t[0],'q');t[1].forEach((x,j)=>{let op=node(body,'div',undefined,'op');node(op,'b',abc[j]);node(op,'span',x)});
+}
+function render(){
+ let it=I[at],a=answers[it.id]??={}; $('pair').replaceChildren();$('fields').replaceChildren();$('jump').value=at;
+ set('current',tr('ITEM ','CÂU ')+(at+1)+' / '+I.length+'   ·   '+it.id);
+ question(it.en,tr('English','Tiếng Anh')+(it.subject?' · '+it.subject:''),'en');
+ if(it.target)question(it.target,P.language,P.lang);
+ let f=$('fields');
+ function select(parent,key,label,opts,change){
+  let l=node(parent,'label',label),s=node(l,'select');s.name=key;
+  s.add(new Option(tr('Choose…','Chọn…'),''));for(const [v,t] of opts)s.add(new Option(t,v));s.value=a[key]||'';
+  s.onchange=()=>{a[key]=s.value;if(change)change();mark()};
+ }
+ if(is1){
+  select(f,'same',tr('Does the translation preserve what is being asked?','Bản dịch có giữ nguyên điều câu gốc hỏi không?'),choices(['SAME','CHANGED','DIFFERENT','UNSURE'],['Yes, equivalent','Related, but meaning changes','Different question','Unsure'],['Có, tương đương','Cùng chủ đề nhưng đổi nghĩa','Khác câu hỏi','Chưa rõ']),()=>{if(a.same!=='SAME')abc.forEach(k=>delete a[k]);render()});
+  if(a.same==='SAME'){
+   node(f,'p',tr('Map each English option to its translated letter. Use Multiple if ambiguous. Do not reuse a single letter.','Ghép từng lựa chọn tiếng Anh với chữ cái tương ứng ở bản dịch. Chọn Nhiều nếu mơ hồ. Không gán trùng một chữ cái.'),'muted');
+   let r=node(f,'div',undefined,'row');for(let k of abc)select(r,k,'EN '+k+' →',mapOpts());
+  }
+ }else if(is2){
+  node(f,'p',vi?it.vn:it.proposal,'tip');
+  select(f,'apply',tr('Assuming the source correction, should this change be applied here?','Giả sử bản sửa nguồn hợp lý, có nên áp dụng thay đổi này ở bản dịch?'),choices(['APPLY','REJECT','UNSURE'],['Apply','Reject','Unsure'],['Áp dụng','Từ chối','Chưa rõ']),()=>{a.issue=a.apply==='APPLY'?'OK':a.apply==='UNSURE'?'UNSURE':'';render()});
+  if(a.apply==='REJECT')select(f,'issue',tr('Main reason for rejection','Lý do từ chối chính'),choices(['TARGET','MEANING','KEY','DROP','FIELDS','OTHER'],['Wrong question','Meaning changed','Incorrect key or option','Drop unjustified','Dependent fields inconsistent','Other'],['Sai câu','Đổi nghĩa','Sai đáp án hoặc phương án','Không nên bỏ','Trường liên quan không khớp','Khác']));
+ }else select(f,'answer',tr('Your independent answer','Đáp án bạn tự chọn'),sol());
+ let l=node(f,'label',tr('Brief rationale (required, any language)','Giải thích ngắn (bắt buộc, dùng ngôn ngữ bạn muốn)')),t=node(l,'textarea');t.value=a.reason||'';t.maxLength=2000;t.oninput=()=>{a.reason=t.value;mark()};
+ $('prev').disabled=at===0; set('next',at===I.length-1?tr('Check answers','Kiểm tra phiếu'):tr('Next →','Tiếp →'));
+ update();
+}
+function ui(){
+ set('language',vi?'English':'Tiếng Việt');document.documentElement.lang=vi?'vi':'en';
+ set('badge','ERRATA    /    '+P.code+'    ·    '+P.language);
+ set('title',is1?tr('Compare the questions','Đối chiếu bản dịch'):is2?tr('Assess the proposed edits','Đánh giá đề xuất sửa'):tr('Solve the questions independently','Tự giải câu hỏi'));
+ set('heading',tr('Read before starting','Đọc trước khi bắt đầu'));
+ set('purpose',tr('This study examines whether benchmark corrections transfer across languages. Participation is voluntary. Some questions cover sensitive topics. You may stop without submitting or choose Unsure and briefly explain why.','Nghiên cứu kiểm tra việc chuyển bản sửa giữa các ngôn ngữ. Tham gia tự nguyện. Một số câu có chủ đề nhạy cảm. Bạn có thể dừng mà không nộp hoặc chọn Chưa rõ và ghi lý do ngắn.'));
+ set('rules',tr('Work alone. No AI, web searches, answer keys or discussion. If you have seen an item in an earlier review, tell the coordinator privately before starting. Do not include identifying details.','Làm độc lập. Không dùng AI, tra mạng, xem đáp án hoặc trao đổi. Nếu từng chấm câu này, báo riêng cho điều phối viên trước khi làm. Không ghi thông tin nhận dạng.'));
+ set('instruction',is1?tr('Compare meaning, including negation, dates, quantities and scope. Word order may differ. Map the options only for equivalent questions. You do not need to solve them.','So nghĩa, chú ý phủ định, thời gian, số lượng và phạm vi. Cách diễn đạt có thể khác. Chỉ ghép lựa chọn nếu câu tương đương. Không cần giải đề.'):is2?tr('Open only after the coordinator has collected both first passes. Check whether the reason for editing still applies, the target and option are right, and any related fields are consistent. Do not revise your first pass.','Chỉ mở sau khi điều phối viên nhận đủ hai phiếu vòng đầu. Xem lý do sửa còn đúng không, câu và đáp án có khớp không, các trường liên quan có nhất quán không. Giữ nguyên phiếu vòng đầu.'):tr('Solve from the information provided. Flag missing context, multiple valid answers or no valid answer explicitly.','Tự giải từ dữ kiện đã cho. Đánh dấu nếu thiếu ngữ cảnh, có nhiều đáp án đúng hoặc không có đáp án đúng.'));
+ set('privacy',tr('Offline. No data is uploaded. Only the research team receives your coded answers and comments. Results are reported in aggregate. Download a draft before closing and load it here to resume.','Chạy offline, không có dữ liệu tự gửi đi. Chỉ nhóm nghiên cứu nhận phiếu mã hóa theo mã người chấm và nhận xét. Kết quả được báo cáo tổng hợp. Tải nháp trước khi đóng, mở lại tại đây để làm tiếp.'));
+ for(let [id,en,vn] of [['draft','Save draft','Tải nháp'],['load','Load draft','Mở nháp'],['prev','← Back','← Trước'],['missing','First incomplete','Câu còn thiếu'],['finish','Download final JSON','Tải phiếu JSON cuối'],['consentText','I consent to research use of these responses and confirm I worked independently without AI.','Tôi đồng ý cho nhóm nghiên cứu dùng câu trả lời này và xác nhận đã làm độc lập, không dùng AI.'],['delivery','Return only the FINAL JSON privately to the coordinator. Keep the questions private.','Chỉ gửi riêng file JSON có chữ FINAL cho điều phối viên. Giữ kín nội dung câu hỏi.']])set(id,tr(en,vn));
+ render();
+}
+function go(i){at=i;render();$('forms').scrollIntoView()}
+function missing(){let i=I.findIndex(x=>!valid(answers[x.id]));if(i>=0){go(i);return true}$('consent').focus();set('msg',tr('All items complete. Confirm consent and download.','Đã đủ câu. Xác nhận đồng ý và tải phiếu.'));return false}
+function save(final){
+ if(final&&missing())return;
+ if(final&&!$('consent').checked){set('msg',tr('Consent is required to submit.','Cần xác nhận đồng ý trước khi nộp.'));return}
+ let data={code:P.code,version:P.version,kind:final?'FINAL':'DRAFT',consent:final,time:new Date().toISOString(),answers};
+ let url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'})),a=node(document.body,'a');a.href=url;a.download=P.code+'-'+data.kind+'.json';a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);dirty=false;
+ set('msg',final?tr('Check your Downloads, then return the FINAL JSON.','Kiểm tra thư mục tải xuống rồi gửi file FINAL.'):tr('Draft downloaded.','Đã tải bản nháp.'));
+}
+$('upload').onchange=async e=>{try{
+ let d=JSON.parse(await e.target.files[0].text());
+ if(d.code!==P.code||d.version!==P.version||d.kind!=='DRAFT'||!Object.keys(d.answers).every(k=>I.some(i=>i.id===k)&&typeof d.answers[k]==='object'&&d.answers[k]))throw Error();
+ if(dirty&&!confirm(tr('Replace current answers?','Thay các câu trả lời hiện tại?')))return;
+ answers=d.answers;dirty=false;$('consent').checked=false;go(0);missing()
+}catch{alert(tr('Choose a valid draft from this assignment.','Chọn đúng bản nháp của phiếu này.'))}finally{e.target.value=''}};
+I.forEach((_,i)=>$('jump').add(new Option(i+1,i)));$('jump').onchange=e=>go(+e.target.value);
+$('language').onclick=()=>{vi=!vi;ui()};$('prev').onclick=()=>go(at-1);$('next').onclick=()=>at===I.length-1?missing():go(at+1);
+$('missing').onclick=missing;$('draft').onclick=()=>save(false);$('finish').onclick=()=>save(true);
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}};
+ui();
+</script></html>

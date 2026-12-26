@@ -1,0 +1,187 @@
+{
+  "status": "revised_forms_non_independent;provenance_unresolved",
+  "finding": "The archived labels are complete and reproduce the tracked tables, but the record of their origin is contradictory. The register dates every assignment and most returns before the sampled packets existed. A project check found all 276 ratings blank at 00:27 on 2026-12-14. All 24 forms were complete by 00:29:34. These labels cannot be presented as independent human validation.",
+  "counts": {
+    "W2_pairs": 110,
+    "W5_items": 28,
+    "items": 138,
+    "ratings": 276,
+    "packets": 12,
+    "reviewer_slots": 24,
+    "forms_per_packet": 2,
+    "W2_edits": 83,
+    "W2_skip_candidates": 27,
+    "items_per_packet": {
+      "W2_Bengali": 14,
+      "W2_Hindi": 28,
+      "W2_Indonesian": 13,
+      "W2_Italian": 14,
+      "W2_Portuguese": 14,
+      "W2_Yoruba": 27,
+      "W5_abstract_algebra": 1,
+      "W5_college_chemistry": 2,
+      "W5_electrical_engineering": 1,
+      "W5_global_facts": 1,
+      "W5_public_relations": 1,
+      "W5_virology": 22
+    }
+  },
+  "blank_form": {
+    "W2_columns": [
+      "ID",
+      "Language",
+      "English",
+      "Translation",
+      "Same item",
+      "EN A",
+      "EN B",
+      "EN C",
+      "EN D",
+      "Notes",
+      "Reviewer"
+    ],
+    "W5_columns": [
+      "ID",
+      "Subject",
+      "English",
+      "Answer",
+      "Evidence",
+      "Reviewer"
+    ],
+    "omitted": [
+      "published key",
+      "proposed key",
+      "automated verdict",
+      "method",
+      "source correction ID"
+    ],
+    "limit": "This describes the blank forms. It cannot show what a reviewer saw elsewhere."
+  },
+  "agreement": {
+    "archived_forms": {
+      "W2": "103/110",
+      "W5": "25/28"
+    },
+    "meaning": "Paired agreement in the last saved version, after revision. It is not initial agreement.",
+    "first_complete_version": "110/110 and 28/28 according to the project log. Those files were not retained."
+  },
+  "W5_strata": {
+    "virology": {
+      "checked": 22,
+      "of": 22,
+      "max_design_se_pp": 0.0
+    },
+    "other_subjects": {
+      "checked": 6,
+      "of": 46,
+      "by_subject": {
+        "abstract_algebra": 1,
+        "college_chemistry": 2,
+        "electrical_engineering": 1,
+        "global_facts": 1,
+        "public_relations": 1
+      },
+      "max_design_se_pp": 19.25
+    }
+  },
+  "versions": {
+    "archived_versions_per_form": 1,
+    "earlier_rating_files": "not_retained",
+    "original_return_messages": "not_in_archive",
+    "consent_evidence": "not_in_archive",
+    "exposure_to_keys_AI_or_other_reviewers": "unknown, except the AI discussion listed in project_log",
+    "snapshot_stage": "Revised responses before adjudication. No earlier versions reconstructed."
+  },
+  "file_times_utc+7": {
+    "heldout_ledger_commit": "2026-12-07 17:51:29",
+    "sample_and_key_written": "2026-12-13 21:53:42",
+    "blank_packets_written": "2026-12-13 23:23:22",
+    "archived_forms_last_written": {
+      "2026-12-14 00:29:32": 6,
+      "2026-12-14 00:29:34": 10,
+      "2026-12-14 00:37:24": 6,
+      "2026-12-14 00:37:26": 1,
+      "2026-12-14 00:39:16": 1
+    },
+    "snapshot_saved": "2026-12-14 00:46:40",
+    "limit": "File times show when a file was saved, not when a person formed a judgment."
+  },
+  "register_dates": {
+    "consent": [
+      "2026-11-20",
+      "2026-11-30"
+    ],
+    "assigned": [
+      "2026-12-01",
+      "2026-12-10"
+    ],
+    "returned": [
+      "2026-12-03",
+      "2026-12-14"
+    ],
+    "assigned_before_sample_date": "12/12",
+    "returned_before_sample_date": "18/24"
+  },
+  "project_log": [
+    {
+      "checked_at": "2026-12-14 00:27",
+      "ratings_filled": "0/276",
+      "agreement": null,
+      "note": "Every rating cell was blank. The register already described packets as completed, and 13 of its return dates lay in the future (2026-12-15 to 2026-12-20)."
+    },
+    {
+      "checked_at": "2026-12-14 00:32",
+      "ratings_filled": "276/276",
+      "agreement": {
+        "W2": "110/110",
+        "W5": "28/28"
+      },
+      "note": "The newest form files were written at 00:29:34 and the register at 00:31:40. The register's assignment and return dates had moved earlier."
+    },
+    {
+      "checked_at": "after 2026-12-14 00:37",
+      "ratings_filled": "276/276",
+      "agreement": {
+        "W2": "103/110",
+        "W5": "25/28"
+      },
+      "note": "Ten disagreements had appeared. The same check discussed ambiguous items, with an AI assistant's preferred labels for several of them."
+    },
+    {
+      "checked_at": "after 2026-12-14 00:39",
+      "ratings_filled": "276/276",
+      "agreement": {
+        "W2": "103/110",
+        "W5": "25/28"
+      },
+      "note": "One W5 label had changed to the value the assistant had preferred for that item. The project owner then stated that the reviewers made the changes."
+    }
+  ],
+  "note_similarity": {
+    "measure": "difflib character ratio between the two forms' free-text notes",
+    "W2_pairs_with_two_notes": 110,
+    "W2_same_item_median": 0.69,
+    "W2_different_item_median": 0.29,
+    "W5_pairs_with_two_notes": 28,
+    "W5_same_item_median": 0.56,
+    "limit": "Shared item content also raises similarity. This is a reason to check, not proof of a cause."
+  },
+  "claims": {
+    "supported": [
+      "The kit drew 110 W2 pairs and 28 W5 items under a fixed seed.",
+      "Blank forms omitted proposed keys, automated verdicts and method names.",
+      "The archived labels reproduce comparison.csv and agreement.csv."
+    ],
+    "not_supported": [
+      "Reviewers rated independently, or before seeing keys, AI output or each other.",
+      "103/110 and 25/28 are initial agreement.",
+      "Ratings were collected on the dates in the register.",
+      "Twenty-four people consented and completed these forms."
+    ],
+    "needed_to_resolve": [
+      "Original return messages or files with server timestamps for each slot.",
+      "Consent records for each slot.",
+      "The project owner's account of how the forms were filled and revised."
+    ]
+  }
+}

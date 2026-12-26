@@ -1,0 +1,62 @@
+{
+  "OVERALL_MERIT": {
+    "current": 3.0,
+    "previous": 3.0,
+    "delta": 0.0
+  },
+  "REVIEWER_EXPERTISE": {
+    "current": 4.0,
+    "previous": 4.0,
+    "delta": 0.0
+  },
+  "NOVELTY": {
+    "current": 3.0,
+    "previous": 3.0,
+    "delta": 0.0
+  },
+  "TECHNICAL_SOUNDNESS": {
+    "current": 4.0,
+    "previous": 4.0,
+    "delta": 0.0
+  },
+  "EVALUATION": {
+    "current": 3.3333333333333335,
+    "previous": 4.0,
+    "delta": -0.66666667
+  },
+  "PRESENTATION": {
+    "current": 4.0,
+    "previous": 4.0,
+    "delta": 0.0
+  },
+  "RELEVANCE_TO_ACL": {
+    "current": 5.0,
+    "previous": 5.0,
+    "delta": 0.0
+  },
+  "P_ACCEPT": {
+    "current": 0.44,
+    "previous": 0.4433333333333333,
+    "delta": -0.00333333
+  },
+  "weighted": {
+    "current": 3.0,
+    "previous": 3.0,
+    "delta": 0.0
+  },
+  "spread": {
+    "current": 0.0,
+    "previous": 0.0,
+    "delta": 0.0
+  },
+  "champions": {
+    "current": 0,
+    "previous": 0,
+    "delta": 0
+  },
+  "rejects": {
+    "current": 0,
+    "previous": 0,
+    "delta": 0
+  }
+}

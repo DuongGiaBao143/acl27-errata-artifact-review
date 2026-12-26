@@ -1,0 +1,16 @@
+family,copy,config,missing_link_flags,missing_link_ok,missing_link_relabels
+mmlu,personal copy 15,en,0,29,0
+mmlu,personal copy 16,en,0,29,0
+mmlu,PromptEval/MMLU_multi_prompt_v0,en,0,29,0
+mmlu,personal copy 17,en,0,29,0
+mmlu,Zaid/mmlu-random-2,en,0,29,0
+mmlu,Zaid/mmlu-random-A,en,0,29,0
+mmlu,Zaid/mmlu-random-D,en,0,29,0
+mmlu,personal copy 18,es,16,719,4
+mmlu,personal copy 19,en,0,29,0
+mmlu,personal copy 23,en,0,29,0
+mmlu,llamastack/mmlu_cot,en,99,3336,39
+mmlu,personal copy 26,en,0,29,0
+mmlu,personal copy 27,en,0,29,0
+mmlu,personal copy 28,en,48,3297,17
+mmlu,personal copy 30,en,0,29,0

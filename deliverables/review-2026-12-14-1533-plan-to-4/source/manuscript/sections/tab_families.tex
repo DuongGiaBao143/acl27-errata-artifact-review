@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{1.7pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+ & & \multicolumn{3}{c}{Wrong-key items} & \multicolumn{2}{c}{No-key flags} & \% rm. \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-7}
+Kind & Cp. & pairs & \% live & fwd & pairs & \% kept & fl./ok \\
+\midrule
+Original & 1 & 100 & 100.0 & 0 & 273 & 100.0 & 0/0 \\
+Mirrors & 8 & 800 & 100.0 & 0 & 2,184 & 100.0 & 0/0 \\
+Harness files & 3 & 600 & 100.0 & 0 & 1,638 & 100.0 & 0/0 \\
+Subsets & 3 & 93 & 100.0 & 0 & 182 & 100.0 & 75/71 \\
+Derived & 2 & 353 & 99.2 & 3 & 960 & 99.9 & 12/13 \\
+Derived MT & 2 & 1,595 & 94.5 & 87 & 4,350 & 98.7 & 73/74 \\
+Translations & 14 & 17,617 & 100.0 & 0 & 47,016 & 100.0 & 20/19 \\
+Redux copies & 4 & 300 & 100.0 & 0 & 541 & 100.0 & 44/0 \\
+Undoc.$^\dagger$ & 5 & 435 & 99.1 & 4 & 1,221 & 99.1 & 11/15 \\
+\midrule
+All & 42 & 21,893 & 99.6 & 94 & 58,365 & 99.9 & 29/29 \\
+\bottomrule
+\end{tabular}
+\caption{The 373 flagged MMLU items in copies (Cp.), as (item, configuration) pairs whose item is present (columns: Appendix~\ref{app:copies}). $^\dagger$Linked by the embedding cascade (Appendix~\ref{app:lineage}).}
+\label{tab:copies}
+\end{table}

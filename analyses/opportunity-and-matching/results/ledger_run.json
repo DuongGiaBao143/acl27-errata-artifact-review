@@ -1,0 +1,41 @@
+{
+  "matcher": "5a4822a:analyses/patch_baselines/match.py",
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 20261214,
+  "ledger_manifest_sha256": "2bac09e6a2df871626174ecc44c32bdac3fb71565b6c141393d2fc7c587dc3b6",
+  "vector_files": {
+    "harrier": {
+      "en": "harrier-6b6cbf96bec6ca097e2afcad9f1b069d6ce7e80268899485dc0502f3569a0fc9.npy",
+      "de": "harrier-8cd336f1043332e18a8bf3c457192b9e20c05a01e2fbbc68935810ff7778d734.npy",
+      "zh": "harrier-3223ef9c21aece65d23699de9f51570c6998cd99d0a3405ca5442a1c791ad45d.npy",
+      "ko": "harrier-6ee30182a65773ea46288ec4fedeec03663372a61c97f34c522996729ad9c813.npy",
+      "bn": "harrier-b24b284cb240397fe4a2901fb035de4465461913017f843bcec47ca3655a7022.npy",
+      "hi": "harrier-b54c4872180d7cc0e1a115f73cc546fa998833b5a97716ea22623ca9bc2f7b95.npy",
+      "HI-IN": "harrier-11663125751a1cb01af6c1d32a46bc0a343358a9b39837d069c43ba0b87c4e5e.npy",
+      "id": "harrier-8c0b5ad71b311951c2b6a223d1a0c8171a32c44166e6a849a175bd4052a8cfef.npy",
+      "it": "harrier-559ceb7b1706164c9b80801aa8523830eecac0b50adc10251ffb913fb485fa70.npy",
+      "pt": "harrier-bb73f57f79c243fcd4226ce3034748216970d5e3f631518a95cc61d4b5cedab3.npy",
+      "yo": "harrier-00227d66a07f518945d7081310441e6e3b9cb18ab30c50a8367ee918d54b8203.npy",
+      "zh_shuffle": "harrier-7043d9d745d0df2e0a45a01172975f59e74c2d1f42aa8aac54fda735a20e6912.npy",
+      "zh_subset": "harrier-800862babeece108e897ef4f0a5a9b6c96d70b7567f331212781fb29a884fd57.npy",
+      "zh_permuted": "harrier-7f921f900c44561cdbfdea23d9cdbd5cfbe33dde501edfe26b22e2d7ebeb1e09.npy",
+      "ko_shuffle": "harrier-c63e822522e2f35c745199ef9f1b39160960888e9d07e34f254b65f47f128af3.npy",
+      "ko_subset": "harrier-839ae97ff5a0066a74f8f280508fa15853af792d2730c73a630810d66f4d4997.npy",
+      "ko_permuted": "harrier-8469b3bcfaea8d311d2e52b42a22bc89741a729e8c5577cd37fa32361bb1cfb5.npy"
+    },
+    "mexma": {
+      "en": "mexma-0cce918aba7c1edcd14f06b1fc49ac8585299e79f2b1a54f798742081b0f3ce3.npy",
+      "de": "mexma-2e42aef76807adfcffd158567020627f1962e0012ad2880d265a773d10ad84ac.npy",
+      "zh": "mexma-4bb74d5c845e60bd6c7562b2b830a899e11675669d06b86069b0f836a80b71a6.npy",
+      "ko": "mexma-2cbf143c12a8d6f7e958a0f89ed9f891b7c9f818e124cb3e9071178970817179.npy",
+      "bn": "mexma-dd6d49b90b57f7b32787ecf2b61887c07618dff6207d47794ed6ce4587bab22a.npy",
+      "hi": "mexma-c6ae8b0e641b34b5483e9b0d68bb4cdb8cd195847017b9cc46209364c1b54e0b.npy",
+      "HI-IN": "mexma-04505d22b490e5eed75ea1bf09da2f1c7702e4f14169652cba48b2533a756c8c.npy",
+      "id": "mexma-fdf13473f966dc0b19aea77a32f8e4db73692b2088d7c29cd98c6a2159bd024e.npy",
+      "it": "mexma-0c3448b0d65dfe3efd2bdbaf30df87c32640b284406d9b5a8930ed2f5827d894.npy",
+      "pt": "mexma-d80208372c9bf3e089b75fb94051093d1ad7802acef7f852483cf8a71ee30e8c.npy",
+      "yo": "mexma-958a333bf5d2a3cf62ebffcbe9663ff137a8f77652e86ec5140931dac7c5c5b6.npy",
+      "zh_shuffle": "mexma-bb486ba075f11bf70a0c4496419aac09b09fbc9a55dceae63db1080d6ac80a5f.npy"
+    }
+  }
+}

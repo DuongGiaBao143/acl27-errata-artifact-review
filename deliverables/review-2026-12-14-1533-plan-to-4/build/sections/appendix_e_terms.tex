@@ -1,0 +1,60 @@
+\section{Assets, Terms and AI Assistance}
+\label{app:terms}
+\paragraph{Uses of AI.} We distinguish three uses. (i) Anthropic Claude, OpenAI Codex and Google Gemini assisted in coding and debugging, tests and code audits, data analysis, and drafting, revising and editing this manuscript. (ii) The adjudication of proposed answer keys is part of the study method, with the models, prompt and controls of Appendix~\ref{app:adj}. (iii) The earlier paired readings of translated patches (Appendix~\ref{app:details}) were AI readings. The archived rating forms in Appendices~\ref{app:human-transfer} and~\ref{app:human-keys} are separate. An AI assistant commented on ambiguous items while those forms were being revised, and we cannot determine how far this affected them.
+
+\paragraph{What a reader can reproduce.} The anonymous supplementary archive submitted with the paper, \texttt{errata-lint-code.zip}, covers the first two tiers of Table~\ref{tab:tiers}. Neither needs credentials or an API key. Tier~1 runs \texttt{reproduce/verify\_study.py} on the released study tables. Tier~2 runs \texttt{reproduce/hydrate\_records.py}, which downloads the revisions fixed in \texttt{upstream\_pins.json} and checks the directly downloaded files by SHA-256. It does not rebuild the audited snapshots of public copies. For Tier~3 the archive contains public aggregates instead of the withheld rows. Their digests in \texttt{SHA256SUMS.txt} fix the published aggregates but do not let a reader recheck the withheld data.
+
+\par\bigskip\noindent\begin{minipage}{\columnwidth}
+\captionsetup{type=table}
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.2\columnwidth}>{\raggedright\arraybackslash}p{.19\columnwidth}>{\raggedright\arraybackslash}p{.55\columnwidth}@{}}
+\toprule
+Tier & Needs & Covers \\
+\midrule
+1 Offline & Archive only & Census counts, opportunity and file dates, LLM votes, grading spreads, patch, triage and per-action totals in a few seconds. Five rescoring results and two opportunity counts are stored values. \\
+2 Hydration & Public network & \MmluSize{} MMLU items and all \RecN{} patch records from pinned sources, in 53\,s on one laptop. \\
+3 Withheld & Authors & Masked repository names, per-item ledgers with third-party text, model outputs, LLM transcripts and rating forms. \\
+\bottomrule
+\end{tabular}
+\caption{Reproducibility tiers.}
+\label{tab:tiers}
+\end{minipage}\par\medskip
+
+\paragraph{Reading the terms.} The labels below repeat what publishers declare on cards, Hub tags or repository licence files, as checked on 13~December~2026. They do not establish rights in the underlying questions, and we neither relicense the assets nor grant permission to use them. ``No terms located'' means that we found none in the places we checked; some cards were not archived, so terms may still exist. Share-alike and non-commercial conditions apply to reuse. Our release package contains none of these third-party assets; instead, it ships anonymised first-party study ledgers (CC BY 4.0) and scripts (MIT) that reconstruct the canonical items and correction records locally from the pinned public releases.
+
+\paragraph{Benchmarks and corrections.} The sources \path{cais/mmlu}, \path{openai/gsm8k} and \path{openai/openai_humaneval} declare MIT. MMLU-Redux 1.0 and 2.0 and \path{google-research-datasets/mbpp} declare CC BY 4.0. Apache 2.0 is declared by \path{truthfulqa/truthful_qa}, \path{sylinrl/TruthfulQA}, \path{evalplus/humanevalplus}, \path{evalplus/mbppplus} and the MBPP+ release repository. For \path{madrylab/platinum-bench} (MMLU and BBH), the card keeps the source terms for the original items and gives CC BY-SA 4.0 for added annotations, while the GitHub repository states CC BY 4.0. For \path{madrylab/gsm8k-platinum}, the card gives MIT for the original GSM8K items and CC BY-SA 4.0 for the new annotations. For \path{juletxara/mgsm}, the card is tagged CC BY-SA 4.0 and names MIT for GSM8K, and the upstream MGSM repository states CC BY 4.0. Where these declarations may cover different components, we leave their exact scope unresolved. We located no terms for \path{lukaemon/bbh}, \path{Rowan/hellaswag} or \path{PleIAs/GoldenSwag}. HellaSwag draws on wikiHow text, which we do not release.
+
+\paragraph{Harnesses.} At the pinned commits, the code of lm-evaluation-harness, lighteval and simple-evals is under MIT, and the code of HELM, OpenCompass and EvalScope is under Apache 2.0. These licences do not cover the datasets that the harnesses download. HELM's TruthfulQA file is \path{data/v1/TruthfulQA.csv} from \path{sylinrl/TruthfulQA} at commit \texttt{d71c110}, a repository that carries Apache 2.0. We have no archived terms for the other 11 directly downloaded files: OpenCompass bbh; OpenCompass gsm8k; simple-evals mgsm; OpenCompass hellaswag; OpenCompass humaneval; OpenCompass mbpp; OpenCompass mbpp\_plus; OpenCompass sanitized\_mbpp; HELM source (berkeley data.tar); OpenCompass mmlu.zip; simple-evals CSVs (openaipublic).
+
+\paragraph{Models.} The cards of BGE-M3, multilingual-E5-base, Harrier and MEXMA declare MIT. Qwen2.5 (0.5B, 1.5B and 7B Instruct, and 0.5B and 1.5B base) and SmolLM2-1.7B-Instruct declare Apache 2.0. Qwen2.5-3B-Instruct is under the Qwen Research License. Download revisions were not recorded for all local models.
+
+\paragraph{Predictions and logs.} We sampled two cards of the Open LLM Leaderboard v1 per-item outputs (\path{open-llm-leaderboard-old}), and neither declares terms. The Leaderboard v2 entry counts (\path{open-llm-leaderboard/contents}) also declare none. The card of the Swiss AI evaluation logs (\path{evaleval/EEE_datastore}, revision \texttt{0337090}) gives MIT, but it is unresolved whether this covers the embedded benchmark text and model outputs. Provider terms govern the adjudication APIs (Appendix~\ref{app:adj}); we did not verify account-specific terms.
+
+\paragraph{Artwork.} Figure~\ref{fig:comic} uses modified OpenMoji icons (CC BY-SA 4.0) and the Kalam font (SIL OFL 1.1).
+
+\paragraph{Census copies.} Below are the 121 copy rows of the 192-row census table. The other rows are 12 harness files, 45 harness tasks and 14 originals or corrections, covered above. A split repository has one row per part, and personal copies are not named.
+
+\begingroup\scriptsize\sloppy\raggedright
+\noindent\textbf{MIT} (45 rows): \path{baber/multilingual_mmlu}, \path{bigcode/humanevalpack [mirror]}, \path{bigcode/humanevalpack [translation (PL)]}, \path{cs-giung/clean-gsm8k-aug}, \path{Eurolingua/gsm8kx}, \path{Eurolingua/hellaswagx}, \path{Eurolingua/mmlux}, \path{FreedomIntelligence/MMLU_Arabic}, \path{FreedomIntelligence/MMLU_Chinese}, \path{FreedomIntelligence/MMLU_Hindi}, \path{FreedomIntelligence/MMLU_Indonesian}, \path{FreedomIntelligence/MMLU_Portuguese}, \path{FreedomIntelligence/MMLU_Spanish}, \path{hails/mmlu_no_train}, \path{hendrycks-tar (Stevross/mmlu)}, \path{Joschka/big_bench_hard}, \path{LeoLM/MMLU_de}, \path{li-lab/MMLU-ProX}, \path{lighteval/mmlu}, \path{masakhane/uhura-truthfulqa}, \path{meta-math/GSM8K_zh}, \path{MU-NLPC/Calc-gsm8k}, \path{NiniCat/MMLU-SR}, \path{nuprl/MultiPL-E} (two rows, HumanEval and MBPP), \path{openai/MMMLU}, \path{RUCAIBox/bbh}, \path{sapienzanlp/mmlu_italian}, \path{sarvamai/mmlu-indic (en)}, \path{TIGER-Lab/MMLU-Pro}, \path{TIGER-Lab/MMLU-STEM}; 14 masked personal copies.\par
+\smallskip
+\noindent\textbf{Apache 2.0} (14 rows): \path{ai4bharat/indic-gsm8k}, \path{CohereForAI/Global-MMLU}, \path{CohereForAI/Global-MMLU-Lite}, \path{domenicrosati/TruthfulQA}, \path{Eurolingua/truthfulqax}, \path{mukayese/gsm8k-tr}, \path{mukayese/truthful_qa-tr}, \path{tasksource/mmlu}, \path{tinyBenchmarks/tinyTruthfulQA}, \path{truthfulqa/truthful_qa}, \path{zai-org/humaneval-x [mirror]}, \path{zai-org/humaneval-x [translation (PL)]}, \path{zen-E/GSM8k-Aug}; 1 masked personal copy.\par
+\smallskip
+\noindent\textbf{CC BY 4.0} (5 rows): \path{amias-mx/mmlu-redux-2.0-spanish}, \path{ellamind/gsm8k-platinum-multilingual}, \path{fxmarty/mmlu-redux-2.0-ok}, \path{Muennighoff/mbpp}; 1 masked personal copy.\par
+\smallskip
+\noindent\textbf{CC BY-SA 4.0} (1 row): \path{juletxara/mgsm}.\par
+\smallskip
+\noindent\textbf{CC BY-NC 4.0} (8 rows): \path{alexandrainst/m_hellaswag}, \path{alexandrainst/m_mmlu}, \path{jon-tow/okapi_mmlu}, \path{OpenLLM-Ro/ro_gsm8k}, \path{OpenLLM-Ro/ro_hellaswag}, \path{OpenLLM-Ro/ro_mmlu}; 2 masked personal copies.\par
+\smallskip
+\noindent\textbf{CC BY-NC-SA 4.0} (1 row): \path{ilsp/mmlu_greek}.\par
+\smallskip
+\noindent\textbf{CC BY 4.0 for translations, MIT for \texttt{EN\_GB}} (1 row): \path{EC-DGT-AI/EU-MMLU}.\par
+\smallskip
+\noindent\textbf{Unclear (card states MIT for MMLU-ProX only)} (1 row): \path{li-lab/MMLU-ProX-Lite}.\par
+\smallskip
+\noindent\textbf{Tag ``other''} (1 row): \path{INSAIT-Institute/rit-mmlu}.\par
+\smallskip
+\noindent\textbf{No terms located} (44 rows): \path{akanepajs/mmlux-research}, \path{allenai/hellaswag}, \path{codeparrot/instructhumaneval}, \path{ellamind/humaneval-multilingual}, \path{ellamind/mbpp-multilingual}, \path{HuggingFaceFW/MMLU-Redux-2.0-Generative}, \path{JetBrains-Research/mbpp-c}, \path{lighteval/big_bench_hard}, \path{llamastack/mmlu_cot}, \path{LumiOpen/opengpt-x_goldenswagx}, \path{LumiOpen/opengpt-x_gsm8kx}, \path{LumiOpen/opengpt-x_hellaswagx}, \path{LumiOpen/opengpt-x_mmlux}, \path{LumiOpen/opengpt-x_truthfulqax}, \path{MBZUAI/human_translated_arabic_mmlu}, \path{OALL/Arabic_MMLU}, \path{OVHaiLLM/MMLU_ru}, \path{PromptEval/MMLU_multi_prompt_v0}, \path{sarvamai/gsm8k-indic}, \path{SaylorTwift/bbh}, \path{TalTechNLP/MMLU_et}, \path{taufeeque/mbpp-hardcode}, \path{tinyBenchmarks/tinyGSM8k}, \path{tinyBenchmarks/tinyHellaswag}, \path{tinyBenchmarks/tinyMMLU}, \path{verl-team/gsm8k-v0.4.1}, \path{whynlp/gsm8k-aug}, \path{Zaid/mmlu-random-2}, \path{Zaid/mmlu-random-A}, \path{Zaid/mmlu-random-D}, \path{zhuzilin/gsm8k}; 13 masked personal copies.\par
+\endgroup
+
+\paragraph{Queried but outside the census table.} The supplementary top-200 MMLU query also fetched ten repositories in which no configuration linked at least 90\% of its distinct items. They have no census row and enter no result, so we do not name them. Of the ten, three declare MIT, three declare Apache 2.0 and four have no licence tag. Other excluded search candidates are not listed.

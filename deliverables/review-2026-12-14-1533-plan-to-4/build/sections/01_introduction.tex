@@ -1,0 +1,29 @@
+\section{Introduction}
+\label{sec:intro}
+
+\begin{figure}[t]
+\centering
+\includegraphics[trim=0 53.5bp 0 0,clip,width=\columnwidth]{figures/comic/comic.pdf}
+\caption{Updates in audited copies and task policies (carrying/total). $^\ast$Ambiguous subset. Task counts describe the data or grading logic each harness uses.}
+\label{fig:comic}
+\end{figure}
+
+A model correctly solves $12/18=x/9$ and chooses 6 (B). Does it earn credit? On this MMLU question \citep{hendrycks2021mmlu}, the published key gives 4 (A). MMLU-Redux \citep{gema2025mmluredux} records B in \texttt{correct\_answer} but retains A in \texttt{answer}. The outcome depends on which field the evaluation harness reads.
+
+Lighteval reads \texttt{answer}. For this question, Yi-1.5-34B's archived five-shot prediction favours B. Rescoring that choice against the \texttt{lighteval/mmlu} mirror gives zero before \tool{} patches the key and one afterwards (Appendix~\ref{app:item-trace}). Across a benchmark, a harness makes two decisions that determine how much such corrections matter.
+
+\paragraph{Which questions count?}
+We rescore archived predictions from \NOLBModels{} models under two MMLU-Redux policies. Lighteval scores all \HpEvN{} Redux questions. The English lm-eval task scores only the \HpOkN{} unflagged ones. The largest absolute difference for a single model is \HpLeLmMax{} percentage points. On the shared questions the two policies give identical scores.
+
+\paragraph{Which answers count?}
+We ran lighteval and EvalScope with a predictor that always chooses A to trace the grading keys. On all \ErrRelabel{} proposed replacements, lighteval used the published key and EvalScope used the proposed one. Excluding \EvRewrite{} questions with rewritten options leaves \HpComN{} common questions. Rescoring the archived choices on these questions changes accuracy by up to \HpComMax{} points and reverses the order of \HpComSw{} model pairs (Table~\ref{tab:harness-policies}). These comparisons measure how the same predictions are scored. They require no judgment about which proposed corrections are right.
+
+\paragraph{Where do updates stop?}
+MMLU circulates through translations \citep{singh2025globalmmlu,lai2023okapi}, derivatives \citep{wang2024mmlupro,xuan2025mmluprox} and subsets \citep{polo2024tinybenchmarks}. HumanEval \citep{chen2021codex} spans two dozen languages \citep{cassano2023multiple}. In software, advisories identify affected versions \citep{osvschema} and package histories reveal update delays \citep{decan2018lag,zerouali2018lag}. Benchmark copies lack a shared mechanism for tracing a fix from its publisher to a grader (Figure~\ref{fig:comic}).
+
+We make three contributions.
+\begin{itemize}[leftmargin=*,itemsep=1pt,topsep=2pt]
+\item We trace grading decisions to specific fields and filters and quantify their effects on fixed predictions. Separately, we measure the effects of applying proposed fixes to full MMLU (\S\S\ref{sec:res-mmlu}--\ref{sec:res-stakes}).
+\item We audit \XCopiesElig{} eligible copy entries and \XTasks{} tasks across six harnesses, distinguishing four error fixes from three stricter successors. Among \XPostN{} post-release copies not built on the update, only one meets our criterion. Its omissions leave adoption uncertain (\S\ref{sec:res-x}).
+\item We show how inherited identifiers can misdirect patches. \tool{} reports discrepancies and writes candidate patches for review. The anonymous supplementary archive (\texttt{errata-lint-code.zip}) holds the tool, text-free study tables with an offline verifier, and scripts that rebuild the records from pinned public sources (\S\ref{sec:res-lint}).
+\end{itemize}

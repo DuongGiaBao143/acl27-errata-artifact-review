@@ -1,0 +1,17 @@
+Scoring and legacy replay
+CPython 3.12.14
+numpy==2.5.5
+pandas==3.1.2
+pyarrow==26.0.1
+rapidfuzz==3.14.7
+pytest==9.2.0
+
+Offline encoder process (CPU, float32, eager attention, four threads)
+CPython 3.13.9
+torch==2.11.0+cu128
+transformers==5.22.1
+numpy==2.4.4
+pyarrow==21.0.0
+rapidfuzz==3.14.6
+ibm-granite/granite-embedding-97m-multilingual-r2 @ 835ad14087e140460703cf0fae09f97d469d65c2
+See encoder.py for per-file SHA-256 values.

@@ -1,0 +1,29 @@
+{
+  "method": "Retain original equal subject weights for within-subject selection; evaluate reweighting at filtered subject accuracies; no new inference.",
+  "panels": {
+    "original": {
+      "models": 69,
+      "micro_shift_pp": 1.371619084963953,
+      "equal_subject_shift_pp": 1.4364999968881214,
+      "reweighting_residual_pp_at_filtered_subject_accuracy": -0.06488091192416848,
+      "within_subject_range_pp": [
+        -0.2617275822263953,
+        2.1680479705651994
+      ],
+      "positive_equal_subject": 64,
+      "positive_micro": 63
+    },
+    "extension": {
+      "models": 100,
+      "micro_shift_pp": 1.0313317533985056,
+      "equal_subject_shift_pp": 1.1027482159362076,
+      "reweighting_residual_pp_at_filtered_subject_accuracy": -0.07141646253770195,
+      "within_subject_range_pp": [
+        -0.3493437061306804,
+        2.142814710144799
+      ],
+      "positive_equal_subject": 87,
+      "positive_micro": 83
+    }
+  }
+}

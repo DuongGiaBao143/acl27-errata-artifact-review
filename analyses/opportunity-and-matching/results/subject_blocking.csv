@@ -1,0 +1,11 @@
+panel,method,search,tau,german_f1,german_false_link_pct,copies,requests,links,links_equal_to_ledger,correct,wrong_question,wrong_option,unresolved,skipped,absent_ok,harmful
+natural,harrier,whole copy,0.55,0.965,0.5878,7,2387,2234,2370,2215,4,0,7,161,0,4
+natural,harrier,subject,0.55,0.9711,0.7261,7,2387,2241,2363,2219,4,0,7,157,0,4
+subset,harrier,whole copy,0.55,0.965,0.5878,2,682,511,681,495,1,0,15,26,145,1
+subset,harrier,subject,0.55,0.9711,0.7261,2,682,515,677,497,2,0,15,24,144,2
+permuted,harrier,whole copy,0.55,0.965,0.5878,2,682,513,678,115,0,11,7,403,146,11
+permuted,harrier,subject,0.55,0.9711,0.7261,2,682,516,675,117,0,11,7,401,146,11
+natural,mexma,whole copy,1.0,0.9752,0.1383,7,2387,2194,2387,2184,4,0,2,197,0,4
+natural,mexma,subject,1.0,0.9812,0.242,7,2387,2223,2356,2211,3,0,2,171,0,3
+subset,mexma,whole copy,1.0,0.9752,0.1383,2,682,518,682,504,0,0,14,18,146,0
+subset,mexma,subject,1.0,0.9812,0.242,2,682,520,678,504,1,0,15,16,146,1

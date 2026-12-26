@@ -1,0 +1,47 @@
+{
+ "command": "python analyses/patch-precision/scripts/verify_demos.py --artifact-dir <snapshot>/artifact",
+ "code_sha256": {
+  "errata_lint.py": "62d02035a7d1aeb7d8def633dd2822af52f30a44b968abfaea79815956e3d470",
+  "errata_lint_x.py": "7954e47997bcdc2e6b4155b95ba7dfbd40bd220eeee729631e1b737038dc0c52",
+  "lineage.py": "6925472df6984a91f9f857c12d15d2032cd26964de65f6049a1ed5c274b1c239"
+ },
+ "inputs_sha256": {
+  "data/copies/TIGER-Lab__MMLU-Pro.parquet": "e43010f36d8c73a63f0764bf3dca69230482a63066af228642f7912e3c991057",
+  "data/items/canonical.parquet": "efd4c94f2052e6f584147982ade901958e186cfb87128c02caede0deeff84fb8",
+  "results/errata_records.jsonl": "9d4a116a0e45018f90f6723943ba68e58ea380baf0ada5dd397f7f707fe8c630",
+  "data/raw/Eurolingua__gsm8kx/gsm8k_DE_test.jsonl": "631ec67f9cdbdab31e9d48ff0707c96b4571c7bc293b1289be7a267113b52c5e",
+  "results/errata_records_v3.jsonl": "c599c5a99767071878decf489a4406ded9ababc4f969c6fedc918f09795334b1",
+  "data/raw/openai__gsm8k/main/test-00000-of-00001.parquet": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59",
+  "data/raw/madrylab__gsm8k-platinum/main/test-00000-of-00001.parquet": "0c466762794c61ef364b7f72c3cb7e8bf9e5d8feca2c62e1bfce81eae7c7a1ea",
+  "data/raw/xfam/truthfulqa__truthful_qa/generation/validation-00000-of-00001.parquet": "dfb1004b8ab83b22e8e476c76d5ac6074ff35c43946a724e810de3d83c3e21a5",
+  "data/raw/xfam_gh/truthfulqa_v1.csv": "f9bd9e859cc102cb1f647f1064da7e009be752c416845cf9fa56e6eaae403a7d",
+  "data/raw/xfam_gh/truthfulqa_2025.csv": "b8d8ef1e12f98b4f2a9f47abc9765da0640b182b6c5d9b92f0c1a1f2f1e02e5c",
+  "data/raw/xfam/openai__openai_humaneval/openai_humaneval/test-00000-of-00001.parquet": "2f2871a15fbc95b6c683043359f4ed8e144c5a1c4f24f25f66bc51f598dfcfb6",
+  "data/raw/xfam/evalplus__humanevalplus/data/test-00000-of-00001-5973903632b82d40.parquet": "4436f5c03d77c17e0cbc57543b90665b5c1266f55a43992a5ed7922cd34a7558",
+  "data/raw/xfam/google-research-datasets__mbpp/full/test-00000-of-00001.parquet": "566fd53060ffba5766dace1d1e2f4c38906781526de222b0dfbdbc325b696c77",
+  "data/raw/xfam/evalplus__mbppplus/data/test-00000-of-00001-d5781c9c51e02795.parquet": "dc20030b3788fccf617444edcb34138ef13d7e4fafd17bfcb8c1279dbb12399b",
+  "data/raw/xfam/PleIAs__GoldenSwag/data/validation-00000-of-00001.parquet": "4585fe56a536564ba8ed57ef9a6011789b23b3d09bd404b8595e54ffe0ee0aa3",
+  "data/raw/xfam/Rowan__hellaswag/data/validation-00000-of-00001.parquet": "899813071e1e95efafec90f856e1987d2150fa4d020fc005df6962c259f660cd",
+  "data/raw/xfam/madrylab__platinum-bench/bbh_object_counting/test-00000-of-00001.parquet": "cddda702e32ea05e3fd134ebfd8ca945f25a36fc8826faa8d8e845f8cc6583b1",
+  "data/raw/xfam/SaylorTwift__bbh/object_counting/test-00000-of-00001.parquet": "4a7079a593d4001c7a5123a9a465862c41b81dfbdabdc5d77728d0d8e847e238"
+ },
+ "lint_exit_codes": {
+  "mmlu_pro_joint-only": 1,
+  "mmlu_pro_upheld-after-tiebreak": 1,
+  "gsm8k_de": 1,
+  "truthfulqa": 1,
+  "humaneval": 1,
+  "mbpp": 1,
+  "hellaswag": 1,
+  "bbh": 1
+ },
+ "truthfulqa_scope": {
+  "rows_v1": 817,
+  "rows_2025": 790,
+  "v1_without_2025_counterpart": 28,
+  "v1_items_changed_in_2025": 3,
+  "changed_items_without_record": []
+ },
+ "python": "3.12.10",
+ "seconds": 44.0
+}

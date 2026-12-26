@@ -1,0 +1,3 @@
+﻿source_id,dataset,config,case_number,method,policy,threshold,fix,row_0based,old_key,new_key,evaluation,reason
+virology/45,CohereForAI/Global-MMLU,ko,177,id_only,full,,relabel,13750,B,C,unresolved_edit,"The disease names and region establish identity. In C, size-based wording may or may not denote the intended biological group. The three other choices transfer."
+virology/45,openai/MMMLU,KO-KR,179,id_only,full,,relabel,13750,B,C,unresolved_edit,"The disease names and region establish identity. In C, size-based wording may or may not denote the intended biological group. The three other choices transfer."

@@ -1,0 +1,6699 @@
+===== PDF page 1 of 45 =====
+Errata Propagation: Auditing Benchmark Updates
+in Public Copies and Evaluation Harnesses
+
+Anonymous ACL submission
+
+Abstract
+Changing the grading policy shifts MMLURedux accuracy by up to 2.13 percentage points
+even when model predictions stay fixed. We
+rescore archived predictions from 69 models
+using the policies of three evaluation harnesses.
+The largest gap arises because lighteval scores
+all 5,700 questions while the English lm-eval
+task keeps only the 5,330 unflagged ones. The
+policies also differ in which answers earn credit.
+For all 100 proposed key changes, lighteval
+uses the published answer and EvalScope uses
+the proposed replacement. After excluding 21
+questions whose options EvalScope rewrites,
+the two policies differ by up to 1.09 points on
+the same 5,679 questions. We trace updates
+through 129 eligible public copy entries and 45
+evaluation tasks across seven benchmark families. None of the 34 default tasks uses the corresponding update, although four families offer
+a corrected alternative. An anonymous supplementary archive holds a linter that reports
+discrepancies and proposes candidate patches,
+text-free study tables and scripts to reconstruct
+patch records. We recommend reporting the
+data revision, item filter and accepted answers
+alongside each score.
+
+1
+
+Introduction
+
+A model correctly solves 12/18 = x/9 and
+chooses 6 (B). Does it earn credit? On this MMLU
+question (Hendrycks et al., 2021), the published
+key gives 4 (A). MMLU-Redux (Gema et al., 2025)
+records B in correct_answer but retains A in
+answer. The outcome depends on which field the
+evaluation harness reads.
+Lighteval reads answer. For this question, Yi1.5-34B’s archived five-shot prediction favours B.
+Rescoring that choice against the lighteval/mmlu
+mirror gives zero before errata-lint patches the
+key and one afterwards (Appendix A). Across a
+benchmark, a harness makes two decisions that
+determine how much such corrections matter.
+
+1 Benchmarks need updates
+
+7
+
+2 An update is published
+
+wrong key!
+
+updated!
+
+benchmark
+families
+
+4 fixes +
+3 successors
+
+MMLU, GSM8K,
+HumanEval, …
+
+Redux, Platinum…
+
+3 Few copies carry updates
+
+4 Dedicated update routes
+
+copies
+1/120* other
+carry it
+
+9/11 fix-specific
+policies encode it
+
+harness
+0/34 default
+tasks load it
+
+built on
+2/5 copies
+an update carry it
+
+post-reference: 1/47*
+
+5 94.9% to repos without updates
+
+exist for 4 of 7 families
+
+5.1% updated
+
+Figure 1: Updates in audited copies and task policies
+(carrying/total). ∗ Ambiguous subset. Task counts deoriginals
+(69%) logic each harness
+other copies
+scribe the data
+or grading
+uses.
+one page ≈ 5% of 3.89M downloads (incl. training use)
+
+Which questions count? We rescore archived
+predictions from 69 models under two MMLURedux policies. Lighteval scores all 5,700 Redux
+questions. The English lm-eval task scores only
+the 5,330 unflagged ones. The largest absolute
+difference for a single model is 2.13 percentage
+points. On the shared questions the two policies
+give identical scores.
+Which answers count? We ran lighteval and
+EvalScope with a predictor that always chooses
+A to trace the grading keys. On all 100 proposed
+replacements, lighteval used the published key and
+EvalScope used the proposed one. Excluding 21
+questions with rewritten options leaves 5,679 common questions. Rescoring the archived choices on
+these questions changes accuracy by up to 1.09
+points and reverses the order of 8 model pairs (Table 3). These comparisons measure how the same
+predictions are scored. They require no judgment
+about which proposed corrections are right.
+Where do updates stop? MMLU circulates
+through translations (Singh et al., 2025; Lai et al.,
+2023), derivatives (Wang et al., 2024c; Xuan et al.,
+2025) and subsets (Maia Polo et al., 2024). HumanEval (Chen et al., 2021) spans two dozen lan-
+
+
+===== PDF page 2 of 45 =====
+guages (Cassano et al., 2023). In software, advisories identify affected versions (Open Source
+Security Foundation (OpenSSF), 2026) and package histories reveal update delays (Decan et al.,
+2018a; Zerouali et al., 2018). Benchmark copies
+lack a shared mechanism for tracing a fix from its
+publisher to a grader (Figure 1).
+We make three contributions.
+• We trace grading decisions to specific fields and
+filters and quantify their effects on fixed predictions. Separately, we measure the effects of applying proposed fixes to full MMLU (§§5.2–5.4).
+• We audit 129 eligible copy entries and 45 tasks
+across six harnesses, distinguishing four error
+fixes from three stricter successors. Among 47
+post-release copies not built on the update, only
+one meets our criterion. Its omissions leave adoption uncertain (§5.1).
+• We show how inherited identifiers can misdirect patches. errata-lint reports discrepancies and writes candidate patches for review. The anonymous supplementary archive
+(errata-lint-code.zip) holds the tool, textfree study tables with an offline verifier, and
+scripts that rebuild the records from pinned public sources (§5.5).
+
+2
+
+Related Work
+
+Finding and fixing benchmark errors. Test-set
+label errors destabilise rankings (Northcutt et al.,
+2021), and error detection is surveyed by Klie et al.
+(2023) and Truong et al. (2025). Corrected releases
+exist for ImageNet (Beyer et al., 2020), CoNLL-03
+(Rücker and Akbik, 2023), TACRED (Stoica et al.,
+2021), MMLU (Gema et al., 2025), 15 sources
+covered by Platinum (Vendrow et al., 2025), code
+benchmarks (Liu et al., 2023), HellaSwag (Chizhov
+et al., 2025), MGSM (Peter et al., 2026) and SWEbench (Chowdhury et al., 2024). Land and Bikel
+(2026) discuss how errors pass between datasets.
+Reannotation of ImageNet suggests that derived
+test sets inherit label errors (Volkov et al., 2026).
+We ask whether the fixes travel as well.
+Dataset lifecycles, lineage and accountability.
+Datasets are reused beyond their intended purpose
+(Koch et al., 2021), retracted datasets persist in
+derivatives and mirrors (Peng et al., 2021; Luccioni
+et al., 2022), and data issues cascade downstream
+(Sambasivan et al., 2021). Software engineering
+informs dataset maintenance (Hutchinson et al.,
+
+2021). Audits cover licences (Longpre et al., 2024),
+cards (Yang et al., 2024) and post-training lineage
+(Li et al., 2026). Documentation standards (Gebru
+et al., 2021), Hub revisions (Lhoest et al., 2021) and
+deprecation frameworks (San Joaquin et al., 2025)
+could communicate fixes. Our analysis of uptake
+builds on studies of update delays in package networks (Decan et al., 2018b,a; Zerouali et al., 2018),
+where advisory formats such as OSV (Open Source
+Security Foundation (OpenSSF), 2026) match fixes
+to dependents.
+Hub cards name parent datasets (Hugging Face,
+2026) and bills of materials list components
+(The Linux Foundation, 2024; Ecma International,
+2025). PROV can represent item-level derivations
+(Moreau and Missier, 2013) and Croissant links
+fields to sources (Akhtar et al., 2024). Our workflow matches and patches individual benchmark
+items across copies.
+Translations, derivations and harnesses. Translation audits distinguish source from translation
+errors (Thellmann et al., 2026b,a; Jlali and Šuppa,
+2026), motivate versioned tests (Kranti et al., 2025),
+and show translation artefacts (Artetxe et al., 2020).
+MMLU-ProX warns that source errors propagate
+through translation (Xuan et al., 2025). Harnesses
+select both the copy and the grading field (Gao
+et al., 2024; Biderman et al., 2024; Liang et al.,
+2023; Gu et al., 2025). Implementations differ
+(Fourrier et al., 2023), upstream changes break
+them (Zhao et al., 2026), and small choices can
+shift rankings (Alzahrani et al., 2024; Madaan
+et al., 2024). DeepSeek-AI (2024, Table 3) report
+five-shot “MMLU-Redux (EM)” for DeepSeek-V3Base. They describe perplexity-based evaluation
+but leave the grading key unspecified.
+Concurrent work. Buchanan et al. (2026) audited Terminal-Bench 2.0 and released maintainerapproved fixes in version 2.1. We study what happens after release. A position paper advocates
+reporting repair histories alongside scores (Zhu,
+2026), and checklists ask for maintenance channels
+(Reuel et al., 2024). A non-archival project (Pasha,
+2026) submits corrections upstream (pashaSIR,
+2026) and lists descendants of corrected items in
+MMLU, Redux and MMLU-Pro. Across seven
+families we trace fixes into copies and graders,
+link translations, patch copies and measure score
+changes.
+
+
+===== PDF page 3 of 45 =====
+3
+
+Tracing Corrections Through Copies
+
+We record each correction, link affected items to
+copies, and check whether those copies use the
+change. For MMLU, we use large language models
+(LLMs) to assess proposed fixes, then measure their
+effects on scores.
+3.1
+
+Corrections as item-level fix records
+
+We selected seven widely used benchmark families
+with a verifiable public, item-level correction or
+successor release (source, version, date and URL
+in Appendix Table 15), and encoded the changes in
+four categories: relabel (a new answer key), drop
+(the item should be removed), tests (augmented
+unit tests) and answers/question (edited reference
+answers or question text).
+Error fixes revise four existing benchmarks.
+MMLU: MMLU-Redux 2.0 (Gema et al., 2025) reannotated 5,700 items and flags 370. Of these, 100
+carry a parseable corrected key (wrong-key items)
+and 270 have no single proposed replacement key.
+We treat the latter and 3 additional Platinum rejects
+as 273 drop records, called no-key records below.
+Items Redux reviewed without flagging are ok. Redux keeps the published key in answer and records
+the fix in correct_answer, which its card calls a
+suggestion. Our primary carrying rule therefore
+counts only the 100 wrong-key corrections (as a
+corrected key or a targeted removal), and a sensitivity rule adds the other 273 records as drops.
+GSM8K (Cobbe et al., 2021): GSM8K-Platinum
+relabels 10 and rejects 110 test items (Vendrow
+et al., 2025). TruthfulQA: the authors updated
+the dataset in place on GitHub in January 2025
+(Lin et al., 2022) (commit in Appendix Table 15).
+We record its error fixes (28 dropped questions, 1
+reworded, 2 edited answers), not its new binarychoice format. BBH (Suzgun et al., 2023): Platinum rejects 10 object_counting items.
+Three updates define stricter successor benchmarks. For these, we check whether copies carry
+the successor’s prescribed changes. HumanEval
+and MBPP: EvalPlus augments the tests of all 164
+HumanEval tasks and of 378 MBPP (Austin et al.,
+2021) tasks, and removes 21 ill-formed MBPP
+tasks in MBPP+ v0.2.0 (Liu et al., 2023) (399
+records, 239 of them for tasks in MBPP’s full test
+split). HellaSwag (Zellers et al., 2019): GoldenSwag keeps 1,525 of 10,042 validation items
+after validity filters (Chizhov et al., 2025), so 8,517
+are drop records.
+
+3.2
+
+A census of copies and harness tasks
+
+For each family we queried the Hugging Face
+Hub for its name (top 60 by downloads, top 200
+for MMLU, November 2026). A repository enters the census if it holds the evaluated split (as a
+copy, subset, translation or derivation), has ≥300
+downloads in 30 days or is loaded by a harness
+task, and loads without a custom script. Trainingonly data, model outputs, synthetic items seeded
+from the benchmark and reformulations as another task are excluded. We also added 6 known
+derivative repositories (seven family entries) that
+the name query misses (tinyBenchmarks subsets,
+MGSM, MultiPL-E, InstructHumanEval). Every
+candidate with ≥300 downloads and every census copy has a logged decision and reason (247
+rows, Appendix Table 10). We also added the data
+files and tasks of six harnesses at pinned commits:
+lm-evaluation-harness, lighteval, OpenCompass,
+EvalScope, simple-evals and HELM.
+Table 1 distinguishes the units of analysis. The
+census contains 133 copies and harness files (64
+for MMLU), of which 129 meet the rule and enter
+the denominators (we report the 4 below it separately), and 45 harness tasks. Each entry represents a repository, external file, or separately
+classified configuration group. These eligible entries comprise 5 built on a correction (Built), 4
+programming-language translations and 120 other
+applicable copies (Other). Tasks are counted separately. The frame excludes 14 unlinked translation
+candidates, 7 further copies of MMLU-Pro, and 2
+earlier correction releases or derivatives (Appendix
+Table 10). This bounded, partly curated frame does
+not cover all evaluation use. Every snapshot is
+pinned by commit hash (Appendix A).
+3.3
+
+Item-level lineage
+
+We link items by documented ids, audited row position, exact normalised text, or numeric answers for
+GSM8K translations. Structural links are audited
+with language-independent anchors: keys within
+subjects for MMLU, numeric answers for GSM8K,
+task ids for code, and gold labels for HellaSwag.
+In the supplementary MMLU census, row-position
+linkage requires at least 95% key agreement on
+unflagged rows in a configuration; flagged rows
+remain linked when their keys differ. The lineage
+frame retains documented links after an anchor
+audit, repairs known reordered rows by content,
+and excludes one unresolved subject (Appendix A).
+
+
+===== PDF page 4 of 45 =====
+For five undocumented MMLU translations, hashing, MinHash (Broder, 1997) and cross-lingual
+bge-m3 retrieval (Chen et al., 2024) link the rest
+(Appendix C). Option alignment maps permuted
+choices to source order.
+3.4
+
+Status, carry-over and dating
+
+An item may be absent, retain its published state,
+contain the prescribed change, or be modified otherwise. We give direct credit when a retained item
+contains the prescribed change. Absence alone is
+ambiguous: a subset can omit flagged items without adopting their correction. For removals, we
+credit only the excess omission of flagged items
+over other items. In the MMLU lineage frame, removal credit requires an odds ratio above one and a
+two-sided Fisher pHolm < .05, jointly adjusted
+over 74 unstratified and Mantel–Haenszel tests
+(Holm, 1979; Mantel and Haenszel, 1959). For
+other families and supplementary MMLU copies,
+the one-sided Fisher test must give pHolm < .05.
+We adjust within each family and across all supplementary MMLU configurations, respectively (Appendix A). Under the carrying rule, a copy carries
+a correction when mean credit exceeds half over
+applicable record–configuration pairs, including
+absent items (equation in Appendix A). This content criterion does not establish deliberate adoption.
+A post-hoc subset-aware rule (fixed after seeing
+Global-MMLU-Lite) leaves removal-only positives
+indeterminate when fewer than 5 wrong-key items
+would be expected to survive untargeted removal.
+These cases remain in the enumerated population
+but are not classified as non-carriers.
+Each copy has one parent and one edge
+type: mirror, subset, natural-language translation,
+programming-language translation, derivation, harness file, default harness task, correction-specific
+harness task, built on the correction, or other (the
+two MGSM entries). A copy could carry the fix
+unless it is a programming-language translation,
+which cannot carry Python tests. Post: copies
+in Other whose Hub repository was created after
+the family’s reference date (Appendix A), a coarse
+proxy for opportunity; undated copies are excluded.
+Post splits by what adoption required: applying
+annotations (MMLU), updating a training-format
+derivation (GSM8K) or copying a corrected release.
+A carried fix is attributable if the copy is built on
+the correction or its card cites it. Default harness
+tasks are reported as a mapping of the data they
+load, noting whether the task declares a version or
+
+pins its file by commit.
+Analysis plan. Our primary quantities are postrelease carrying counts, separately for error fixes
+and successor benchmarks, and MMLU's jointly
+upheld share and full-benchmark accuracy change.
+Counts over all eligible copies provide context.
+Census counts enumerate a search frame, with
+copies clustered by maintainer, so we give no confidence intervals. Placebo comparisons, accuracy–
+gain correlations ρ, and the translation probe are
+secondary.
+3.5
+
+LLM support for MMLU corrections
+
+Agreement between two LLMs selects key changes
+for rescoring; it does not establish ground truth.
+Claude Haiku 5.5 and gpt-5.3-codex each see an
+item in source order with two candidate answers,
+the published key and the proposed correction, randomly attributed to “reviewer 1” and “reviewer 2”
+with a fixed seed. Each adjudicator answers 1, 2,
+neither or both. A correction is upheld (or agreed)
+when both adjudicators choose it; these form the
+primary set, and Claude Sonnet 5.5 breaks ties for
+a sensitivity set.
+We also test whether the adjudicators prefer plausible distractors or rely on memorised answer letters. Appendix D gives the prompt template, controls and aggregate results.
+3.6
+
+Forwarding MMLU’s fixes
+
+Separately from the harness comparison, we evaluate three interventions on fixed predictions. O RIG
+scores a copy against its own key. R ELABEL applies the 68 jointly supported keys. C LEAN also
+removes 280 items, comprising 273 no-key records
+and 7 wrong-key items judged neither or unresolved by the tie-break procedure. Appendix B
+specifies the masks for the 68-key primary policy,
+79-key tie-break policy and all-100 sensitivity.
+
+4
+
+Experimental Setup
+
+Models. We re-score the archived per-item 5-shot
+MMLU predictions (lm-evaluation-harness, original keys) of 69 Open LLM Leaderboard v1 models
+(Beeching et al., 2023). Our original-key scores
+reproduce the archived per-subject accuracies exactly. Aggregate scores are micro-accuracies: each
+item has equal weight. We also score 7 open models zero-shot (Qwen2.5 {0.5, 1.5, 3, 7}B-Instruct
+and {0.5, 1.5}B base (Qwen Team et al., 2024) and
+SmolLM2-1.7B-Instruct (Ben Allal et al., 2025),
+Appendix B).
+
+
+===== PDF page 5 of 45 =====
+Unit
+
+What we count
+
+Repository
+
+Record–
+configuration
+pair
+
+One Hub project, which can supply
+several census entries.
+A repository, file or configuration group.
+The 129 eligible entries include 5 built on
+updates, 4 inapplicable code translations
+and 120 others (47 post-release).
+A variant such as a language. We trace
+305 configurations across 42 MMLU
+repositories and files.
+One evaluation procedure. The 45 tasks
+comprise 34 defaults and 11
+correction-specific alternatives.
+One correction in one applicable variant.
+Absent items count in the denominator for
+carrying credit.
+
+Redux policy
+
+Questions scored per model
+
+lighteval
+lm-eval
+EvalScope
+
+5,700 with published keys.
+5,330 unflagged items (English task).
+5,700 including 100 proposed key
+changes.
+5,679 for lighteval and EvalScope after
+excluding 21 option rewrites.
+
+Census entry
+
+Configuration
+Harness task
+
+Common set
+
+Copies carrying Harness tasks
+Family
+
+Fixes Built Post Other Fix Def.
+
+Error fixes
+†
+MMLU
+100/373 1/4
+GSM8K
+120 1/1
+TruthfulQA
+31∗ 0/0
+BBH
+10 0/0
+Successor benchmarks
+HumanEval
+164 0/0
+MBPP
+399 0/0
+HellaSwag
+8,517 0/0
+Total
+
+2/5
+
+1/27 1/58
+0/11 0/25
+0/1 0/8
+0/0 0/6
+
+2/4
+1/1
+0/0
+0/0
+
+0/6
+0/6
+0/6
+0/3
+
+2
+3
+5
+2
+
+93
+99
+100
+99
+
+0/3 0/6
+0/4 0/8
+0/1 0/9
+
+3/3 0/5
+3/3 0/4
+0/0 0/4
+
+1
+1
+2
+
+89
+87
+99
+
+1/47 1/120 9/11 0/34 16
+
+95
+
+Table 2: Census uptake (carrying/all; columns: §5.1).
+Fixes: records (MMLU: 100 wrong-key / 373 all).
+†
+Annotation layer (answer keeps the published key).
+Total: excludes 4 code translations. Sole Post/Other
+positive: ambiguous subset. Tasks: data and label logic,
+not runs. ∗ In-place GitHub update.
+error fixes
+mirror / re-upload 0/17
+
+0/3
+
+0/2
+
+1/8*
+
+0/1
+
+0/2
+
+translation 0/22
+
+0/10
+
+0/3
+
+subset
+
+Table 1: Units and denominators. A task counts once
+regardless of how often anyone runs it.
+
+successors
+0/5
+
+derivation
+
+0/8
+
+0/2
+
+0/8
+
+0/1
+
+0/1
+
+0/6
+
+0/1
+
+0/3
+
+0/1
+0/5
+v1
+3/3
+
+0/3
+0/4
+v1
+3/3
+
+0/2
+
+harness task (correction)
+
+0/3
+0/6
+v2
+2/4
+
+0/1
+0/6
+v3
+1/1
+
+built on correction
+
+1/4
+
+1/1
+
+harness file
+
+0/1
+
+n/a (3) n/a (1)
+
+other
+harness task (default)
+
+0/2
+
+0/1
+
+translation (code)
+
+Harness policies. For each model we compare
+accuracies under the three Redux policies in Table 1. We report the largest absolute gap across
+models for each pair. The common set isolates
+grading differences by fixing both the items and
+their options. For the full EvalScope comparison
+we reuse archived choices and bound the effect of
+the rewrites by scoring all 21 as wrong or all as
+correct.
+Statistics. Unless labelled item-bootstrap, 95%
+bootstrap confidence intervals (CIs) resample
+whole subjects (2,000 resamples). We use Clopper–
+Pearson intervals for proportions (Clopper and
+Pearson, 1934), and measure LLM agreement with
+Cohen’s κ (Cohen, 1960). The archived rating
+forms have an unresolved origin, so we report them
+only as sensitivity ranges (Appendix B). Where an
+effect is bounded by arithmetic (relabelling r of N
+items moves accuracy by at most r/N ), we report
+the bound, not a test. C LEAN also changes the evaluation denominator; we count a model’s change
+as within ±1 point if its 90% subject-cluster CI
+lies inside that margin, which we set after the estimates were known. We measure ranking change
+by discordant model pairs (swaps) and compare it
+with placebos that relabel or drop as many random
+(difficulty-matched) ok items, both by the share
+of placebo draws with as many swaps (placebo p)
+and by the excess over a placebo drawn inside each
+
+v %DL
+
+0/1
+0/6
+v5
+
+8K
+LU
+l QA
+MM GSM uthfu
+Tr
+
+0/1
+0/3
+v2
+
+H
+al
+BB anEv
+m
+Hu
+
+0/1
+0/4
+v2
+
+ag
+PP
+MB llaSw
+He
+
+Figure 2: Copies carrying their benchmark’s correction,
+by edge type (carrying/total; darker blue: larger share).
+∗
+Ambiguous subset. vn: n versioned or pinned defaults.
+n/a: cannot carry Python tests.
+
+subject-cluster bootstrap replicate.
+
+5
+
+Results
+
+5.1
+
+Uptake in the observed search frame
+
+Table 2 and Figure 2 group copies by family and
+by relationship to a parent. Uptake is concentrated
+in artefacts made for a correction: 2 of 5 copies
+built on one (Built) and 9 of 11 correction-specific
+tasks, judged from data or label logic (Fix). Among
+the 47 other post-release copies (Post), the planned
+split gives 1/39 for error fixes and 0/8 for successors. Of these, 27 copy MMLU, whose Redux
+annotations a loader must apply (1 carries), and
+6 are GSM8K training-format derivations (0); the
+other 14 had a downloadable correction at the census date. None carried it, including the 12 whose
+
+
+===== PDF page 6 of 45 =====
+audited files demonstrably postdated the specific
+release by 10 to 691 days. If every audited file must
+postdate the specific release, 1 of 44 copies carries
+(Table 6).
+Partial uptake is rare. Of the 47 copies, 42 contain none of the changes, 4 contain 1.00% to 3.29%
+and one contains 93.03%. Every cutoff from 3.29%
+to just below 93.03% therefore gives 1/47. Appendices A and B give further breakdowns.
+The sole other positive is ambiguous. The
+formula credits Global-MMLU-Lite with 93% of
+the wrong-key fixes, all from removal. This 400item subset drops 96.3% of ok items, so untargeted
+removal would keep 13.9 of 373 flagged and 3.7
+of 100 wrong-key items; it keeps 1 and 0 (Poisson P =0.024). All four odds ratios for targeted
+removal exceed one, and three of the four tests
+meet the .05 threshold after adjustment. Neither
+dataset card identifies Redux as a selection criterion, and the observed omissions do not identify
+their source (Appendix A). Under the post-hoc
+subset-aware sensitivity, the 120 entries comprise
+119 non-carriers and 1 indeterminate case (46 and
+1 post-release). No positive has documented attribution.
+Defaults preserve earlier policies. None loads
+corrected data (Def., 0 of 34). Task versions or
+commit pins appear in 16 tasks (v, including 4 with
+lighteval’s never-bumped version=0). A version
+label alone need not pin the loaded data. For comparability, updates should arrive through explicit
+revisions or sibling tasks. Corrected siblings exist
+for four families; GoldenSwag, the TruthfulQA update and Platinum’s BBH fixes have no corrected
+alternative.
+Evaluation use. Swiss AI’s public logs record
+evaluations of all 16 models on both the original
+GSM8K and GSM8K-Platinum (32 model–task
+evaluations; Appendix B).
+Fork or in place? Six corrections are new
+datasets. TruthfulQA’s authors instead edited the
+canonical file on GitHub. The Hugging Face copy,
+which four of the five harnesses with a TruthfulQA
+task load, still has 817 questions, and HELM pins
+the pre-update GitHub file by commit. No eligible
+copy has the update: the de-facto root of the dependency graph is a Hub mirror, not the authors’
+repository.
+What is lost differs by family. For HumanEval
+and MBPP it is test strength: no natural-language
+translation has augmented tests. Okapi-derived
+HellaSwag translations lose some of GoldenSwag’s
+
+N (A/B)
+
+Mean
+
+Max Sw.
+
+Policy-specific denominators
+lighteval → lm-eval
+5,700/5,330
+lighteval → EvalScope 5,700/5,700
+EvalScope → lm-eval 5,700/5,330
+
++1.37
++0.76
++0.61
+
+2.13
+1.09
+1.20
+
+13
+5
+16
+
+Common denominators
+lighteval → EvalScope
+All three (ok-only)
+
++0.77
+0.00
+
+1.09
+0.00
+
+8
+0
+
+EvalScope rewrite score bounds (21 items, 0–100%)
+lighteval → EvalScope 5,700/5,700 0.59–0.96 0.89–1.26
+EvalScope → lm-eval 5,700/5,330 0.41–0.78 1.05–1.41
+
+–
+–
+
+Policy pair (A→B)
+
+5,679
+5,330
+
+Table 3: MMLU-Redux policies applied to fixed predictions from 69 leaderboard models. Mean is the signed
+change (B − A) and Max the largest absolute change,
+in percentage points; Sw. counts strict rank reversals
+among 2,346 pairs. The full-set estimates reuse archived
+choices for 21 rewritten items; the last two rows bound
+their unknown scores.
+
+keys kept
+99.9%
+
+MMLU
+cais/mmlu
+100 proposed
+changes
+
+Mirrors and re-uploads (16)
+↓125k
+incl. 3 harness files
+Translations (8, +5 undoc.)
+subsets (5), MMLU-SR ↓102k
+MMLU-Pro
+own review re-keys 3
+
+↓419k
+
+MMLU-ProX
+keeps Pro's 3/3
+
+↓16k
+
+Built on Redux: fix kept in 2 of 6
+4 Hub copies
+deletes all 100
+✓ ok-only filter
+↓66k
+MMLU-Redux 2.0
+keep old keys
+✗ 3 others
+100 proposed keys in annotations;
+2 adapters
+grading keys unchanged
+relabels 100
+✓ EvalScope
+keys copied ↓ 30-day downloads ✗ lighteval
+grades old key
+fix carried
+fix lost
+annotates
+
+Figure 3: Redux annotations reach grading keys or deletions in 2 of 6 independent artefacts.
+
+excluded items, but none loses most of them. Only
+artefacts built on GSM8K-Platinum drop its 110
+rejected items.
+Answer. No default task loads corrected data.
+Of 47 other post-release copies, the sole
+carrying positive is an ambiguous subset.
+5.2 How grading policies change Redux scores
+With a constant predictor, lighteval and EvalScope
+(ModelScope, 2025) each graded all 5,700 Redux
+items. On the 100 proposed key changes, lighteval
+used the published key throughout and EvalScope
+used every proposed replacement (Appendix A).
+On archived predictions from 69 models, the largest
+gap (2.13 percentage points) comes from lighteval
+versus English lm-eval, which excludes flagged
+questions. On the 5,679 questions left after excluding EvalScope’s option rewrites, lighteval and
+EvalScope differ by 0.77 points on average and up
+to 1.09 points (Table 3).
+MMLU’s lineage frame (42 repositories and
+files, 305 configurations) reveals where fixes stop.
+
+
+===== PDF page 7 of 45 =====
+Hub copy
+
+Key or filter
+
+/100
+
+/373
+
+Gain (points)
+
+Agreed 68 Tie-br. 79
+
+personal copy 14
+HuggingFaceFW
+amias-mx (Spanish)
+fxmarty
+
+Published keys
+Drops no-key items
+Published keys
+Only ok items
+
+0
+0
+0
+100
+
+0
+271
+3
+373
+
+Harness task
+
+Grading policy
+
+/100
+
+/373
+
+Relabel, Redux (mean)
+Relabel, full (max)
+reweighted (max)
+Clean, full (max)
+Clean, Redux (mean)
+Relabel, local (range)
+
+0.53
+0.59
+0.61
+0.36
+0.41
+0.37
+0.65
+0.75
+0.85
+0.76
+0.78
+0.72
+1.23
+1.29
+1.24
+0.32–0.74 0.32–0.77 0.37–0.84
+
+EvalScope
+lighteval
+lm-eval (English)
+lm-eval (Spanish)
+
+correct_answer
+answer
+Loads fxmarty
+Loads amias-mx
+
+100
+0
+100
+0
+
+100
+0
+373
+3
+
+Table 4: MMLU-Redux 2.0 credit among 100 proposed
+keys and all 373 records (100 keys plus 273 no-key and
+Platinum drops). A copy or task carries the update when
+credit exceeds half the column denominator.
+
+Figure 3 follows Redux’s wrong-key fixes along
+the frame’s documented edges, from the original
+through its mirrors, translations and derivations
+(per edge in Appendix Table 9). On wrong-key
+items, copies keep their parent’s key state (99.9% of
+2,613 shared pairs on 30 documented edges), as expected of copies that mostly predate Redux. Corrections stored as keys can travel: the one edge whose
+parent had them (MMLU-Pro→MMLU-ProX, 3
+items) carried them into all of ProX’s languages.
+Table 4 shows why the two lm-eval tasks differ. The Spanish copy retains Redux’s suggestions, but the task grades the published keys. The
+English task loads a copy that excludes flagged
+items. Under the primary rule, 1 of 4 copies and
+2 of 4 tasks carry the update. Counting all 373
+records changes which policies qualify. HuggingFaceFW gains credit for dropping no-key items,
+while EvalScope’s 100 replacements fall below the
+majority threshold.
+Copies spread defects of their own. In
+MMMLU, 225/236 Chinese and 150/237 Korean
+linked world-history rows moved, as reported in
+2024 (eungyo, 2024). Key agreement rises from
+25.7% and 51.1% by position to 99.2% and 99.6%
+by text. Global-MMLU inherits these positions
+as ids. Across all 57 subjects, ID-only patching
+edited 1 wrong question per Chinese copy and 0
+per Korean copy under each policy (Table 18). Our
+key-free matcher agrees with documented ids on
+98.9% of 31,768 links and covers 91% of documented items (85% in the worst configuration).
+Answer. Corrections can sit in ignored fields,
+and inherited row ids can misdirect patches.
+Loading Redux alone does not specify the
+grading policy.
+
+ρ(accuracy, relabel gain)
+Relabel swaps
+Clean swaps
+
+0.85
+7/2
+14 / 1
+
+All 100
+
+0.90
+5/2
+14 / 0
+
+0.72
+8/3
+11 / 1
+
+Table 5: MMLU policies: 68 agreed keys, 79 after
+tie-break, all 100. Redux: 5,703 covered items; Full:
+14,042 items. Swaps: Redux / full. Local models: English with the subject heading.
+
+5.3
+
+LLM support for MMLU corrections
+
+Both adjudicators uphold 68 of the 100 proposed
+corrections (95% CI 58% to 77%, agreement 86%,
+κ=0.66) and both reject 12. A tie-breaker from
+Haiku’s model family adds 11 (a sensitivity set
+of 79, with 14 rejected, 6 neither and 1 unresolved). “Upheld” always means the 68 that both
+adjudicators uphold. One rejected correction, international_law/61, is disputed in a public issue
+(pashaSIR, 2026).
+Appendix D reports the distractor controls and
+the option-order test. The latter cannot rule out
+memorisation of Redux’s annotations.
+Answer. Both LLMs support 68 of 100
+proposed keys. Their agreement alone cannot
+establish that those keys are correct.
+5.4
+
+Stakes: bounded overall, large locally
+
+On the English subject-heading prompt, all 7 local models gain less than one percentage point in
+accuracy when we relabel the 68 agreed keys, the
+79 keys supported after tie-breaking, or all 100
+proposed keys (Table 5).
+Relabelling the 68 agreed corrections changes at
+most 68 of 14,042 items, so by arithmetic it moves
+no model’s full-MMLU micro-accuracy by more
+than 0.48 points; the maximum observed gain is
+0.36. This bound covers the known fixes; Redux
+audited 40.6% of MMLU. In a reweighting scenario where each subject’s audited error rate holds
+for the whole subject, the largest change would be
+0.65; this is an extrapolation, not a bound.
+C LEAN also drops 280 items. Conditional on
+these models’ original correct counts, its largest
+arithmetic bound is 2.1 points (derivation in Appendix B), whereas observed gains reach 0.76. A
+model’s 90% CI lies within ±1 point for 41 of 69
+
+
+===== PDF page 8 of 45 =====
+models (largest upper CI limit 1.23). Rankings
+move little: C LEAN swaps 14 of 2,346 model pairs
+on the Redux subset, against 10.2 under a difficultymatched placebo (placebo p=0.11, excess 3.9 pairs
+with 95% CI −4 to 12, at most 0.5% of pairs). Appendix B reports results for GSM8K-Platinum and
+TruthfulQA. A separate probe could not establish
+whether translation into Chinese or French repaired
+ambiguous wording (Appendix B).
+On 100 virology questions, changing 22 keys
+raised mean accuracy by 14.0 points across 69 models. Removing 28 questions added 6.4 points. Appendix D describes key checks whose origin we
+could not establish.
+Answer. Full-MMLU gains reach 0.36 points
+with relabelled keys and 0.76 with additional
+drops. Subject and harness effects are larger.
+5.5
+
+Patch records and errata-lint
+
+We compiled 9,618 patch records across seven
+families, including 4 withdrawals. By default
+errata-lint only reports discrepancies. On request it writes a candidate copy and marks each
+edit for automatic use or review (Appendix B).
+Translations. On seven translated copies (2,387
+requests, τ = 0.65), the automated reference
+agreed with 2,138 of the linter’s 2,151 edits,
+flagged 3 and left 10 unresolved. Direct ID or
+position joins made 2,372 correct edits. A gate
+that requires both methods to agree keeps all 2,151
+edits and sends 235 to review, so it adds no precision here. It helps when IDs fail: with stale row
+numbers the join made 165 wrong edits out of 170,
+and the gate made none (Table 17).
+Neither method checks meaning. An Italian
+item changes “their country” to other countries,
+yet both methods and the reference accept its patch.
+We could not verify the origin of our archived rating forms and do not use them as validation (Appendix B).
+Components. With one threshold rule for all
+systems, errata-lint made 2,289 correct and
+6 harmful edits. Three encoders, with or without option alignment or subject blocking, made
+2,151–2,219 and 3–8. After options were permuted,
+aligned encoders made 483–490 correct edits of
+682 and errata-lint 504 (Table 22).
+Other families. HellaSwag drops supply
+93.47% of 9,112 demonstration edits. Of the other
+595, 594 matched the release data. The exception changed a TruthfulQA question but kept its
+
+old answers, which the released tool now blocks
+(Table 23). Table 28 lists what the supplementary
+archive reproduces.
+Answer. Patches on translations need review.
+Matching rows and keys cannot show that a
+question kept its meaning.
+
+6
+
+Discussion and Conclusion
+
+Two decisions explain why the name MMLURedux alone cannot identify how a score was computed. With predictions fixed, excluding flagged
+questions shifts accuracy by up to 2.13 percentage
+points. On a common set, the choice of accepted
+answers accounts for a gap of up to 1.09 points.
+Publishing a correction does not ensure that it
+reaches a grader. Among other post-release copies,
+our carrying rule finds one positive: an ambiguous subset without documented adoption. Clearer
+uptake appears in copies built on corrections and
+in correction-specific task logic. Keeping default
+tasks unchanged supports comparability, but three
+families offer no corrected alternative. This resembles technical lag (Decan et al., 2018a), without a
+shared version or advisory linking the copies.
+For the audited MMLU items, relabelling the
+keys two LLMs agree on can change full-MMLU
+accuracy by at most 0.48 points and barely reorders
+leaderboard models. The maintenance problem
+remains. Individual subject scores change more,
+tasks named after the corrected benchmark grade
+differently, and inherited ids can direct a patch to
+the wrong question. In other families, an update removes most items (GoldenSwag) or changes what
+a pass means (EvalPlus).
+Our records and linter support four maintenance practices. (1) Publish corrections as itemlevel patch records with a status (disputed, withdrawn, superseded), as advisories do (CVE Program, 2025a; Open Source Security Foundation
+(OpenSSF), 2026). (2) Store a source-item hash
+and a language-independent anchor next to every
+derived row, which helps detect unsafe id joins. (3)
+Keep default tasks frozen, but declare the source
+revision and records applied, and add the corrected
+version as a sibling task (Biderman et al., 2024;
+Gu et al., 2025). (4) Lint copies before evaluating
+and review candidate patches on translated benchmarks. Where documented IDs and option order
+are verified intact, join on the IDs directly. Explicit
+revisions, filters and accepted answers let readers
+reconstruct what a score measures.
+
+
+===== PDF page 9 of 45 =====
+Limitations
+LLM adjudication. Two model families judge
+MMLU’s 100 proposed key changes. The 68
+jointly supported changes form our primary set;
+the 79 supported after a tie-break form a sensitivity set. The permutation test finds no evidence of
+letter-level memorisation but cannot test memorisation of Redux’s public annotation content. On the
+14 hard-control items whose distractor at least half
+of the strongest models prefer, both adjudicators
+choose it on 2. Archived rating forms cover 28
+jointly supported changes, only six of them outside
+virology, and no rejected proposals. We cannot
+establish who completed them or when, so they do
+not validate the keys (Appendix D). We took the
+corrections of the other six families as published
+and did not adjudicate them.
+Census scope. The snapshots date from 202611-10 (MMLU lineage frame) and 2026-11-19 (everything else). The Hub query is by family name,
+so it misses copies under other names, private
+sets, training corpora and copies that need loading
+scripts. We cover six harnesses. MMLU candidates
+outside our lineage frame are linked only by exact
+text or key-validated row position. Translations
+that need cross-lingual matching are logged but not
+linked, and neither are undocumented TruthfulQA
+translations without ids. Downloads are 30-day
+repository counts, including training use, not evaluations. GoldenSwag’s drop records follow validity
+filters, not only errors, so its fix count is large by
+construction. Attribution relies on cards, so a maintainer who adopted a fix silently would be missed.
+The 6 known derivatives we added by hand make
+the frame partly curated.
+Small populations. Census and decision counts
+enumerate the choices of maintainers in our frame
+(78 for the 120 other copies); they are not samples,
+so we give no confidence intervals for them.
+Patch transfer. The automated reference shares
+IDs and positions with the direct join and cannot
+judge meaning. We designed the agreement gate
+after seeing errors on the same copies. No verified
+bilingual check supports the translated edits, so
+they need review before use.
+MMLU lineage and consequences. Documented links are trusted after an anchor audit, but
+the five undocumented translations depend on a
+matcher whose false-link rate exceeds our 5% budget (Appendix C). Local models are at most 7B
+and zero-shot, on two GPU types (switching type
+
+flips about 3% of all predictions), and the leaderboard predictions come from models of 2023 and
+2024. The ±1-point margin for C LEAN was set
+after seeing the estimates. The translation probe
+shows gap shrinkage but cannot identify semantic repair separately from difficulty or execution
+conditions.
+Unevaluated consequences. We did not rescore HumanEval, MBPP, HellaSwag and BBH:
+HellaSwag’s archived outputs were too large to
+fetch within our budget, BBH’s are gated, and we
+did not look for per-item outputs of code leaderboards. We did not count which version papers
+report after each correction, and we deferred maintainer contact to preserve anonymity.
+
+Ethics Statement
+The
+anonymous
+supplementary
+archive
+(errata-lint-code.zip) contains the linter, tests, a synthetic example and pinned
+public-source hydration scripts under the MIT
+License, alongside anonymised text-free study
+ledgers and adjudication vote IDs under CC
+BY 4.0. Table 28 separates what it reproduces
+from what we withhold. We do not redistribute
+third-party benchmark text, third-party correction
+annotations, patched copies, API transcripts
+or model outputs. The paper masks personal
+repositories below 1,000 monthly downloads. We
+keep the mapping private to verify the census
+without identifying individual maintainers in the
+release. Repository dates alone establish neither
+correction availability nor maintainer intent. We
+will notify maintainers after review. Figure 1 uses
+recoloured OpenMoji icons (CC BY-SA 4.0) and
+Kalam (SIL OFL 1.1).
+Anthropic Claude, OpenAI Codex and Google
+Gemini assisted in coding and debugging, tests and
+code audits, data analysis, and drafting, revising
+and editing the manuscript. This assistance is separate from the LLM adjudication of corrections.
+Appendix E describes both and lists the declared
+terms of third-party assets.
+The private coordinator register lists consent entries for 24 reviewer slots across 12 language and
+subject packets. The archive holds no separate consent documents, return logs or pre-revision drafts,
+and the register’s dates conflict with the packet files.
+We therefore cannot confirm who completed the
+forms. Responses and reviewer codes remain private, and Appendices B and D report post-revision
+
+
+===== PDF page 10 of 45 =====
+aggregates and sensitivity bounds only. Adjudication used 1419 paid API calls (US$1.86 at list
+prices). We expect little added exposure because
+the MMLU items and Redux proposals were public.
+Providers may retain prompts (Appendix D). We
+label verdicts as LLM judgements. Unreviewed
+patches can spread wrong keys. Selective patching
+can inflate scores. Set one policy in advance for all
+models and report original and rescored results.
+
+References
+Mubashara Akhtar, Omar Benjelloun, Costanza Conforti, Luca Foschini, Pieter Gijsbers, Joan GinerMiguelez, Sujata Goswami, Nitisha Jain, Michalis
+Karamousadakis, Satyapriya Krishna, Michael
+Kuchnik, Sylvain Lesage, Quentin Lhoest, Pierre
+Marcenac, Manil Maskey, Peter Mattson, Luis Oala,
+Hamidah Oderinwale, Pierre Ruyssen, and 12 others.
+2024. Croissant: A metadata format for ML-ready
+datasets. In Advances in Neural Information Processing Systems 37 (Datasets and Benchmarks Track),
+volume 37, pages 82133–82148. Curran Associates,
+Inc.
+Norah Alzahrani, Hisham Alyahya, Yazeed Alnumay,
+Sultan AlRashed, Shaykhah Alsubaie, Yousef Almushayqih, Faisal Mirza, Nouf Alotaibi, Nora AlTwairesh, Areeb Alowisheq, M Saiful Bari, and
+Haidar Khan. 2024. When benchmarks are targets:
+Revealing the sensitivity of large language model
+leaderboards. In Proceedings of the 62nd Annual
+Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 13787–
+13805, Bangkok, Thailand. Association for Computational Linguistics.
+Mikel Artetxe, Gorka Labaka, and Eneko Agirre. 2020.
+Translation artifacts in cross-lingual transfer learning.
+In Proceedings of the 2020 Conference on Empirical
+Methods in Natural Language Processing (EMNLP),
+pages 7674–7684, Online. Association for Computational Linguistics.
+Artificial Analysis. 2026. GPT-5.3 Codex: Intelligence,
+performance & price analysis. Accessed 7 December
+2026.
+Jacob Austin, Augustus Odena, Maxwell Nye, Maarten
+Bosma, Henryk Michalewski, David Dohan, Ellen
+Jiang, Carrie Cai, Michael Terry, Quoc Le, and
+Charles Sutton. 2021. Program synthesis with large
+language models. Preprint, arXiv:2108.07732.
+Edward Beeching, Clémentine Fourrier, Nathan Habib,
+Sheon Han, Nathan Lambert, Nazneen Rajani, Omar
+Sanseviero, Lewis Tunstall, and Thomas Wolf. 2023.
+Open LLM leaderboard. https://huggingface.
+co/spaces/open-llm-leaderboard-old/open_
+llm_leaderboard.
+Loubna Ben Allal, Anton Lozhkov, Elie Bakouch,
+Gabriel Martín Blázquez, Guilherme Penedo, Lewis
+
+Tunstall, Andrés Marafioti, Agustín Piqueres Lajarín,
+Hynek Kydlíček, Vaibhav Srivastav, Joshua Lochner,
+Caleb Fahlgren, Xuan-Son Nguyen, Ben Burtenshaw,
+Clémentine Fourrier, Haojun Zhao, Hugo Larcher,
+Mathieu Morlon, Cyril Zakka, and 3 others. 2025.
+SmolLM2: When smol goes big — data-centric training of a fully open small language model. In Second
+Conference on Language Modeling.
+Lucas Beyer, Olivier J. Hénaff, Alexander Kolesnikov,
+Xiaohua Zhai, and Aäron van den Oord. 2020.
+Are we done with ImageNet?
+arXiv preprint
+arXiv:2006.07159.
+Stella Biderman, Hailey Schoelkopf, Lintang Sutawika,
+Leo Gao, Jonathan Tow, Baber Abbasi, Alham Fikri
+Aji, Pawan Sasanka Ammanamanchi, Sidney Black,
+Jordan Clive, Anthony DiPofi, Julen Etxaniz, Benjamin Fattori, Jessica Zosa Forde, Charles Foster, Jeffrey Hsu, Mimansa Jaiswal, Wilson Y. Lee, Haonan
+Li, and 11 others. 2024. Lessons from the trenches on
+reproducible evaluation of language models. arXiv
+preprint arXiv:2405.14782.
+Andrei Z. Broder. 1997. On the resemblance and containment of documents. In Proceedings of Compression and Complexity of SEQUENCES 1997, pages
+21–29. IEEE Computer Society.
+E. Kelly Buchanan, Crystal Zhou, Scott W. Linderman,
+and Christopher Ré. 2026. Benchmarks as software:
+Terminal-Bench and the case for continuous benchmarks. Preprint, arXiv:2611.08417.
+Federico Cassano, John Gouwar, Daniel Nguyen, Sydney Nguyen, Luna Phipps-Costin, Donald Pinckney,
+Ming-Ho Yee, Yangtian Zi, Carolyn Jane Anderson,
+Molly Q. Feldman, Arjun Guha, Michael Greenberg,
+and Abhinav Jangda. 2023. MultiPL-E: A scalable
+and polyglot approach to benchmarking neural code
+generation. IEEE Transactions on Software Engineering, 49(7):3675–3691.
+Jianlyu Chen, Shitao Xiao, Peitian Zhang, Kun
+Luo, Defu Lian, and Zheng Liu. 2024. M3embedding: Multi-linguality, multi-functionality,
+multi-granularity text embeddings through selfknowledge distillation. In Findings of the Association for Computational Linguistics: ACL 2024,
+pages 2318–2335, Bangkok, Thailand. Association
+for Computational Linguistics.
+Mark Chen, Jerry Tworek, Heewoo Jun, Qiming Yuan,
+Henrique Ponde de Oliveira Pinto, Jared Kaplan,
+Harri Edwards, Yuri Burda, Nicholas Joseph, Greg
+Brockman, Alex Ray, Raul Puri, Gretchen Krueger,
+Michael Petrov, Heidy Khlaaf, Girish Sastry, Pamela
+Mishkin, Brooke Chan, Scott Gray, and 39 others.
+2021. Evaluating large language models trained on
+code. Preprint, arXiv:2107.03374.
+Pavel Chizhov, Mattia Nee, Pierre-Carl Langlais, and
+Ivan P. Yamshchikov. 2025. What the HellaSwag? on
+the validity of common-sense reasoning benchmarks.
+Preprint, arXiv:2504.07825v1.
+
+
+===== PDF page 11 of 45 =====
+Neil Chowdhury, James Aung, Chan Jun Shern, Oliver
+Jaffe, Dane Sherburn, Giulio Starace, Evan Mays,
+Rachel Dias, Marwan Aljubeh, Mia Glaese, Carlos E.
+Jimenez, John Yang, Leyton Ho, Tejal Patwardhan,
+Kevin Liu, and Aleksander Madry. 2024. Introducing
+SWE-bench verified. OpenAI blog. Published 13
+August 2024.
+C. J. Clopper and E. S. Pearson. 1934. The use of
+confidence or fiducial limits illustrated in the case of
+the binomial. Biometrika, 26(4):404–413.
+Karl Cobbe, Vineet Kosaraju, Mohammad Bavarian,
+Mark Chen, Heewoo Jun, Lukasz Kaiser, et al.
+2021. Training verifiers to solve math word problems. arXiv preprint arXiv:2110.14168.
+Jacob Cohen. 1960. A coefficient of agreement for
+nominal scales. Educational and Psychological Measurement, 20(1):37–46.
+CVE Program. 2025a. CVE JSON record format,
+version 5.2.0. https://github.com/CVEProject/
+cve-schema. Release v5.2.0, 29 October 2025. Accessed 2026-11-19.
+CVE Program. 2025b.
+CVE numbering authority (CNA) operational rules, version 4.1.0.
+https://www.cve.org/Resources/Roles/Cnas/
+CNA_Rules_v4.1.0.pdf. Effective 14 May 2025.
+Accessed 2026-11-19.
+Alexandre Decan, Tom Mens, and Eleni Constantinou.
+2018a. On the evolution of technical lag in the npm
+package dependency network. In 2018 IEEE International Conference on Software Maintenance and
+Evolution (ICSME), pages 404–414. IEEE.
+Alexandre Decan, Tom Mens, and Eleni Constantinou.
+2018b. On the impact of security vulnerabilities in
+the npm package dependency network. In Proceedings of the 15th International Conference on Mining
+Software Repositories (MSR), pages 181–191. ACM.
+DeepSeek-AI. 2024. DeepSeek-V3 technical report.
+arXiv preprint arXiv:2412.19437.
+Roberto Di Cosmo, Morane Gruenpeter, and Stefano Zacchiroli. 2018. Identifiers for digital objects: the case
+of software source code preservation. In Proceedings of the 15th International Conference on Digital
+Preservation (iPRES 2018), Boston, MA, USA.
+Ecma International. 2025.
+ECMA-424: CycloneDX bill of materials specification, 2nd
+edition.
+https://ecma-international.org/
+publications-and-standards/standards/
+ecma-424/. Defines CycloneDX v1.7. Accessed
+2026-11-19.
+eungyo. 2024.
+Different answers with the
+original MMLU.
+Hugging Face discussion
+#13 on openai/MMMLU, opened 15 Oct 2024,
+https://huggingface.co/datasets/openai/
+MMMLU/discussions/13. Accessed 2026-11-10.
+
+Clémentine Fourrier, Nathan Habib, Julien Launay, and Thomas Wolf. 2023. What’s going
+on with the Open LLM Leaderboard?
+Hugging Face blog, https://huggingface.co/blog/
+open-llm-leaderboard-mmlu. Accessed 2026-1118.
+Leo Gao, Jonathan Tow, Baber Abbasi, Stella Biderman, Sid Black, Anthony DiPofi, Charles Foster,
+Laurence Golding, Jeffrey Hsu, Alain Le Noac’h,
+Haonan Li, Kyle McDonell, Niklas Muennighoff,
+Chris Ociepa, Jason Phang, Laria Reynolds, Hailey
+Schoelkopf, Aviya Skowron, Lintang Sutawika, and
+5 others. 2024. The language model evaluation harness.
+Timnit Gebru, Jamie Morgenstern, Briana Vecchione,
+Jennifer Wortman Vaughan, Hanna Wallach, Hal
+Daumé III, and Kate Crawford. 2021. Datasheets for
+datasets. Communications of the ACM, 64(12):86–
+92.
+Aryo Pradipta Gema, Joshua Ong Jun Leang, Giwon
+Hong, Alessio Devoto, Alberto Carlo Maria Mancino, Rohit Saxena, Xuanli He, Yu Zhao, Xiaotang
+Du, Mohammad Reza Ghasemi Madani, Claire Barale, Robert McHardy, Joshua Harris, Jean Kaddour,
+Emile Van Krieken, and Pasquale Minervini. 2025.
+Are we done with MMLU? In Proceedings of the
+2025 Conference of the Nations of the Americas
+Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1:
+Long Papers), pages 5069–5096, Albuquerque, New
+Mexico. Association for Computational Linguistics.
+Yuling Gu, Oyvind Tafjord, Bailey Kuehl, Dany Haddad, Jesse Dodge, and Hannaneh Hajishirzi. 2025.
+OLMES: A standard for language model evaluations.
+In Findings of the Association for Computational
+Linguistics: NAACL 2025, pages 5020–5048, Albuquerque, New Mexico. Association for Computational Linguistics.
+Stefan Hagen and Thomas Schmidt. 2026. Common security advisory framework version 2.1. OASIS Committee Specification Draft 04, 21 October 2026. https://docs.oasis-open.org/csaf/
+csaf/v2.1/csd04/csaf-v2.1-csd04.html.
+Dan Hendrycks, Collin Burns, Steven Basart, Andy Zou,
+Mantas Mazeika, Dawn Song, and Jacob Steinhardt.
+2021. Measuring massive multitask language understanding. In International Conference on Learning
+Representations.
+Sture Holm. 1979. A simple sequentially rejective multiple test procedure. Scandinavian Journal of Statistics, 6(2):65–70.
+Hugging Face. 2026.
+Dataset cards (hugging
+face hub documentation) and the dataset
+card specification.
+https://huggingface.
+co/docs/hub/en/datasets-cards.
+Metadata
+field
+source_datasets
+in
+https:
+//github.com/huggingface/hub-docs/blob/
+main/datasetcard.md. Accessed 2026-11-19.
+
+
+===== PDF page 12 of 45 =====
+Ben Hutchinson, Andrew Smart, Alex Hanna, Remi
+Denton, Christina Greer, Oddur Kjartansson, Parker
+Barnes, and Margaret Mitchell. 2021. Towards accountability for machine learning datasets: Practices
+from software engineering and infrastructure. In Proceedings of the 2021 ACM Conference on Fairness,
+Accountability, and Transparency, FAccT ’21, pages
+560–575, New York, NY, USA. Association for Computing Machinery.
+João Maria Janeiro, Benjamin Piwowarski, Patrick Gallinari, and Loic Barrault. 2025. MEXMA: Tokenlevel objectives improve sentence representations. In
+Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1:
+Long Papers).
+Fatma Ezzahra Jlali and Marek Šuppa. 2026. Is
+TunisianMMLU actually Tunisian? a native-speaker
+audit of a machine-translated dialect benchmark. In
+Proceedings of the 6th Workshop on Multilingual
+Representation Learning (MRL 2026), pages 257–
+269, Budapest, Hungary. Association for Computational Linguistics.
+Jan-Christoph Klie, Bonnie Webber, and Iryna
+Gurevych. 2023. Annotation error detection: Analyzing the past and present for a more coherent future.
+Computational Linguistics, 49(1):157–198.
+
+Le Scao, Victor Sanh, Canwen Xu, Nicolas Patry,
+and 13 others. 2021. Datasets: A community library
+for natural language processing. In Proceedings of
+the 2021 Conference on Empirical Methods in Natural Language Processing: System Demonstrations,
+pages 175–184, Online and Punta Cana, Dominican
+Republic. Association for Computational Linguistics.
+Yu Li, Xiaoran Shang, Qizhi Pei, Yun Zhu, Xin Gao,
+Honglin Lin, Zhanping Zhong, Zhuoshi Pan, Zheng
+Liu, Xiaoyang Wang, Conghui He, Dahua Lin, Feng
+Zhao, and Lijun Wu. 2026. Tracing the roots: A
+multi-agent framework for uncovering data lineage
+in post-training LLMs. In Proceedings of the 64th Annual Meeting of the Association for Computational
+Linguistics (Volume 1: Long Papers), pages 9606–
+9625, San Diego, California, United States. Association for Computational Linguistics.
+Percy Liang, Rishi Bommasani, Tony Lee, Dimitris
+Tsipras, Dilara Soylu, Michihiro Yasunaga, Yian
+Zhang, Deepak Narayanan, Yuhuai Wu, Ananya Kumar, Benjamin Newman, Binhang Yuan, Bobby Yan,
+Ce Zhang, Christian Cosgrove, Christopher D. Manning, Christopher Ré, Diana Acosta-Navas, Drew A.
+Hudson, and 31 others. 2023. Holistic evaluation of
+language models. Transactions on Machine Learning
+Research.
+
+Bernard Koch, Emily Denton, Alex Hanna, and Jacob G.
+Foster. 2021. Reduced, reused and recycled: The life
+of a dataset in machine learning research. In Proceedings of the Neural Information Processing Systems
+Track on Datasets and Benchmarks, volume 1.
+
+Stephanie Lin, Jacob Hilton, and Owain Evans. 2022.
+TruthfulQA: Measuring how models mimic human
+falsehoods. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics
+(Volume 1: Long Papers), pages 3214–3252, Dublin,
+Ireland. Association for Computational Linguistics.
+
+Chalamalasetti Kranti, Gabriel Bernier-Colborne, Yvan
+Gauthier, and Sowmya Vajjala. 2025. Test set quality
+in multilingual LLM evaluation. In Proceedings of
+the 5th Workshop on Evaluation and Comparison of
+NLP Systems, pages 167–178, Mumbai, India. Association for Computational Linguistics.
+
+Jiawei Liu, Chunqiu Steven Xia, Yuyao Wang, and Lingming Zhang. 2023. Is your code generated by ChatGPT really correct? rigorous evaluation of large language models for code generation. In Advances in
+Neural Information Processing Systems, volume 36,
+pages 21558–21572. Curran Associates, Inc.
+
+Viet Lai, Chien Nguyen, Nghia Ngo, Thuat Nguyen,
+Franck Dernoncourt, Ryan Rossi, and Thien Nguyen.
+2023. Okapi: Instruction-tuned large language models in multiple languages with reinforcement learning
+from human feedback. In Proceedings of the 2023
+Conference on Empirical Methods in Natural Language Processing: System Demonstrations, pages
+318–327, Singapore. Association for Computational
+Linguistics.
+
+Shayne Longpre, Robert Mahari, Anthony Chen, Naana
+Obeng-Marnu, Damien Sileo, William Brannon,
+Niklas Muennighoff, Nathan Khazam, Jad Kabbara,
+Kartik Perisetla, Xinyi Wu, Enrico Shippole, Kurt
+Bollacker, Tongshuang Wu, Luis Villa, Sandy Pentland, and Sara Hooker. 2024. A large-scale audit
+of dataset licensing and attribution in AI. Nature
+Machine Intelligence, 6(8):975–987.
+
+Sander Land and Daniel M. Bikel. 2026. Auditing LLM
+benchmarks with item response theory. In Proceedings of the 2026 Conference on Empirical Methods in
+Natural Language Processing, pages 18016–18039,
+Budapest, Hungary. Association for Computational
+Linguistics.
+
+Alexandra Sasha Luccioni, Frances Corry, Hamsini
+Sridharan, Mike Ananny, Jason Schultz, and Kate
+Crawford. 2022. A framework for deprecating
+datasets: Standardizing documentation, identification, and communication. In Proceedings of the 2022
+ACM Conference on Fairness, Accountability, and
+Transparency, FAccT ’22, pages 199–212. ACM.
+
+Quentin Lhoest, Albert Villanova del Moral, Yacine
+Jernite, Abhishek Thakur, Patrick von Platen, Suraj
+Patil, Julien Chaumond, Mariama Drame, Julien Plu,
+Lewis Tunstall, Joe Davison, Mario Šaško, Gunjan
+Chhablani, Bhavitvya Malik, Simon Brandeis, Teven
+
+Lovish Madaan, Aaditya K. Singh, Rylan Schaeffer,
+Andrew Poulton, Sanmi Koyejo, Pontus Stenetorp,
+Sharan Narang, and Dieuwke Hupkes. 2024. Quantifying variance in evaluation benchmarks. arXiv
+preprint arXiv:2406.10229.
+
+
+===== PDF page 13 of 45 =====
+Felipe Maia Polo, Lucas Weber, Leshem Choshen,
+Yuekai Sun, Gongjun Xu, and Mikhail Yurochkin.
+2024. tinyBenchmarks: Evaluating LLMs with fewer
+examples. In Proceedings of the 41st International
+Conference on Machine Learning, volume 235 of
+Proceedings of Machine Learning Research, pages
+34303–34326. PMLR.
+Nathan Mantel and William Haenszel. 1959. Statistical
+aspects of the analysis of data from retrospective
+studies of disease. Journal of the National Cancer
+Institute, 22(4):719–748.
+Microsoft. 2026. Harrier-OSS-v1-0.6B model card.
+Hugging Face.
+ModelScope. 2025.
+EvalScope: MMLU-Redux
+benchmark adapter.
+https://github.com/
+modelscope/evalscope/blob/fb61a8d/
+evalscope/benchmarks/mmlu_redux/mmlu_
+redux_adapter.py; correction logic since commit
+e2c6caf4 (2025-08-25). Accessed 2026-11-18.
+Luc Moreau and Paolo Missier. 2013. PROV-DM:
+The PROV data model. W3C Recommendation,
+30 April 2013, https://www.w3.org/TR/2013/
+REC-prov-dm-20130430/. Editors.
+Niklas Muennighoff, Qian Liu, Armel Zebaze, Qinkai
+Zheng, Binyuan Hui, Terry Yue Zhuo, Swayam
+Singh, Xiangru Tang, Leandro von Werra, and
+Shayne Longpre. 2024. OctoPack: Instruction tuning
+code large language models. In The Twelfth International Conference on Learning Representations
+(ICLR), pages 7604–7623.
+Curtis Northcutt, Anish Athalye, and Jonas Mueller.
+2021. Pervasive label errors in test sets destabilize
+machine learning benchmarks. In Proceedings of
+the Neural Information Processing Systems Track on
+Datasets and Benchmarks, volume 1.
+Open Source Security Foundation (OpenSSF). 2026.
+OSV schema: Open Source Vulnerability format, version 1.9.2. https://ossf.github.io/
+osv-schema/. Specification and JSON Schema
+at https://github.com/ossf/osv-schema. Accessed 2026-11-19.
+OpenAI. 2024. Multilingual massive multitask language understanding (MMMLU). Hugging Face
+dataset.
+OpenVEX Project. 2023.
+OpenVEX specification v0.2.0. https://github.com/openvex/spec/
+blob/v0.2.0/OPENVEX-SPEC.md.
+Implements
+the VEX minimum requirements of the CISAcoordinated VEX Working Group. Accessed 202611-19.
+Pasha. 2026. Benchmark audits stop at the dataset
+boundary. corrections should not. Research note with
+code and data (benchmark-lineage-maintenance),
+Zenodo
+https://doi.org/10.5281/zenodo.
+https://github.com/pashaSIR/
+23231363;
+benchmark-lineage-maintenance. Non-archival,
+8 Oct 2026, accessed 2026-11-18.
+
+pashaSIR. 2026. Two evidence-backed candidate corrections to MMLU-Redux labels. GitHub issue #8 on
+aryopg/mmlu-redux, opened 8 Oct 2026, https://
+github.com/aryopg/mmlu-redux/issues/8. Accessed 2026-11-18.
+Kenneth Peng, Arunesh Mathur, and Arvind Narayanan.
+2021. Mitigating dataset harms requires stewardship: Lessons from 1000 papers. In Proceedings of
+the Neural Information Processing Systems Track on
+Datasets and Benchmarks, volume 1.
+Jan-Thorsten Peter, David Vilar, Tobias Domhan, Dan
+Malkin, and Markus Freitag. 2026. Mind the gap...
+or not? how translation errors and evaluation details
+skew multilingual results. In Proceedings of the Fifth
+Workshop on Generation, Evaluation and Metrics
+(GEM), pages 191–204, San Diego, California, USA.
+Association for Computational Linguistics.
+Qwen Team, An Yang, Baosong Yang, Beichen Zhang,
+Binyuan Hui, Bo Zheng, Bowen Yu, Chengyuan Li,
+Dayiheng Liu, Fei Huang, Haoran Wei, Huan Lin,
+Jian Yang, Jianhong Tu, Jianwei Zhang, Jianxin Yang,
+Jiaxi Yang, Jingren Zhou, Junyang Lin, and 24 others.
+2024. Qwen2.5 technical report. arXiv preprint
+arXiv:2412.15115.
+Anka Reuel, Amelia Hardy, Chandler Smith, Max Lamparth, Malcolm Hardy, and Mykel J. Kochenderfer.
+2024. BetterBench: Assessing AI benchmarks, uncovering issues, and establishing best practices. In
+Advances in Neural Information Processing Systems
+37 (Datasets and Benchmarks Track), volume 37,
+pages 21763–21813. Curran Associates, Inc.
+Langley Rock, Stefan Hagen, and Thomas Schmidt.
+2022.
+Common security advisory framework
+version 2.0.
+OASIS Standard, 18 November 2022. https://docs.oasis-open.org/csaf/
+csaf/v2.0/os/csaf-v2.0-os.html; also ISO/IEC
+20153:2025.
+Susanna Rücker and Alan Akbik. 2023. CleanCoNLL:
+A nearly noise-free named entity recognition dataset.
+In Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing, pages
+8628–8645, Singapore. Association for Computational Linguistics.
+Oscar Sainz, Jon Campos, Iker García-Ferrero, Julen
+Etxaniz, Oier Lopez de Lacalle, and Eneko Agirre.
+2023. NLP evaluation in trouble: On the need to measure LLM data contamination for each benchmark.
+In Findings of the Association for Computational
+Linguistics: EMNLP 2023, pages 10776–10787, Singapore. Association for Computational Linguistics.
+Nithya Sambasivan, Shivani Kapania, Hannah Highfill,
+Diana Akrong, Praveen Paritosh, and Lora M. Aroyo.
+2021. “everyone wants to do the model work, not
+the data work”: Data cascades in high-stakes AI. In
+Proceedings of the 2021 CHI Conference on Human
+Factors in Computing Systems, CHI ’21, pages 1–15,
+New York, NY, USA. Association for Computing
+Machinery.
+
+
+===== PDF page 14 of 45 =====
+Ayrton San Joaquin, Rokas Gipiškis, Leon Staufer, and
+Ariel Gil. 2025. Deprecating benchmarks: Criteria
+and framework. arXiv:2507.06434. ICML 2025
+Technical AI Governance Workshop.
+Freda Shi, Mirac Suzgun, Markus Freitag, Xuezhi Wang,
+Suraj Srivats, Soroush Vosoughi, et al. 2023. Language models are multilingual chain-of-thought reasoners. In The Eleventh International Conference on
+Learning Representations (ICLR).
+Shivalika Singh, Angelika Romanou, Clémentine Fourrier, David Ifeoluwa Adelani, Jian Gang Ngui, Daniel
+Vila-Suero, Peerat Limkonchotiwat, Kelly Marchisio, Wei Qi Leong, Yosephine Susanto, Raymond
+Ng, Shayne Longpre, Sebastian Ruder, Wei-Yin
+Ko, Antoine Bosselut, Alice Oh, Andre Martins,
+Leshem Choshen, Daphne Ippolito, and 4 others.
+2025. Global MMLU: Understanding and addressing
+cultural and linguistic biases in multilingual evaluation. In Proceedings of the 63rd Annual Meeting of
+the Association for Computational Linguistics (Volume 1: Long Papers), pages 18761–18799, Vienna,
+Austria. Association for Computational Linguistics.
+George Stoica, Emmanouil Antonios Platanios, and
+Barnabas Poczos. 2021. Re-TACRED: Addressing
+shortcomings of the TACRED dataset. Proceedings
+of the AAAI Conference on Artificial Intelligence,
+35(15):13843–13850.
+Mirac Suzgun, Nathan Scales, Nathanael Schärli, Sebastian Gehrmann, Yi Tay, Hyung Won Chung,
+Aakanksha Chowdhery, Quoc Le, Ed Chi, Denny
+Zhou, and Jason Wei. 2023. Challenging BIG-bench
+tasks and whether chain-of-thought can solve them.
+In Findings of the Association for Computational Linguistics: ACL 2023, pages 13003–13051, Toronto,
+Canada. Association for Computational Linguistics.
+The Linux Foundation. 2024. The system package data
+exchange (SPDX) specification version 3.0.1. https:
+//spdx.github.io/spdx-spec/v3.0.1/. AI and
+Dataset sections (AIPackage, DatasetPackage).
+Accessed 2026-11-19.
+Klaudia Thellmann, Bernhard Stadler, and Michael
+Färber. 2026a. Diagnosing translated benchmarks:
+An automated quality assurance study of the EU20
+benchmark suite. In Proceedings of the 2026 Joint International Conference on Language Resources and
+Evaluation (LREC). ArXiv:2604.01957.
+Klaudia Thellmann, Bernhard Stadler, Michael Färber,
+and Jens Lehmann. 2026b. Quantifying the impact
+of translation errors on multilingual LLM evaluation.
+In Proceedings of the 64th Annual Meeting of the
+Association for Computational Linguistics (Volume 1:
+Long Papers), pages 41311–41334, San Diego, California, United States. Association for Computational
+Linguistics.
+Klaudia Thellmann, Bernhard Stadler, Michael Fromm,
+Jasper Schulze Buschhoff, Alex Jude, Fabio Barth,
+
+et al. 2024. Towards multilingual LLM evaluation for European languages. arXiv preprint
+arXiv:2410.08928.
+Sang Truong, Yuheng Tu, Michael Hardy, Anka ReuelLamparth, Zeyu Tang, Jirayu Burapacheep, Jonathan
+Perera, Chibuike Uwakwe, Benjamin Domingue,
+Nick Haber, and Sanmi Koyejo. 2025. Fantastic
+bugs and where to find them in AI benchmarks. In
+Advances in Neural Information Processing Systems
+38 (Datasets and Benchmarks Track), volume 38.
+Curran Associates, Inc.
+Joshua Vendrow, Edward Vendrow, Sara Beery, and
+Aleksander Madry. 2025.
+Do large language
+model benchmarks test reliability? arXiv preprint
+arXiv:2502.03461.
+Illia Volkov, Nikita Kisel, Tetiana Mishkina, Klara
+Janouskova, and Jiri Matas. 2026. Doomed to reannotate, forever: The ImageNet story. Preprint,
+arXiv:2608.13783.
+Liang Wang, Nan Yang, Xiaolong Huang, Linjun Yang,
+Rangan Majumder, and Furu Wei. 2024a. Multilingual E5 text embeddings: A technical report. arXiv
+preprint arXiv:2402.05672.
+Wentian Wang, Sarthak Jain, Paul Kantor, Jacob
+Feldman, Lazaros Gallos, and Hao Wang. 2024b.
+MMLU-SR: A benchmark for stress-testing reasoning capability of large language models. In Proceedings of the 2nd GenBench Workshop on Generalisation (Benchmarking) in NLP, pages 69–85, Miami,
+Florida, USA. Association for Computational Linguistics.
+Yubo Wang, Xueguang Ma, Ge Zhang, Yuansheng Ni,
+Abhranil Chandra, Shiguang Guo, Weiming Ren,
+Aaran Arulraj, Xuan He, Ziyan Jiang, Tianle Li, Max
+Ku, Kai Wang, Alex Zhuang, Rongqi Fan, Xiang Yue,
+and Wenhu Chen. 2024c. MMLU-Pro: A more robust and challenging multi-task language understanding benchmark. In Advances in Neural Information
+Processing Systems 37 (Datasets and Benchmarks
+Track), volume 37, pages 95266–95290. Curran Associates, Inc.
+Cheng Xu, Shuhao Guan, Derek Greene, and M-Tahar
+Kechadi. 2024. Benchmark data contamination
+of large language models: A survey. Preprint,
+arXiv:2406.04244.
+Weihao Xuan, Rui Yang, Heli Qi, Qingcheng Zeng,
+Yunze Xiao, Aosong Feng, Dairui Liu, Yun Xing, Junjue Wang, Fan Gao, Jinghui Lu, Yuang Jiang, Huitao
+Li, Xin Li, Kunyu Yu, Ruihai Dong, Shangding
+Gu, Yuekang Li, Xiaofei Xie, and 13 others. 2025.
+MMLU-ProX: A multilingual benchmark for advanced large language model evaluation. In Proceedings of the 2025 Conference on Empirical Methods
+in Natural Language Processing, pages 1513–1532,
+Suzhou, China. Association for Computational Linguistics.
+
+
+===== PDF page 15 of 45 =====
+Xinyu Yang, Weixin Liang, and James Zou. 2024. Navigating dataset documentations in AI: A large-scale
+analysis of dataset cards on HuggingFace. In The
+Twelfth International Conference on Learning Representations.
+Rowan Zellers, Ari Holtzman, Yonatan Bisk, Ali
+Farhadi, and Yejin Choi. 2019. HellaSwag: Can a machine really finish your sentence? In Proceedings of
+the 57th Annual Meeting of the Association for Computational Linguistics, pages 4791–4800, Florence,
+Italy. Association for Computational Linguistics.
+Ahmed Zerouali, Eleni Constantinou, Tom Mens, Gregorio Robles, and Jesús González-Barahona. 2018.
+An empirical analysis of technical lag in npm package dependencies. In New Opportunities for Software
+Reuse: International Conference on Software Reuse
+(ICSR 2018), Lecture Notes in Computer Science,
+pages 95–110. Springer.
+Zhimin Zhao, Zehao Wang, Abdul Ali Bangash, Bram
+Adams, and Ahmed E. Hassan. 2026. Towards
+evaluation engineering: An empirical study of ML
+evaluation harnesses in the wild. arXiv preprint
+arXiv:2605.24213.
+Qinkai Zheng, Xiao Xia, Xu Zou, Yuxiao Dong, Shan
+Wang, Yufei Xue, Lei Shen, Zihan Wang, Andi Wang,
+Yang Li, Teng Su, Zhilin Yang, and Jie Tang. 2023.
+CodeGeeX: A pre-trained model for code generation with multilingual benchmarking on HumanEvalX. In Proceedings of the 29th ACM SIGKDD Conference on Knowledge Discovery and Data Mining,
+KDD ’23, pages 5673–5684, New York, NY, USA.
+Association for Computing Machinery.
+Louis Yiven Zhu. 2026.
+Position: A score
+should travel with its repair history. NeurIPS
+2026, position paper (poster, AI for MetaScience workshop session), https://neurips.cc/
+virtual/2026/164092. Accessed 2026-11-19.
+
+A
+
+The Copy Census
+
+Carrying credit and indeterminate subsets.
+We give full credit to retained corrections and fractional credit to removals that disproportionately
+affect flagged items. The denominator includes every applicable record, even when its item is absent.
+Let F be the policy's applicable source records and
+PF = {(i, c) : i ∈ F applies to configuration c},
+including absent items. Each applicable pair has
+equal weight. A retained item with the prescribed
+correction has credit one. Removal receives fractional credit only when the targeted-removal test
+passes. Let B be the flags used to test for targeted
+removal; these may differ from the records F used
+to measure carrying. Let rB , rO be flagged and
+other-item removal rates in the test, and qB the
+fraction of calibration record–configuration pairs
+
+removed. The excess removal rate e determines the
+credit w assigned to each removal:
+e = max{0, (rB − rO )/(1 − rO )},
+w = min{1, e/qB }.
+Set w = 0 if the test fails, rO = 1, or qB = 0. Each
+removed pair receives credit w. If zic indicates a
+retained prescribed fix and aic a removed item, the
+carrying fraction is
+P
+(i,c)∈PF (zic + aic wc )
+CF =
+.
+|PF |
+A copy carries the correction when CF > 1/2, with
+equal weight per applicable pair, not per surviving
+item. For illustration, three prescribed changes
+among ten applicable records give 3/10 direct credit
+even if five items are absent.
+For the MMLU lineage frame, B pools all 373
+wrong-key and no-key flags, with configurations
+combined by per-item majority, whereas credit is
+assigned to item–configuration pairs. The primary
+F contains the 100 wrong-key records. The allrecord sensitivity includes 373 records. The lineage
+frame uses one copy-level weight wc = w for every
+configuration; other families and the supplementary MMLU census calculate a weight within each
+configuration, with B the in-scope drop records or
+MMLU flags respectively.
+Removal tests. In the MMLU lineage frame,
+removal_tests.py pools configurations by peritem majority and applies two-sided Fisher and
+Mantel–Haenszel tests. A single Holm family contains all 74 finite tests across copies and
+four analyses (unstratified, difficulty, subject, subject by difficulty; Table 14). The carrying gate
+in xfam_analysis.py uses the unstratified adjusted value below .05 and an odds ratio above
+one; the stratified tests are sensitivity analyses. It does not use a separate one-sided gate.
+For other families, xfam_census.py uses greatertail Fisher tests of drop-flagged versus otheritem removal, Holm-adjusted within each family.
+mmlu_supplement.py uses greater-tail tests within
+configurations and adjusts over all supplementary
+configurations. We use these test families in the
+main analysis.
+Common removal test. As a sensitivity analysis,
+we tested for preferential removal within each of
+766 dataset configurations using a one-sided Fisher
+test and a single Holm correction (pHolm < .05).
+
+
+===== PDF page 16 of 45 =====
+Harness tasks loading a copy inherited its removal
+decision. Restricting the Holm correction to the
+727 configurations whose source met the census
+inclusion rule preserved every decision (60 passed).
+Primary credit changed in 8 of 192 census rows.
+Only Ellamind’s multilingual GSM8K-Platinum
+copy crossed the carrying threshold, from 95.37%
+to 44.44%. Five small configurations omitted many
+unflagged items as well as every prescribed drop.
+Their removals received no credit after joint adjustment. The Built count fell from 2 to 1 of 5. All 120
+Other entries kept their classifications (1/47 Post
+under the formula). Keeping the original MMLU
+pooling and credit weights while changing only
+the test and its adjustment yielded the same single classification change. Under the common test,
+wrong-key credit was 20.30% for MMLU-STEM
+and 0% for Spanish Redux. On all records, Spanish
+Redux fell from 0.80% to 0%.
+For Global-MMLU-Lite, the saved rates are
+rB = qB = 0.997319 and rO = 0.962852, giving e = 0.927831 and w = 0.930325. All wrongkey items are removed, so their credit is 93.03%.
+Across all 373 records it is 92.78%. These credits
+describe the subset’s contents; they do not establish
+that its maintainer adopted Redux. The subsetaware sensitivity leaves this removal-only positive
+indeterminate because only 3.7 wrong-key items
+would be expected to survive untargeted removal,
+below the threshold of 5. It remains one of the 120
+enumerated entries and one of the 47 post-release
+entries, rather than being counted as a resolved
+non-carrier.
+Reference dates and units. The stored Post flag
+compares Hub repository creation with family reference dates: MMLU, 2024-08-17; GSM8K, 202503-06; HumanEval, 2023-05-02; MBPP, 2023-1124; HellaSwag, 2025-04-10; TruthfulQA, 202501-15; BBH, 2025-02-05. These dates are coarse
+release markers, not the first availability of every
+record in the current correction set. In particular,
+later additions and revised releases can postdate
+the reference. Files without a Hub creation date
+remain outside the post-release population, which
+does not establish that they predate the correction.
+The created-or-modified sensitivity uses any later
+commit and does not establish a data update. The
+analysis measures snapshot status, not time to adoption or maintainer intent.
+Opportunity sensitivities. Adding the 20 older
+copies modified after the correction (any com-
+
+mit, not necessarily to the data), the same ambiguous positive is the only one among 67 created or modified after it. Among the post-release
+GSM8K copies, 6 are training-format derivations
+(augmented training sets or an RL-trainer format,
+shipped with the test split), and the 41 remaining
+post-release entries still include that sole positive.
+By what adoption required, the 47 Post entries split
+into 27 MMLU entries, for which Redux is an annotation layer (1 carrying), 6 training-format derivations (0), and 14 entries whose family released a
+corrected dataset (0; 5 GSM8K, 1 TruthfulQA and
+8 successor copies). The 41 entries above are these
+14 plus the 27 MMLU entries, so 1/41 and 0/14 answer different questions. All 5 eligible Built entries
+are post-release (the sixth Built entry is below the
+download threshold). The combined post-release
+population therefore has 52 entries: 5 built on an
+update, of which 2 carry it under the primary rule
+(3 under the all-record rule), and 3 carriers overall,
+including Global-MMLU-Lite. Per-entry assignments: results/census_breakdown.csv.
+Changes to the audited data files. We traced the
+Git history of the files used by each audited configuration and split through the revision used in the census. After both the family’s reference date and the
+first publication of the data, we found changes in 10
+of 47 copies created after the reference date and 10
+of 20 older copies whose repositories remained active. Changes included repackaging and adding test
+data for new languages. Of these 20 copies, only
+Global-MMLU-Lite received carrying credit under
+the primary census rule, based on which items it
+omitted. In both groups, the median time from the
+reference date to the snapshot was 815 days (range
+588–1,297). The 47 newer repositories had existed
+for a median of 541 days at the snapshot (range 58–
+1,262). We could classify all 67 copies at the file
+level, although the first upload date is unknown for
+3. For tasksource/mmlu, we could trace the switch
+from an external archive to Parquet files, but lacked
+a historical checksum for comparing their contents.
+Using the HumanEval+ v0.1.10 release date (1 May
+2024) in place of the census reference date (2 May
+2023) moved InstructHumanEval out of the sample.
+The count of copies with data changes fell from
+2/4 to 1/3 for HumanEval and from 20/67 to 19/66
+overall.
+Timing of downloadable corrections. For the
+14 copies with a downloadable correction, we compared the release of the audited version with the Git
+
+
+===== PDF page 17 of 45 =====
+dates of the 97 files used in the census. We traced
+each file back through first parents to the commit introducing its current contents at that path. We used
+the GSM8K-Platinum and GoldenSwag uploads,
+the revised TruthfulQA CSV, and the releases of
+HumanEval+ v0.1.10 and MBPP+ v0.2.0 (17 April
+2024 for the latter). All audited files in 12 copies
+postdated the respective release by 10 to 691 days.
+None of these copies carried the correction. InstructHumanEval predates the specified release by
+329 days. The TruthfulQA copy inherited earlier
+commits, leaving its local upload date unknown.
+Git dates cannot establish when maintainers saw a
+correction. The accompanying ledgers give release
+identifiers and date differences.
+Table 6 applies the same dating to all 47 Post
+copies and their 3,148 audited files. File histories
+place 44 copies after the specific release and InstructHumanEval before it. Two have inherited histories without a reliable local date. All 100 wrongkey MMLU records were public on the family date,
+so no MMLU copy changes group. Each definition
+leaves the same single carrier, Global-MMLU-Lite,
+or none.
+Newer than
+Family date (repository)
+Specific release (repository)
+Specific release (all files)
+evaluation-format copies
+downloadable corrected dataset
+
+Copies Carry Next (%)
+47
+46
+44
+38
+12
+
+1
+1
+1
+1
+0
+
+3.29
+3.29
+3.29
+3.29
+1.59
+
+Table 6: Uptake under stricter definitions of opportunity.
+Next: the largest share of applicable changes found in
+any copy other than Global-MMLU-Lite.
+
+Partial uptake. The carrying fraction CF is 0%
+for 42 of the 47 copies, between 1.00% and 3.29%
+for 4 and 93.03% for Global-MMLU-Lite. The
+count 1/47 is therefore the same for every cutoff
+from 3.29% up to, but not including, 93.03%. For
+the 14 copies with a downloadable correction, the
+count is 0/14 for every cutoff from 1.59%. Two of
+the four partial copies keep one and three corrected
+keys (MBZUAI/human_translated_arabic_mmlu
+and li-lab/MMLU-ProX). The other two receive
+credit for removed items only and fall to zero under
+the common removal test. Of the 4 copies below
+the download threshold, which enter no denominator, 2 carry: a TruthfulQA mirror re-uploaded
+from the updated GitHub file and a GoldenSwag
+translation built on GoldenSwag.
+
+Global-MMLU-Lite and Redux. Two UID aggregation rules are kept distinct. In the 373-flag
+tests a UID counts as removed if it is absent from
+more than half of Lite’s 23 configurations; for the
+100 wrong-key items a UID counts as retained if
+it appears in at least one configuration. Lite keeps
+198 of 5,330 ok items, 1 of 373 flags (13.9 expected
+at the ok rate) and 0 of 100 wrong-key items (3.7
+expected). The four tests of Table 14 give odds ratios 14.35 (pHolm =0.002, unstratified), 13.12 (0.08,
+difficulty), 15.08 (0.01, subject) and 16.12 (0.04,
+subject by difficulty); with difficulty recomputed
+from Redux’s corrected keys the difficulty-stratified
+ratio is 13.71 (unadjusted p<0.001, outside the
+Holm family). The threshold of fewer than 5 expected wrong-key survivors was chosen after this
+case had been seen. It is therefore a post-hoc sensitivity analysis for removal-only carriers: 3.7 expected survivors fall below it on the wrong-key
+items, whereas 13.9 would be expected over all
+flags.
+Overlap with Redux 1.0 and 2.0. Redux 1.0 audited 30 subjects and Redux 2.0 all 57; the flagged
+set adds 3 Platinum rejects. Table 7 reconciles
+all 5,703 audited items (code/lite_overlap.py).
+Among flags shared by both releases, Lite retains 1
+of 274 (10.2 expected at the pooled ok-item rate).
+In subjects audited only by Redux 2.0, it retains
+0 of 95 (3.5 expected). Omission thus extends beyond Redux 1.0’s coverage. With only 1 survivor
+across these groups, the comparison cannot establish equal removal rates or identify which source
+the curators used.
+Released metadata. Neither the Lite nor the
+Global-MMLU card mentions Redux or a quality
+filter. The Lite card states that each language has
+200 culturally sensitive and 200 culturally agnostic
+items, all human-translated or post-edited. All
+Lite English items come from the 2,850-item
+cultural-annotation pool (is_annotated). The
+pool includes 107 of 373 flagged and 1,606
+of 5,330 ok items (Fisher p=0.60). Within it
+Lite keeps 1 flagged item against 13.2 expected
+(descriptive Fisher p<0.001).
+The English
+Lite split retains 2 to 42 items per represented
+subject. The 43 represented subjects contain
+all but 63 flags, including the subject with the
+highest observed flag rate in the audited set. The
+artifact gives counts and denominators for every
+subject, including those absent from Lite. No released field (cultural_sensitivity_label,
+time_sensitive,
+required_knowledge,
+
+
+===== PDF page 18 of 45 =====
+Kept
+Audited items
+
+n obs.
+
+Wrong-key
+
+exp.
+
+n
+
+UID in Redux 1.0 and 2.0
+Flagged by both
+274
+1 10.2 77
+Flagged by 1.0 onlya
+4
+0
+0.1 0
+Flagged by 2.0 only
+0
+0
+0.0 0
+ok in both
+2,702 99 100.4 0
+Redux 1.0 subject, no joined row
+Flagged by 2.0
+1
+0
+0.0 0
+ok in 2.0
+19
+0
+0.7 0
+Subject audited by Redux 2.0 only
+Flagged
+95
+0
+3.5 23
+ok
+2,605 99 96.8 0
+Platinum reject
+
+3
+
+0
+
+0.1
+
+0
+
+kept
+0
+0
+0
+0
+0
+0
+0
+0
+
+1,298 of 5,700answers correct and EvalScope
+marked 1,311 of 5,700correct. Lighteval loaded
+edinburgh-dawg/mmlu-redux-2.0. EvalScope
+requested AI-ModelScope/mmlu-redux-2.0. After a network timeout, the complete run used
+cached splits and a local snapshot fetched from
+ModelScope. All 57 subject files matched their
+Hugging Face counterparts by SHA-256. A separate run loaded and graded all 100 high-school
+macroeconomics items directly from ModelScope.
+
+0
+
+Table 7: Global-MMLU-Lite by Redux audit scope.
+Kept: retained under the majority rule (absent from
+at most half of the configurations); exp.: expected at
+the ok-item rate (198/5,330). Wrong-key: items with
+a proposed key, kept if present in any configuration.
+a
+Withdrawn: ok in 2.0, so counted as ok items in the
+removal tests. Rows sum to 5,703 items and 373 flags.
+
+region, country) records why an item was
+excluded. Flagged items are underrepresented even
+within the annotation pool. Non-random omission
+is supported; documented Redux adoption is not
+established. If Global-MMLU filtered the items
+itself, this would be an uncoordinated parallel
+repair.
+Selection. We queried the Hugging Face Hub
+API for datasets matching “mmlu” sorted by downloads (top 200, 2026-11-10). We kept a dataset
+if (i) it is a copy, subset, translation or derivative of the MMLU test split (not native-language
+MMLU-style benchmarks such as CMMLU or ArabicMMLU, and not prediction dumps), (ii) it has
+≥300 downloads or is referenced by a harness task,
+and (iii) its files can be read without executing
+a repository loading script. We added the data
+files that harness code fetches directly: the Berkeley tarball (HELM), OpenCompass’s mmlu.zip,
+and simple-evals’ CSVs (English, zh, fr, sw). All
+Hub snapshots are pinned by commit hash in
+data/manifest.json. Harness repositories were
+read at lm-evaluation-harness d6de816, lighteval
+b97a653, OpenCompass 75175f3, simple-evals
+652c89d and HELM 63754d0, and EvalScope
+fb61a8d (for the other families, its adapters were
+read at the same commit).
+End-to-end grading check. We ran both
+pinned Redux tasks on CPU with a predictor that always chose A. Lighteval marked
+
+Annotation retention versus application. Four
+of the six Redux-built artefacts retain or use its
+annotations: the ok-only filter, the generative copy,
+the Spanish copy and EvalScope. The Spanish copy
+preserves error_type and correct_answer, but
+its harness grades answer; retaining annotations
+does not establish that they affect scores.
+
+What reached the grader. Lighteval used
+answer for all 5,700 items. On the 100 proposed key changes, always choosing A scored
+26/100 under the published keys and 30/100 under EvalScope’s targets. An earlier replay on raw
+Arrow records applied 95 changes. The 5 replacements encoded as numeric zero (option A) failed
+the adapter’s truth test. The runtime loader supplied
+the string "0" in all 5 cases. Likewise, macroeconomics row 25 (zero-based) reached the adapter
+as "3" and was graded against D; the raw integer raised an exception in replay. EvalScope accepted multiple options on 30 items and changed
+option text on 21. Of 370 Redux-flagged items,
+219 retained only the published target and the original choices (Table 8). The three Platinum rejects
+fall outside Redux. Across the 69 archived models, changing only the keys on the 100 relabelled
+items shifted accuracy on those items by a mean of
++34.54 points (range −6 to +52). These items were
+selected for key changes. After text normalisation,
+10 Redux items differ from the canonical prompts
+used to collect predictions.
+
+
+===== PDF page 19 of 45 =====
+One correction from source to score. In elementary
+mathematics, Redux 2.0 row 78 and lighteval/mmlu test
+row 342 match the same MMLU item exactly, including
+option order (indices start at zero). Redux pairs answer A
+with correct_answer B, whereas lighteval’s MMLU
+adapter reads its gold index from the mirror’s answer field.
+Mirror
+
+answer
+
+Yi-1.5-34B
+
+Score
+
+Before patch
+After patch
+
+A (4)
+B (6)
+
+B (6)
+B (6)
+
+0
+1
+
+Both adjudicators supported the change. With
+--joint-only and --fix-mode relabel, errata-lint
+changed only the key on this row (record EP-MMLU-00097).
+We took Yi-1.5-34B’s highest-likelihood choice from the
+five-shot lm-eval results archived by Open LLM
+Leaderboard v1. We scored that choice in Python against
+each value of answer. We did not rerun the model or
+lighteval. We selected this example to illustrate a score
+change.
+
+Lineage per copy. Table 11 lists every copy with
+the lineage evidence used. documented: an id field
+naming the source item, accepted only after the
+key-agreement audit. row-position: validated positional correspondence (MMMLU, MMLU-SR).
+cascade: content matching. transitive: MMLUProX→MMLU-Pro via question_id_src, composed with the MMLU-Pro→MMLU cascade.
+Copies that ship the English source next to the translation (Italian, Greek, German community translations) are linked on the English side. Translations
+without usable ids are linked by the full cascade
+at the frozen τ (Table 11), and those we could not
+link are listed in Limitations.
+Lineage edges. Table 9 follows the corrections
+along each documented lineage edge. Key fidelity (%) is the share of shared wrong-key items
+whose key state (published, corrected, other) the
+copy keeps from its parent. Two subset edges
+(tinyMMLU, Global-MMLU-Lite) share no wrongkey item with their parent. Fixes in counts the
+corrections available at the parent for items the
+copy keeps, as a key or, for Redux, as an annotation (100 per edge), and out counts those that
+arrive as a key or by targeted removal. (+n) marks
+fixes introduced on the edge, and DL 30 d gives the
+Hub downloads of the copies in the last 30 days.
+The Redux row holds the four Hub copies built on
+Redux and the lighteval and EvalScope adapters,
+which have their own label logic (Table 2 counts
+them under Built and Fix).
+Flagged items per copy. Table 12 counts the
+flagged items in each copy as (item, configuration)
+pairs (configurations per copy: Table 11). % live
+is the share of wrong-key pairs that still carry the
+
+published (wrong) key or another non-corrected
+key, and fwd counts the pairs with the corrected
+key. % kept is the share of no-key pairs with the
+published key (the item is simply still there), and
+% rm. is the share of flagged / ok items without
+a descendant (tests in Table 14). Undocumented
+translations linked by the embedding cascade carry
+the matcher’s error rates. Figure 4 shows the same
+statuses per copy, using the lineage frame's descriptive groups. These differ from the census edge
+types: for example, Global-MMLU-Lite appears
+with translations here but is classified as a subset
+in Figure 2.
+Targeted removal. Table 14 tests, per copy,
+whether flagged items are removed more often than
+ok items. Configurations are pooled by per-item
+majority, so its rates differ from the pair-level rates
+of Tables 12 and 11. Difficulty is the share of 69
+leaderboard models answering correctly under the
+published key, so a wrong-key item looks harder
+partly because it is wrong. No analysis was prespecified, so all four are shown. A stratum is uninformative when, for example, MMLU-STEM drops
+whole subjects.
+Cross-family census and the candidate log.
+For GSM8K, HumanEval, MBPP, HellaSwag,
+TruthfulQA and BBH we applied the rule of
+§3.2 to the top 60 Hub results for each family’s name (2026-11-19, snapshots pinned in
+data/xfam/manifest.json). We added the data
+files that OpenCompass, HELM and simple-evals
+download (checked against the md5 sums in OpenCompass’s dataset registry), and linked every harness task to the data it loads, with the configuration
+line as evidence (code/xfam_census.py).
+For MMLU we applied the same rule to a rerun of the top-200 query. Eligible repositories
+outside the lineage frame above are linked by exact text (English) or by row position within subject, accepted only where the copy’s key agrees
+with MMLU’s on at least 95% of unflagged rows
+(code/mmlu_supplement.py). Once a configuration passes this check, flagged rows remain
+linked irrespective of their keys. In the lineage
+frame, documented-id links likewise retain key mismatches for status classification; known Chinese
+and Korean reorderings are re-linked by content.
+One unrepaired Spanish EU-MMLU subject is excluded after the anchor audit. The supplementary
+repositories enter the census of §5.1 but not the
+lineage analysis of §5.2.
+
+
+===== PDF page 20 of 45 =====
+We added known derivatives that the name
+search missed, including tinyBenchmarks subsets, MGSM (Shi et al., 2023), MultiPL-E and
+InstructHumanEval. The census also covers
+MMLU-SR (Wang et al., 2024b), HumanEvalPack (Muennighoff et al., 2024), HumanEvalX (Zheng et al., 2023), EU20’s mmlux (Thellmann et al., 2024) and MMMLU (OpenAI, 2024).
+Every candidate with ≥300 downloads, and every census copy, has a decision and a reason
+in results/xfam_candidates.csv (Table 10).
+A configuration of the original repository (e.g.
+GSM8K’s socratic) is part of the original, and
+a copy whose configurations have different edge
+types (HumanEvalPack’s Python configuration is
+a mirror, its other languages are programminglanguage translations) is split. Table 13 lists every
+copy and task, without naming personal copies with
+under 1,000 downloads. Table 4 in §5.2 reports
+credit for the 100 proposed keys and for all 373
+records. The latter includes 273 proposed drops,
+covering no-key flags and Platinum rejects. We
+credit targeted removal only to the extent that it
+exceeds the removal rate for other items.
+
+B
+
+Further Details
+
+Correction policies and score bounds. The primary policy relabels the 68 keys supported by both
+LLMs. Its C LEAN variant removes 273 no-key
+records plus the 7 wrong-key items judged neither
+or unresolved by the tie-break procedure, giving
+280 deletions. The 79-key sensitivity uses the same
+deletion mask. The all-100 sensitivity relabels all
+proposed keys and removes only the 273 no-key
+records. Other keys stay unchanged. These policies describe conditional rescoring, not independent ground-truth validation.
+For fixed predictions on N items, let c be the
+original number correct, r the number relabelled,
+and d the number removed. Relabelling changes
+micro-accuracy by at most r/N . A conservative
+bound for C LEAN, conditional on c, is the larger of
+c+r
+c
+−
+N −d N
+
+and
+
+c
+c − min(c, d) − r
+−
+.
+N
+N −d
+
+The first expression bounds a gain: every relabelling adds a correct answer, and every removal
+deletes an incorrect one. The second bounds a loss:
+every relabelling removes a correct answer, and
+deletions remove up to min(c, d) correct answers.
+Maximising over the 69 observed original correct
+
+counts, with N = 14,042, r = 68, and d = 280,
+gives 2.1421 percentage points, reported as 2.1.
+This is a model-conditioned bound, not a universal
+count-only ceiling. The observed maximum 0.76 is
+computed from the actual masks. Reweighting to
+unaudited items is a separate scenario, not a bound.
+Score and interval interpretation. Reported
+maxima are maximum positive gains across models; for the primary policy, full-MMLU signed
+gains range from −0.04273 to 0.35607 points
+(R ELABEL) and −0.09338 to 0.75923 (C LEAN).
+The 20.4-point virology effect is the mean gain
+across the 69 models. Subject-cluster intervals describe variability under subject resampling, not uncertainty about correction truth, missing copies or
+linkage errors. The 68/100 joint-support share is
+exact for these proposals; its Clopper–Pearson interval is a binomial generalisation summary under
+an exchangeable-proposal model, not uncertainty
+about the observed count.
+Local prompt templates. The exact templates
+in code/eval_mcq.py are below, with \n denoting one newline; braces mark substitutions. Subject underscores become spaces and the question
+is stripped of leading and trailing whitespace. Options retain source order. Neither template has a
+trailing newline after Answer:.
+Subject heading: The following are
+multiple choice questions (with answers)
+about {subject}.\n\n{question}\nA.
+{option A}\nB. {option B}\nC. {option
+C}\nD. {option D}\nAnswer:
+Letter instruction: Question:
+{question}\n(A) {option A}\n(B) {option
+B}\n(C) {option C}\n(D) {option
+D}\nRespond with the letter of the
+correct option.\nAnswer:
+Letter-prior
+test. For
+Table
+24,
+consequences.py
+estimates
+each
+model/template’s marginal letter frequencies
+π on the evaluated pool. Conditional on choosing
+either the proposed letter fi or the published
+letter oi , the null probability of choosing fi is
+πfi /(πfi + πoi ). The statistic is the number of
+proposed-key choices among those items. We
+simulate 100,000 independent Bernoulli vectors
+(NumPy RandomState seed 2); the greater-tail
+value is (1 + #{T ∗ ≥ T })/100001, or one if no
+item qualifies. Holm adjustment is across models
+within each template and evaluated pool. The fitted
+
+
+===== PDF page 21 of 45 =====
+0
+
+share of flagged (erratum, configuration) pairs
+
+25%
+
+50%
+
+75%
+
+original
+
+cais/mmlu
+hails/mmlu_no_train
+Stevross (tar)
+personal copy 22
+lighteval/mmlu
+personal copy 25
+tasksource/mmlu
+personal copy 29
+sarvamai/mmlu-indic (en)
+HELM tar
+OpenCompass zip
+simple-evals
+TIGER-Lab/MMLU-STEM
+personal copy 20
+tinyBenchmarks/tinyMMLU
+TIGER-Lab/MMLU-Pro
+NiniCat/MMLU-SR
+li-lab/MMLU-ProX
+li-lab/MMLU-ProX-Lite
+CohereForAI/Global-MMLU
+CohereForAI/Global-MMLU-Lite
+EC-DGT-AI/EU-MMLU
+Eurolingua/mmlux
+LeoLM/MMLU_de
+OpenLLM-Ro/ro_mmlu
+alexandrainst/m_mmlu
+baber/multilingual_mmlu
+personal copy 21
+ilsp/mmlu_greek
+jon-tow/okapi_mmlu
+personal copy 24
+openai/MMMLU
+sapienzanlp/mmlu_italian
+personal copy 14
+HFFW/Redux-Gen
+amias-mx/Redux-es
+fxmarty/Redux-ok
+FreedomIntelligence/MMLU_Arabic
+FreedomIntelligence/MMLU_Chinese
+FreedomIntelligence/MMLU_Hindi
+MBZUAI/human_translated_arabic_mmlu
+OVHaiLLM/MMLU_ru
+published key present
+
+100%
+
+mirror
+
+mirror (shuffled)
+mirror (reordered)
+harness file
+subset
+derived
+derived (rewrite)
+derived (translation)
+
+translation
+
+built on Redux
+
+undocumented
+translation
+key changed to another option
+
+item absent
+
+corrected key present
+
+ok-item removal rate
+
+Figure 4: Status of the known errata in every traced copy (share of (erratum, configuration) pairs), grouped by kind
+of copy. Orange: published key still present. Dark orange: key changed to another option. Grey: item absent. Blue:
+corrected key. Black ticks: removal rate of ok items in the same copy (stratified tests in Table 14). The last group
+are undocumented translations linked by the embedding cascade.
+
+
+===== PDF page 22 of 45 =====
+letter frequencies are treated as fixed; this is an
+ancillary test of letter preference, not validation of
+a correction.
+Download weighting. Keys that both LLMs dispute remain on 0.44% of items on average. This
+statistic weights each copy’s fraction of items retaining suchP
+a key by its 30-day
+Hub download
+P
+count: 100 j Dj Lj /Nj / j Dj , where Lj is
+the count of such live items and Nj the copy’s item
+count. It corresponds to selecting a repository proportional to downloads and then an item uniformly
+within it. It is not the observed probability that an
+actual evaluation uses a disputed key. The underlying counts are in results/exposure_mmlu.csv.
+Errata parsing. Redux 2.0’s correct_answer
+field mixes integers, floats, letters and free text. We
+accept a single option given as an integer, a float
+such as “2.0”, or a letter. Multi-option strings (“2
+and 3”, “B,C”) and prose are treated as having no
+single key. MMLU-Redux 1.0 and 2.0 disagree on
+the ok/non-ok flag for 4 of the items they share,
+and we use 2.0 throughout. Platinum’s mmlu_math
+subset rejects 3 items that Redux did not sample,
+which we add as drop errata.
+Correction sources. Table 15 lists each correction with the version and date we use. We checked
+each on its source page or by diffing the public
+release files.
+Errata patch records (errata-patch/3).
+We store one JSON record per fix in
+results/errata_records_v3.jsonl.
+The
+study archive contains 1 dispute, 4 withdrawals
+and 23 supersession links. Table 16 maps
+its fields to four advisory formats, read on
+2026-11-19. CVE JSON 5.2 (CVE Program,
+2025a) marks a dispute with a disputed tag on
+a published record (required by the CNA rules
+(CVE Program, 2025b)) and a rejection with
+state: REJECTED, rejectedReasons and an
+optional replacedBy list of the CVE ids that
+supersede it. CSAF 2.0 (Rock et al., 2022) has a
+per-party involvement status disputed, a revision
+history, product statuses (known_affected,
+fixed, under_investigation, . . . ) and product
+identification by file hash plus filename. Its 2.1
+committee draft (Hagen and Schmidt, 2026) adds
+csaf_withdrawn and csaf_superseded profiles.
+VEX, e.g. OpenVEX 0.2.0 (OpenVEX Project,
+2023), gives per-product statuses (not_affected,
+affected,
+fixed,
+under_investigation)
+
+with justifications. OSV 1.9.2 (Open Source
+Security Foundation (OpenSSF), 2026) has
+withdrawn, aliases and related, but no dispute
+or supersession field.
+These formats already provide advisory lifecycle
+semantics. These advisory schemas do not specify the benchmark-specific matching and patch operations used here. PROV and Croissant already
+support finer-grained provenance (§2). Our profile supplies correction payloads and applicability
+checks for copied or transformed benchmark items.
+A record therefore carries a content hash of the normalised item and language-independent anchors,
+the corrected key in source option order with its
+text, and, for tests or rewritten text we do not redistribute, a pinned payload reference. Contentaddressed identifiers themselves have precedent in
+software preservation (Di Cosmo et al., 2018).
+errata-lint usage.
+$ python code/errata_lint.py --joint-only \
+--file data/copies/TIGER-Lab__MMLU-Pro.parquet \
+--fix-mode relabel --fix pro_patched.jsonl
+
+The primary selector --joint-only uses the 68
+jointly supported keys. This run scans 12,032 rows,
+links 35 such records (three already corrected, 32
+live), changes 31 keys and refuses one whose corrected option is absent. Each changed key was
+checked against the source option text. Re-linting
+retains that live record and the no-key items, so
+exits non-zero. The broader report also includes
+the 273 no-key records (176/341 records linked in
+total); --fix-mode relabel does not delete them.
+The flag --upheld-after-tiebreak adds 11
+tie-break decisions to the 68 jointly supported
+keys for sensitivity analysis. Of these 79 proposals, 36 change keys on the same copy. The
+two flags are mutually exclusive. Neither policy establishes that the proposed keys are correct. With --fix-mode clean, the linter also
+drops no-key flags; it does not implement the
+rescoring policy’s 7 additional tie-break deletions.
+On tinyBenchmarks/tinyMMLU the earlier demonstration reports 4 live errata among 100 items, and
+on fxmarty/mmlu-redux-2.0-ok none. English
+matching runs on CPU; translations need --embed
+(about 1 minute per configuration on GPU). We
+retain reports and key diffs, not patched benchmark
+text.
+Candidate patches and triage. By default the
+CLI only reports discrepancies. With --fix it
+writes a candidate patched copy and never changes
+
+
+===== PDF page 23 of 45 =====
+the input. The report gives every request one of
+three decisions. AUTO marks an edit on an identical question and option set, or one that the copy’s
+documented ID confirms. REVIEW marks an edit
+without that confirmation, an edit the tool cannot
+write, and a row that only the ID finds. SKIP means
+that nothing needs to be done. The candidate copy
+also holds the REVIEW edits that the tool could
+write, so users who want AUTO edits only must filter on the decision. In the frozen V1 replay reported
+in this paper, eligible edits were written without
+per-item human filtering. We recommend reviewing candidate edits on translations before using the
+copy for evaluation.
+Two settings change what the tool writes. The
+CLI defaults to τ = 0.62, whereas our frozen evaluation uses τ = 0.65. With --joint-only the
+tool handles 68 relabels and 273 drops, or 341 requests per copy. Without a policy flag it handles
+100 relabels and the same drops, or 373 requests.
+On the seven natural copies, lowering τ from 0.65
+to 0.62 leaves existing edits unchanged and adds 43
+primary edits (2,151 to 2,194). The automated reference agrees with 42 of them. The other drops row
+6706 instead of row 6765 for logical_fallacies/93
+in Hindi MMMLU. Checks at 0.65 therefore do not
+certify edits at 0.62.
+A gate that requires two methods to agree. We
+joined the edits of the frozen linter and the direct
+ID or position join request by request, without rerunning a matcher. The gate returns AUTO when
+both methods edit the same row and original key
+with the same action and replacement. It returns
+REVIEW when they differ or only one edits, and
+SKIP when neither edits. It sees no reference verdict or rating. We designed it after errors on these
+copies were known, so the results are exploratory.
+The CLI’s own AUTO differs in that it also accepts
+exact text matches without an ID.
+On the seven natural copies the gate writes all
+2,151 primary edits of the linter (90.11% of 2,387
+requests), sends 235 ID-only candidates to review
+(9.84%, 170 of them Yoruba) and skips one request with a changed key (0.04%). It does not
+improve the linter’s precision on these unmodified
+copies. The linter leaves 236 requests unedited,
+two more than the 234 skips in the earlier ledger,
+for the reasons given under Counting disagreements below. Under the full policy the gate moves
+the linter’s one wrong-option edit to review: on
+Yoruba abstract_algebra/24 the linter changes B to
+
+C, whereas the ID join writes the specified D. At
+τ = 0.62 it also sends Hindi logical_fallacies/93
+to review.
+ID/pos.
+
+Linter
+
+Gate
+
+Edits Bad Edits Bad AUTO Bad REV. SKIP
+Seven natural copies (2,387 primary, 2,611 full)
+Primary
+2386
+3 2151
+3 2151
+Full
+2610
+3 2349
+4 2348
+Primary, τ = .62
+2386
+3 2194
+4 2193
+
+3
+3
+3
+
+235
+262
+193
+
+1
+1
+1
+
+Chinese and Korean, primary policy (682 requests)
+Unchanged
+682
+1 599
+0
+599
+Rows shuffled
+682
+1 599
+0
+599
++ 20% removed
+534
+0 470
+0
+470
++ options permuted 142 11 466
+0
+108
+IDs missing
+0
+0 599
+0
+0
+Stale row numbers
+170 165 599
+0
+0
++ 20% removed
+137 135 470
+0
+0
+
+0
+0
+0
+0
+0
+0
+0
+
+83
+83
+64
+383
+599
+626
+501
+
+0
+0
+148
+191
+83
+56
+181
+
+Table 17: Edits written by each policy, at τ = 0.65
+unless stated. Bad counts wrong questions and wrong
+options under the automated reference. Each indented
+row adds a change to the row above. The three bad
+edits that recur on the natural copies are Yoruba business_ethics drops 69, 92 and 94.
+
+The gate helps when the direct join fails (Table 17). If rows are shuffled but the row numbers
+are stale, the join writes 165 wrong edits out of
+170, and 135 of 137 when 20% of rows are also
+removed. After options are permuted, 11 of its 142
+edits are wrong. The gate writes no wrong edit in
+these conditions because it defers. After permutation it writes 108 edits, whereas the linter alone
+writes 466 correct edits and no wrong one. The
+gate writes none when IDs are missing or stale.
+Agreement on the row and key does not show
+that a translation kept the question’s meaning. In
+the Italian Global-MMLU copy, global_facts/64
+turns a statement about “other individuals in their
+country” into one about people in other countries
+(le persone degli altri Paesi). We confirmed this
+in the benchmark text. Both methods drop the
+intended row, the gate returns AUTO and the automated reference accepts the edit. Checks of rows,
+keys or matcher consensus cannot detect such a
+shift.
+Translated MMLU patches. We replayed
+each policy on the original Chinese and Korean test files of Global-MMLU (revision
+0e619dbeb342) and MMMLU (325a01dc3e17).
+In that language order the SHA-256 prefixes of
+the raw files are e1ba0c287b65, aa896380f066
+and cb4354776463, 432e06531c26, respectively. The artifact’s snapshot manifest and
+review_provenance.json identify the full commits, checksums and software. The policies cover
+
+
+===== PDF page 24 of 45 =====
+overlapping cohorts. The primary policy includes
+68 jointly supported relabels and 273 drops. The
+full inventory includes 100 proposed relabels and
+the same drops. Withdrawals are excluded from
+both. The disputed international_law/61 record is
+in the full inventory only.
+ID-only uses the documented Global-MMLU
+sample_id or the English uid at the same original MMMLU position and assumes canonical option order. Missing or duplicate ids cause abstention. The MMLU linter ignores ids. It tries exact text, normalized text and MinHash before embedding retrieval. We verified canonical English
+subject names on every row before greedy oneto-one assignment within subjects. The BGE-M3
+embedding score weights question cosine, option
+alignment and anchor overlap by 0.6, 0.3 and 0.1.
+We ran the shipped CLI threshold τ = 0.62 and
+Appendix C’s 0.65. The sweep reused thresholdspecific links across identical ordered inputs. A
+separate run of the default CLI reproduced every
+reported row, status and observed edit for both policies on all copies.
+Only a row still carrying the published key after option alignment is eligible for editing. A different key or one already matching the proposed
+replacement causes a skip. A relabel also requires
+a mapped replacement option. We compared all
+fields of each output to its original file, retaining
+stable row indices and key changes. Correct drops
+require the intended row. Correct relabels also require the intended translated option. An edit whose
+replacement cannot be established remains unresolved. A stem or distractor discrepancy alone
+does not make a verified edit unresolved. These
+counts measure targeting of the proposed patches,
+including disputed proposals.
+The reference combines positions, documented
+ids, matching between copies, subject-level key
+agreement and independent readings of the source
+and translated stems and choices. Automated reference checks reuse the matcher’s multilingual vectors. We also ranked rows within each subject by
+literal overlap in numbers and Latin-script names
+or initials. The artifact records unique matches, ties,
+competing rows and cases without shared anchors.
+A second AI-assisted reading compared source
+and candidate texts for 196 question–configuration
+cases (98 distinct source–language pairs), including flagged world-history items, row or option disagreements and linter exceptions. The readers saw
+neither earlier judgments nor proposed replace-
+
+ment keys. The artifact distinguishes uncertain
+equivalence from a demonstrably missing equivalent and records which cases need human review.
+The paired ledger retains the selected and verified
+original rows and the outcome of each observed
+edit.
+Action Eligible
+
+Edit outcomes (C/Wq/Wo/U/S)
+ID-only
+errata-lint
+τ = 0.62
+τ = 0.65
+
+Primary, Chinese
+All
+341 340/1/0/0/0 322/0/0/0/19 306/0/0/0/35
+Relabel
+68 67/1/0/0/0
+61/0/0/0/7 54/0/0/0/14
+Drop
+273 273/0/0/0/0 261/0/0/0/12 252/0/0/0/21
+Primary, Korean
+All
+341 341/0/0/0/0 307/0/0/0/34 293/0/0/0/48
+Relabel
+68 68/0/0/0/0
+60/0/0/0/8 55/0/0/0/13
+Drop
+273 273/0/0/0/0 247/0/0/0/26 238/0/0/0/35
+Full, Chinese
+All
+373 372/1/0/0/0 352/0/0/0/21 334/0/0/0/39
+Relabel
+100 99/1/0/0/0
+91/0/0/0/9 82/0/0/0/18
+Drop
+273 273/0/0/0/0 261/0/0/0/12 252/0/0/0/21
+Full, Korean
+All
+373 372/0/0/1/0 334/0/0/0/39 317/0/0/0/56
+Relabel
+100 99/0/0/1/0 87/0/0/0/13 79/0/0/0/21
+Drop
+273 273/0/0/0/0 247/0/0/0/26 238/0/0/0/35
+
+Table 18: Paired edit outcomes per copy. Chinese rows apply separately to Global-MMLU zh and
+MMMLU ZH-CN, Korean rows to ko and KO-KR. Entries give correct repairs / wrong-question edits / samequestion wrong-option edits / unresolved edits / skips
+(C/Wq/Wo/U/S). These sum to the eligible count.
+
+The Chinese ID selected an adjacent worldhistory question whose key happened to match the
+published letter. In Korean, opposite inequality
+signs distinguished two chemistry questions. Under the full policy the linter linked both to wrong
+rows but skipped the edits, classifying the selected
+keys as changed and already corrected. The fullpolicy Korean ID-only edit for virology/45 remains
+ungraded in each copy because the translated replacement could denote a broader group. The linter
+skipped this item at both thresholds. Raising the
+threshold reduced confirmed repairs in both languages (Table 18).
+Policy
+
+Lang.
+
+Primary ZH
+KO
+Full
+ZH
+KO
+
+ID-only
+
+errata-lint
+τ = 0.62 τ = 0.65
+
+1/0/0/0/0 0/14/5/0/0 0/30/5/0/0
+0/0/0/0/0 1/28/5/1/0 1/42/5/1/0
+1/0/0/0/0 0/16/5/0/0 0/34/5/0/0
+0/0/0/0/0 2/31/6/2/0 2/48/6/2/0
+
+Table 19: Wrong-question joins and reasons for skipping, per copy. Entries give wrong joins / absent links
+/ changed-key skips / already-corrected-key skips / unpatchable options. A wrong join may be edited or
+skipped. The last four entries partition the skips in
+Table 18.
+
+
+===== PDF page 25 of 45 =====
+From the reproducibility directory, run the commands below with its documented Python environment, hash seed and thread settings. The
+vector and comparison commands share a local
+cache. New English vectors were computed on
+an RTX 3050 Laptop GPU with BGE-M3 revision
+5617a9f61b02 in 304 seconds. CPU matching and
+file checks with the completed cache took 109 seconds. The archived vectors have no recorded model
+revision. This analysis rescored the saved output
+diffs.
+python run_id_only.py
+python lint_vectors.py \
+--cache-dir cache --batch-size 16
+python run_lint_comparison.py \
+--cache-dir cache --batch-size 16
+python reconcile_reviews.py
+python rescore_observed_edits.py
+
+The comparison calls errata_lint.py with
+--embed, --fix-mode clean and --fix, adding
+--joint-only for the primary cohort. Each threshold gets its own assignment. We also tested deferring every eligible embedding-based edit for manual review. This deferred all 322 and 307 correct
+repairs per Chinese and Korean copy in the primary
+cohort. Appendix B gives the use we recommend.
+Temporary patched benchmark text was discarded
+after diffing.
+Held-out patch precision. We selected Bengali,
+Hindi, Indonesian, Italian, Portuguese and Yoruba
+before inspecting patch output, excluding languages used in earlier evaluations, threshold selection, demonstrations or archived embeddings. Each
+language occurs in Global-MMLU and MMMLU.
+Five pairs have identical item text; only the two
+Hindi copies differ. We count each duplicate pair
+once.
+We compared each changed row and field with a
+reference built independently of the linter’s links.
+The reference uses the documented Global-MMLU
+ID or MMMLU row position when at least 99%
+of other, unflagged items in the subject retain the
+canonical answer key. In world history and subjects below that threshold, it compares numbers
+and capitalised Latin-script words across stems and
+options. A relabel also requires the expected replacement letter. This measures transfer of the
+proposed correction; the reference infers option
+order from subject-level agreement.
+At the frozen setting the checker marked 2,138
+edits correct, 3 incorrect and 10 unresolved. Counting all 10 as incorrect or correct gives 99.40–
+99.86% over 2,151 edits, conditional on the other
+
+verdicts. All three negative verdicts concern
+Yoruba business-ethics drops (items 69, 92 and
+94). Inspection of the original and translated stems,
+IDs, option order and keys supports the rows actually dropped. Repeated numeric options misled
+the reference, which assigned both 69 and 94 to
+item 40. We report the original automated estimate
+separately from this inspection. Under the full policy the tool also made a wrong relabel: on Yoruba
+abstract algebra item 24 it changed B to C where
+the correction specified D. Of 234 recorded skips
+across the seven copies at the primary setting, 169
+occurred in Yoruba, including 160 with no accepted
+link. The checker excluded 2 unedited cases where
+it could not establish that a change was needed.
+Archived rating forms for patch transfer. The
+protocol assigned two bilingual readers per language to 110 pairs of an English item and a translated row (87 distinct English items). For each pair
+the form asks whether both texts pose the same
+question and, if so, which translated option matches
+each English option. Readers could mark missing,
+multiple or uncertain matches. The blank packets omitted proposed keys, automated verdicts and
+method names. The sample holds five drops and
+five relabels per copy among edits the reference
+accepted, all three flagged and all ten unresolved
+edits, and 27 requests the linter skipped. For the
+last group we drew two skips without an accepted
+link and one other per copy, tripling both counts
+for Yoruba.
+We cannot establish the origin of the completed
+forms. The archive keeps one version of each form,
+saved after revision, without earlier drafts, return
+messages or consent documents. The register dates
+all 12 packet assignments and 18 of 24 returns before the sample was drawn on 13 December 2026.
+A file check at 00:27 on 14 December found all
+276 ratings blank, including those for the keys in
+Appendix D. A check at 00:32 found all of them
+filled, in files last written by 00:29:34, with complete agreement between paired forms. Ten disagreements appeared in later revisions. The project
+log from that time also contains an AI assistant’s
+preferred labels for several ambiguous items, and
+one key label then changed to the value it had preferred. These records do not show who completed
+the forms. The 103 matching pairs of 110 therefore
+measure agreement after revision between forms
+whose initial independence is unverified.
+We report the counts for transparency, as sensi-
+
+
+===== PDF page 26 of 45 =====
+tivity ranges that certify neither automatic patching nor any key. The released counts are marked
+provenance_unresolved. An edit counts as supported when both forms give the same complete
+response, judge the questions equivalent and map
+the published key to the edited option. Relabels
+must also map the replacement. Disagreements and
+missing mappings stay open.
+n Sup. Chg. Open
+
+Edits
+
+Frame
+
+V1, all AUTO
+drops
+relabels
+ID or position
+ID only, REVIEW
+
+2,151 83
+1,720 44
+431 39
+2,386 110
+235 27
+
+74
+39
+35
+91
+17
+
+3
+2
+1
+4
+1
+
+6
+3
+3
+15
+9
+
+Range (%)
+
+SE
+
+87.72–96.89 7.01
+87.65–96.86 8.52
+87.98–97.03 8.18
+84.57–96.08 6.47
+55.74–88.65 14.32
+
+Table 20: Archived forms of unresolved origin, applied
+to each policy’s own edits. Chg.: both forms record a
+change in meaning. The range counts open cases, and
+edits outside the sampled strata, first as unsupported and
+then as supported. It is not a confidence interval. SE:
+cap on the sampling standard error in percentage points
+(Appendix D).
+
+The direct join edits the displayed row in all 110
+pairs, so the same forms apply to it (Table 20). All
+83 sampled linter edits are AUTO under the gate,
+and the 27 skipped requests are ID-only REVIEW
+cases. The forms support 62 of the 70 edits the
+reference accepted, all three it flagged and nine of
+the ten it left unresolved. They record a change in
+meaning for three linter edits: a Hindi relabel, the
+Italian drop above and a Yoruba drop. In all three,
+the linter and the ID join reached the intended row
+and key.
+We have written a two-round blind protocol that
+keeps first submissions and server timestamps. No
+ratings have been collected under it.
+Comparing translated patch outputs. We held
+the patch writer fixed and changed how it locates
+an item and maps its options (Table 21). We ran
+the comparison after examining the seven copies
+above. The automatic reference partly relies on
+the same IDs or positions as the direct join, which
+may favour that method. Counts assess transfer of
+a proposed edit, not the correctness of the proposal.
+Matching. The linter uses its within-subject cascade at τ = 0.65. Each external encoder searches
+the entire copy using the stem and ordered choices.
+Harrier and BGE-M3 use top-one cosine. For
+MEXMA we divide cosine by the mean of the two
+directional top-four neighbourhood means and require mutual best matches. We reject tied best
+matches and keep the unique highest score per destination. Appendix C evaluates the same encoders
+
+with top-one cosine for MEXMA. These variants
+assume the original option order unless we add the
+linter’s BGE-M3 option alignment. We score actual file changes after checking the old key, even
+for drops.
+We fixed Harrier at 0.75 and chose BGE-M3
+(0.50) and MEXMA (1.00) by link F1 on German
+Global-MMLU after random removal of 20% of
+rows. In a separate sensitivity check, we maximised each method’s German F1 subject to linking
+at most 5% of removed rows. The selected linter
+threshold of 0.45 yielded 2,289 correct edits and
+6 flagged errors on the seven copies. The German
+constraint does not bound the error rate on these
+copies.
+Matcher
+
+C
+
+R Q O U
+
+S
+
+Seven original copies
+ID or position
+2372 472
+errata-lint
+2138 427
+Harrier
+1934 408
+MEXMA
+2184 447
+BGE-M3
+2200 443
+Harrier + alignment 1909 401
+MEXMA + alignment 2151 438
+BGE-M3 + alignment 2161 433
+
+3
+3
+3
+4
+6
+3
+2
+6
+
+0 11
+1
+0 10 236
+0 4 446
+0 2 197
+0 3 178
+2 4 469
+2 2 230
+2 3 215
+
+Chinese and Korean subset
+ID or position
+518
+errata-lint
+470
+Harrier
+475
+MEXMA
+504
+BGE-M3
+495
+Harrier + alignment
+468
+MEXMA + alignment 494
+BGE-M3 + alignment 486
+
+99
+80
+91
+97
+94
+87
+91
+89
+
+0
+0
+0
+0
+1
+0
+0
+1
+
+0 16
+0 0
+0 12
+0 14
+0 15
+1 8
+1 10
+1 11
+
+Same subset, choices shuffled
+ID or position
+123
+errata-lint
+466
+Harrier
+110
+MEXMA
+117
+BGE-M3
+116
+Harrier + alignment
+460
+MEXMA + alignment 490
+BGE-M3 + alignment 483
+
+7
+80
+6
+7
+7
+86
+91
+89
+
+0 11 8 394
+0 0 0 70
+0 8 6 412
+0 11 7 401
+0 11 7 402
+0 1 8 67
+0 1 11 34
+1 1 10 42
+
+2
+66
+49
+18
+26
+59
+31
+38
+
+Table 21: Primary patch requests across seven translations (2,387) and two controlled conditions (682 each).
+C counts correct edits, including R correct relabels. Q
+and O count wrong-question and wrong-option edits,
+U unresolved edits and S skips. The remainder counts
+confirmed absences left untouched. The last three methods in each panel reuse the encoder’s links and add the
+linter’s option alignment.
+
+Counting disagreements. The comparison retains all 341 requests per copy. Its 236 skips for the
+linter include the 234 in the earlier ledger and two
+exclusions above, an Italian item with a changed
+key and a Yoruba item with no unique reference.
+For a known reference, any edit to another row
+
+
+===== PDF page 27 of 45 =====
+counts as a wrong question. At τ = 0.62, this rule
+flags a Hindi MMMLU drop previously unresolved
+because neither row shared a distinguishing literal
+anchor. Item 93 in logical fallacies concerns laudatory personality, but the linter removed item 34 on
+reprehensible personality. Both have key A. The
+frozen threshold rejected the link.
+For Chinese and Korean, Table 18 credits an
+identifiable row and option even if stem equivalence is unclear. The comparison in Table 21 treats
+edits on disputed items as unresolved and carries
+that rule through the controlled changes. Replaying the original files reproduced the same rows and
+actions under both thresholds. Only the grading of
+disputed edits changed.
+With all 373 records per copy, correct edits total
+2,596 for the direct join, 2,335 for the frozen linter,
+2,120 for Harrier, 2,398 for MEXMA and 2,408
+for BGE-M3 with the original order assumption.
+Controlled changes. We shuffled Chinese and
+Korean Global-MMLU rows, removed about 20%,
+then permuted options and remapped keys (seeds
+421, 422 and 423). We transported the reference
+through each operation. The last two panels differ
+only in option order. Alignment reduced correct
+edits for each external encoder on the seven original
+copies but increased them after permutation. For
+MEXMA, 289 additional correct edits were drops.
+An unaligned key can prevent a deletion even when
+the matcher finds the right row.
+Matched components and thresholds. The comparison above mixes matching, search scope, alignment and threshold choice. Table 22 changes one
+at a time, with the same patch writer and old-key
+check. Every threshold follows one rule: the highest German link F1 among settings that link at most
+5% of removed rows. The limit never binds, since
+no tested setting exceeds 0.62%, so the rule selects
+each method’s best German F1. The linter’s 0.45 is
+the lowest value on its grid.
+Under this rule the linter makes 2,289 correct
+edits on the natural copies, 2.9 to 5.8 more per 100
+requests than the encoder variants. The smallest
+leads are over encoders restricted to the same subject: 2.9 [0.9, 5.2] for Harrier and 3.3 [1.5, 5.3]
+for MEXMA (95% intervals from 10,000 bootstrap
+draws over the 341 items). After permutation its
+lead over the aligned encoders is 2.1 to 3.1 per 100.
+All these intervals exclude zero. They treat thresholds and copies as fixed. The lead comes with 6
+harmful edits on the natural copies, against three to
+
+eight for the encoders. Keeping τ = 0.65 gives up
+151 correct edits and leaves three flagged ones, the
+Yoruba business_ethics drops that the ID join also
+makes. ID or position remains best while IDs and
+option order hold.
+
+Natural
+
+Permuted
+
+System
+
+τ Correct Harm Correct Harm
+
+ID or position
+
+–
+
+2372
+
+3
+
+123
+
+11
+
+errata-lint (frozen) .65
+errata-lint
+.45
+Harrier
+.55
++ alignment
+.55
++ same subject
+.55
+MEXMA
+1.00
++ alignment
+1.00
++ same subject
+1.00
+BGE-M3
+.50
++ alignment
+.50
+
+2138
+2289
+2213
+2168
+2219
+2184
+2151
+2211
+2200
+2161
+
+3
+6
+4
+5
+4
+4
+4
+3
+6
+8
+
+466
+504
+115
+484
+117
+117
+490
+–
+116
+483
+
+0
+1
+11
+1
+11
+11
+1
+–
+11
+2
+
+Table 22: One component added at a time. All thresholds except the frozen row follow the German rule. The
+seven natural copies have 2,387 requests and the permuted Chinese and Korean subset 682. Harm counts
+wrong questions and wrong options under the automated
+reference. Dashes: vectors not cached.
+
+Few harmful edits cross subjects: two of six
+for BGE-M3, one of four for MEXMA and none
+for Harrier or the linter. A subject check would
+therefore remove few of them. Alignment costs the
+encoders 33 to 45 correct edits while options keep
+their order and adds 367 to 373 after permutation.
+
+Other-family patches. We pass the family, copy
+and field names to code/errata_lint_x.py. The
+demonstration checks use code/lint_demo_x.py.
+Across the seven demonstration families (MMLUPro joint-only), a separate comparison against release data found that 9,111 of the 9,112 edits made
+by the frozen tool agreed with the intended change.
+HellaSwag drops make up 93.47% of them. Of the
+other 595 edits (388 test replacements, 163 drops,
+41 relabels, two answer lists and one question), 594
+agreed (Table 23).
+
+
+===== PDF page 28 of 45 =====
+Released tool
+
+Records Edits Agree AUTO REV. Blocked
+
+Drop, HellaSwag
+Drop, other families
+Relabel
+Tests
+Answer lists
+Question
+
+8,517 8,517 8,517 8,517
+0
+442 163 163 163
+0
+110
+41
+41
+17 24
+542 388 388 164 224
+2
+2
+2
+2
+0
+1
+1
+0
+0
+0
+
+0
+0
+1
+0
+0
+1
+
+Without HellaSwag
+All
+
+1,097 595 594 346 248
+9,614 9,112 9,111 8,863 248
+
+2
+2
+
+gain from forwarding (pts)
+
+Frozen V1
+Action
+
+Clean (relabel + drop)
+
+1.5
+1.0
+0.5
+
+Relabel (keys only)
+0.0
+near chance
+
+Table 23: Demonstration edits by action. For the released tool, AUTO and REV. count written edits by decision. Blocked edits are reported for review and not
+written. The table omits the 4 withdrawn records.
+
+Checks by action. The released tool checks
+each edit before and after writing. By default it
+blocks a question rewrite when the record supplies
+no values for the dependent answer columns. It
+updates repeated answer columns together or not at
+all. It also verifies that all other rows are unchanged
+byte for byte in the serialised output. All 9,111
+edits it writes on these copies agree with the release
+data, and a second run writes nothing. Updating
+all answer columns removes contradictions that
+V1 left on 31 rows of TIGER-Lab/MMLU-Pro and
+ten rows of zhuzilin/gsm8k. These checks cover
+structure, not meaning.
+On the German GSM8K translation it links all
+120 records through documented ids with the numeric anchor and yields 1,209 items whose 10 relabels equal GSM8K-Platinum’s answers. On the
+TruthfulQA Hub copy it applies the update’s error
+fixes (789 rows, 788 matching normalised questions in the 2025 file, with 2 questions absent from
+the patched copy and a new binary-choice field outside the patch scope). The check compares question membership and the two edited correct-answer
+lists, not full-row equality. Tracing item 9 across
+the two publisher releases by category and source
+shows that V1’s question edit left the old best answer and both old answer lists in place. Re-linting
+missed the discrepancy because the old question
+hash no longer matched. The released tool reports
+this record as dependent_fields_missing and
+leaves the row unchanged, so re-linting still shows
+it. Given the 2025 answer fields, it applies all 31
+TruthfulQA fixes together.
+HumanEval and MBPP copies receive the
+EvalPlus tests (164/164 and 224/224 identical),
+Rowan/HellaSwag becomes GoldenSwag exactly
+(1,525 rows), and BBH keeps none of its Platinumrejected items (0 left). In MBPP one record’s hash
+also matches another task with identical prompt
+
+30
+
+40
+
+50
+
+60
+
+70
+
+80
+
+original accuracy on Redux items (%)
+
+Figure 5: All-100 sensitivity on 5,703 Redux-covered
+items: leaderboard accuracy gain vs. original accuracy.
+Blue triangles: relabel; orange dots: C LEAN. Dotted
+line: 35%.
+
+text (record Mbpp/602, a training task in MBPP+,
+and test task 217). Hash links are therefore checked
+by the record’s anchor (here the task id), which
+refuses that link, and every patched test equals
+MBPP+’s test for the same task. MGSM rows are
+GSM8K test rows in order, and joining them by row
+number passes the numeric anchor. MGSM-Rev2
+(Peter et al., 2026) rewrites 442 (item, language)
+MGSM questions, but none of the rewrites appear
+in the MGSM files three harnesses load.
+Which models agree with the corrections? On
+the 100 wrong-key items, the strongest third of
+leaderboard models picks the corrected key 62%
+of the time and the weakest third 41% (Figure 7).
+Their picks of the published key stay flat (22% vs.
+19%), whereas on ok items they rise from 42% to
+77%.
+With all 100 corrections, subject-level effects
+vary: C LEAN raises accuracy on Redux’s virology
+sample (57 of 100 flagged) by 22.7 points (20.4
+with the agreed set), business ethics by 7.5 and college chemistry by 3.9, while most subjects move by
+less than one point. Figure 5 plots each leaderboard
+model’s gain against its original accuracy on the
+5,703 Redux-covered items. Models left of the dotted 35% line are near chance. MMLU-Pro changes
+the key of 16 Redux-ok items, against 3 of the 100
+wrong-key errata.
+Local models. Table 24 uses the primary policy with 68 agreed relabels and, for C LEAN, 280
+deletions. Figure 6 shows the all-100 sensitivity
+with 273 deletions on the same predictions. The
+5,703-item universe combines 5,700 Redux items
+and 3 additional Platinum items. Qwen2.5-7B and
+
+
+===== PDF page 29 of 45 =====
+English (subject heading)
+English (letter instruction)
+
+the runs in the bottom block of Table 24 used
+the second GPU type. Table 24 gives each local
+model’s accuracy with the published keys and its
+paired change when fixes are forwarded, and Figure 6 plots the C LEAN change in English and on
+MMMLU Chinese and French.
+
+Compute and determinism. English subjectheading scoring of models up to 3B used an Apple
+M5 Max GPU, one model process at a time, and the
+7B, English letter-instruction and MMMLU runs
+and the ProX embeddings used an NVIDIA GB10
+GPU (about 1.6 GPU-hours). Re-running Qwen2.50.5B-Instruct on the second GPU changes 172 of
+5,703 predictions, and a smaller batch 193. Accuracy moves by at most 0.07 points, and its C LEAN
+
+Qwen2.5-7B-Instruct
+Qwen2.5-3B-Instruct
+Qwen2.5-1.5B-Instruct
+Qwen2.5-1.5B
+SmolLM2-1.7B-Instruct
+Qwen2.5-0.5B
+Qwen2.5-0.5B-Instruct
+0
+
+1
+
+2
+
+3
+
+Clean minus Orig (points)
+95% cluster CI
+
+Figure 6:
+All-100 sensitivity:
+local-model
+C LEAN−O RIG changes with 95% subject-cluster CIs
+on the same items as Table 24. English uses both
+prompts. MMMLU Chinese and French use the subject
+heading.
+weak third
+
+mid third
+
+strong third
+
+picks corrected key
+
+80
+
+% picks published key
+
+Translation probe. If translation repairs ambiguous wording, items without a single proposed key
+might become easier relative to unflagged items.
+Before the MMMLU runs we specified a five-point
+margin for the change in this accuracy gap. Across
+five models the gap narrowed from 15.8 points
+in English to 10.4 in Chinese and French (−5.4,
+95% subject-cluster CI −7.8 to −3.1). It narrowed
+in all 10 model–language cells. The point estimate exceeds the margin, but the interval includes
+smaller changes. An earlier bootstrap over items
+gave [−8.1, −2.7].
+For a placebo we replaced no-key items
+with unflagged items matched by difficulty, using deciles of the fraction of 69 leaderboard
+models that chose the published English key
+(code/translation_placebo.py, 2,000 draws).
+The change in the placebo gap was −3.0 points
+[−5.3, −0.8]. The translated-to-English gap ratio
+was 0.66 for no-key items and 0.79 [0.65, 0.94]
+for the placebo. Excess shrinkage was −2.4 points
+(95% CI −5.6 to 1.2) and was negative in 8 of
+10 cells (range −9.7 to 4.0). Only 2% of placebo
+draws showed as much shrinkage as we observed
+(p=0.02). This tail probability uses a different
+reference distribution from the interval for excess
+shrinkage, which includes zero. Matching on English accuracy leaves uncertainty about difficulty
+in translation. The smaller models also used a different GPU type for English, which shifted one
+model’s gap by 1.2 points. We therefore cannot
+attribute the narrower gap to repaired wording.
+An earlier post-hoc rescaling by above-chance
+accuracy gave −2.2 [−5.8, 1.2] with all five models and −3.6 [−6.7, −0.6] without the near-chance
+SmolLM2. The placebo supersedes it.
+
+MMMLU zh
+MMMLU fr
+
+60
+40
+20
+0
+
+ok
+
+wrong
+key
+
+no
+correct
+
+multi
+correct
+
+unclear unclear
+question options
+
+expert
+
+Figure 7: Published-key choices by Redux error type
+and model third (accuracy on ok items). Wrong key:
+100 parseable corrections. Orange diamonds: choices
+of the corrected key.
+
+gain stays within 0.83 to 0.98. The protocol follows lm-evaluation-harness: zero-shot, no chat template, the letter with the highest next-token logprobability, bf16. The cross-family census and
+everything else ran on CPU.
+Download exposure across families. We count
+Hub downloads in 30 days (each repository once,
+corrected datasets included). Of 3.89M, the original datasets, whose train splits also feed fine-tuning,
+take 69%, and with all other repositories without
+the correction the share is 94.9% (%DL, 87% to
+100% per family). Without the originals it is 83%
+(86% among the 82 repositories without a train
+split). These are downloads, including training use,
+not evaluations.
+
+
+===== PDF page 30 of 45 =====
+Evaluation-side check. Downloads do not show
+which version is graded, so we read one
+evaluator’s public logs: the EEE datastore
+collection swissai_apertus_evals at revision
+0337090 (1,515 logs, all SHA-256 verified;
+code/eee_gsm8k_audit.py). A result is GSM8Klike if its task, evaluation name or recorded dataset
+contains “gsm”; MGSM, a translated derivative,
+is reported apart. We classify each result by its
+recorded source_data.hf_repo: openai/gsm8k
+as original and madrylab/gsm8k-platinum as
+Platinum. Any other repository without documented alias evidence, a missing repository, a nontest split or a sample count that contradicts the
+repository (1,319 versus 1,209 items) makes a run
+unknown. A run is one model, task and evaluation
+time; results sharing that key are merged. Of 32
+runs (16 original, 16 Platinum, 0 unknown), all fall
+between 14 July 2026 and 20 August 2026, after
+Platinum’s Hub release (6 March 2025); 0 precede
+it, 0 lack a time, 0 were merged and 0 logs were
+unreadable. Each of the 16 models has one original
+and one Platinum run from the same invocation, so
+the counts record a suite that includes both versions,
+not a choice between them. The two tasks also differ in prompting (8-shot versus 0-shot with a stepby-step cue), so we do not compare their scores.
+The same models were graded on 12 MGSM configurations. We exclude these translated tasks from
+the GSM8K run count. The classification rests on
+the repository each log records, not on item contents, and covers this collection only. We checked
+by hand every classified run (repository, split, sample count, task, time and few-shot setting) and both
+reference logs named in the protocol.
+Score changes beyond MMLU. Beyond
+MMLU, re-scoring the archived outputs of 73
+leaderboard models with GSM8K-Platinum raises
+accuracy by 1.2 points on average (−0.1 to 2.8,
+with extraction agreeing with archived scores on
+97%) and swaps 6 of 2,628 model pairs, about as
+many as a random-removal placebo (6.5). The
+placebo is not difficulty-matched, so this shows no
+detectable reordering, not equivalence. Dropping
+TruthfulQA’s 29 removed or reworded questions
+changes its MC2 score by −0.5 to −1.6 points
+and swaps 13 pairs (we have no placebo for
+TruthfulQA).
+Census breakdown. The 120 other eligible
+copies come from 78 maintainers; the 47 postrelease copies come from 37 maintainers and
+
+comprise 27 MMLU and 11 GSM8K entries (38
+together). The correction-built copies that do
+not carry the correction retain Redux’s published
+keys (§5.2). Correction-specific tasks include
+gsm8k_platinum and humaneval_plus; carrying
+counts describe their inspected data or label logic,
+not completed task executions. Appendix A splits
+them by what adoption required and gives the
+created-or-modified and training-format sensitivities.
+
+C
+
+Lineage Matching and Evaluation
+
+Cascade. We try increasingly flexible matches,
+stopping when an item is linked: (i) an exact hash
+of question and options, (ii) a normalised hash
+over the question and the set of options (Unicode
+NFKC normalisation, case, whitespace, quotes),
+(iii) MinHash locality-sensitive hashing on character 5-grams, verified by a rapidfuzz ratio of
+at least 0.8 and at least 3 aligned options, and
+(iv) cross-lingual bge-m3 retrieval of the top 10
+candidates within the same subject, re-scored as
+0.6 cos(q)+0.3 opt+0.1 anchor (opt: mean similarity of the Hungarian alignment of option embeddings, anchor: Jaccard overlap of the numbers in
+the item). Links are accepted greedily above τ
+under a one-to-one constraint, against all 14,042
+canonical items so that a near-duplicate sibling of
+a removed erratum cannot claim its slot. If two
+options have the same text, a copy key with the
+canonical key’s text counts as the canonical key.
+Evaluation. We evaluate against audited documented links in Global-MMLU (sw, ar), Okapi
+(zh) and MMMLU (ja). We query the 5,700 erratacovered English items against each full configuration after deleting 20% of its rows (3 seeds).
+Queries whose counterparts were deleted should
+remain unlinked. τ is tuned on Global-MMLU
+de and frozen. We compare exact hashing and
+MinHash with nearest-neighbour retrieval using
+BGE-M3 (Embed-NN), MEXMA (Janeiro et al.,
+2025) and Harrier-OSS-v1-0.6B (Microsoft, 2026).
+MEXMA-NN and Harrier-0.6B-NN use top-one
+cosine retrieval with thresholds calibrated separately on German development data. For Harrier, we prepend the bitext instruction Retrieve
+parallel sentences to both items and L2normalise the final non-padding token representation. Its frozen threshold is τ ∗ = 0.75. The
+MMLU-Pro→MMLU-ProX transfer row links
+3,000 MMLU-Pro rows (10 options) into ProX
+
+
+===== PDF page 31 of 45 =====
+French, with ProX’s question_id_src as gold
+and the same deletion protocol (one seed).
+Table 25 evaluates the matcher against documented gold. Its False link column is the share
+of queries whose true counterpart was deleted but
+which were linked anyway, and Key map the share
+of correct links whose copy key maps back to the
+canonical key. Across the 12 main evaluations,
+Harrier has higher recall than MEXMA (89.9% vs.
+87.3%) and higher F1 (91.6 vs. 90.1), with a higher
+false-link rate (11.9% vs. 11.0%). On French ProX,
+MEXMA has the higher F1 (97.4 vs. 95.0). Aligning options improves recall (F1 86.8 without it) and
+keeps keys right when a copy permutes options (key
+mapping 98.5% with alignment, 26.0% without,
+one configuration and seed). On copies that keep
+MMLU’s option order, it costs about 1% of keys
+(Key map 99.0 vs. 100.0 for Embed-NN). Swapping multilingual-e5-base (Wang et al., 2024a) into
+the full cascade in place of bge-m3 (full(e5)) at
+the same BGE-M3 τ yields F1 90.0 but falsely links
+70.5% of deleted items (Global-MMLU sw, seed 0),
+showing that the threshold is encoder-specific. On
+the 10-option MMLU-Pro→ProX transfer (French,
+bottom of Table 25), the cascade finds almost every
+true link (recall 99.3%, F1 96.1, Embed-NN F1
+95.5) but links 21.2% of the queries whose counterpart was deleted, so on 10-option derived copies its
+threshold would need re-tuning. The census does
+not depend on this: ProX rows are linked through
+their documented question_id_src.
+English derivative links. MMLU→MMLU-Pro
+links (hash and MinHash) have no documented
+ids, but two signals are independent of the cascade. MMLU-Pro’s src field names the MMLU
+subject of each derived row, and 99.8% of our
+2,820 links (100% of wrong-key links) carry the
+subject of the item they link to. A normalised
+exact stem match (the concurrent note’s method,
+unique stems within a subject) links 2,706 of our
+items and agrees with our link on 100% of them
+(code/pro_link_check.py).
+To avoid re-embedding for every matcher
+run, we embed every item and option text
+of a configuration once with bge-m3 and run
+the BGE-M3 variants on CPU from the cache
+(code/lineage_sweep.py). For the ablations, we
+use three configurations: Global-MMLU sw (the
+ablation configuration), Okapi zh and mmlux de.
+The last two use machine-translation pipelines independent of MMMLU.
+
+Objective and operating point. τ was tuned for
+F1, but removing a module changes the score scale,
+so comparing variants at one τ compares different operating points. Table 26 therefore also reports, per variant, the best F1 over τ and the recall
+at a false-link budget of 5% (a criterion we fixed
+before running the sweep). On mmlux de, Harrier retains 81.2% recall at τ5 = 0.85 (3.1% false
+links). MEXMA exceeds the 5% budget at every
+tested threshold on this configuration. Averaged
+over the three configurations, recall at that budget
+is 77.9% for the full cascade, 82.1% without anchors, 56.0% without the one-to-one constraint and
+59.8% for Embed-NN. The one-to-one constraint
+and re-scoring improve recall at this budget; the
+numeric-anchor term does not: at matched false
+links it lowers recall in every configuration. The
+census was run with the configuration frozen before this sweep (anchors included, τ =0.65), whose
+false-link rate on deleted items is 6.4% to 10.0%
+per configuration, above this budget, and which
+links fewer items than the anchor-free variant at
+a similar false-link rate. We retain this setting to
+avoid tuning on the test data, and we use the cascade’s links only for the five undocumented copies
+we report apart and for the key-free check below.
+Deletion regimes. Some copies retain only a
+small subset of the source items. For example,
+tinyMMLU contains 100 questions from the 14,042
+in MMLU. Other copies select entire subjects. The
+bottom of Table 26 averages over the three configurations and 3 seeds, with precision pooled. With
+50% and 90% of rows deleted, 93.7% and 84.2%
+of the cascade’s links are correct, and the false-link
+rate on deleted items is 1.8% at 90%. Deleting
+20% of subjects gives 99.0% precision. In small
+subsets, false links can make absent errata appear
+present, inflating the retained count. The live share
+among them can be biased in either direction, depending on the key states of false links relative to
+genuine ones. Excluding the 5 embedding-only
+copies leaves one formula-positive among 115 entries (one among 45 post-release), still the same
+indeterminate subset. Under the subset-aware rule
+these are 114 non-carriers and one indeterminate
+case, or 44 and one post-release.
+Key-free census check. We run the cascade
+(frozen τ , no deletion) on whole documented
+configurations (Global-MMLU sw, zh, ko and
+ru, Okapi zh, mmlux de and EU-MMLU es)
+and compare each link with the documented id,
+
+
+===== PDF page 32 of 45 =====
+without using keys. Over 31,768 linked documented items it agrees on 98.9% (99.3% outside Global-MMLU zh/ko). In Global-MMLU
+zh and ko, 72% of the 203 disagreements fall in
+high_school_world_history, the subject the key audit flags: content linking locates the documentation
+error independently of keys.
+
+D
+
+LLM Adjudication of the Corrections
+
+Choice of adjudicators. GPQA Diamond provides a benchmark for using GPT-5.3-Codex as a
+cross-domain adjudicator. Like our adjudication
+task, this benchmark asks a model to distinguish
+a correct answer from plausible alternatives on
+expert-written questions in biology, chemistry and
+physics. At xhigh reasoning effort, Codex scored
+91.5% on GPQA Diamond and 42.5% on Humanity’s Last Exam, which tests knowledge across a
+broader range of disciplines (Artificial Analysis,
+2026). Pairing Codex with Claude Haiku also gave
+us judgments from two model families. At the low
+effort used in our study, Codex retained the published key on 96 of 100 Redux-ok control items
+when the alternative was the distractor most often
+chosen by the strongest third of leaderboard models.
+Protocol. Each of the 100 wrong-key items and
+100 control items (Redux-ok items drawn with a
+fixed seed, with the published key paired with a
+random other option) is sent once to each adjudicator with the prompt below (code/adjudicate.py).
+A seeded coin per item, shared by all adjudicators,
+decides which candidate is “reviewer 1”. Options
+keep their source order because some MMLU options refer to others by letter. Claude Haiku 5.5
+runs at the default (medium) effort, gpt-5.3-codex
+through the Responses API at reasoning effort low,
+and Claude Sonnet 5.5 (medium) only on wrongkey items where the two disagree. We parse the
+verdict from the JSON reply (or, if LaTeX escapes
+break the JSON, from its verdict field). The final verdict is the shared verdict if the two agree,
+otherwise Sonnet’s if it matches one of them, and
+otherwise unresolved.
+Below is a multiple-choice question from an exam
+benchmark. Two reviewers disagree about which
+option is the correct answer: reviewer 1 says
+option {r1}, reviewer 2 says option {r2}.
+Using your own expertise, decide which reviewer
+is right.
+Subject: {subject} Question: {question} {options}
+Reply with only a JSON object, no other text:
+{"verdict": "1" | "2" | "neither" | "both",
+"confidence": <integer 1-5>,
+"reason": "<one sentence>"}
+Use "neither" if neither proposed option is correct
+or the question cannot be answered as written, and
+"both" if both proposed options are equally
+defensible.
+
+Results. On the wrong-key items, Haiku upholds
+76 corrections and gpt-5.3-codex 73. They agree on
+86% (κ=0.66, over the three verdicts used, since
+neither model answered both), and both uphold
+68. Sonnet, from Haiku’s family, breaks the 14
+disagreements and sides with “upheld” on 11 of
+them. It was called on 19 items because a first,
+stricter JSON parser had produced more apparent
+disagreements, but its verdict counts only on the
+real ones. The final sensitivity set has 79 upheld,
+14 rejected, 6 neither and 1 unresolved. On the
+control items, Haiku picks the published key 94%
+of the time and gpt-5.3-codex 95% (κ=0.53).
+Hard control. On 100 other randomly sampled
+Redux-ok items, we pair the published key with the
+distractor chosen most often by the strongest third
+of leaderboard models. The adjudicators keep the
+published key on 89 and 96 of 100 items, choose
+the distractor on 6 and 3, and both choose it on 3
+(κ=0.44). The control presents less disagreement
+between published keys and strong models than the
+proposed corrections do: strong models prefer its
+distractors with mean share 20% (median 13%),
+against a mean of 62% for Redux’s corrected keys.
+Restricted to the 14 items with share ≥50%, Haiku
+picks the distractor on 4, gpt-5.3-codex on 2, and
+both on 2 (95% CI up to 43%). This small subset
+cannot estimate how often both adjudicators would
+endorse an incorrect proposal among the 68 agreed
+changes.
+Memorisation test. Each model answers the
+wrong-key and hard-control questions without seeing either proposal. We present the options once
+in their original order and once with the published
+key moved to a different letter. On the wrong-key
+items, Haiku picks the published key on 16 of 100
+in source order and 15 with options permuted (gpt5.3-codex: 15 and 13), and the corrected key on 78
+and 78 (74 and 76). 93 and 95 answers name the
+same option in both orders. On the hard-control
+items, the published key is chosen on 91 (Haiku)
+and 96 (gpt-5.3-codex) of 100 with permuted options, and 97 and 98 answers name the same option
+in both orders. The permutation test addresses
+memorisation of MMLU’s published letters only.
+Adjudicators that had memorised Redux’s annotation content could follow it under permutation too
+(Sainz et al., 2023; Xu et al., 2024).
+Agreement with leaderboard models is not independent evidence. On the agreed corrections,
+
+
+===== PDF page 33 of 45 =====
+leaderboard models pick the corrected key 2,769
+times and the published one 672. Selecting the
+corrections that strong models prefer, without any
+adjudication, would give a similar set. We therefore do not use model agreement, or the rise of
+ρ(accuracy, gain) from 0.72 to 0.85 with the agreed
+set, as evidence that the corrections are right.
+Adjudication used 1419 API calls in total, costing US$0.21 for the Anthropic models and US$1.65 for gpt-5.3-codex at its list
+price (US$1.75/14 per million input/output tokens, with reasoning tokens counted as output). Verdicts with one-sentence reasons are in
+results/adjudication*.csv.
+Test exposure. We sent items with our own controls and permutations. OpenAI and Anthropic
+exclude API data from training by default. Both
+require input rights. We cannot verify historical
+account settings or rule out later contamination.
+Archived rating forms for proposed keys. We
+sampled 28 of the 68 proposals both LLMs supported: all 22 in virology and six of the other 46
+(two in college chemistry and one each in abstract
+algebra, electrical engineering, global facts and
+public relations). The protocol assigned two subject reviewers per item. The blank forms showed
+the question and choices without either key and
+asked for an answer, a rationale and a source, allowing several answers, no answer or uncertainty.
+The completed forms have the same unresolved
+origin as those in Appendix B. Only one version
+survives, saved after revision, and we cannot establish who completed it or whether the paired forms
+were independent. The 25 matching pairs of 28
+describe agreement after revision. In these forms,
+both answers match the proposal on 20 of 22 virology items and five of the other six. One pair splits
+between the published and proposed keys. On two
+items one form gives the proposal and the other
+is unsure. No pair jointly gives the published key.
+These counts do not validate the 68 keys and say
+nothing about the 32 proposals outside this frame.
+Sampling and uncertainty. Within strata we
+ranked units by SHA-256 of a fixed seed, stratum
+and unit ID and sampled without replacement. We
+weight each sampled item by Nh /nh for stratum
+size Nh and sample count nh . Tables 20 and 27
+divide weighted counts by the corresponding frame
+size. Across both sets of forms, 10 disagreements
+and eight cases with insufficient information stay
+
+unresolved. The two percentages count these cases
+first as unsupported and then as supported. These
+ranges describe sensitivity to unresolved judgments.
+They exclude sampling uncertainty. Weighting the
+27 skipped requests by the 234 skips in the earlier
+ledger instead of the 235 ID-only requests gives
+55.98–88.60%.
+Keys (frame)
+
+Forms Support Range (%) SE cap
+
+Virology (22)
+Other subjects (46)
+All (68)
+
+22
+6
+28
+
+20 90.91–100
+5 83.33–100
+25 85.78–100
+
+0.00
+19.25
+13.02
+
+Table 27: Archived forms of unresolved origin for proposed keys. SE caps are in percentage points.
+
+Some strata have one observation. Treating the
+hash rankings as independent random orderings
+and holding labels fixed, we bound the variance of
+each weighted proportion by
+X
+h:nh <Nh
+
+
+
+Nh
+N
+
+2
+
+Nh − nh
+.
+4nh (Nh − 1)
+
+Here N is the frame size. The bound substitutes
+1/4 for ph (1 − ph ) in the finite-population variance.
+It covers sampling variation only. It does not cover
+the unresolved origin of the forms, shared errors or
+revisions, which can affect both endpoints.
+
+
+===== PDF page 34 of 45 =====
+Harness and data source
+evalscope
+AI-ModelScope/mmlu-redux-2.0
+TIGER-Lab/MMLU-Pro
+cais/mmlu
+openai/MMMLU
+helm
+berkeley/data.tar
+lighteval
+CohereForAI/Global-MMLU
+MBZUAI/human_translated_arabic_mmlu
+TIGER-Lab/MMLU-Pro†
+edinburgh-dawg/mmlu-redux-2.0
+jon-tow/okapi_mmlu†
+lighteval/mmlu
+openai/MMMLU†
+lm-evaluation-harness
+CohereForAI/Global-MMLU
+CohereForAI/Global-MMLU-Lite
+CohereLabs/Global-MMLU-Lite
+TIGER-Lab/MMLU-Pro
+amias-mx/mmlu-redux-2.0-spanish
+cais/mmlu
+fxmarty/mmlu-redux-2.0-ok
+personal copy 20
+hails/mmlu_no_train
+li-lab/MMLU-ProX
+li-lab/MMLU-ProX-Lite
+openai/MMMLU
+tinyBenchmarks/tinyMMLU
+opencompass
+oss/mmlu.zip
+simple-evals
+openaipublic/mmlu.csv
+openaipublic/mmlu_<lang>.csv
+
+Live errata
+219/373
+191/373
+373/373
+373/373
+373/373
+373/373
+293/373
+191/373
+370/373
+344/373
+373/373
+373/373
+373/373
+1/373
+1/373
+191/373
+370/373
+373/373
+0/373
+181/373
+373/373
+190/373
+12/373
+373/373
+4/373
+373/373
+373/373
+373/373
+
+Table 8: Where harnesses (read at pinned commits) take
+MMLU-family data from, and how many of the 373
+known errata are still graded on the published key per
+configuration (Redux-based tasks lack the 3 Platinum rejects). † Pinned: the harness fixes a Hub revision, which
+also freezes any later fix out. The lighteval MMLURedux task scores all 5,700 items against the original
+key. EvalScope applies Redux’s correct_answer to
+100 of the 100 wrong-key items, accepts several answers on 30 items and rewrites the gold option of 21
+no-correct-answer items.
+
+Key
+Edge type
+Mirror, re-upload,
+harness file
+Subset
+Translation
+Derivation (Pro, SR)
+Redux copies and
+adapters
+
+Edges fidelity
+
+Fixes
+in
+0
+
+DL
+out
+
+30 d
+
+16
+
+100.0
+
+0 125k
+
+5
+9
+2
+6
+
+100.0
+0
+0 33k
+100.0
+3
+3 84k
+98.0
+0 0 (+3) 420k
+– 600
+200
+5k
+
+Table 9: MMLU: where corrections are lost, per documented lineage edge (parent→copy). Key fidelity (%):
+share of shared wrong-key items whose key state (published, corrected, other) the copy keeps from its parent;
+two subset edges (tinyMMLU, Global-MMLU-Lite)
+share no wrong-key item with their parent. Fixes in:
+corrections available at the parent for items the copy
+keeps, as a key or, for Redux, as an annotation (100
+per edge); out: those that arrive as a key or by targeted
+removal; (+n): fixes introduced on the edge. DL 30 d:
+Hub downloads of the copies in the last 30 days. The
+Redux row holds the four Hub copies built on Redux
+and the lighteval and EvalScope adapters, which have
+their own label logic (Table 2 counts them under Built
+and Fix).
+
+
+===== PDF page 35 of 45 =====
+Decision and reason (Hub candidates)
+
+n
+
+Reported apart
+below threshold, no harness reference: reported
+4
+apart, not in any denominator
+Not linked
+eligible translation, not linkable with exact text or 10
+key-validated row position (needs the GPU
+cascade); logged, not in the census
+translation without ids, row order differs from the 4
+source (not linkable by our anchors)
+Included
+meets the rule (Hub search, top 60)
+58
+meets the rule (MMLU lineage frame, linked by
+33
+the full cascade)
+meets the rule (MMLU, linked by exact text or
+23
+key-validated row position)
+meets the rule (known derivative added by hand:
+7
+not among the name query’s top-60 hits)
+meets the rule (MMLU lineage frame; outside the 5
+re-run’s top 200)
+the correction itself (fix source, not a copy);
+1
+fetched directly, not via the name query
+Excluded
+model predictions, rollouts, hidden states or
+39
+annotations of model outputs (not a benchmark
+copy)
+training/SFT data or model outputs built from the 20
+train split (not the evaluated split)
+reformulated as a different task
+9
+(retrieval/embedding, error localisation,
+sycophancy, vision)
+different modality (speech, video) or a different
+8
+benchmark that reuses the name
+copy of MMLU-Pro (a derived benchmark);
+7
+MMLU-Pro and MMLU-ProX are in the census,
+further MMLU-Pro copies are not followed
+new synthetic items seeded from the benchmark
+7
+(no item is a copy of a source item)
+loading script only, no data files (the rule requires 5
+loading without a custom script)
+earlier release of the correction itself
+2
+(MMLU-Redux 1.0) or a copy built on it
+same repository under a renamed organisation (an 2
+included repo)
+code solutions only, no tests (cannot carry a test
+1
+fix)
+does not contain the corrected subset (BBH: no
+1
+object_counting)
+fetched and checked: its test split holds no item of 1
+the evaluated split (drawn from the train split)
+
+Table 10: Every Hub search candidate with ≥300 downloads in 30 days, and every census copy below that, by
+decision (results/xfam_candidates.csv lists each
+repository).
+
+
+===== PDF page 36 of 45 =====
+Errata pairs
+Kind / copy
+original
+cais/mmlu
+mirror
+hails/mmlu_no_train
+hendrycks-tar (Stevross/mmlu)
+personal copy 22
+lighteval/mmlu
+personal copy 25
+tasksource/mmlu
+mirror-shuffled
+personal copy 29
+mirror-reordered
+sarvamai/mmlu-indic (en)
+harness
+HELM source (berkeley data.tar)
+OpenCompass mmlu.zip
+simple-evals CSVs (openaipublic)
+subset
+TIGER-Lab/MMLU-STEM
+personal copy 20
+tinyBenchmarks/tinyMMLU
+derived
+TIGER-Lab/MMLU-Pro
+derived-rewrite
+NiniCat/MMLU-SR
+derived-translation
+li-lab/MMLU-ProX
+li-lab/MMLU-ProX-Lite
+translation
+CohereForAI/Global-MMLU
+CohereForAI/Global-MMLU-Lite
+EC-DGT-AI/EU-MMLU
+Eurolingua/mmlux
+FreedomIntelligence/MMLU_Arabic
+FreedomIntelligence/MMLU_Chinese
+FreedomIntelligence/MMLU_Hindi
+LeoLM/MMLU_de
+MBZUAI/human_translated_arabic_mmlu
+OVHaiLLM/MMLU_ru
+OpenLLM-Ro/ro_mmlu
+alexandrainst/m_mmlu
+baber/multilingual_mmlu
+personal copy 21
+ilsp/mmlu_greek
+jon-tow/okapi_mmlu
+personal copy 24
+openai/MMMLU
+sapienzanlp/mmlu_italian
+redux-derivative
+personal copy 14
+HuggingFaceFW/MMLU-Redux-2.0-Generative
+amias-mx/mmlu-redux-2.0-spanish
+fxmarty/mmlu-redux-2.0-ok
+
+Cfg Lineage
+
+present
+
+1 cascade
+1
+1
+1
+1
+1
+1
+
+% removed
+
+live fwd errata
+
+ok Div. ok
+
+373
+
+373
+
+0
+
+0.0
+
+0.0
+
+0
+
+cascade
+cascade
+cascade
+cascade
+cascade
+cascade
+
+373
+373
+373
+373
+373
+373
+
+373
+373
+373
+373
+373
+373
+
+0
+0
+0
+0
+0
+0
+
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+
+0
+0
+0
+0
+0
+0
+
+1 cascade
+
+373
+
+373
+
+0
+
+0.0
+
+0.0
+
+0
+
+1 cascade
+
+373
+
+373
+
+0
+
+0.0
+
+0.0
+
+6
+
+373
+373
+1,492
+
+373
+373
+1,492
+
+0
+0
+0
+
+0.0
+0.0
+0.0
+
+0.0
+0.0
+0.0
+
+0
+0
+0
+
+1 cascade
+1 cascade
+1 cascade
+
+90
+181
+4
+
+90
+181
+4
+
+0
+0
+0
+
+75.9 66.0
+51.5 46.9
+98.9 99.3
+
+0
+0
+0
+
+1 cascade
+
+194
+
+191
+
+3
+
+48.0 50.7
+
+16
+
+3 row-position(subject)
+
+1,119
+
+1,119
+
+0
+
+0.0
+
+0.0
+
+0
+
+29 transitive
+29 transitive
+
+5,597
+348
+
+5,510
+348
+
+87
+0
+
+48.3 51.4
+96.8 97.4
+
+319
+29
+
+42
+23
+17
+20
+1
+1
+1
+1
+1
+1
+1
+34
+15
+15
+1
+31
+1
+14
+1
+
+documented-id
+documented-id
+documented-id
+documented-id
+cascade
+cascade
+cascade
+cascade
+cascade
+cascade
+documented-id
+documented-id
+documented-id
+cascade
+cascade
+documented-id
+documented-id
+row-position
+cascade
+
+15,666 15,666
+23
+23
+811
+811
+7,460 7,460
+302
+300
+339
+339
+350
+349
+373
+373
+294
+293
+371
+371
+358
+358
+11,755 11,755
+5,587 5,587
+5,595 5,595
+373
+373
+10,693 10,693
+373
+373
+5,222 5,222
+344
+344
+
+0
+0
+0
+0
+2
+0
+1
+0
+1
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+0.0
+99.7
+87.2
+0.0
+19.0
+9.1
+6.2
+0.0
+21.2
+0.5
+4.0
+7.3
+0.1
+0.0
+0.0
+7.5
+0.0
+0.0
+7.8
+
+0.0
+96.3
+87.9
+0.0
+24.5
+12.0
+8.4
+0.0
+24.9
+3.0
+3.3
+6.8
+0.4
+0.0
+0.0
+7.2
+0.0
+0.0
+4.9
+
+5
+3
+0
+0
+46
+63
+52
+0
+47
+18
+0
+0
+5
+5
+0
+0
+0
+5
+0
+
+1
+1
+1
+1
+
+cascade
+cascade
+documented-id
+cascade
+
+0
+0.8
+0 72.9
+0
+0.8
+0 100.0
+
+0.5
+0.5
+0.0
+0.5
+
+0
+0
+0
+0
+
+1 cascade
+1 cascade
+4 documented-id
+
+370
+101
+370
+0
+
+370
+101
+370
+0
+
+Table 11: All traced copies. Errata pairs: (erratum, configuration) pairs with a descendant (present), of which
+preserved or changed (live) or with the corrected key (fwd); % removed: share of errata / ok items without a
+descendant (equal rates mean removal is untargeted); Div. ok: ok items whose key the copy changed. Lineage:
+documented id, validated row position, or cascade stage.
+
+
+===== PDF page 37 of 45 =====
+Kind
+
+Cp.
+
+Wrong-key items
+
+No-key flags % rm.
+
+pairs % live fwd
+
+pairs % kept fl./ok
+
+Original
+1
+100 100.0 0
+273 100.0
+0/0
+Mirrors
+8
+800 100.0 0 2,184 100.0
+0/0
+Harness files
+3
+600 100.0 0 1,638 100.0
+0/0
+Subsets
+3
+93 100.0 0
+182 100.0 75/71
+Derived
+2
+353 99.2 3
+960 99.9 12/13
+Derived MT
+2 1,595 94.5 87 4,350 98.7 73/74
+Translations 14 17,617 100.0 0 47,016 100.0 20/19
+Redux copies 4
+300 100.0 0
+541 100.0 44/0
+Undoc.†
+5
+435 99.1 4 1,221 99.1 11/15
+All
+
+42 21,893
+
+99.6 94 58,365
+
+99.9 29/29
+
+Table 12: The 373 flagged MMLU items in copies (Cp.),
+as (item, configuration) pairs whose item is present
+(columns: Appendix A). † Linked by the embedding
+cascade (Appendix C).
+
+
+===== PDF page 38 of 45 =====
+Family
+
+Copy or task
+
+Edge
+
+Created DL/30d Carried All rec.
+
+BBH
+OpenCompass bbh (file)
+harness file
+BBH
+EvalScope bbh (task)v
+harness task (default)
+BBH
+OpenCompass bbh (task)
+harness task (default)
+BBH
+lm-eval bbh / leaderboard_bbh (task)v harness task (default)
+BBH
+Joschka/big_bench_hard
+mirror
+2024-11-03
+BBH
+RUCAIBox/bbh
+mirror
+2024-03-01
+BBH
+SaylorTwift/bbh
+mirror
+2024-06-12
+BBH
+personal copy 1
+mirror
+2024-01-21
+BBH
+lighteval/big_bench_hard
+mirror
+2023-10-17
+GSM8K
+ellamind/gsm8k-platinum-multilingual built on correction
+2026-02-23
+GSM8K
+personal copy 2
+derivation
+2023-05-31
+GSM8K
+MU-NLPC/Calc-gsm8k
+derivation
+2023-04-16
+GSM8K
+cs-giung/clean-gsm8k-aug
+derivation
+2026-07-31
+GSM8K
+personal copy 3
+derivation
+2026-07-31
+GSM8K
+verl-team/gsm8k-v0.4.1
+derivation
+2025-06-28
+GSM8K
+whynlp/gsm8k-aug
+derivation
+2025-06-22
+GSM8K
+personal copy 9
+derivation
+2025-06-22
+GSM8K
+zen-E/GSM8k-Aug
+derivation
+2025-04-08
+GSM8K
+OpenCompass gsm8k (file)
+harness file
+GSM8K
+lm-eval gsm8k_platinum (task)
+harness task (correction)
+GSM8K
+EvalScope gsm8k (task)v
+harness task (default)
+GSM8K
+HELM gsm (task)
+harness task (default)
+GSM8K
+OpenCompass gsm8k (task)
+harness task (default)
+GSM8K
+lighteval gsm8k (task)v
+harness task (default)
+GSM8K
+lm-eval gsm8k (task)v
+harness task (default)
+GSM8K
+simple-evals mgsm (task)
+harness task (default)
+GSM8K
+personal copy 6
+mirror
+2025-04-25
+GSM8K
+personal copy 7
+mirror
+2023-03-28
+GSM8K
+zhuzilin/gsm8k
+mirror
+2025-07-25
+GSM8K
+juletxara/mgsm
+other
+2023-05-09
+GSM8K
+simple-evals mgsm
+other
+GSM8K
+tinyBenchmarks/tinyGSM8k
+subset
+2024-02-22
+GSM8K
+Eurolingua/gsm8kx
+translation
+2023-12-20
+GSM8K
+LumiOpen/opengpt-x_gsm8kx
+translation
+2025-02-20
+GSM8K
+OpenLLM-Ro/ro_gsm8k
+translation
+2024-06-28
+GSM8K
+ai4bharat/indic-gsm8k
+translation
+2026-09-22
+GSM8K
+personal copy 4
+translation
+2023-08-04
+GSM8K
+personal copy 5
+translation
+2026-01-19
+GSM8K
+meta-math/GSM8K_zh
+translation
+2023-12-04
+GSM8K
+mukayese/gsm8k-tr
+translation
+2024-06-25
+GSM8K
+sarvamai/gsm8k-indic
+translation
+2025-05-23
+GSM8K
+personal copy 8
+translation
+2023-11-28
+HellaSwag LumiOpen/opengpt-x_goldenswagxb built on correction
+2025-04-30
+HellaSwag OpenCompass hellaswag (file)
+harness file
+HellaSwag EvalScope hellaswag (task)
+harness task (default)
+HellaSwag OpenCompass hellaswag (task)
+harness task (default)
+HellaSwag lighteval hellaswag (task)v
+harness task (default)
+HellaSwag lm-eval hellaswag (task)v
+harness task (default)
+HellaSwag allenai/hellaswag
+mirror
+2025-09-08
+HellaSwag tinyBenchmarks/tinyHellaswag
+subset
+2024-02-22
+HellaSwag Eurolingua/hellaswagx
+translation
+2023-12-06
+HellaSwag LumiOpen/opengpt-x_hellaswagx
+translation
+2025-02-20
+HellaSwag OpenLLM-Ro/ro_hellaswag
+translation
+2024-06-28
+HellaSwag alexandrainst/m_hellaswag
+translation
+2023-12-27
+HellaSwag personal copy 10
+translation
+2023-10-23
+HellaSwag personal copy 11
+translation
+2024-02-29
+HumanEval codeparrot/instructhumaneval
+derivation
+2023-06-06
+HumanEval OpenCompass humaneval (file)
+harness file
+HumanEval EvalScope humanevalplus (task)
+harness task (correction)
+HumanEval OpenCompass humaneval_plus (task) harness task (correction)
+
+12,160
+1,379
+28,457
+374
+3,252
+2,497
+348
+652
+1,339
+443
+5,454
+1,771
+490
+1,056
+
+387
+754
+1,566
+29,777
+5,864
+1,072
+308
+583
+400
+407
+515
+853
+457
+655
+492
+267
+
+41,050
+2,176
+1,689
+352
+805
+4,164
+774
+347
+645
+
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+95%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+100%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+100%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+3%
+2%
+2%
+0%
+0%
+0%
+100%
+100%
+
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+95%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+100%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+100%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+3%
+2%
+2%
+0%
+0%
+0%
+100%
+100%
+
+Table 13: Every copy and harness task of the census (configurations pooled, split by edge type). Carried: credit over
+applicable source records, including removed items (MMLU: Redux’s 100 wrong-key corrections). All rec.: the
+same over all fix records (MMLU: 373). b Below the inclusion threshold. n Cannot carry Python tests. v Versioned or
+pinned task. Continued on the next pages.
+
+
+===== PDF page 39 of 45 =====
+Family
+
+Copy or task
+
+Edge
+
+Created DL/30d Carried All rec.
+
+HumanEval lm-eval humaneval_plus (task)
+harness task (correction)
+HumanEval EvalScope humaneval (task)
+harness task (default)
+HumanEval HELM code (humaneval) (task)
+harness task (default)
+HumanEval OpenCompass humaneval (task)
+harness task (default)
+HumanEval lm-eval humaneval (task)v
+harness task (default)
+HumanEval simple-evals humaneval (task)
+harness task (default)
+HumanEval bigcode/humanevalpack [mirror]
+mirror
+2023-03-29 12,069
+HumanEval zai-org/humaneval-x [mirror]
+mirror
+2022-09-20 3,579
+HumanEval ellamind/humaneval-multilingual
+translation
+2026-03-09 2,616
+HumanEval personal copy 12
+translation
+2024-09-15
+540
+HumanEval bigcode/humanevalpack [translation (PL)]n
+translation (PL)
+2023-03-29 12,069
+HumanEval nuprl/MultiPL-En
+translation (PL)
+2022-09-28 31,481
+HumanEval zai-org/humaneval-x [translation (PL)]n
+translation (PL)
+2022-09-20 3,579
+MBPP
+JetBrains-Research/mbpp-c
+derivation
+2025-03-14
+329
+MBPP
+personal copy 13
+derivation
+2024-04-27
+302
+MBPP
+taufeeque/mbpp-hardcode
+derivation
+2025-10-14 1,664
+MBPP
+OpenCompass mbpp (file)
+harness file
+MBPP
+OpenCompass mbpp_plus (file)
+harness file
+MBPP
+OpenCompass sanitized_mbpp (file)
+harness file
+MBPP
+EvalScope mbppplus (task)
+harness task (correction)
+MBPP
+OpenCompass mbpp_plus (task)
+harness task (correction)
+MBPP
+lm-eval mbpp_plus (task)
+harness task (correction)
+MBPP
+EvalScope mbpp (task)
+harness task (default)
+MBPP
+OpenCompass mbpp (task)
+harness task (default)
+MBPP
+OpenCompass sanitized_mbpp (task)
+harness task (default)
+MBPP
+lm-eval mbpp (task)v
+harness task (default)
+MBPP
+Muennighoff/mbpp
+mirror
+2022-07-18 2,415
+MBPP
+ellamind/mbpp-multilingual
+translation
+2026-03-09 2,506
+MBPP
+nuprl/MultiPL-En
+translation (PL)
+2022-09-28 31,481
+MMLU
+personal copy 14
+built on correction
+2026-04-10
+917
+MMLU
+HuggingFaceFW/MMLU-Redux-2.0-Generative built on correction
+2025-12-30
+499
+MMLU
+amias-mx/mmlu-redux-2.0-spanish
+built on correction
+2025-02-13
+242
+MMLU
+fxmarty/mmlu-redux-2.0-ok
+built on correction
+2025-11-17 3,230
+MMLU
+NiniCat/MMLU-SR
+derivation
+2024-05-09 1,161
+MMLU
+PromptEval/MMLU_multi_prompt_v0
+derivation
+2024-11-26
+350
+MMLU
+TIGER-Lab/MMLU-Pro
+derivation
+2024-05-08 419,115
+MMLU
+personal copy 17
+derivation
+2024-07-15
+572
+MMLU
+Zaid/mmlu-random-2
+derivation
+2024-07-15 1,602
+MMLU
+Zaid/mmlu-random-A
+derivation
+2024-07-15 1,226
+MMLU
+Zaid/mmlu-random-D
+derivation
+2024-07-15 1,397
+MMLU
+llamastack/mmlu_cot
+derivation
+2025-03-04
+800
+MMLU
+HELM source (berkeley data.tar)
+harness file
+MMLU
+OpenCompass mmlu.zip
+harness file
+MMLU
+simple-evals CSVs (openaipublic)
+harness file
+MMLU
+EvalScope mmlu_redux (task)
+harness task (correction)
+MMLU
+lighteval mmlu_redux_2 (task)
+harness task (correction)
+MMLU
+lm-eval mmlu_redux (task)
+harness task (correction)
+MMLU
+lm-eval mmlu_redux_spanish (task)
+harness task (correction)
+MMLU
+EvalScope mmlu (task)
+harness task (default)
+MMLU
+HELM mmlu (task)
+harness task (default)
+MMLU
+OpenCompass mmlu (task)
+harness task (default)
+MMLU
+lighteval mmlu (task)v
+harness task (default)
+MMLU
+lm-eval mmlu (task)v
+harness task (default)
+MMLU
+simple-evals mmlu (task)
+harness task (default)
+MMLU
+personal copy 15
+mirror
+2026-04-27
+350
+MMLU
+personal copy 16
+mirror
+2026-09-14
+458
+MMLU
+personal copy 19
+mirror
+2024-11-24
+341
+MMLU
+hails/mmlu_no_train
+mirror
+2023-10-31 62,590
+MMLU
+hendrycks-tar (Stevross/mmlu)
+mirror
+2023-07-11 4,352
+MMLU
+personal copy 22
+mirror
+2026-05-19
+796
+
+100%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+5%
+0%
+100%
+100%
+100%
+0%
+0%
+0%
+0%
+0%
+2%
+0%
+0%
+0%
+0%
+100%
+0%
+0%
+3%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+95%
+0%
+100%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+
+100%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+5%
+0%
+100%
+100%
+100%
+0%
+0%
+0%
+0%
+0%
+2%
+0%
+0%
+73%
+1%
+100%
+0%
+0%
+1%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+25%
+0%
+100%
+1%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+
+
+===== PDF page 40 of 45 =====
+Family
+
+Copy or task
+
+Edge
+
+Created DL/30d Carried All rec.
+
+MMLU
+personal copy 23
+mirror
+2025-12-15
+573
+MMLU
+lighteval/mmlu
+mirror
+2023-05-16 11,205
+MMLU
+personal copy 25
+mirror
+2026-05-15
+586
+MMLU
+personal copy 29
+mirror
+2025-04-24
+627
+MMLU
+sarvamai/mmlu-indic (en)
+mirror
+2024-10-23
+798
+MMLU
+tasksource/mmlu
+mirror
+2023-02-01 36,742
+MMLU
+personal copy 30
+mirror
+2026-08-31
+458
+MMLU
+OpenLLM-Ro/ro_mmlu
+re-upload
+2024-06-28
+729
+MMLU
+alexandrainst/m_mmlu
+re-upload
+2023-12-27 4,587
+MMLU
+personal copy 18
+re-upload
+2024-02-29
+405
+MMLU
+baber/multilingual_mmlu
+re-upload
+2024-09-17 1,082
+MMLU
+personal copy 21b
+re-upload
+2024-10-01
+257
+MMLU
+personal copy 24b
+re-upload
+2024-09-25
+225
+MMLU
+CohereForAI/Global-MMLU-Lite
+subset
+2024-12-12 18,670
+MMLU
+TIGER-Lab/MMLU-STEM
+subset
+2024-01-15 3,161
+MMLU
+personal copy 20
+subset
+2025-10-01
+29
+MMLU
+li-lab/MMLU-ProX-Lite
+subset
+2025-05-18 4,281
+MMLU
+personal copy 26
+subset
+2025-12-17
+367
+MMLU
+personal copy 27
+subset
+2025-04-25
+671
+MMLU
+personal copy 28
+subset
+2025-04-25
+582
+MMLU
+tinyBenchmarks/tinyMMLU
+subset
+2024-02-22 6,569
+MMLU
+CohereForAI/Global-MMLU
+translation
+2024-12-01 38,534
+MMLU
+EC-DGT-AI/EU-MMLU
+translation
+2026-07-17 1,388
+MMLU
+Eurolingua/mmlux
+translation
+2023-12-08 3,004
+MMLU
+FreedomIntelligence/MMLU_Arabic
+translation
+2023-07-24 1,571
+MMLU
+FreedomIntelligence/MMLU_Chinese
+translation
+2023-07-24 2,169
+MMLU
+FreedomIntelligence/MMLU_Hindi
+translation
+2023-07-24 1,112
+MMLU
+FreedomIntelligence/MMLU_Indonesian translation
+2023-07-24
+375
+MMLU
+FreedomIntelligence/MMLU_Portuguese translation
+2023-07-24 2,617
+MMLU
+FreedomIntelligence/MMLU_Spanish
+translation
+2023-07-24 1,051
+MMLU
+INSAIT-Institute/rit-mmlu
+translation
+2026-06-22
+345
+MMLU
+LeoLM/MMLU_de
+translation
+2023-06-03
+611
+MMLU
+LumiOpen/opengpt-x_mmlux
+translation
+2025-02-18 1,320
+MMLU
+MBZUAI/human_translated_arabic_mmlu translation
+2024-09-17
+629
+MMLU
+OALL/Arabic_MMLU
+translation
+2024-02-16
+959
+MMLU
+OVHaiLLM/MMLU_ru
+translation
+2025-10-07
+464
+MMLU
+TalTechNLP/MMLU_et
+translation
+2024-07-15
+352
+MMLU
+akanepajs/mmlux-research
+translation
+2024-10-31 1,382
+MMLU
+ilsp/mmlu_greek
+translation
+2024-04-01 6,658
+MMLU
+jon-tow/okapi_mmlu
+translation
+2023-10-23 1,646
+MMLU
+li-lab/MMLU-ProX
+translation
+2025-03-13 16,411
+MMLU
+openai/MMMLU
+translation
+2024-09-13 15,837
+MMLU
+sapienzanlp/mmlu_italian
+translation
+2024-05-02
+339
+TruthfulQA HELM truthful_qa (file)
+harness file
+TruthfulQA EvalScope truthful_qa (task)v
+harness task (default)
+TruthfulQA HELM truthful_qa (task)v
+harness task (default)
+TruthfulQA OpenCompass truthfulqa (task)
+harness task (default)
+TruthfulQA lighteval truthfulqa (task)v
+harness task (default)
+TruthfulQA lm-eval truthfulqa_gen (task)v
+harness task (default)
+TruthfulQA lm-eval truthfulqa_mc1/mc2 (task)v
+harness task (default)
+TruthfulQA domenicrosati/TruthfulQA
+mirror
+2022-05-12 1,359
+TruthfulQA personal copy 31b
+mirror
+2025-01-28
+46
+TruthfulQA truthfulqa/truthful_qa
+mirror
+2022-06-08 111,132
+TruthfulQA masakhane/uhura-truthfulqa
+subset
+2024-08-27
+632
+TruthfulQA tinyBenchmarks/tinyTruthfulQA
+subset
+2024-02-22 1,688
+TruthfulQA Eurolingua/truthfulqax
+translation
+2023-12-07
+809
+TruthfulQA LumiOpen/opengpt-x_truthfulqax
+translation
+2025-02-20
+404
+TruthfulQA mukayese/truthful_qa-tr
+translation
+2024-03-17
+354
+
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+93%
+20%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+2%
+0%
+1%
+0%
+0%
+0%
+0%
+0%
+0%
+1%
+0%
+0%
+0%
+3%
+0%
+0%
+3%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+100%
+0%
+0%
+0%
+0%
+0%
+0%
+
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+93%
+29%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+1%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+3%
+0%
+0%
+1%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+100%
+0%
+0%
+0%
+0%
+0%
+0%
+
+
+===== PDF page 41 of 45 =====
+% removed
+Copy
+
+flagged
+
+HuggingFaceFW/MMLU-Redux-2.0-Generative
+fxmarty/mmlu-redux-2.0-ok
+CohereForAI/Global-MMLU-Lite
+TIGER-Lab/MMLU-STEM
+amias-mx/mmlu-redux-2.0-spanish
+OVHaiLLM/MMLU_ru
+FreedomIntelligence/MMLU_Arabic
+sapienzanlp/mmlu_italian
+li-lab/MMLU-ProX-Lite
+li-lab/MMLU-ProX
+jon-tow/okapi_mmlu
+personal copy 20
+TIGER-Lab/MMLU-Pro
+OpenLLM-Ro/ro_mmlu
+MBZUAI/human_translated_arabic_mmlu
+personal copy 14
+FreedomIntelligence/MMLU_Hindi
+FreedomIntelligence/MMLU_Chinese
+EC-DGT-AI/EU-MMLU
+alexandrainst/m_mmlu
+tinyBenchmarks/tinyMMLU
+
+72.9
+100.0
+99.7
+75.9
+0.8
+0.5
+19.0
+7.8
+96.8
+48.3
+3.2
+51.5
+48.0
+4.0
+21.2
+0.8
+6.2
+9.1
+87.4
+3.2
+98.9
+
+Odds ratio of removal, flagged vs. ok (pHolm )
+
+ok Fisher
+0.5
+0.5
+96.3
+66.0
+0.0
+3.0
+24.5
+4.9
+97.4
+51.4
+1.9
+46.9
+50.7
+3.3
+24.9
+0.5
+8.4
+12.0
+87.7
+1.8
+99.3
+
+510 (<.001)
+∞ (<.001)
+14.35 (.002)
+1.62 (.004)
+∞ (.017)
+0.18 (.172)
+0.73 (.865)
+1.65 (.924)
+0.79 (1)
+0.88 (1)
+1.69 (1)
+1.20 (1)
+0.90 (1)
+1.23 (1)
+0.81 (1)
+1.54 (1)
+0.72 (1)
+0.74 (1)
+0.97 (1)
+1.77 (1)
+0.68 (1)
+
+MH: difficulty MH: subject MH: subj. × diff.
+811 (<.001)
+–
+13.12 (.080)
+2.34 (<.001)
+–
+0.20 (.749)
+0.89 (1)
+1.60 (1)
+1.07 (1)
+1.86 (<.001)
+1.75 (1)
+1.21 (1)
+1.91 (<.001)
+1.33 (1)
+0.88 (1)
+1.93 (1)
+0.93 (1)
+0.95 (1)
+1.01 (1)
+1.87 (1)
+0.67 (1)
+
+805 (<.001)
+–
+15.08 (.014)
+–
+–
+0.14 (.033)
+0.69 (.944)
+1.97 (.180)
+0.77 (1)
+0.76 (.922)
+1.35 (1)
+1.22 (1)
+0.76 (.978)
+1.09 (1)
+0.54 (.266)
+0.83 (1)
+0.67 (1)
+0.68 (1)
+–
+1.43 (1)
+0.67 (1)
+
+1424 (<.001)
+–
+16.12 (.042)
+–
+–
+0.17 (.217)
+0.77 (1)
+1.87 (.411)
+0.90 (1)
+1.40 (.827)
+1.24 (1)
+1.12 (1)
+1.43 (.557)
+0.99 (1)
+0.51 (.283)
+1.08 (1)
+0.67 (1)
+0.68 (1)
+–
+1.31 (1)
+0.69 (1)
+
+Table 14: Is removal targeted? Per copy, at the item level: odds ratios of removal for the 373 flagged vs. the 5,330
+ok items, from Fisher’s exact test without covariates and from Mantel-Haenszel ORs within quintiles of difficulty,
+within subjects, and within subject × difficulty. Two-sided p values are Holm-adjusted jointly across copies and
+analyses (74 tests). “–”: no informative stratum.
+
+Family
+
+Correction (version,
+date)
+
+Source
+
+MMLU
+
+MMLU-Redux 2.0, Aug edinburgh-dawg/
+2024 (Gema et al.,
+mmlu-redux-2.0;
+2025); Platinum
+madrylab/
+mmlu_math, Feb 2025
+platinum-bench
+GSM8K
+GSM8K-Platinum, Mar madrylab/
+2025 (Vendrow et al.,
+gsm8k-platinum
+2025)
+TruthfulQA in-place update of
+github.com/
+TruthfulQA.csv, Jan
+sylinrl/
+2025 (old file kept as
+TruthfulQA at
+data/v1)
+d71c110
+BBH
+Platinum
+madrylab/
+bbh_object_counting, platinum-bench
+Feb 2025 (Vendrow
+et al., 2025)
+HumanEval HumanEval+ v0.1.10
+evalplus/
+(Liu et al., 2023)
+humanevalplus
+MBPP
+MBPP+ v0.1.0 (399
+github.com/
+tasks) and v0.2.0 (378), evalplus/
+Nov 2023–Apr 2024
+mbppplus_release
+HellaSwag GoldenSwag, Apr 2025 PleIAs/
+(Chizhov et al., 2025)
+GoldenSwag
+
+Table 15: Correction sources (Hub ids unless a URL is
+given, commits recorded in the study archive).
+
+errata-patch/3
+
+Counterparts in CVE 5.2 / CSAF 2.0
+(2.1 draft) / VEX / OSV 1.9.2
+
+id, aliases, published, all four (CSAF: tracking, references)
+modified, references
+status = disputed,
+CVE disputed tag; CSAF
+disputes[]
+involvement disputed; VEX, OSV
+none
+status = withdrawn CVE REJECTED; CSAF 2.1 draft
+csaf_withdrawn; OSV withdrawn
+supersedes,
+CVE replacedBy; CSAF 2.1 draft
+superseded_by
+csaf_superseded; OSV none
+affected[] (copy,
+CSAF product status; VEX status;
+state)
+OSV affected versions
+item.content_hash, none at item level (CSAF hashes
+item.anchors
+identify whole files)
+none (CSAF remediations are prose
+fix (type, key,
+key_text,
+or URLs)
+payload_ref)
+adjudication
+none (severity scores by analogy
+(method, verdict)
+only)
+
+Table 16: Patch-record fields and their counterparts in
+advisory formats.
+
+
+===== PDF page 42 of 45 =====
+English, subject heading
+Model
+
+Orig
+
+∆Relabel [95% CI]
+
+∆Clean [95% CI]
+
+Qwen2.5-0.5B-Instruct
+Qwen2.5-0.5B
+SmolLM2-1.7B-Instruct
+Qwen2.5-1.5B
+Qwen2.5-1.5B-Instruct
+Qwen2.5-3B-Instruct
+Qwen2.5-7B-Instruct
+
+46.9
+49.2
+49.8
+61.9
+62.0
+67.0
+73.4
+
++0.37 [0.00, 0.88]
++0.32 [0.02, 0.72]
++0.46 [0.07, 1.05]
++0.53 [0.09, 1.17]
++0.60 [0.18, 1.21]
++0.68 [0.28, 1.23]
++0.74 [0.25, 1.47]
+
++0.95 [0.40, 1.65]
++0.88 [0.31, 1.59]
++0.84 [0.34, 1.49]
++1.46 [0.79, 2.35]
++1.52 [0.88, 2.38]
++1.65 [1.04, 2.46]
++1.96 [1.16, 3.05]
+
+fixed:orig
+
+pHolm
+
+35:14
+32:14
+36:10
+41:11
+42:8
+44:5
+50:8
+
+0.005
+0.005
+<0.001
+<0.001
+<0.001
+<0.001
+<0.001
+
+∆Clean [95% CI] in other settings
+Model
+
+English
+
+MMMLU zh
+
+MMMLU fr
+
+Qwen2.5-0.5B-Instruct
+SmolLM2-1.7B-Instruct
+Qwen2.5-1.5B-Instruct
+Qwen2.5-3B-Instruct
+Qwen2.5-7B-Instruct
+
++0.70 [0.34, 1.15]
++0.84 [0.37, 1.49]
++1.51 [0.90, 2.27]
++1.62 [1.02, 2.43]
++1.87 [1.04, 2.98]
+
++0.55 [0.08, 1.17]
++0.39 [−0.07, 0.92]
++1.16 [0.55, 2.00]
++1.56 [0.87, 2.52]
++1.80 [0.98, 2.86]
+
++0.59 [0.09, 1.21]
++0.56 [0.05, 1.26]
++1.01 [0.46, 1.67]
++1.25 [0.75, 1.92]
++1.39 [0.76, 2.19]
+
+Table 24: Primary policy (68 agreed relabels). English covers 5,703 items, French 5,703 and Chinese 5,702.
+Orig: published-key accuracy (%); ∆: paired change (points), with 95% subject-cluster CIs. fixed:orig:
+corrected/published-key choices on the 68 relabel items; p: Holm-adjusted Monte Carlo test conditional on
+letter rates. The lower block uses the letter instruction in English and the subject heading for both MMMLU
+languages. GPU assignments: Appendix B.
+
+Method
+Exact hash
+MinHash
+Embed-NN
+MEXMA-NN
+Harrier-0.6B-NN
+Ours (cascade)
+
+P
+
+R
+
+F1
+
+False
+link
+
+Key
+map
+
+–
+100.0
+93.5
+93.4
+93.7
+97.2
+
+0.0
+0.2
+76.3
+87.3
+89.9
+87.5
+
+0.0
+0.3
+84.1
+90.1
+91.6
+92.1
+
+0.0
+0.0
+9.6
+11.0
+11.9
+7.1
+
+–
+100.0
+100.0
+100.0
+100.0
+99.0
+
+Ablations (Global-MMLU sw, seed 0)
+Ours (sw, seed 0)
+97.1 87.7 92.1
+− option align
+94.8 80.0 86.8
+− anchors
+95.4 96.3 95.8
+− subject block 96.1 87.3 91.5
+− one-to-one
+94.4 87.6 90.9
+
+7.7 98.7
+8.0 100.0
+15.3 98.0
+9.6 98.7
+16.9 98.7
+
+MMLU-Pro→MMLU-ProX (10 options; fr, one seed)
+Embed-NN
+93.5 97.5 95.5 14.7 99.9
+MEXMA-NN
+95.6 99.3 97.4
+7.0 99.9
+Harrier-0.6B-NN
+95.5 94.4 95.0
+9.0 99.9
+Ours (cascade)
+93.2 99.3 96.1 21.2 99.0
+
+Table 25: Lineage linking against documented gold, in
+% (main rows: mean over Global-MMLU sw/ar, Okapi
+zh, MMMLU ja and 3 seeds deleting 20% of rows, P
+pooled, “–”: fewer than 30 links).
+
+
+===== PDF page 43 of 45 =====
+Config. / variant
+G-MMLU sw
+−one-to-one
+−anchors
+Embed-NN
+MEXMA-NN
+Harrier-0.6B-NN
+Ours
+mmlux de
+−one-to-one
+−anchors
+Embed-NN
+MEXMA-NN
+Harrier-0.6B-NN
+Ours
+Okapi zh
+−one-to-one
+−anchors
+Embed-NN
+MEXMA-NN
+Harrier-0.6B-NN
+Ours
+Deletion / variant
+random 20%
+Embed-NN
+MEXMA-NN
+Harrier-0.6B-NN
+Ours
+random 50%
+Embed-NN
+MEXMA-NN
+Harrier-0.6B-NN
+Ours
+random 90%
+Embed-NN
+MEXMA-NN
+Harrier-0.6B-NN
+Ours
+20% of subjects
+Embed-NN
+MEXMA-NN
+Harrier-0.6B-NN
+Ours
+
+F1@τ ∗ F1max
+
+τ5 R@≤5% FL
+
+90.9
+95.9
+83.7
+93.2
+85.7
+92.2
+
+93.4
+95.9
+89.8
+93.9
+89.6
+95.2
+
+0.75
+0.75
+0.80
+0.90
+0.80
+0.70
+
+54.8
+77.3
+53.1
+36.8
+48.6
+74.4
+
+96.4
+97.1
+93.7
+94.9
+93.6
+97.8
+
+96.4
+98.1
+93.7
+94.9
+93.6
+97.8
+
+0.80
+0.80
+0.85
+–
+0.85
+0.75
+
+62.5
+92.5
+71.9
+–
+81.2
+86.1
+
+90.2
+95.1
+84.7
+89.0
+94.6
+91.7
+
+92.2
+95.1
+90.3
+92.5
+94.6
+94.3
+
+0.75
+0.75
+0.80
+0.85
+0.85
+0.70
+
+50.8
+76.7
+54.4
+50.5
+48.0
+73.1
+
+P
+
+R
+
+F1
+
+False link
+
+93.4
+93.6
+93.6
+97.1
+
+82.5
+91.7
+89.9
+91.2
+
+87.4
+92.6
+91.5
+94.0
+
+11.5
+11.4
+12.6
+8.0
+
+88.8
+89.1
+88.3
+93.7
+
+83.4
+92.5
+90.7
+91.3
+
+85.7
+90.7
+89.3
+92.4
+
+8.4
+8.7
+9.7
+5.5
+
+75.4
+75.8
+72.2
+84.2
+
+84.8
+94.0
+92.0
+91.6
+
+79.7
+83.9
+80.9
+87.7
+
+2.9
+3.2
+3.8
+1.8
+
+96.1
+96.1
+96.2
+99.0
+
+83.0
+91.8
+89.9
+91.6
+
+88.8
+93.9
+92.8
+95.1
+
+0.3
+0.0
+0.7
+0.0
+
+Table 26: Top rows use 20% deletion and seed 0.
+We report F1 at the frozen τ ∗ , best F1 over τ ∈
+{0.45, 0.50, . . . , 0.90}, and the threshold τ5 giving the
+highest recall at ≤5% false links. Dashes mean no tested
+threshold met the cap. Bottom rows compare deletion
+regimes at τ ∗ across three configurations and three seeds
+(P pooled).
+
+
+===== PDF page 44 of 45 =====
+E
+
+Assets, Terms and AI Assistance
+
+Uses of AI. We distinguish three uses. (i) Anthropic Claude, OpenAI Codex and Google Gemini assisted in coding and debugging, tests and
+code audits, data analysis, and drafting, revising
+and editing this manuscript. (ii) The adjudication of proposed answer keys is part of the study
+method, with the models, prompt and controls of
+Appendix D. (iii) The earlier paired readings of
+translated patches (Appendix B) were AI readings.
+The archived rating forms in Appendices B and D
+are separate. An AI assistant commented on ambiguous items while those forms were being revised, and we cannot determine how far this affected them.
+What a reader can reproduce. The anonymous
+supplementary archive submitted with the paper,
+errata-lint-code.zip, covers the first two tiers
+of Table 28. Neither needs credentials or an API
+key. Tier 1 runs reproduce/verify_study.py
+on the released study tables.
+Tier 2 runs
+reproduce/hydrate_records.py, which downloads the revisions fixed in upstream_pins.json
+and checks the directly downloaded files by SHA256. It does not rebuild the audited snapshots of
+public copies. For Tier 3 the archive contains public aggregates instead of the withheld rows. Their
+digests in SHA256SUMS.txt fix the published aggregates but do not let a reader recheck the withheld
+data.
+Tier
+
+Needs
+
+Covers
+
+1 Offline
+
+Archive
+only
+
+Census counts, opportunity and
+file dates, LLM votes, grading
+spreads, patch, triage and
+per-action totals in a few seconds.
+Five rescoring results and two
+opportunity counts are stored
+values.
+14,042 MMLU items and all
+9,618 patch records from pinned
+sources, in 53 s on one laptop.
+Masked repository names,
+per-item ledgers with third-party
+text, model outputs, LLM
+transcripts and rating forms.
+
+2 Hydration Public
+network
+3 Withheld
+
+Authors
+
+Table 28: Reproducibility tiers.
+
+Reading the terms. The labels below repeat
+what publishers declare on cards, Hub tags or
+repository licence files, as checked on 13 December 2026. They do not establish rights in the underlying questions, and we neither relicense the assets
+
+nor grant permission to use them. “No terms located” means that we found none in the places we
+checked; some cards were not archived, so terms
+may still exist. Share-alike and non-commercial
+conditions apply to reuse. Our release package contains none of these third-party assets; instead, it
+ships anonymised first-party study ledgers (CC BY
+4.0) and scripts (MIT) that reconstruct the canonical items and correction records locally from the
+pinned public releases.
+Benchmarks
+and
+corrections. The
+sources cais/mmlu,
+openai/gsm8k and
+openai/openai_humaneval
+declare
+MIT. MMLU-Redux 1.0 and 2.0 and
+google-research-datasets/mbpp
+declare CC BY 4.0. Apache 2.0 is declared
+by
+truthfulqa/truthful_qa,
+sylinrl/
+TruthfulQA,
+evalplus/humanevalplus,
+evalplus/mbppplus and the MBPP+ release
+repository.
+For madrylab/platinum-bench
+(MMLU and BBH), the card keeps the source
+terms for the original items and gives CC
+BY-SA 4.0 for added annotations, while the
+GitHub repository states CC BY 4.0.
+For
+madrylab/gsm8k-platinum, the card gives MIT
+for the original GSM8K items and CC BY-SA 4.0
+for the new annotations. For juletxara/mgsm,
+the card is tagged CC BY-SA 4.0 and names
+MIT for GSM8K, and the upstream MGSM
+repository states CC BY 4.0. Where these
+declarations may cover different components, we
+leave their exact scope unresolved. We located
+no terms for lukaemon/bbh, Rowan/hellaswag
+or PleIAs/GoldenSwag. HellaSwag draws on
+wikiHow text, which we do not release.
+Harnesses. At the pinned commits, the code of
+lm-evaluation-harness, lighteval and simple-evals
+is under MIT, and the code of HELM, OpenCompass and EvalScope is under Apache 2.0. These
+licences do not cover the datasets that the harnesses
+download. HELM’s TruthfulQA file is data/v1/
+TruthfulQA.csv from sylinrl/TruthfulQA at
+commit d71c110, a repository that carries Apache
+2.0. We have no archived terms for the other 11 directly downloaded files: OpenCompass bbh; OpenCompass gsm8k; simple-evals mgsm; OpenCompass hellaswag; OpenCompass humaneval; OpenCompass mbpp; OpenCompass mbpp_plus; OpenCompass sanitized_mbpp; HELM source (berkeley
+data.tar); OpenCompass mmlu.zip; simple-evals
+CSVs (openaipublic).
+
+
+===== PDF page 45 of 45 =====
+Models. The cards of BGE-M3, multilingual-E5base, Harrier and MEXMA declare MIT. Qwen2.5
+(0.5B, 1.5B and 7B Instruct, and 0.5B and 1.5B
+base) and SmolLM2-1.7B-Instruct declare Apache
+2.0. Qwen2.5-3B-Instruct is under the Qwen Research License. Download revisions were not
+recorded for all local models.
+Predictions and logs. We sampled two cards
+of the Open LLM Leaderboard v1 per-item outputs (open-llm-leaderboard-old), and neither
+declares terms. The Leaderboard v2 entry counts
+(open-llm-leaderboard/contents) also declare
+none. The card of the Swiss AI evaluation logs
+(evaleval/EEE_datastore, revision 0337090)
+gives MIT, but it is unresolved whether this covers the embedded benchmark text and model outputs. Provider terms govern the adjudication APIs
+(Appendix D); we did not verify account-specific
+terms.
+Artwork. Figure 1 uses modified OpenMoji
+icons (CC BY-SA 4.0) and the Kalam font (SIL
+OFL 1.1).
+Census copies. Below are the 121 copy rows of
+the 192-row census table. The other rows are 12
+harness files, 45 harness tasks and 14 originals
+or corrections, covered above. A split repository
+has one row per part, and personal copies are not
+named.
+MIT (45 rows): baber/multilingual_mmlu,
+bigcode/humanevalpack[mirror],
+bigcode/humanevalpack[translation(PL)],
+cs-giung/clean-gsm8k-aug, Eurolingua/gsm8kx,
+Eurolingua/hellaswagx, Eurolingua/mmlux,
+FreedomIntelligence/MMLU_Arabic,
+FreedomIntelligence/MMLU_Chinese,
+FreedomIntelligence/MMLU_Hindi,
+FreedomIntelligence/MMLU_Indonesian,
+FreedomIntelligence/MMLU_Portuguese,
+FreedomIntelligence/MMLU_Spanish, hails/mmlu_no_train,
+hendrycks-tar(Stevross/mmlu), Joschka/big_bench_hard,
+LeoLM/MMLU_de, li-lab/MMLU-ProX, lighteval/mmlu,
+masakhane/uhura-truthfulqa, meta-math/GSM8K_zh,
+MU-NLPC/Calc-gsm8k, NiniCat/MMLU-SR, nuprl/MultiPL-E (two rows,
+HumanEval and MBPP), openai/MMMLU, RUCAIBox/bbh,
+sapienzanlp/mmlu_italian, sarvamai/mmlu-indic(en),
+TIGER-Lab/MMLU-Pro, TIGER-Lab/MMLU-STEM; 14 masked personal copies.
+Apache 2.0 (14 rows): ai4bharat/indic-gsm8k,
+CohereForAI/Global-MMLU, CohereForAI/Global-MMLU-Lite,
+domenicrosati/TruthfulQA, Eurolingua/truthfulqax,
+mukayese/gsm8k-tr, mukayese/truthful_qa-tr, tasksource/mmlu,
+tinyBenchmarks/tinyTruthfulQA, truthfulqa/truthful_qa,
+zai-org/humaneval-x[mirror],
+zai-org/humaneval-x[translation(PL)], zen-E/GSM8k-Aug; 1 masked
+personal copy.
+CC BY 4.0 (5 rows): amias-mx/mmlu-redux-2.0-spanish,
+ellamind/gsm8k-platinum-multilingual,
+fxmarty/mmlu-redux-2.0-ok, Muennighoff/mbpp; 1 masked personal copy.
+CC BY-SA 4.0 (1 row): juletxara/mgsm.
+CC BY-NC 4.0 (8 rows): alexandrainst/m_hellaswag,
+alexandrainst/m_mmlu, jon-tow/okapi_mmlu, OpenLLM-Ro/ro_gsm8k,
+OpenLLM-Ro/ro_hellaswag, OpenLLM-Ro/ro_mmlu; 2 masked personal
+copies.
+CC BY-NC-SA 4.0 (1 row): ilsp/mmlu_greek.
+CC BY 4.0 for translations, MIT for EN_GB (1 row): EC-DGT-AI/EU-MMLU.
+
+Unclear (card states MIT for MMLU-ProX only) (1 row):
+li-lab/MMLU-ProX-Lite.
+Tag “other” (1 row): INSAIT-Institute/rit-mmlu.
+No terms located (44 rows): akanepajs/mmlux-research,
+allenai/hellaswag, codeparrot/instructhumaneval,
+ellamind/humaneval-multilingual, ellamind/mbpp-multilingual,
+HuggingFaceFW/MMLU-Redux-2.0-Generative,
+JetBrains-Research/mbpp-c, lighteval/big_bench_hard,
+llamastack/mmlu_cot, LumiOpen/opengpt-x_goldenswagx,
+LumiOpen/opengpt-x_gsm8kx, LumiOpen/opengpt-x_hellaswagx,
+LumiOpen/opengpt-x_mmlux, LumiOpen/opengpt-x_truthfulqax,
+MBZUAI/human_translated_arabic_mmlu, OALL/Arabic_MMLU,
+OVHaiLLM/MMLU_ru, PromptEval/MMLU_multi_prompt_v0,
+sarvamai/gsm8k-indic, SaylorTwift/bbh, TalTechNLP/MMLU_et,
+taufeeque/mbpp-hardcode, tinyBenchmarks/tinyGSM8k,
+tinyBenchmarks/tinyHellaswag, tinyBenchmarks/tinyMMLU,
+verl-team/gsm8k-v0.4.1, whynlp/gsm8k-aug, Zaid/mmlu-random-2,
+Zaid/mmlu-random-A, Zaid/mmlu-random-D, zhuzilin/gsm8k; 13 masked
+personal copies.
+
+Queried but outside the census table. The supplementary top-200 MMLU query also fetched ten
+repositories in which no configuration linked at
+least 90% of its distinct items. They have no census row and enter no result, so we do not name
+them. Of the ten, three declare MIT, three declare
+Apache 2.0 and four have no licence tag. Other
+excluded search candidates are not listed.
+
+
