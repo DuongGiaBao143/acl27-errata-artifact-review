@@ -4,20 +4,14 @@
 \subsection{Which changes reach the grader?}
 \label{sec:grader-results}
 
-Table~\ref{tab:units} follows each question through the three tasks. Lighteval scores every item against the original key. EvalScope accepts the proposed replacement on all 100 key changes, expands the answer set on 30 questions and rewrites options on 21. The other 219 flagged items keep their original choices and single published target. Counting flags alone would conflate these cases.
-
-\paragraph{Trace check.}
-We tested four choices on every retained question, 66,920 verdicts in all, and each agreed with our reconstruction. On all 100 single replacements, editing the original key changed only Lighteval's accepted answer and editing the proposed key changed only EvalScope's. The prompts did not change (Appendix~\ref{app:redux-fields}).
-
-\paragraph{Where a question leaves the test.}
-We found four copies of Redux on the Hugging Face Hub (Table~\ref{tab:redux-consumers}). Three store the published key in their answer field for all 100 questions with proposed replacements. The fourth, \texttt{fxmarty}, contains none of the 100. Its rows match the unflagged source rows in order, including their keys.
+We reconstructed every verdict on the retained items (Table~\ref{tab:units}). All 66,920 probes agreed with the native graders. On all 100 proposed replacements, editing the published key changed only Lighteval's accepted answer. Editing the proposed key changed only EvalScope's. Reloading unchanged files affected no verdict (Appendix~\ref{app:redux-fields}).
 
 \input{sections/tab_redux_consumers}
 
-English lm-eval loads that fourth copy, so editing its answer field could never restore these questions. EvalScope loads the questions and reads the replacement field when building each sample. Lighteval loads the same questions but reads the published key.
+Three of four Hub copies stored all 100 published keys, including one personal copy whose name we mask (Table~\ref{tab:redux-consumers}). The Spanish copy covers all 100, whereas the Spanish task reads just one subject. The fourth copy, \texttt{fxmarty}, omitted all 100 items. English lm-eval loads that fourth copy.
 
 \begin{rqanswer}
-English lm-eval loads a copy that omits all 100 questions with proposed replacements. On byte-identical files in our audit, Lighteval and EvalScope credit different answers on all 100.
+Where both keys reach the grader, the field it reads determines credit. A filter applied before loading removes the opportunity to choose either key.
 \end{rqanswer}
 
 \subsection{How much does the score change?}
@@ -27,15 +21,15 @@ English lm-eval loads a copy that omits all 100 questions with proposed replacem
 \begin{figure*}[t]
 \centering
 \input{sections/fig_policy_effects}
-\caption{Signed change in accuracy (vertical axis, percentage points) for each of the 69 models, against its starting accuracy under the published keys. Left, the filter changes the scored population from 5,700 to 5,330. Right, the accepted targets change on a fixed population of 5,679. Each dot represents a model. Overlapping dots are possible.}
+\caption{Score change against each model's starting accuracy under published keys. Each panel has 69 points, some overlapping. The horizontal axes use all items for selection and common options for answer acceptance.}
 \label{fig:policy}
 \end{figure*}
 
-\paragraph{Keeping only unflagged questions.}
-Filtering raises mean accuracy by 1.37 points (Table~\ref{tab:harness-policies}). Of 69 models, 63 gain and six lose accuracy. The six performed better on the omitted questions and sit near the lower end of the accuracy range (Figure~\ref{fig:policy}). On average, accuracy on retained questions exceeds that on omitted ones by 21.13 points. The filter also removes more questions from some subjects than others. Weighting all subjects equally gives a similar gain of 1.44 points (Appendix~\ref{app:weights}).
+\paragraph{Item selection.}
+The filter removes 6.49\% of the test. Mean accuracy is 21.13 points higher on retained than on omitted items, so filtering adds $(370/5{,}700)\times21.13=1.37$ points. The six models that lose accuracy scored better on the omitted items. All three graders agree on all $69\times5{,}330$ unflagged controls.
 
-\paragraph{Changing only the accepted answers.}
-Across the 5,679 questions with unchanged options, accuracy rises by 0.77 points on average and at most 1.09. All 69 models gain when replacements and multiple targets apply together, including four that lose under replacement alone (Table~\ref{tab:changes}). Every verdict agrees on the unflagged controls.
+\paragraph{Answer acceptance.}
+Changing the accepted answers on common items adds 0.77 points. The graders disagree on 5,680 of 391,851 decisions (1.45\%). Gains exceed losses by 3,004 (Table~\ref{tab:changes}). All 69 models gain overall, although four lose under replacement alone.
 
 \begin{table}[t]
 \centering\footnotesize
@@ -50,46 +44,40 @@ Accept several on 30 & 621 & 0 & +621 & +0.16 & 69/0/0\\
 Both & 4,342 & 1,338 & +3,004 & +0.77 & 69/0/0\\
 \bottomrule
 \end{tabular*}
-\caption{Credit changes from published keys on $69\times5{,}679$ decisions. Mean is the net change in percentage points. The last column counts models gaining, tying or losing against their own original scores.}
+\caption{Of $69\times5{,}679$ choices, 5,680 change credit for a net gain of 3,004. Mean is in pp. The last column counts models gaining, tying or losing.}
 \label{tab:changes}
 \end{table}
 
-\paragraph{Gains and losses behind the mean.}
-The 69 models made 6,900 choices on the 100 questions with replacement keys. Of these, 3,721 match the proposed key, 1,338 match the published key and 1,841 match neither. Filtering excludes all three groups.
+Of the 30 expanded answer sets, 22 accept two letters, three accept three and five accept all four. Only one annotation lists all four. On four items EvalScope finds no letter in the prose and accepts every choice by default, adding 149 hits. Restoring just those published keys leaves a gain of 0.73 points.
 
-\paragraph{Random replacement letters.}
-Since so few choices match the published keys, an arbitrary new key would also tend to add credit. Drawing a different letter at random for each question shifts the mean by $+0.13$ points. Shuffling proposals within published keys gives $+0.21$. Also matching on subject gives $+0.36$ and leaves 31 keys fixed. None of 100,000 draws per rule reached the observed $+0.61$ (Appendix~\ref{app:null}). Models agree with the proposed letters more often than with arbitrary ones, which does not show that the proposals are correct.
+\paragraph{Comparing the two scores directly.}
+Filtering starts at 60.280\% and ends at 61.651\%. Changing accepted answers starts at 60.327\% and ends at 61.094\%. The baselines differ by 21 items, so subtracting the two effects would give the wrong comparison. The filtered score exceeds the revised score by 0.558 points on average before rounding, and for 59 of 69 models. This comparison changes both membership and credit.
 
-\paragraph{Several accepted answers.}
-Five questions accept all four letters. For one, the Redux annotation lists all four. For the other four it is prose that names no option, and EvalScope's fallback then accepts every option, adding 149 credits. Restoring the published keys on those four questions leaves all 69 models ahead ($+0.73$ points on average). Appendix~\ref{app:public-redux} compares two EvalScope versions.
+\subsection{How sensitive are the effects?}
 
-\subsection{Is the shift sensitive to the inputs?}
+\paragraph{Starting accuracy.}
+Both effects are larger among higher-scoring models (Figure~\ref{fig:policy}). We grouped models after inspection by published-key accuracy on all 5,700 items. Below 40\%, from 40\% to below 60\% and at least 60\% ($n=10,15,44$), mean selection effects were $-0.01$, $+1.20$ and $+1.74$ points. Acceptance effects were $+0.23$, $+0.75$ and $+0.89$.
 
-\paragraph{Rewrites and mismatched inputs.}
-Assigning the 21 rewritten questions all zero or all one gives a mean target shift between 0.59 and 0.96 points (Table~\ref{tab:harness-policies}). Removing the ten questions whose inputs differ from the source leaves every changed verdict in place and the mean at 0.77 (Appendix~\ref{app:panel}).
+\paragraph{Inputs.}
+Scoring all 21 rewrites as misses or hits bounds the mean full-set change at $+0.59$ to $+0.96$ points. Even the smallest lower endpoint among these 69 models is positive ($+0.035$), so the largest absolute shift ranges from 0.89 to 1.26. Removing ten input mismatches leaves every changed verdict in place (Appendix~\ref{app:panel}).
 
-\paragraph{Concentration by subject.}
-Virology and college chemistry hold 33 and 21 of the 100 replacements. They account for 78\% of the replacement gain above the mean from shuffling proposals within subject and published key. Without both subjects, filtering adds 0.89 points and new targets add 0.38. On the remaining 5,484 items, replacements alone add 0.247 points. Shuffling within published key gives $+0.041$ on average. Matching on subject too gives $+0.192$, with only 15 of 46 keys free to vary across 192 assignments (Appendix~\ref{app:null}).
+\paragraph{Subjects and alternatives.}
+Virology and college chemistry account for 1,584 of 3,004 net gains (52.7\%) and 54 of the 100 replacements. Because few choices match the published keys on those 100 items, even random replacements tend to help. Shuffling proposed keys within subject and published key gives a mean of $+0.36$ points against $+0.61$ observed. The same two subjects account for 78.3\% of this excess. Outside them, only 15 of 46 proposals can move. Across all 192 possible assignments the mean is $+0.192$, against $+0.247$ observed. This retrospective comparison measures agreement with choices. It cannot establish key validity (Appendix~\ref{app:null}).
 
-Resampling the 57 subjects shows how much the subject mix matters. The central 95\% of mean shifts spans 0.73 to 2.28 points for filtering and 0.27 to 1.59 for targets (Appendix~\ref{app:panel}).
+\paragraph{Weights and ranks.}
+To assess sensitivity to subject mix we resampled 57 subjects with replacement 20,000 times, keeping all models together on each draw. Table~\ref{tab:harness-policies} reports the central 95\% of means and a separate check weighting 18 model families equally. These ranges describe sensitivity to composition. Giving each subject equal weight raises the selection effect to 1.44 points. Using Lighteval's equal subject weights and EvalScope's pooled score gives a 0.80-point acceptance gap (Appendix~\ref{app:weights}). \paragraph{Scale and ranks.} Under published keys the median gap between adjacent models, including ties, is 0.41 points on all items and 0.40 on common items. The mean effects exceed those gaps, yet models often move together. Among 2,346 pairs, 13 reverse under selection and eight under acceptance. All eight come from the 39 untied pairs initially within 15 correct answers of each other. Awarding likelihood ties to the last option gives three acceptance reversals with zero overlap. Restoring the four fallback keys and dropping the ten mismatches together leaves six reversals, four of the original eight (Appendix~\ref{app:conventions}).
 
-\paragraph{Concentration by model.}
-Grouping the 69 models into 18 families by ancestry and weighting each family equally gives $+1.02$ points for filtering and $+0.64$ for targets. Of 2,346 pairs, 13 reversed order under filtering and eight under new targets. None of the eight reversed when ties went to the last option instead of the first (Appendix~\ref{app:conventions}).
-
-\paragraph{A second set of models.}
-On 100 additional leaderboard models, filtering adds 1.03 points and the new targets add 0.65. Replacement alone lowers the score of 14 models. Accepting several answers as well turns 12 of those losses into gains and two into ties.
-
-\paragraph{Does the effect persist with sampled answers?}
-The leaderboard choices come from letter likelihoods. We also sampled three answers per question from seven open-weight checkpoints and asked for an explanation and a final choice when the three disagreed or one was invalid (Appendix~\ref{app:sampled}). On the same 5,679 questions, the new targets added 483 hits and removed 131 across the seven checkpoints ($+0.89$ points). All seven gained and no pair reversed order. Using only the first draw, with invalid responses scored as misses under both rules, gave $+0.84$ points.
+\paragraph{Other predictions.}
+On the same questions, selection adds 1.03 points and acceptance 0.65 for 100 additional models (Appendix~\ref{app:panel}). Their respective starting scores are 50.614\% and 50.643\%. The filtered score (51.645\%) exceeds the revised score (51.298\%) for 73 models, by 0.347 points on average across all 100. Two additional models break even only because of the fallback. Each loses four hits without it. With sampled choices from seven checkpoints, changing accepted answers adds 483 hits and removes 131 ($+0.89$ points, Appendix~\ref{app:sampled}).
 
 \begin{rqanswer}
-With predictions fixed for 69 models, dropping flagged questions shifts accuracy by up to 2.13 points. Changing the accepted answers shifts it by up to 1.09.
+Filtering rewards models that struggled on omitted items. Broader acceptance can offset losses from individual key changes. Neither gain implies that a model improved.
 \end{rqanswer}
 
 \subsection{One checkpoint across three tasks}
 \label{sec:qwen14}
 
-So far the predictions were fixed. In practice each task also words its own prompt. We ran Qwen2.5-14B-Instruct \citep{qwen2025qwen25} through all three Redux tasks with their own loaders, prompts and graders, and a shared backend restricted to A--D (Appendix~\ref{app:qwen14}).
+Each task also constructs its own prompt. We ran Qwen2.5-14B-Instruct \citep{qwen2025qwen25} through all three Redux tasks with their own loaders, prompts and graders, and a shared backend restricted to A--D (Appendix~\ref{app:qwen14}).
 
 \begin{table}[t]
 \centering\footnotesize
@@ -101,21 +89,16 @@ Lighteval & 4,539 & 4,599 & $+60$\\
 EvalScope & 4,373 & 4,431 & $+58$\\
 \bottomrule
 \end{tabular*}
-\caption{Correct Qwen answers on 5,669 questions, the 5,679 with unchanged options minus the ten whose inputs differ from the source. Each row holds choices fixed and changes only the accepted answers. Each column holds the grading rule fixed.}
+\caption{Qwen hits on 5,669 matched items. Across the diagonal, changing both inputs and targets flips 590 verdicts ($-108$ net). Each row fixes choices.}
 \label{tab:qwen14}
 \end{table}
 
-\paragraph{Grading can offset a change in predictions.}
-Under the original keys, switching from Lighteval to EvalScope inputs cost 166 hits ($-2.93$ points, Table~\ref{tab:qwen14}). Changing the grading rule on fixed EvalScope choices added 76 hits and removed 18 ($+1.02$ points). Fixed Lighteval choices gave 75 gains and 15 losses.
+Switching both inputs and grader from Lighteval to EvalScope changed 590 verdicts (241 gains, 349 losses). The net loss of 108 masks two opposing effects (Table~\ref{tab:qwen14}). Changing inputs first cost 166 hits. Changing the accepted answers then added 58. Reversing the order gave $+60$ and $-168$ hits. Thus the grading effect differs by two hits between the two sets of choices. Similarly, filtering Lighteval choices added 2.18 points, while using English lm-eval's own choices on those items cost 1.13 points.
 
-\paragraph{Filtering can also mask a change.}
-Restricting Lighteval's choices to the 5,330 items in English lm-eval raised accuracy by 2.18 points. On those items, using lm-eval's own choices instead cost 60 hits ($-1.13$ points).
-
-\subsection{Public scores and new EvalScope runs}
+\subsection{Published scores and new EvalScope runs}
 \label{sec:public-redux}
 
-We also looked for public runs whose items, answers and grades we could check. A public Lighteval cache for LIMOPro, a fine-tuned model, reproduces its published score under the original keys (2,510 of 5,700). On the 5,679 shared items, the revised targets would add 0.51 points for LIMOPro and 0.93 for the GPT-4o choices that the Redux authors took from the HELM framework~\citep{liang2023helm}.
+We reproduced a public Lighteval score for LIMOPro (2,510/5,700) and all 684 grades in a public EvalScope~1.9.0 report covering only six items per subject for Ternary Bonsai 27B and Qwen3.6-27B. Five replacements add 1.46 points per model on that subset. We then ran both models on all 5,700 items with the report's decoding settings. Holding extracted responses fixed, revised acceptance on 5,679 items added 1.06 and 1.02 points respectively (Appendix~\ref{app:public-redux}).
 
-One public EvalScope~1.9.0 report covers two models, Ternary Bonsai 27B and Qwen3.6-27B, on the first six items of each subject. We reproduced all 684 grades. Five replacement keys fall among these 342 items and add 1.46 points per model.
-
-We then generated new responses from both models to all 5,700 items with the report's decoding settings. Holding extracted choices fixed, the 100 replacements added 0.93 points for Bonsai and 0.89 for Qwen3.6. Including multiple answers on the 5,679 shared items gave $+1.06$ and $+1.02$ points (Appendix~\ref{app:public-redux}, Table~\ref{tab:full-evalscope}).
+\paragraph{What reports disclose.}
+For 7 of 23 papers, we could establish how flagged items were treated and which answers earned credit (Appendix~\ref{app:survey}). Four required linked code. One, by \citet{yue2026taught}, reports twelve models under both keys and releases their responses. We reproduced all 24 error rates. On their 5,406 items, replacing 85 keys added 737 hits and removed 190, raising mean accuracy by 0.84 points. One of 66 model pairs reversed, separated by two hits before and one after. Omitting those 85 items instead added 1.20 points. This convenience sample cannot show how often either key is used.

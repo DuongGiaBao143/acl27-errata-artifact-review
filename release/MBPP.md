@@ -1,6 +1,6 @@
 # MBPP+ program tests
 
-Section 6 and Appendix B.12 compare which tests give credit to a fixed program. Table 29 reports three Qwen archives under two extractions, then six other archives under one selection rule per source. The pins for [Qwen and the grading paths](study/mbpp_sources.json) and [the additional archives](study/mbpp_extra_sources.json) give revisions, URLs and SHA-256 values. No model outputs, test text, prompts or sandbox images are distributed with this check.
+Section 6 and Appendix B.12 compare which tests give credit to a fixed program. Table 31 reports three Qwen archives under two extractions, then six other archives under one selection rule per source. The pins for [Qwen and the grading paths](study/mbpp_sources.json) and [the additional archives](study/mbpp_extra_sources.json) give revisions, URLs and SHA-256 values. No model outputs, test text, prompts or sandbox images are distributed with this check.
 
 ## Offline check
 
@@ -34,7 +34,7 @@ For the main rows, the panel names follow [Qwen3-1.7B](https://huggingface.co/da
 
 We fixed the selection rules for this extension after the Qwen replay and before scoring the new programs. Each main archive contributes one program for every target ID. The two groups have different sources and prompt conventions. Compare scores within each group. Archive names and settings follow the depositors' descriptions. We cannot authenticate model weights or recover every generation prompt.
 
-The [additional ledger](study/mbpp_extra.csv) has 3,912 rows. Its `full` group includes only the six rows of Table 29 listed below. Each has 378 problems, including extraction failures. We used no earlier grades to select the programs.
+The [additional ledger](study/mbpp_extra.csv) has 3,912 rows. Its `full` group includes only the six rows of Table 31 listed below. Each has 378 problems, including extraction failures. We used no earlier grades to select the programs.
 
 | Archive | lm-eval | ES first three | ES ordinary | ES full | Lost | Gained | Change (pp) |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -145,7 +145,7 @@ RUN=reproduce/mbpp_exec/run.py
 
 ### Repeatability and import control
 
-Table 29 accounts for 4,536 of 7,059 rows in the two ledgers. The remaining 2,523 cover the original MBPP transfer, other extractions, reference solutions and controls. Deduplicating by problem and solution digest leaves 5,376 programs. Each repeat maps their four conditions back to 28,236 row-level verdicts.
+Table 31 accounts for 4,536 of 7,059 rows in the two ledgers. The remaining 2,523 cover the original MBPP transfer, other extractions, reference solutions and controls. Deduplicating by problem and solution digest leaves 5,376 programs. Each repeat maps their four conditions back to 28,236 row-level verdicts.
 
 Our isolated lm-eval worker initially omitted the NumPy import that code_eval performs before forking. All six workers failed a first import inside the execution guard and passed the same probe after preloading NumPy. We corrected the worker and repeated all 5,376 lm-eval executions three times on 26 December 2026 (55–58 seconds each). Each repeat changed exactly one previous grade. GPT-4o mini on problem 721 now passes the first three tests and still fails the full suite. Its trace changed from 0110 to 1110.
 
@@ -153,7 +153,7 @@ We paired these runs by repeat index with the three original executions of the E
 
 ## Three graders on two Plus benchmarks
 
-Run `python reproduce/verify_plus.py` for Table 30. The [ledger](study/plus_pairs.csv) records one row per benchmark, archive and problem, including SHA-256 digests of the program and both HF scripts. The [source list](study/plus_sources.json) pins inputs and grader versions. The offline check validates the files, matches MBPP+ grades to Table 29 by archive and ID, reconstructs the OpenCompass aggregation rules and counts gains and losses per archive and overall. It does not run untrusted code. The Docker replay above covers Table 29 only.
+Run `python reproduce/verify_plus.py` for Table 32. The [ledger](study/plus_pairs.csv) records one row per benchmark, archive and problem, including SHA-256 digests of the program and both HF scripts. The [source list](study/plus_sources.json) pins inputs and grader versions. The offline check validates the files, matches MBPP+ grades to Table 31 by archive and ID, reconstructs the OpenCompass aggregation rules and counts gains and losses per archive and overall. It does not run untrusted code. The Docker replay above covers Table 31 only.
 
 | Dataset | Graders in order | Passes | Lost | Gained | Different | Distinct IDs |
 |---|---|---:|---:|---:|---:|---:|

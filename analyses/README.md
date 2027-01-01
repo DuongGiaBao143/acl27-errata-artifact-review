@@ -10,6 +10,6 @@
 | How much of the virology score gain comes from changing keys and from dropping questions? | [Item counts and paired scores](virology.json) | Run `python code/bounds_r6.py` from `artifact/` with the archived predictions. |
 | Do ID-only patching and errata-lint edit the intended translated row and option? | [Paired results](translated-patches/results/paired_results.csv) and [per-record ledger](translated-patches/results/paired_ledger.csv) | [Evaluation and reference checks](translated-patches/README.md) |
 | How precise are errata-lint patches on its demonstrations and on held-out translated copies? | [Demo summary](patch-precision/results/demo_summary.csv) and [held-out summary](patch-precision/results/heldout_summary.csv) | [Selection rule, references and commands](patch-precision/README.md) |
-| How often did reviewers agree, and which edits and proposed keys did they support? | [Agreement](human-validation/results/agreement.csv) and [comparison with frozen policies](human-validation/results/comparison.csv) | [Counting rules and privacy](human-validation/README.md) |
+| Which Redux policies can readers recover? | [Survey records](../release/study/redux_survey.csv) | [Protocol and replay](../release/SURVEY.md) |
 
 The [manuscript](../manuscript/main.tex) also covers the [harness policy replay](../release/SCORES.md) and [MEXMA-NN comparison](../docs/archive/mexma-evaluation.md).

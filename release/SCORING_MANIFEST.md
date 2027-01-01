@@ -1,6 +1,6 @@
 # Redux scoring manifest
 
-From the unpacked kit, run with Python 3.10 or later:
+Run the exporter from the unpacked kit with Python 3.10 or later.
 
 ```sh
 python reproduce/scoring_manifest.py --out ../redux-scoring-manifest.json
@@ -14,6 +14,17 @@ then checks cross-file coverage, identity, option order, inclusion, grades,
 and fallback provenance. It writes deterministic UTF-8 JSON after validation.
 The destination's parent directory must exist. A failed validation leaves any
 prior output in place.
+
+## Compare the two signatures on page 8
+
+~~~sh
+python reproduce/compare_masks.py ../redux-scoring-manifest.json
+python reproduce/compare_masks.py ../redux-scoring-manifest.json --right lm_eval
+~~~
+
+The first command aligns Lighteval and EvalScope by ID. It sets aside 21 changed option sequences. Of 5,679 aligned questions, 130 have different masks. The output lists all 243 letters that change credit as a pair of grades in left, right order. These are possible choice changes across four probes per question. The 5,680 changed grades in the paper count the choices actually recorded for the 69 models. The second command finds 370 omissions and identical grades on the remaining 5,330 items.
+
+Both digests use the left task's order on shared inputs. Supply --other PATH to compare with a second compatible export and --left NAME or --right NAME to choose the two tasks. Retain the score aggregation rules alongside the digests. Neither a prompt nor a weight is part of the digest. The exporter includes file_sha256 under each dataset pin and question_sha256 under each item. The 58 Redux files include 57 subject files and the dataset card. The paired test checks every reported letter against the four individual native grade columns. This is a second calculation on the same observations.
 
 ## What the JSON records
 

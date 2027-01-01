@@ -28,7 +28,7 @@ TIERS = [
          inputs="release archive only",
          command="python reproduce/verify_study.py",
          observed_runtime="about 3 s",
-         checks="census counts and opportunity split; file dates; LLM vote counts; grading-policy spreads and rank swaps; "
+         checks="census counts and opportunity split; file dates; grading-policy spreads and rank swaps; "
                 "patch totals; matcher baselines; partial uptake; triage and per-action totals",
          cannot_check="how each ledger row was derived from upstream data"),
     dict(tier=2, name="Pinned hydration", network="Hugging Face and GitHub, public", credentials="none",
@@ -47,7 +47,7 @@ TIERS = [
 ]
 
 ROWS, PER_COPY, PER_MODEL = "recomputed from item or copy rows", "recomputed from per-copy counts", "recomputed from per-model scores"
-STORED, FORMS = "stored aggregate, read back", "aggregate of archived forms, origin unresolved"
+STORED = "stored aggregate, read back"
 RESULTS = [  # result, expected value, basis, file, path in the verifier output
     ("Post-release copies carrying the changes", [1, 47], ROWS, "census_copies.csv", "census.post_copies"),
     ("  annotations only", [1, 27], ROWS, "census_copies.csv", "census.post_opportunity_split.annotation_only"),
@@ -58,8 +58,6 @@ RESULTS = [  # result, expected value, basis, file, path in the verifier output
     ("Copies built on a correction", [2, 5], ROWS, "census_copies.csv", "census.built_copies"),
     ("Default harness tasks", [0, 34], ROWS, "census_copies.csv", "census.default_tasks"),
     ("Correction harness tasks", [9, 11], ROWS, "census_copies.csv", "census.correction_tasks"),
-    ("Relabels supported by both LLMs, of 100", 68, ROWS, "adjudication_votes.csv", "adjudication.joint_consensus"),
-    ("Relabels upheld after the tie-break, of 100", 79, ROWS, "adjudication_votes.csv", "adjudication.upheld_after_tiebreak"),
     ("Largest grading-policy spread (pp)", 2.13, PER_MODEL, "runtime_model_scores.csv", "harness_policies.max_spread_pp"),
     ("Largest spread on common items (pp)", 1.09, PER_MODEL, "runtime_model_scores.csv", "harness_policies.common_max_diff_pp"),
     ("Pairwise rank swaps on common items", 8, PER_MODEL, "runtime_model_scores.csv", "harness_policies.common_swaps"),
@@ -67,9 +65,6 @@ RESULTS = [  # result, expected value, basis, file, path in the verifier output
      "harness_policies.runtime_constant_a_hits.lighteval"),
     ("Constant-A hits in EvalScope, of 5,700", 1311, STORED, "rescoring_summary.json",
      "harness_policies.runtime_constant_a_hits.evalscope"),
-    ("Largest full-MMLU gain from relabels (pp)", .36, STORED, "rescoring_summary.json", "full_mmlu.relabel_max_pp"),
-    ("Mean virology gain from relabels (pp)", 14.0, STORED, "rescoring_summary.json", "virology.relabel_gain_pp"),
-    ("Mean virology gain from relabels and drops (pp)", 20.4, STORED, "rescoring_summary.json", "virology.total_gain_pp"),
     ("Precision of translated patches against the automatic reference (%)", 99.86, PER_COPY, "heldout_summary.csv",
      "heldout_patches.resolved_precision_pct"),
     ("Correct edits in the seven-family demonstrations, of 9,112", 9111, PER_COPY, "demo_summary.csv",
@@ -86,9 +81,7 @@ WITHHELD = [  # withheld input, reason, stand-ins
      [STUDY / "heldout_summary.csv", STUDY / "paired_results.csv", STUDY / "demo_summary.csv"]),
     ("Per-question model outputs used for rescoring", "upstream cards declare no terms",
      [STUDY / "runtime_model_scores.csv", STUDY / "rescoring_summary.json"]),
-    ("LLM prompts and transcripts", "contain benchmark text", [STUDY / "adjudication_votes.csv"]),
-    ("Archived rating forms", "reviewer privacy and benchmark text",
-     [STUDY / "human_agreement.csv", STUDY / "human_comparison.csv"]),
+
 ]
 
 
@@ -110,11 +103,6 @@ def results(report):
         value = f"{expected[0]}/{expected[1]}" if isinstance(expected, list) else expected
         rows.append(dict(result=name.strip(), value=value, tier=1, basis=basis, file=f"release/study/{file}",
                          verifier_path=path))
-    for name, path in [("Matching pairs of archived forms, translated rows", "translated_rows_agree"),
-                       ("Matching pairs of archived forms, proposed keys", "proposed_keys_agree")]:
-        k, n = report["archived_rating_forms"][path]
-        rows.append(dict(result=name, value=f"{k}/{n}", tier=3, basis=FORMS, file="release/study/human_agreement.csv",
-                         verifier_path=f"archived_rating_forms.{path}"))
     return pd.DataFrame(rows)
 
 

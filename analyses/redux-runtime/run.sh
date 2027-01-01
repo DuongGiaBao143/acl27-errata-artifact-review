@@ -2,8 +2,9 @@
 set -eu
 export CUDA_VISIBLE_DEVICES="" OMP_NUM_THREADS=2 TOKENIZERS_PARALLELISM=false
 export HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1
-export AUDIT_MIRROR=/mnt/d/PROJECT/NCKH/errata-harness-deps/MS
-export AUDIT_MANIFEST=/mnt/c/Users/Crink/openresearch/files/acl27-p05-errata-ce761f/redux-harness-runtime/source-check.json
+: "${AUDIT_MIRROR:?Set AUDIT_MIRROR to the local dataset mirror directory}"
+: "${AUDIT_MANIFEST:?Set AUDIT_MANIFEST to the input source-check.json file}"
+export AUDIT_MIRROR AUDIT_MANIFEST
 export AUDIT_OUT="$HOME/.local/share/errata-redux-results/${ORX_RUN_ID:?}"
 mkdir -p "$AUDIT_OUT"
 cd "$(dirname "$0")"

@@ -1,0 +1,30 @@
+\subsection{What published Redux scores disclose}
+\label{app:survey}
+
+Can readers tell which flagged items count towards a published Redux score and which answers earn credit?
+
+\input{sections/tab_survey}
+
+\paragraph{Selection.}
+On 28~December 2026, before inspecting search results, we fixed the stopping rule and eligibility criteria. We took the first 24 accessible reports of an original English Redux evaluation, excluding the dataset paper. Two alphaXiv keyword searches, a literature search and OpenAlex yielded 121 distinct candidates. We reached 24 at rank 53 after 27 exclusions and two inaccessible texts. After screening, we excluded one English control for Arabic dialect comparisons \citep{altakrori2026dialectal}. We retained the other 23 without replacement.
+
+\paragraph{Evidence for each result.}
+AI assistants screened the papers and extracted one result per paper, with its page, system and supporting evidence. One author reviewed 22 entries and confirmed the revised ReadBench classification after we checked the released code and data. The review did not include independent recoding. We inspected linked code for eight papers. The ledger in \path{study/redux_survey.csv} records sources for each decision.
+
+\paragraph{What the reports settle.}
+Two papers specify both rules, four more require linked code and one provides responses for replay (Table~\ref{tab:survey}). For the other 16, at least one rule remains unresolved. Eight name Redux~2.0, which carries both keys. \citet{zhang2026turingllm} report 5,330 items, matching our unflagged count, but do not specify that filter.
+
+For ReadBench, Table~\ref{tab:survey} gives the reported change when the options appear as images instead of text \citep[Figure~3]{clavie2025readbench}. The standard split samples up to 35 items per subject. All 5,700 inputs in the released pool match our questions, ordered options and published keys, including the 100 proposed replacements. The exact sample remains unverified. Restoring the English control leaves 17 of 24 unresolved. Dropping ReadBench and a result labelled MMLU from the main sample leaves 15 of 21.
+
+\paragraph{One release, two item sets.}
+\citet{wu2026draftkv} and \citet{tao2026latentcommbench} both use Redux~2.0 and report 5,632 and 5,659 items. Applying their published rules to our 5,700 rows reproduces both counts. The two sets share 5,627 items. Five appear only in the first and 32 only in the second, so membership differs on 37 items although the totals differ by 27. We have not verified the item IDs behind either paper's score.
+
+\input{sections/tab_survey_replay}
+
+\paragraph{Replaying twelve models.}
+\citet[Table~38]{yue2026taught} report error rates for twelve models under the published and proposed keys. We regraded their \href{https://github.com/liyu2195/taught-alike-graded-alike/tree/51e24eca9c241f6c31b1e4c63c14c3753e48949f/work/story}{released responses} with their parsing and retry rules, counting 24 answers without a letter as errors, and recovered all 24 printed rates. We add the item-level gains and losses, the comparison with exclusion and the match to our records.
+
+Their 5,406 questions comprise 5,321 unflagged items and 85 of our 100 replacements. Every question, option order and key matches our ledger. Replacing the 85 keys changes 927 of 64,872 decisions, with 737 gains and 190 losses. All twelve models gain, by 0.59 to 0.94 points (Table~\ref{tab:survey-replay}). Omitting the 85 items instead adds 1.12 to 1.24 points. One of 66 model pairs changes order when the keys change. Gemini~4 Carbon starts two errors ahead of Gemini~4 Argon and ends one behind. Omission reverses no pair. This archive supplies different predictions on the same proposals. The gains do not establish key correctness.
+
+\paragraph{Scope.}
+This convenience sample includes preprints and depends on search order. An open entry describes what we could establish from the paper and the code we inspected. The authors may have applied a clear rule that we did not find. The counts cannot estimate how often published scores use either key, and they provide no evidence that any author graded by mistake. \path{SURVEY.md} gives the commands to check both tables.

@@ -1,35 +1,30 @@
 \section{Discussion and Conclusion}
 \label{sec:discussion}
 
-\paragraph{How far did the correction travel?}
-On Redux, the graders chose different fields in one record. On MMMU, one grader took its key from another file. On MBPP+, two graders ran extra tests but differed in whether base tests counted. Exclusions also entered at different stages. English lm-eval inherited a filtered copy of Redux, while Inspect Evals filtered HLE itself.
+Lighteval and EvalScope in Figure~\ref{fig:example} agree on the files, the options and whether to include the question. They disagree on what earns credit. SacreBLEU records the evaluation parameters in a compact version string \citep{post2018bleu}. We extend that idea to scoring decisions by hashing the ordered item identifiers, questions, choices and acceptance masks.
 
-\paragraph{Reporting a correction.}
-Record the data revision, framework commit, retained IDs, grading rule, aggregation and a hash of any separate answer file. For programs, add a digest of the tests actually run, the imports, the runtime and the timeout. An end-to-end run also needs the prompt, decoding and answer extraction settings.
-
-\begin{center}
 \begin{tcolorbox}[colback=answerblue,colframe=answerborder,boxrule=.4pt,arc=2mm,left=4pt,right=4pt,top=4pt,bottom=4pt]
 \footnotesize
-\textbf{Example entry for the change of accepted answers on Redux}\\[2pt]
-\textbf{Data.} MMLU-Redux 2.0, source revision \texttt{372ea425}, matched ModelScope snapshot.\\
-\textbf{Task.} EvalScope \texttt{fb61a8dd}. Scoring inputs, SHA-256 prefix \texttt{8d6bd0485f81}.\\
-\textbf{Items.} Exclude 21 option rewrites, retain 5,679 questions.\\
-\textbf{Credit.} Use 100 replacement keys, 30 multi-answer sets (four from a fallback) and the remaining published keys.\\
-\textbf{Predictions.} Archived five-shot MMLU choices from lm-eval, scored by item micro-accuracy.
+\textbf{Scoring signatures for the Redux acceptance contrast}\\[2pt]
+\textbf{Data.} Redux~2.0 \texttt{372ea425} and matching ModelScope files. The ModelScope task requested no specific revision. Exclude 21 option rewrites.\\
+\textbf{Common items.} 5,679 IDs with questions, ordered options and four-bit acceptance masks.\\
+\textbf{Lighteval} \texttt{b97a6533}. Published keys. SHA-256 prefix \texttt{b9866ffac9fe}.\\
+\textbf{EvalScope} \texttt{fb61a8dd}. Replace 100 keys and expand 30 sets, including four fallbacks. Prefix \texttt{8d6bd0485f81}.\\
+\textbf{Predictions and weights.} Archived five-shot choices, first maximum, equal weight per item.
 \end{tcolorbox}
-\end{center}
 
-\paragraph{Locating a disagreement.}
-When two scores differ, first compare the retained IDs and the ordered options. Set rewritten questions aside, then vary the key on fixed choices and count gains and losses. For code, record the tests run, which must pass and the timeout. Otherwise a change in predictions can hide a grading effect, as in \S\ref{sec:qwen14}.
+\paragraph{Diagnosing a difference.}
+Compare the retained IDs and ordered options first. Set rewrites aside. With responses fixed, compare acceptance masks and count both gains and losses. Here the digests differ even though every retained question and option matches. To locate the affected items and letters, run the following commands in the unpacked kit from \path{reproduce/} (Appendix~\ref{app:reproduce}).
+\begin{flushleft}
+\small
+\verb|python scoring_manifest.py --out redux.json|\\
+\verb|python compare_masks.py redux.json|
+\end{flushleft}
+The second command compares the two masks on each question with matching inputs. It locates 243 changes among $4\times5{,}679$ possible choices, on 130 items. These counts need no model predictions.
 
-\paragraph{When a judge assigns credit.}
-For open-ended answers, record the reference, judge version and prompt. If the reference changes, run the same judge on the saved responses with both references, and repeat the original condition to measure the judge's own variation.
+A manifest should record the requested revision and hashes of the files actually loaded. A revision request alone misses cache reuse on MMLU-Pro. Retained IDs expose the Redux exclusion. They miss the two graders' choice of key field.
 
-\paragraph{How common is this?}
-Only one of the 124 pairs we screened exposed both keys within identical records (Appendix Table~\ref{tab:task-funnel}). How often graders disagree and which key is right remain open questions.
+For a complete run, record the prompt, decoding settings, answer extractor and treatment of invalid responses. For separate answer files, record the file hash too. For programs, report the executed tests, imports, pass criterion, runtime and timeout. For judged answers, preserve the reference, judge version and prompt. Repeat the original condition to measure judge variation before attributing a change to the reference.
 
-\paragraph{Checking translated copies.}
-Of 5,300 requests, \tool{} proposed 3,744 edits and wrote 2,354 to candidate files. In three blinded checks, models flagged 0.25--0.51\% of written edits and 2.95--4.17\% of withheld proposals for review (Appendix Table~\ref{tab:translation-check}).
-
-\paragraph{Conclusion.}
-In the opening example, the correction reached two graders, but only one awarded a point for B. The third grader never received the question. A reader needs the loaded revision, the retained questions and the accepted answers to reconstruct all three outcomes.
+\paragraph{How far does the finding travel?}
+Only one pair exposed competing keys in identical files. Elsewhere, filters, cached revisions, separate answer files and test suites changed credit or coverage. Reporting both the items scored and the answers accepted makes these differences visible.

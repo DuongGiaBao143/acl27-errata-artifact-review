@@ -1,4 +1,5 @@
 import sys
+import hashlib
 import zipfile
 from pathlib import Path
 
@@ -12,6 +13,9 @@ M = br.load_manifest()
 
 def test_shipped_manifest_is_clean():
     assert br.problems(M) == []
+    private = {"adjudication_votes.csv", "model_vote_summary.json", "test_model_votes.py",
+               "check_archived_votes.py", "human_agreement.csv", "human_comparison.csv"}
+    assert private.isdisjoint(Path(e["dst"]).name for e in M["files"])
 
 
 def test_manifest_is_explicit_and_code_only():
@@ -56,6 +60,30 @@ def test_license_required(tmp_path):
     (tmp_path / "a.py").write_text("x = 1\n", encoding="utf-8")
     m = dict(M, files=[{"src": "a.py", "dst": "a.py"}])
     assert any("LICENSE" in p for p in br.problems(m, tmp_path))
+
+
+@pytest.mark.parametrize("name", ["human_agreement.csv", "human_comparison.csv", "human_validation.json"])
+@pytest.mark.parametrize("key", ["src", "dst"])
+def test_excludes_pilot_at_both_ends(tmp_path, name, key):
+    entry = {"src": "LICENSE", "dst": "sample.txt", key: "study/" + name}
+    m = dict(M, files=[{"src": "LICENSE", "dst": "LICENSE"}, entry])
+    assert any("excluded pilot" in message for message in br.problems(m, tmp_path))
+
+
+def test_submission_pair_is_complete(tmp_path):
+    code, data = br.split(M, tmp_path)
+    root = M["name"] + "/"
+    with zipfile.ZipFile(code) as c, zipfile.ZipFile(data) as d:
+        assert set(c.namelist()).isdisjoint(d.namelist())
+        assert set(d.namelist()) == {root + e["dst"] for e in M["files"]
+                                     if e["dst"].startswith("study/")} | {root + "DATA_LICENSE.txt"}
+        found = {p: z.read(p) for z in (c, d) for p in z.namelist()}
+    with zipfile.ZipFile(br.build(M, tmp_path / "all.zip")) as z:
+        assert found == {p: z.read(p) for p in z.namelist()}
+    for line in found.pop(root + "SHA256SUMS.txt").decode().splitlines():
+        digest, name = line.split("  ")
+        assert hashlib.sha256(found.pop(root + name)).hexdigest() == digest
+    assert not found
 
 
 def test_unlisted_files_never_shipped(tmp_path):

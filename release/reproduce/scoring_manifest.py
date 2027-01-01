@@ -121,6 +121,9 @@ def build_manifest(kit=KIT):
         group = row["policy_group"]
         require(uid == f"{subject}/{row['canonical_idx']}", f"{uid}: inconsistent canonical ID")
         require((row["error_type"] == "ok") == (group == "ok"), f"{uid}: inconsistent ok status")
+        if group == "ok":
+            require(row["question_sha256"] == row["fxmarty_question_sha256"],
+                    f"{uid}: included English question changed")
         require(row["rewritten_options"] == str(int(group == "rewrite")), f"{uid}: inconsistent rewrite status")
         grades = {task: task_grade(task, row, trace[task, uid]) for task in TASKS}
         revised = grades["evalscope"]
@@ -138,6 +141,7 @@ def build_manifest(kit=KIT):
         items[uid] = {
             "subject": subject,
             "redux_idx": int(row["redux_idx"]),
+            "question_sha256": row["question_sha256"],
             "policy_group": group,
             "error_type": row["error_type"],
             "published_answer": LETTERS[int(row["published_index"])],
@@ -153,6 +157,13 @@ def build_manifest(kit=KIT):
             and all_four.total() == summary["all_four_items"], "All-four provenance mismatch")
     datasets = {entry["name"]: {key: entry[key] for key in ("repo", "revision")}
                 for entry in pins["datasets"]}
+    for entry in pins["datasets"]:
+        files = {record["path"]: record["sha256"] for record in entry["files"]}
+        require(len(files) == len(entry["files"]), "Duplicate dataset file path")
+        datasets[entry["name"]]["file_sha256"] = files
+    require(len(datasets["redux"]["file_sha256"]) ==
+            summary["functions"]["evalscope"]["verified_modelscope_files"],
+            "Unexpected number of matched files in the ModelScope snapshot")
     filtered = next(entry for entry in pins["datasets"] if entry["name"] == "fxmarty")
     require({entry["path"].split("/")[0]: entry["sha256"] for entry in filtered["files"]
              if entry["path"].endswith(".arrow")} == summary["functions"]["lm_eval"]["dataset_arrow_sha256"],

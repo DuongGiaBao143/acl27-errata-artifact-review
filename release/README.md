@@ -5,24 +5,30 @@ This kit accompanies *Do Benchmark Corrections Propagate? Tracing Published Fixe
 The optional `errata-lint` tool helps maintainers find rows to inspect in dataset copies. Its candidate edits play no role in the Redux or GSM8K score comparisons.
 
 - **Software (`code/`, `reproduce/`, `example/`):** MIT License (`LICENSE`).
-- **Anonymized first-party study ledgers (`study/`):** CC BY 4.0 (`DATA_LICENSE.txt`). Individual repositories below 1,000 monthly downloads are pseudonymized as `personal copy 1..31`. The ledgers hold item indices, answer letters (including the 100 replacement indices), normalized model votes and derived counts. Third-party benchmark text, the prose of correction annotations, patched copies, prompts, LLM reasoning transcripts and raw model responses are excluded.
+- **Anonymized first-party study ledgers (`study/`):** CC BY 4.0 (`DATA_LICENSE.txt`). Individual repositories below 1,000 monthly downloads are pseudonymized as `personal copy 1..31`. The ledgers hold item indices, answer letters (including the 100 replacement indices), normalized translation-check decisions and derived counts. Third-party benchmark text, the prose of correction annotations, patched copies, prompts, LLM reasoning transcripts and raw model responses are excluded.
 
 ## 1. Install and run offline checks
 
-From the unpacked directory with Python 3.12, install the dependencies, run the test suite and verify all headline study tables offline:
+Extract errata-lint-code.zip and errata-lint-data.zip into the same parent directory. Work in the resulting errata-lint-code/ directory with code/, reproduce/ and study/ side by side. SHA256SUMS.txt covers both archives. With Python 3.12, install the dependencies once and run the checks offline.
 
 ```sh
 python -m pip install -r requirements-lint.txt
-python -m pytest -q example code/test_errata_lint.py test_reproduce.py test_rebuild_redux.py test_pro.py test_public_redux.py test_full_evalscope.py test_mmmu.py test_mbpp.py test_gsm8k.py test_rebuild_scores.py test_panel.py test_qwen14.py test_sampled.py test_mechanisms.py test_null_keys.py test_hle.py test_scoring_manifest.py test_second_case.py test_tasks.py test_copies.py test_write_copies.py test_translations.py
+python -m pytest -q example code/test_errata_lint.py test_reproduce.py test_rebuild_redux.py test_pro.py test_public_redux.py test_full_evalscope.py test_mmmu.py test_mbpp.py test_gsm8k.py test_rebuild_scores.py test_panel.py test_qwen14.py test_sampled.py test_mechanisms.py test_null_keys.py test_hle.py test_scoring_manifest.py test_second_case.py test_tasks.py test_copies.py test_write_copies.py test_translations.py test_survey.py
 python reproduce/verify_study.py
+python reproduce/review_checks.py
 ```
+
+We checked the offline kit on a CPU with Python 3.12.7, NumPy 2.5.5, pandas 3.1.2, PyArrow 26.0.1, SciPy 1.18.1, RapidFuzz 3.14.7, datasketch 2.0.0 and pytest 9.2.0. Five skips are expected in a fresh extraction. Two tests compare against the source checkout. The other three need the private archive, full model response files or a 69-model prediction cache. The checks that need nonpublic records are optional.
+
+The second script recomputes the descriptive contrasts, including the direct difference between filtering and changing accepted answers, model accuracy bands, adjacent-model score gaps, near ties and subject contributions from the released counts. It uses only the Python standard library.
 
 [Panel checks](PANEL.md) reproduce both contrasts after each subject omission, changes in family weighting and the separate 100-model archive extension. [Version and weighting checks](NATIVE.md#evalscope-release-comparison-and-subject-weighting) compare EvalScope 1.9.0 to the audit and separate within-subject filtering from weight changes. The offline verifier uses integer subject counts. The public replay checks those counts against fixed five-shot predictions.
 
-The default verifier and the [Redux scoring manifest](SCORING_MANIFEST.md) work without model votes or private rating forms. To export the retained IDs, option hashes, acceptance masks, exclusions, fallback reasons and aggregation rules for the three pinned tasks, run
+To export the retained IDs, option hashes, acceptance masks, exclusions, fallback reasons and aggregation rules for the three pinned tasks (see [SCORING_MANIFEST.md](SCORING_MANIFEST.md)), run
 
 ~~~sh
 python reproduce/scoring_manifest.py --out ../redux-scoring-manifest.json
+python reproduce/compare_masks.py ../redux-scoring-manifest.json
 ~~~
 
 [SECOND_CASE.md](SECOND_CASE.md) distinguishes the 124 cross-framework pairs from nine historical comparisons. It separates target inspection, controlled scoring and incomplete evidence. The later [MMMU check](MMMU.md) traces an external answer file outside both lists. The [MBPP+ replay](MBPP.md) examines executable tests. [HLE.md](HLE.md) gives a separate offline command to reconstruct the Gold and revised-key membership lists from the pinned datasets.
@@ -32,29 +38,30 @@ The offline report separates the two research questions from the descriptive inv
 | Question | Inputs and scope | Where to check |
 | --- | --- | --- |
 | Which questions and targets reached a grader? | 5,700 Redux items, including 100 single replacements | `census.redux_states` (Table 3), `native` and [NATIVE.md](NATIVE.md) |
-| How many task pairs could differ on one snapshot? | 45 task entries, 139 pairs within a benchmark family | `task_pairs` (Table 19) and [SECOND_CASE.md](SECOND_CASE.md#how-many-pairs-could-show-it) |
+| How many task pairs could differ on one snapshot? | 45 task entries, 139 pairs within a benchmark family | `task_pairs` (Table 21) and [SECOND_CASE.md](SECOND_CASE.md#how-many-pairs-could-show-it) |
 | What changes with fixed predictions? | 69 models, 5,700 versus 5,330 items for filtering and 5,679 shared items for targets | `grading_changes`, `harness_policies` and [SCORES.md](SCORES.md) |
 | How much of the difference comes from grading? | Qwen2.5-14B-Instruct, 5,669 aligned items | `qwen14.paired` (Table 6) and [QWEN14.md](QWEN14.md) |
 | Which changes offset losses from key replacement? | Separate panels of 69, 100 and seven, with signed pair margins for the original 69 | `target_mechanisms` and [PANEL.md](PANEL.md#grading-mechanisms-and-pair-margins) |
 | Would random replacement letters give the same shift? | 100 single-replacement items, panels of 69 and 100 models | `null_keys` and [PANEL.md](PANEL.md#random-replacement-keys) |
 | Does the target effect persist with sampled answers? | Seven checkpoints, 5,679 unchanged choice lists per checkpoint | `sampled` and [SAMPLED.md](SAMPLED.md) |
-| How does the EvalScope subset compare with full runs? | Two new runs, 5,700 questions each | `full_evalscope` (Table 15) and [FULL_EVALSCOPE.md](FULL_EVALSCOPE.md) |
-| Which MMMU key earns credit? | Two corrections and two controls, four letters each | `mmmu` (Table 31) and [MMMU.md](MMMU.md) |
-| Which MBPP+ tests determine program credit? | 378 problems each, three Qwen and six additional archives | `mbpp.full` and `mbpp_extra.full` (Table 29) and [MBPP.md](MBPP.md) |
-| How do three graders compare on the same programs? | 1,134 MBPP+ and 492 HumanEval+ programs | `plus_pairs` (Table 30) and [MBPP.md](MBPP.md#three-graders-on-two-plus-benchmarks) |
-| Which questions does a framework filter keep? | 2,500 HLE questions, and 42 saved configurations on 2,158 text questions | `hle` (Table 16) and [HLE.md](HLE.md) |
-| How do HLE replacement keys change credit? | 89 matched questions across 42 saved configurations | `hle.keys` (Table 17) and [HLE.md](HLE.md#rankings-under-each-extraction) |
+| How does the EvalScope subset compare with full runs? | Two new runs, 5,700 questions each | `full_evalscope` (Table 17) and [FULL_EVALSCOPE.md](FULL_EVALSCOPE.md) |
+| What do published Redux scores disclose? | 23 reports from the original 24, and twelve models regraded on 5,406 items | `python reproduce/redux_survey.py` (Tables 34 and 35) and [SURVEY.md](SURVEY.md) |
+| Which MMMU key earns credit? | Two corrections and two controls, four letters each | `mmmu` (Table 33) and [MMMU.md](MMMU.md) |
+| Which MBPP+ tests determine program credit? | 378 problems each, three Qwen and six additional archives | `mbpp.full` and `mbpp_extra.full` (Table 31) and [MBPP.md](MBPP.md) |
+| How do three graders compare on the same programs? | 1,134 MBPP+ and 492 HumanEval+ programs | `plus_pairs` (Table 32) and [MBPP.md](MBPP.md#three-graders-on-two-plus-benchmarks) |
+| Which questions does a framework filter keep? | 2,500 HLE questions, and 42 saved configurations on 2,158 text questions | `hle` (Table 18) and [HLE.md](HLE.md) |
+| How do HLE replacement keys change credit? | 89 matched questions across 42 saved configurations | `hle.keys` (Table 19) and [HLE.md](HLE.md#rankings-under-each-extraction) |
 | Do two HLE graders credit the same letter? | 89 replaced and 394 unchanged keys across 42 saved configurations | `hle.graders` and [HLE.md](HLE.md#two-graders) |
 | How much do two subjects contribute? | 69 and 100 models without virology and college chemistry | `subject_concentration` (Section 5.3) |
-| Which proposals does the veto block at a fixed threshold? | 47 copies with item IDs at 0.55 and 0.62, plus six copies judged separately | `python reproduce/verify_copies.py` (Table 25) and [COPIES.md](COPIES.md) |
+| Which proposals does the veto block at a fixed threshold? | 47 copies with item IDs at 0.55 and 0.62, plus six copies judged separately | `python reproduce/verify_copies.py` (Table 27) and [COPIES.md](COPIES.md) |
 | Which proposals reached a file? | 5,300 relabel requests across the same 53 copies in a separate CLI run | `python reproduce/verify_writes.py` (Appendix B.8) |
-| Which proposed translations did model judges flag? | 3,744 proposed edits and 300 decoys, three checks | `python reproduce/verify_translations.py` (Table 26) and [COPIES.md](COPIES.md) |
-| What is observable in files? | 52 copies created after family reference dates, including five built from updates | `census.observed_outcomes` (Table 8) and `study/post_outcomes.csv` |
-| Which results depend on the linkage rule? | The 47 Post entries in Table 8 | `census.observed_outcomes.sensitivity` and `study/post_linkage.csv` |
+| Which proposed translations did model judges flag? | 3,744 proposed edits and 300 decoys, two API checks | `python reproduce/verify_translations.py` (Table 28) and [COPIES.md](COPIES.md) |
+| What is observable in files? | 52 copies created after family reference dates, including five built from updates | `census.observed_outcomes` (Table 9) and `study/post_outcomes.csv` |
+| Which results depend on the linkage rule? | The 47 Post entries in Table 9 | `census.observed_outcomes.sensitivity` (Table 10) and `study/post_linkage.csv` |
 
 For Table 3 the verifier joins the 100 single replacements from `study/redux_alignment.csv` to native choice masks by item ID. A blank verdict on an excluded item is distinct from a rejected answer. The four copy rows describe stored keys. The three task rows describe native grading decisions.
 
-Table 9 restricts Spanish Redux to the subject requested by the pinned task. See [the task ledger](SECOND_CASE.md#spanish-task-and-source-flags-table-9) and `task_pairs.spanish_task`. Appendix B.7 reports two additional ranking checks on reused letters, separate from the eight common-set reversals. See [SCORES.md](SCORES.md).
+Table 11 restricts Spanish Redux to the subject requested by the pinned task. See [the task ledger](SECOND_CASE.md#spanish-task-and-source-flags-table-11) and `task_pairs.spanish_task`. Appendix B.7 reports two additional ranking checks on reused letters, separate from the eight common-set reversals. See [SCORES.md](SCORES.md).
 
 The five GSM8K evaluation copies whose files postdate the audited corrections appear in [dated_gsm8k.csv](study/dated_gsm8k.csv). The verifier reconciles each action count with [post_outcomes.csv](study/post_outcomes.csv) and [timing.csv](study/timing.csv) under `census.observed_outcomes.dated_gsm8k`. Four copies retain all ten proposed replacement questions across their configurations. One retains none. The 40 distinct question–copy pairs expand to 370 retained question–configuration pairs out of 380. The drop columns separately track 110 questions per configuration proposed for exclusion. Removed means absent from the copy and does not imply intent. These counts cannot reconstruct private row alignments.
 
@@ -76,13 +83,13 @@ See [PRO.md](PRO.md) for the MMLU-Pro follow-up, native graders, cache control a
 
 Run `python reproduce/verify_study.py` and inspect `grading_changes`. Join `study/grading_changes.csv` to `study/runtime_model_scores.csv` by model. For each model the verifier checks the replacement and multi-target gains and losses against integer hit counts. Across 69 models, 4,342 decisions gain credit and 1,338 lose it. Divide their difference by 69 times 5,679 and multiply by 100 for the mean shift in percentage points.
 
-The mismatch sensitivity removes nine unflagged questions and one flagged question whose single target remains unchanged. Subtract the two excluded-hit counts from each common-set total. For the filtered task subtract only the nine unflagged items' hits. These per-model aggregates let you recompute the scores and strict order reversals. The public reconstruction derives row identities and mismatch flags from the original and Redux snapshots. Native probes independently check the runtime grades. No estimates from rating forms of unresolved origin are included.
+The mismatch sensitivity removes nine unflagged questions and one flagged question whose single target remains unchanged. Subtract the two excluded-hit counts from each common-set total. For the filtered task subtract only the nine unflagged items' hits. These per-model aggregates let you recompute the scores and strict order reversals. The public reconstruction derives row identities and mismatch flags from the original and Redux snapshots. Native probes independently check the runtime grades.
 
 ### Post-release outcomes
 
 The descriptive table uses all 52 applicable entries created after each family reference date. Five derive from an update. Among the other 47, 31 retain the original state throughout. Two contain at least one matching edit. Three proposed keys in MMLU-ProX already match in the linked MMLU-Pro parent. The Arabic match depends on embedding-based alignment and option mapping. One Russian translation key differs from both alternatives. No edit alone establishes use of Redux.
 
-Table 8 counts entries. Under `census.observed_outcomes.entries`, the rows `annotations` (27), `training_format` (6), `downloadable_fixes` (6) and `successors` (8) partition Post. The family rows overlap this partition. Only Old requires every inspected record to be unchanged. Each other state indicates at least one record and can coexist with other states. Appendix codes are M (matching edit), O (all original), D (different edit), F (documented filter), I (inherited absence), A (other absence) and ? (unresolved). Dashes mark entries outside the 52.
+Table 9 counts entries. Under `census.observed_outcomes.entries`, the rows `annotations` (27), `training_format` (6), `downloadable_fixes` (6) and `successors` (8) partition Post. The family rows overlap this partition. Only Old requires every inspected record to be unchanged. Each other state indicates at least one record and can coexist with other states. Appendix codes are M (matching edit), O (all original), D (different edit), F (documented filter), I (inherited absence), A (other absence) and ? (unresolved). Dashes mark entries outside the 52.
 
 The two timing rows under `files_after_release` use the same columns. Among the five GSM8K copies, three retain every record and two have absences. For the seven successor comparisons the counts are four and three. None of the twelve shows a matching edit on a retained item.
 
@@ -111,7 +118,7 @@ The offline verifier checks the table, source coverage and both diagnostics usin
 
 ### Historical comparison and parent scope
 
-Only the historical comparison uses `carry_rate` and `carries`. These fields combine matching edits with weighted omissions. The threshold was exceeded in 3/52 copies (2/5 Built and 1/47 Other). The last case, Global-MMLU-Lite, reflects omissions alone. These are neither adoption rates nor grading decisions. The offline report preserves the old counts and sensitivity fields for compatibility. Limiting credit to items known to be present in the immediate parent gives 2/52 overall and 1/5 among copies built on an update. The multilingual GSM8K-Platinum copy inherits 110 exclusions, leaving ten changes in scope. Neither calculation identifies maintainer intent. The subset-only positive remains indeterminate under the minimum-survivor sensitivity check.
+Only the historical comparison uses `carry_rate` and `carries`. These fields combine matching edits with weighted omissions. The threshold was exceeded in 3/52 copies (2/5 Built and 1/47 Post). The last case, Global-MMLU-Lite, reflects omissions alone. These are neither adoption rates nor grading decisions. The offline report preserves the old counts and sensitivity fields for compatibility. Limiting credit to items known to be present in the immediate parent gives 2/52 overall and 1/5 among copies built on an update. The multilingual GSM8K-Platinum copy inherits 110 exclusions, leaving ten changes in scope. Neither calculation identifies maintainer intent. The subset-only positive remains indeterminate under the minimum-survivor sensitivity check.
 
 The verifier checks the immediate input of each Redux task separately from the source copy. English lm-eval inherits 370 exclusions and loads 5,330 items. It removes zero items itself. A zero opportunity denominator leaves both rate and majority label blank. The GSM8K-Platinum task retains ten key changes after the upstream filter. Three MBPP+ tasks and the OpenCompass file inherit 21 exclusions each, leaving 378 test updates per entry. Public checks compare these aggregates with the pinned inventory. The private cross-family item manifests are outside the ZIP.
 
@@ -135,7 +142,7 @@ python reproduce/rebuild_scores.py --predictions-dir ../predictions --alignment 
 
 The first step must match 17,100 task/item rows. The final report in `../scores/score_summary.json` gives the 69-model contrasts, changed decisions, mismatch IDs and reversed pairs. The expected changes are 5,680 of 391,851 decisions, with 621 gains on multiple-target items. [REDUX.md](REDUX.md) describes source reconstruction, [NATIVE.md](NATIVE.md) runs all three pinned graders in separate environments, and [SCORES.md](SCORES.md) covers model selection, individual runs and offline reuse.
 
-The reporting example in the paper uses the first 12 hex characters of `redux_replay.evalscope_common_sha256` from the offline verifier. For each of the 5,679 retained EvalScope rows, in ascending subject and numeric Redux split position, join the canonical UID, exact question SHA-256, native ordered-options SHA-256 and four-bit acceptance mask with tabs. Terminate every row with LF and hash the concatenated UTF-8 bytes with SHA-256. The full digest is `8d6bd0485f81b4b046e75f07b7bd08917201a530ffc322a0b3d5ba88cd5c70d7`.
+For the same 5,679 items, the Lighteval mask and ordered choices yield the prefix b9866ffac9fe (redux_replay.lighteval_common_sha256). For EvalScope the paper uses the first 12 hex characters of `redux_replay.evalscope_common_sha256` from the offline verifier. For each of the 5,679 retained EvalScope rows, in ascending subject and numeric Redux split position, join the canonical UID, exact question SHA-256, native ordered-options SHA-256 and four-bit acceptance mask with tabs. Terminate every row with LF and hash the concatenated UTF-8 bytes with SHA-256. The full digest is `8d6bd0485f81b4b046e75f07b7bd08917201a530ffc322a0b3d5ba88cd5c70d7`.
 
 ### Reproducibility tiers
 
@@ -143,7 +150,7 @@ The reporting example in the paper uses the first 12 hex characters of `redux_re
 |---|---|---|
 | 1. Offline | this archive | `reproduce/verify_study.py`: every count listed above, in a few seconds |
 | 2. Public sources | network or populated cache, task environments for native grading | Redux alignment, grading traces and fixed-prediction replay above. Separately, `reproduce/hydrate_records.py`: 14,042 MMLU items and all 9,618 patch records from pinned sources (53 s on one laptop) |
-| 3. Withheld | authors only | masked repository identities, private census snapshots, nonpublic outputs, LLM transcripts and rating forms |
+| 3. Withheld | authors only | masked repository identities, private census snapshots, nonpublic outputs, LLM transcripts |
 
 Five rescoring results and two opportunity counts (below) are stored values that the verifier reads back. Tier 3 inputs are represented by aggregates in `study/`. Their digests fix the published aggregates but do not let a reader recheck the withheld rows.
 
@@ -192,7 +199,7 @@ python code/errata_lint.py --file COPY --translated --json report.json --fix can
 
 For translations, the V1 matcher runs once per encoder over the whole source and copy. It matches on the question and choices. Subjects and identifiers play no part in scoring. Literal links, normalized matches and string candidates precede embedding retrieval. `--tau` sets a common embedding threshold for both encoders, 0.55 by default. Matching can reorder options. A proposed replacement requires the stored answer to map back to the original key.
 
-Harrier proposes the row and new option. If MEXMA proposes a different row or option, the tool abstains. A missing MEXMA proposal does not block Harrier. MEXMA cannot introduce an edit. The JSON report records the primary link in `content_proposal` (row, old and new option), the second proposal in `mexma_proposal` and the surviving pair in `candidate` (row, new option). Indices start at zero. The `veto` field distinguishes `agree`, `unopposed`, `conflict` and `no_proposal` for relabels. These describe proposals before file checks. Table 25 evaluates this stage.
+Harrier proposes the row and new option. If MEXMA proposes a different row or option, the tool abstains. A missing MEXMA proposal does not block Harrier. MEXMA cannot introduce an edit. The JSON report records the primary link in `content_proposal` (row, old and new option), the second proposal in `mexma_proposal` and the surviving pair in `candidate` (row, new option). Indices start at zero. The `veto` field distinguishes `agree`, `unopposed`, `conflict` and `no_proposal` for relabels. These describe proposals before file checks. Table 27 evaluates this stage.
 
 The file writer can abstain even on a surviving proposal. It checks for unique source and target content, consistent answer fields, valid replacements, an unambiguous permutation and conflicting instructions. For embedding matches the Harrier score must reach 0.55, with item cosine at least 0.55 and a lead of at least 0.05 in both directions over available rivals. Both affected options need literal matches or reciprocal alignment with cosine at least 0.50 and a lead of 0.05. Inspect `reason` and `evidence`. Only `written` counts actual changes. No rows are deleted. Translation mode returns exit 1 for a live finding or abstention. Verify meaning and key validity separately, including when the encoders agree.
 
@@ -200,7 +207,7 @@ Harrier uses left padding and the final token after the parallel-sentence retrie
 
 #### Historical translation results
 
-Run `python reproduce/verify_linter_default.py` to check the historical block of Table 24 offline. Each row in that block covers 373 requests on each of seven distinct translations (2,611 in total). `python reproduce/verify_copies.py` covers the proposals in Table 25. `python reproduce/verify_writes.py` checks the separate file-write results in Appendix B.8.
+Run `python reproduce/verify_linter_default.py` to check the historical block of Table 26 offline. Each row in that block covers 373 requests on each of seven distinct translations (2,611 in total). `python reproduce/verify_copies.py` covers the proposals in Table 27. `python reproduce/verify_writes.py` checks the separate file-write results in Appendix B.8.
 
 | Method | Reference match | Different row | Different option | Unresolved edit | No edit |
 |---|---:|---:|---:|---:|---:|
@@ -246,21 +253,7 @@ python reproduce/hydrate_records.py --work-dir . --family all
 
 Of 9,618 records, 9,614 are current and four preserve withdrawn MMLU flags from Redux 1.0 that Redux 2.0 marked as OK.
 
-### Optional historical model votes
-
-The historical model votes in `study/adjudication_votes.csv` support optional MMLU policy examples. The consensus-based analyses live separately in `study/model_vote_summary.json`. To check these votes as well, run `python reproduce/verify_study.py --include-model-votes`. The default check derives the accepted choices from the native trace and checks them against the alignment ledger. Model votes neither determine the scoring rules nor stand in for human judgments.
-
 ```sh
-# Explicitly opt into the historical tests and attach votes to the MMLU example.
-python -m pytest -q test_model_votes.py
-python reproduce/hydrate_records.py --work-dir . --family mmlu --adjudication study/adjudication_votes.csv
-
-# Inspect an MMLU copy under the 68-key joint-consensus policy
-python code/errata_lint.py --hf lighteval/mmlu --config all --split test --joint-only
-
-# Or use the 79-key sensitivity policy (--upheld-after-tiebreak):
-python code/errata_lint.py --hf lighteval/mmlu --config all --split test --upheld-after-tiebreak
-
 # Inspect a local copy using errata-patch/3 records
 python code/errata_lint_x.py --family gsm8k --file <copy.parquet|jsonl> --text question --answer answer --id id --id-format "gsm8k/{}"
 ```

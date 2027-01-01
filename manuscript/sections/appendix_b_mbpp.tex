@@ -15,7 +15,8 @@ After the Qwen replay, we fixed a second set of archives and selection rules bef
 
 For the \href{https://huggingface.co/datasets/RL-Forgetting-Experiments-3/coding-sft-mbppplus-evals/tree/2742e23ee87e3d4897e952e9afb84301891b54d7}{Llama 3B SFT archive} at step 13, we took the first of 160 responses per problem in file order and applied the Qwen extraction rule. Each prompt contained the question and first assertion. We used no archived scores to select programs. Prompts vary across sources. Each comparison holds the selected program fixed. We give each archive equal weight within its group.
 
-\begin{table}[t]
+\suppressfloats[t]
+\begin{table}[htb]
 \centering\footnotesize
 \setlength{\tabcolsep}{2pt}
 \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrrr@{}}
@@ -41,7 +42,7 @@ DeepSeek-V3.1 & 334 & 276 & 58 & 0 & $-15.34$\\
 Llama 3B SFT & 237 & 205 & 32 & 0 & $-8.47$\\
 \bottomrule
 \end{tabular*}
-\caption{Programs passing lm-eval (LM) and EvalScope (ES) on the same 378 MBPP+ problems per row. Losses and gains follow the change from LM to ES. The first two groups differ only in how we extract code. The last group covers six further archives.}
+\caption{Pass counts on 378 MBPP+ problems per row. Losses, gains and pass rate changes go from lm-eval (LM) to EvalScope (ES). The first two blocks vary only code extraction.}
 \label{tab:mbpp}
 \end{table}
 
@@ -67,21 +68,21 @@ On problem 118 all three Qwen archives supplied the same function using \texttt{
 Excluding the three problems shown as demonstrations (IDs 3, 4 and 6) gave changes of $-13.60$, $-12.80$ and $-14.13$ points in table order. The dataset reference programs passed all four conditions on 373 problems. Restricting to those problems gave $-13.40$, $-12.60$ and $-13.94$ points. We also checked six public Qwen2.5-Coder-Instruct response sets for the original MBPP. Each contained 500 problems. Of 224 shared IDs, 83 matched the trimmed question and the first three ordinary assertions in all six sets. On these 498 pairs, credit fell from 359 to 326 ($-6.63$ points). These responses came from a different benchmark version and do not enter Table~\ref{tab:mbpp}.
 
 \paragraph{Isolating the augmented tests in the six additional archives.}
-The first three assertions reproduced all 2,268 lm-eval verdicts in EvalScope. Adding imports and the remaining ordinary tests raised passes from 1,928 to 1,929. On problem 300, the DeepSeek-V3.1 program gained a missing name but then overflowed on an augmented test. Adding the augmented tests cost 297 passes within EvalScope, leaving 1,632. The net loss against lm-eval was 296 across 100 problems, with no gains.
+Across $6\times378=2{,}268$ programs, lm-eval and EvalScope with only the first three assertions agreed on every verdict (1,928 passes each). Adding imports and the remaining ordinary tests raised EvalScope's count to 1,929. The augmented tests then removed 297 passes, leaving 1,632. The extra pass on problem 300 explains the difference between 297 losses within EvalScope and 296 against lm-eval. An import resolved a missing name in DeepSeek-V3.1's program, which then overflowed on an augmented test. The 296 losses spanned 100 problems, with no gains.
 
-Of the 296 losses, 203 failed assertions across 68 problems, 80 failed for other reasons and 13 timed out. All six archives lost credit on 15 problems. The three greedy archives lost 147 passes over 1,134 pairs ($-12.96$ points). Across all six, restricting to the 360 literal matches gave $-12.55$ points and to the 373 reference-pass problems gave $-12.73$. Excluding 15 pairs with timeouts and one with a missing dependency left 2,252 pairs ($-12.57$ points).
+Of those 296 losses, 203 failed assertions across 68 problems, 80 failed for other reasons and 13 timed out. All six archives lost credit on 15 problems. The three greedy archives lost 147 passes over 1,134 pairs ($-12.96$ points). Across all six, restricting to the 360 literal matches gave $-12.55$ points and to the 373 reference-pass problems gave $-12.73$. Excluding 15 pairs with timeouts and one with a missing dependency left 2,252 pairs ($-12.57$ points).
 
 \paragraph{Do repeated solutions explain the drop?}
-In a post hoc check, we counted each distinct problem and program combination once within each group, matching program bytes exactly. With the common extraction on Qwen, 949 distinct pairs remained. Moving from lm-eval to EvalScope lost 137 passes and gained one ($-14.33$ points). The six further archives retained 2,187 distinct pairs, with 292 losses and no gains ($-13.35$ points). Losses spanned 79 and 100 problems, respectively. The ten problems with the most losses in each group accounted for 30 of 137 and 60 of 292 losses. Both drops persisted when repeated solutions received a single vote.
+To isolate duplicate solutions, we counted each distinct problem and program combination once within each group, matching program bytes exactly. With the common extraction on Qwen, 949 distinct pairs remained. Moving from lm-eval to EvalScope lost 137 passes and gained one ($-14.33$ points). The six further archives retained 2,187 distinct pairs, with 292 losses and no gains ($-13.35$ points). Losses spanned 79 and 100 problems, respectively. The ten problems with the most losses in each group accounted for 30 of 137 and 60 of 292 losses. Both drops persisted when repeated solutions received a single vote.
 
 \paragraph{Order of the archives.}
-In a post hoc comparison, two of the 15 pairs of archives reversed order. Haiku led Flash-Lite by two passes under lm-eval and trailed by three under EvalScope. DeepSeek-V3.1 led GPT-4o mini by nine and trailed by one. Both reversals remained after excluding the same ten problems from all six archives for timeouts or missing dependencies. On the 373 problems where the reference passed throughout, DeepSeek-V3.1 and GPT-4o mini tied under EvalScope. These comparisons describe the archived programs under the two rules.
+Two of the 15 pairs of archives reversed order. Haiku led Flash-Lite by two passes under lm-eval and trailed by three under EvalScope. DeepSeek-V3.1 led GPT-4o mini by nine and trailed by one. Both reversals remained after excluding the same ten problems from all six archives for timeouts or missing dependencies. On the 373 problems where the reference passed throughout, DeepSeek-V3.1 and GPT-4o mini tied under EvalScope. These comparisons describe the archived programs under the two rules.
 
 \paragraph{Other checks.}
 We report DeepSeek-V3.1 in thinking mode and DeepSeek-Coder 1.3B Base separately in the release. The latter passed only two problems under either grader. We also keep 507 responses from four model subsets of a best-of-$k$ archive separate. None enters the six-archive comparison.
 
 \paragraph{Three graders on two Plus benchmarks.}
-We paired the same three greedy archives on both benchmarks. We froze one program per archive and problem, including malformed answers. On MBPP+ we applied the OpenCompass answer parser once for all graders. Four solutions changed beyond trimming whitespace. Neither lm-eval nor EvalScope changed a verdict relative to the corrected verbatim replay. On HumanEval+ all three paths prepended the common prompt to the archived complete solution, so a second definition can replace the first. We bypassed generation and free-form response extraction.
+We paired the same three greedy archives on both benchmarks. Table~\ref{tab:plus-pairs} compares lm-eval (LM), EvalScope (ES) and OpenCompass (OC) with EvalPlus 0.2.1. Each benchmark reuses the same programs across pairs. We froze one program per archive and problem, including malformed answers. On MBPP+ we applied the OpenCompass answer parser once for all graders. Four solutions changed beyond trimming whitespace. Neither lm-eval nor EvalScope changed a verdict relative to the corrected verbatim replay. On HumanEval+ all three paths prepended the common prompt to the archived complete solution, so a second definition can replace the first. We bypassed generation and free-form response extraction.
 
 \begin{table}[t]
 \centering\footnotesize
@@ -101,7 +102,7 @@ LM to OC & 3 & 9 & 12 & 5 & $+1.22$\\
 ES to OC & 6 & 0 & 6 & 2 & $-1.22$\\
 \bottomrule
 \end{tabular*}
-\caption{Paired grades on three greedy archives. LM denotes lm-eval, ES EvalScope and OC OpenCompass with EvalPlus 0.2.1. The last three columns give disagreements, distinct problems affected and the change in pass rate (second minus first). Rows share programs.}
+\caption{Paired grades on three greedy archives. Differ counts changed verdicts and IDs counts distinct problems affected. Pass rate changes are second minus first.}
 \label{tab:plus-pairs}
 \end{table}
 

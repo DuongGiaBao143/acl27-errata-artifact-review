@@ -95,6 +95,7 @@ def check():
     require(cites and cites == set(refs) and len(refs) == len(cites) == bbl.count(r"\bibitem"),
             "Missing, duplicate or unused references")
     require("??" not in raw, "Unresolved cross-reference")
+    require(not re.search(r"\b(?:TBD|TODO|FIXME)\b", raw), "Unfinished placeholder")
     require(not re.search(r"\b(?:AVID|Crossmark|t1|t2)\b", raw), "Review legacy citation or label")
     # -layout can merge a right-column heading with unrelated prose in the left column.
     body = subprocess.check_output(["pdftotext", "-l", "9", "-enc", "UTF-8", str(pdf), "-"]).decode()
@@ -103,6 +104,7 @@ def check():
     start = None
     try:
         start = limitations_page(body)
+        require(start == 9, "Limitations must start on page 9")
     except ValueError as exc:
         errors.append(str(exc))
 
@@ -111,6 +113,8 @@ def check():
         for annotation in page.get("/Annots", []):
             action = annotation.get_object().get("/A")
             if action:
+                require(action.get_object().get("/S") not in ("/Launch", "/GoToR"),
+                        "Unexpected local or external file link in PDF")
                 links.add(str(action.get_object().get("/URI", "")))
     require("Anonymous ACL submission" in pages[0] and not (reader.metadata or {}).get("/Author"),
             "Check anonymous author block and metadata")

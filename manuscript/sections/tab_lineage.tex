@@ -6,25 +6,26 @@
  & & & & False & Key \\
 Method & P & R & F1 & link & map \\
 \midrule
+\multicolumn{6}{@{}l}{\emph{Four translated configurations, three seeds each}} \\
 Exact hash & -- & 0.0 & 0.0 & 0.0 & -- \\
 MinHash & 100.0 & 0.2 & 0.3 & 0.0 & 100.0 \\
 Embed-NN & 93.5 & 76.3 & 84.1 & 9.6 & 100.0 \\
-\InputIfFileExists{sections/mexma_row.tex}{}{MEXMA-NN & TBD & TBD & TBD & TBD & TBD \\}
+\input{sections/mexma_row.tex}
 \input{sections/harrier_row.tex}
-Ours (cascade) & 97.2 & 87.5 & 92.1 & 7.1 & 99.0 \\
+Cascade & 97.2 & 87.5 & 92.1 & 7.1 & 99.0 \\
 % \midrule \multicolumn{6}{@{}l}{\emph{Ablations (Global-MMLU sw, seed 0)}} \\
 % Ours (sw, seed 0) & 97.1 & 87.8 & 92.2 & 7.7 & 98.7 \\
 % \quad $-$ option align & 95.1 & 80.4 & 87.2 & 8.0 & 100.0 \\
 % \quad $-$ anchors & 95.4 & 96.3 & 95.8 & 15.3 & 98.0 \\
 % \quad $-$ subject block & 95.8 & 87.0 & 91.2 & 9.6 & 98.7 \\
 % \quad $-$ one-to-one & 94.5 & 87.6 & 90.9 & 16.9 & 98.7 \\
-\midrule \multicolumn{6}{@{}l}{\emph{MMLU-Pro$\rightarrow$MMLU-ProX (10 options, fr, one seed)}} \\
+\midrule \multicolumn{6}{@{}l}{\emph{French MMLU-ProX, one trial}} \\
 Embed-NN & 93.5 & 97.5 & 95.5 & 14.7 & 99.9 \\
-\InputIfFileExists{sections/mexma_prox.tex}{}{MEXMA-NN & TBD & TBD & TBD & TBD & TBD \\}
+\input{sections/mexma_prox.tex}
 \input{sections/harrier_prox.tex}
-Ours (cascade) & 93.2 & 99.3 & 96.1 & 21.2 & 98.9 \\
+Cascade & 93.2 & 99.3 & 96.1 & 21.2 & 98.9 \\
 \bottomrule
 \end{tabular}
-\caption{Lineage linking against documented gold, in \% (main rows: mean over Global-MMLU sw/ar, Okapi zh, MMMLU ja and 3 seeds deleting 20\% of rows, P pooled, ``--'': fewer than 30 links).}
+\caption{Linking against documented counterparts (\%). False links use deleted cases only. Dashes mark fewer than 30 predicted links.}
 \label{tab:lineage}
 \end{table}

@@ -1,21 +1,25 @@
 \begin{table}[t]
 \centering\footnotesize
 \setlength{\tabcolsep}{2pt}
-\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcrr@{}}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrrr@{}}
 \toprule
-Policy pair ($A{\to}B$) & $N$ ($A/B$) & Mean & Max \\
+Contrast & Mean & Max & Subjects & Family & Task \\
 \midrule
-\multicolumn{4}{@{}l}{\textbf{Primary contrasts}} \\
-\,Published $\to$ filtered & 5,700/5,330 & +1.37 & 2.13 \\
-\,Published $\to$ revised & \textbf{5,679} & \textbf{+0.77} & 1.09 \\
-\midrule
-\multicolumn{4}{@{}l}{\emph{Control on unflagged items}} \\
-\,All three tasks & 5,330 & 0.00 & 0.00 \\
-\midrule
-\multicolumn{4}{@{}l}{\emph{All 5,700, with the 21 rewrites scored all wrong to all right}} \\
-\,Published $\to$ revised & 5,700/5,700 & 0.59--0.96 & 0.89--1.26 \\
+Selection & +1.37 & 2.13 & 0.73--2.28 & +1.02 & +1.37 \\
+Acceptance & +0.77 & 1.09 & 0.27--1.59 & +0.64 & +0.80 \\
 \bottomrule
 \end{tabular*}
-\caption{Policy effects for 69 models with fixed choices and equal item weights. From published keys, we either filter flagged items or revise accepted answers. The tasks use different weights (Appendix~\ref{app:public-redux}). Mean and Max give the signed mean ($B-A$) and largest absolute change in percentage points.}
+\par\smallskip
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Mean accuracy (\%) & Items & 69 models & 100 models \\
+\midrule
+Published, all & 5,700 & 60.280 & 50.614 \\
+Published, common & 5,679 & 60.327 & 50.643 \\
+Revised, common & 5,679 & 61.094 & 51.298 \\
+Published, unflagged & 5,330 & 61.651 & 51.645 \\
+\bottomrule
+\end{tabular*}
+\caption{Top, changes in pp for 69 models. Max is absolute. Subjects gives the central 95\% of resampled means. Family and Task vary weights. Below, scores with equal item weights in both panels.}
 \label{tab:harness-policies}
 \end{table}

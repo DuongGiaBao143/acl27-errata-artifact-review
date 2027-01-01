@@ -38,9 +38,9 @@ Using the 22 per-request ledgers from Blackwell run `e4165ff2-2127-4c62-8af1-020
 
 `results/reproducibility_tiers.csv`, `results/reproducibility_results.csv`, and `results/reproducibility_withheld.csv` map every paper headline to the 33-file anonymous supplementary archive (`errata-lint-code.zip`):
 
-1. **Tier 1 (Offline verification, `~3 s`, no network/credentials):** `python reproduce/verify_study.py` recomputes all census, timing, LLM adjudication, 69-model harness policy spreads, conditional score bounds, patch/baseline summaries, partial uptake, triage and per-action totals from CC BY 4.0 text-free study ledgers.
+1. **Tier 1 (Offline verification, `~3 s`, no network/credentials):** `python reproduce/verify_study.py` recomputes all census, timing, 69-model harness policy spreads, conditional score bounds, patch/baseline summaries, partial uptake, triage and per-action totals from CC BY 4.0 text-free study ledgers.
 2. **Tier 2 (Pinned public hydration, `~53 s`, no tokens):** `python reproduce/hydrate_records.py --work-dir . --family all` reconstructs the 14,042 MMLU items, 373 `errata-patch/2` records, and 9,618 `errata-patch/3` records from commit- and SHA-256-pinned public releases (`reproduce/upstream_pins.json`).
-3. **Tier 3 (Privacy- and license-bounded inputs):** 31 pseudonymous personal repositories (`< 1,000` monthly downloads), per-row third-party benchmark text/outputs, and archived rating forms of unresolved origin are withheld, each represented by a SHA-256-pinned public aggregate table.
+3. **Tier 3 (Privacy- and license-bounded inputs):** 31 pseudonymous personal repositories (`< 1,000` monthly downloads), per-row third-party benchmark text/outputs are withheld, each represented by a SHA-256-pinned public aggregate table.
 
 ## Verification
 

@@ -66,7 +66,7 @@ def tab_copies(it=None):
             lineage += r"$^\dagger$"
         L.append(f"\\quad {esc(r.copy)} & {r.cfg} & {lineage} & {r.present:,} & {r.live:,} & {r.fwd} & {r.e_rm:.1f} & {r.ok_rm:.1f} & {r.div} \\\\")
     L += [r"\bottomrule", r"\end{tabular}",
-          r"\caption{Traced copies and configurations. $^\dagger$ marks copies linked by the embedding cascade without documented lineage. Present flags keep the old or another uncorrected key (live) or carry the proposed key (fwd). Removal rates use resolved flags and ok items with a confirmed parent. In $^\dagger$ rows, a flag missing from the present column is an unresolved link, not a removal or a retained key. Div.\ ok counts changed keys on unflagged items.}",
+          r"\caption{Traced MMLU copies. $^\dagger$ denotes embedding links. Missing flags in these rows remain unresolved. Removal rates use resolved items with a confirmed parent. Div.\ ok counts changed keys on unflagged items.}",
           r"\label{tab:allcopies}", r"\end{table*}"]
     open(_sec_path("tab_allcopies.tex"), "w").write("\n".join(L))
     # compact family table for the main text: wrong-key and no-key items reported separately (R1-W5)
@@ -94,7 +94,7 @@ def tab_copies(it=None):
     t = frow("All", it)
     L += [r"\midrule", f"All & {t['copies']} & {t['relp']:,} & {t['rell']:.1f} & {t['relf']} & {t['drp']:,} & {t['drk']:.1f} & {t['e_rm']:.0f}/{t['ok_rm']:.0f} \\\\",
           r"\bottomrule", r"\end{tabular}",
-          r"\caption{Present flagged item--configuration pairs by kind of copy (Cp.). Removal rates use resolved items with a confirmed parent, including 370 flags for Redux derivatives. $^\dagger$Undocumented translations linked by the embedding cascade (Appendix~\ref{app:lineage}).}",
+          r"\caption{Flagged item--configuration pairs present by copy type (Cp.). Removal rates use resolved items with a confirmed parent (370 flags for Redux). $^\dagger$Embedding links (Appendix~\ref{app:lineage}).}",
           r"\label{tab:copies}", r"\end{table}"]
     open(_sec_path("tab_families.tex"), "w").write("\n".join(L))
 
@@ -138,9 +138,7 @@ def tab_harness(items=None):
             k, n = (str(r.live).split("/") + [""])[:2] if "/" in str(r.live) else (str(r.live), "")
             L.append(f"\\quad\\texttt{{{esc(short(r.dataset))}}}{'$^\\dagger$' if r.any_revision_pinned else ''} & {k} & {n} \\\\")
     L += [r"\bottomrule", r"\end{tabular}",
-          (r"\caption{MMLU sources in the pinned task code. Counts show retained items with an unrevised key over applicable source flags. For multilingual sources we truncate the mean per configuration. $^\dagger$The task pins a Hub revision. Redux covers 370 of 373 flags. Lighteval keeps the original keys. EvalScope replaces %d keys, accepts multiple answers on %d items and rewrites %d options, leaving 219 unchanged. The Spanish task loads only abstract algebra. It credits the original key on all %d source flags in that subject, including %d proposed replacements. The full Spanish copy appears in Table~\ref{tab:allcopies}.}"
-           % (EV["relabel_applied"], EV["multiple_answers_accepted"], EV["no_correct_answer_rewritten"],
-              spanish["source_flags"], spanish["competing_items"])),
+          r"\caption{MMLU items retaining an unrevised key over applicable source flags. Redux covers 370 of 373 flags. $^\dagger$ denotes a pinned Hub revision.}",
           r"\label{tab:harness}", r"\end{table}"]
     open(_sec_path("tab_harness.tex"), "w").write("\n".join(L))
 
@@ -274,7 +272,9 @@ def tab_xfam_copies():
         L += [r"\begin{table*}[p]", r"\centering\footnotesize", r"\setlength{\tabcolsep}{2pt}", r"\begin{tabular}{@{}lllrrl@{}}", r"\toprule",
               r"Family & Copy or task & Edge & Created & DL/30d & States \\", r"\midrule"] + rows[k:k + 60] + [r"\bottomrule", r"\end{tabular}"]
         if k == 0:
-            L += [r"\caption{Copy and task inventory. The 52 dated copies in Table~\ref{tab:outcomes} show matching (M) or different (D) edits, all original (O), a documented filter (F), inherited (I) or other absence (A), or unresolved records (?). Dashes mark rows outside that comparison. $^b$Below threshold. $^n$Python tests inapplicable. $^v$Versioned or pinned task. Continued on the next pages.}", r"\label{tab:xfam-copies}"]
+            L += [r"\caption{Copies and tasks. Letters denote matching (M) or different (D) edits, original throughout (O), a filter (F), inherited (I) or other absence (A), or unresolved records (?). Dashes fall outside Table~\ref{tab:outcomes}. $^b$Below threshold. $^n$Python tests inapplicable. $^v$Versioned or pinned task.}", r"\label{tab:xfam-copies}"]
+        else:
+            L += [r"\par\smallskip\noindent Table~\ref{tab:xfam-copies} (continued). M matching edit, O original throughout, D different edit, F filter, I inherited absence, A other absence, ? unresolved. Dashes mark entries outside Table~\ref{tab:outcomes}. $^b$Below threshold. $^n$Python tests inapplicable. $^v$Versioned or pinned task."]
         L += [r"\end{table*}"]
     open(_sec_path("tab_xfam_copies.tex"), "w", encoding="utf-8").write("\n".join(L))
 
@@ -327,7 +327,7 @@ def tab_redux_consumers():
         if group == "copies":
             lines.append(r"\midrule")
     lines.extend([r"\bottomrule", r"\end{tabular*}",
-                  r"\caption{Where the 100 proposed replacements appear. The upper rows show the key stored in each copy's \texttt{answer} field. The lower rows show the answer each task credits. Absent questions are not scored at all. Personal copy 14 is a low-download personal repository whose name we withhold.}",
+                  r"\caption{The 100 proposed replacements. Upper rows show the stored \texttt{answer} field. Lower rows show which key earns credit. Absent items have no verdict.}",
                   r"\label{tab:redux-consumers}", r"\end{table}"])
     Path(_sec_path("tab_redux_consumers.tex")).write_text("\n".join(lines), encoding="utf-8")
 
@@ -351,7 +351,7 @@ def tab_outcomes():
     for key, label in groups:
         lines.append(label + " & " + " & ".join(map(str, data[key])) + r" \\")
     lines.extend([r"\bottomrule", r"\end{tabular*}",
-                  r"\caption{Copies created after each family reference date. For MMLU we inspect the 100 proposed replacement keys. Old means every inspected record retains its original state. The remaining columns count entries with any matching or different edit, documented filter, inherited or other absence, or unresolved record (?). Columns can overlap. Indented rows partition the 47 Post entries.}",
+                  r"\caption{Copies created after the family reference date. Indented rows partition Post. Old requires every inspected record to retain its original state. Other outcomes can overlap.}",
                   r"\label{tab:outcomes}", r"\end{table}"])
     Path(_sec_path("tab_outcomes.tex")).write_text("\n".join(lines), encoding="utf-8")
 
@@ -399,29 +399,45 @@ def tab_harness_policies():
     fs = lambda x: f"{x:+.2f}"
     r_le_lm = C["old_lm"]
     r_com = C["old_common_es_common"]
-    r_ok = dict(mean_signed_pts=0, max_abs_pts=0)
-    r_le_lo = dict(mean_signed_pts=H["old_es_bounds"][0], max_abs_pts=H["old_es_bounds"][2])
-    r_le_hi = dict(mean_signed_pts=H["old_es_bounds"][1], max_abs_pts=H["old_es_bounds"][3])
+    from verify_subjects import verify_subjects
+    from review_checks import report
+    study = REPO / "release/study"
+    resampled = verify_subjects(study)["original"]["resampling"]
+    checks = report(study)
+    weights = checks["original"]["weights_pp"]
+    def scores(label, n, key):
+        values = (checks[panel]["means_pct"][key] for panel in ("original", "extension"))
+        return f"{label} & {n} & " + " & ".join(f"{v:.3f}" for v in values) + r" \\"
+    panel = json.loads((study / "panel_summary.json").read_text())["original"]
+    def row(label, key, result, task_gap):
+        lo, hi = resampled[key]
+        family = panel[key]["family"]["equal"]
+        return (f"{label} & {fs(result['mean_signed_pts'])} & {f2(result['max_abs_pts'])} "
+                f"& {f2(lo)}--{f2(hi)} & {fs(family)} & {fs(task_gap)} " + r"\\")
     L = [
         r"\begin{table}[t]",
         r"\centering\footnotesize",
         r"\setlength{\tabcolsep}{2pt}",
-        r"\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcrr@{}}",
+        r"\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrrr@{}}",
         r"\toprule",
-        r"Policy pair ($A{\to}B$) & $N$ ($A/B$) & Mean & Max \\",
+        r"Contrast & Mean & Max & Subjects & Family & Task \\",
         r"\midrule",
-        r"\multicolumn{4}{@{}l}{\textbf{Primary contrasts}} \\",
-        f"\\,Published $\\to$ filtered & 5,700/5,330 & {fs(r_le_lm['mean_signed_pts'])} & {f2(r_le_lm['max_abs_pts'])} \\\\",
-        f"\\,Published $\\to$ revised & \\textbf{{5,679}} & \\textbf{{{fs(r_com['mean_signed_pts'])}}} & {f2(r_com['max_abs_pts'])} \\\\",
-        r"\midrule",
-        r"\multicolumn{4}{@{}l}{\emph{Control on unflagged items}} \\",
-        f"\\,All three tasks & 5,330 & {f2(r_ok['mean_signed_pts'])} & {f2(r_ok['max_abs_pts'])} \\\\",
-        r"\midrule",
-        r"\multicolumn{4}{@{}l}{\emph{All 5,700, with the 21 rewrites scored all wrong to all right}} \\",
-        f"\\,Published $\\to$ revised & 5,700/5,700 & {f2(r_le_lo['mean_signed_pts'])}--{f2(r_le_hi['mean_signed_pts'])} & {f2(r_le_lo['max_abs_pts'])}--{f2(r_le_hi['max_abs_pts'])} \\\\",
+        row("Selection", "filter_pp", r_le_lm, r_le_lm["mean_signed_pts"]),
+        row("Acceptance", "target_pp", r_com, weights["pooled_revised_minus_equal_old"]),
         r"\bottomrule",
         r"\end{tabular*}",
-        r"\caption{Policy effects for 69 models with fixed choices and equal item weights. From published keys, we either filter flagged items or revise accepted answers. The tasks use different weights (Appendix~\ref{app:public-redux}). Mean and Max give the signed mean ($B-A$) and largest absolute change in percentage points.}",
+        r"\par\smallskip",
+        r"\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrr@{}}",
+        r"\toprule",
+        r"Mean accuracy (\%) & Items & 69 models & 100 models \\",
+        r"\midrule",
+        scores("Published, all", "5,700", "all_old"),
+        scores("Published, common", "5,679", "common_old"),
+        scores("Revised, common", "5,679", "common_revised"),
+        scores("Published, unflagged", "5,330", "unflagged"),
+        r"\bottomrule",
+        r"\end{tabular*}",
+        r"\caption{Top, changes in pp for 69 models. Max is absolute. Subjects gives the central 95\% of resampled means. Family and Task vary weights. Below, scores with equal item weights in both panels.}",
         r"\label{tab:harness-policies}",
         r"\end{table}",
     ]

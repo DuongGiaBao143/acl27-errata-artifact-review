@@ -4,21 +4,24 @@
 \paragraph{Where the keys differ.}
 The MMMU maintainers \href{https://huggingface.co/datasets/MMMU/MMMU/blob/876ce5cb130f7f7e290ce4d9984357737d4db5cf/README.md#L1686}{announced two key corrections} on the validation split and \href{https://github.com/MMMU-Benchmark/MMMU/commit/6e0bf33ddd2e4467aaaf6397bb4240fb9c130b2b}{updated their answer file}. We compared revisions \texttt{4619a102} and \texttt{876ce5cb} of \path{MMMU/MMMU}. Both affected questions retained the same wording, ordered options and image bytes. Three other Art Theory questions changed wording. The revised split, the official answer file and \href{https://github.com/OpenGVLab/InternVL/blob/2410d1dbf208f0e799459aff9376e5747dbf41a2/internvl_chat/eval/mmmu/answer_dict_val.json}{InternVL's bundled file} cover the same 900 IDs. Of the 847 multiple-choice records, all agree with the official keys and 845 agree with the bundled keys.
 
-\begin{table}[t]
+\suppressfloats[t]
+\begin{table}[htb]
 \centering\footnotesize
 \setlength{\tabcolsep}{3pt}
 \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lccc@{}}
 \toprule
 Question & Earlier & Revised & File updated\\
 \midrule
+\multicolumn{4}{@{}l}{\emph{Corrected keys, four probes each}}\\
 Design 15 & A/A & A/B & B/B\\
 Art Theory 4 & B/B & B/C & C/C\\
 \midrule
+\multicolumn{4}{@{}l}{\emph{Unchanged controls, four probes each}}\\
 Design 1 & C/C & C/C & C/C\\
 Art Theory 1 & B/B & B/B & B/B\\
 \bottomrule
 \end{tabular*}
-\caption{Credited letters on MMMU, InternVL/SGLang. Both graders receive the earlier or revised record. The final column keeps the revised record and replaces only InternVL's answer file. The last two rows are controls.}
+\caption{MMMU letters earning credit (InternVL/SGLang). Only InternVL's answer file changes from Revised to File updated.}
 \label{tab:mmmu}
 \end{table}
 

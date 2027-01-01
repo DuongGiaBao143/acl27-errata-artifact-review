@@ -8,13 +8,15 @@ HLE came closest. HLE-Verified stores the original answer beside each revised on
 We also examined the \href{https://github.com/harbor-framework/harbor/blob/3fec2719c2e0e4270e55d771df5898557eeba9c0/adapters/hle/src/hle/adapter.py#L272-L300}{Harbor HLE adapter}. It replaces one placeholder reference locally. We did not establish that this edit came from a published correction or changed a judge verdict on a fixed response.
 
 \paragraph{How many task pairs could have disagreed?}
-After the search we screened all 45 task entries, already knowing the Redux result. We asked whether a question that the task retains still offers both the published key and a different proposed single key when the task picks its target. Table~\ref{tab:task-funnel} pairs the entries within each family.
+After the search, with the Redux result known, we paired the 45 task entries within each benchmark family (Table~\ref{tab:task-funnel}). Each entry specifies a task in one framework. Of 139 unordered pairs, 124 span frameworks (Across). The \emph{Both keys} column requires each task to retain at least one question offering the published key and a different proposed single key when the task selects an answer. The \emph{Same files} column further requires a shared snapshot.
 
-\begin{table}[t]
+\suppressfloats[t]
+\begin{table}[htb]
 \centering\footnotesize
 \setlength{\tabcolsep}{3pt}
 \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrrr@{}}
 \toprule
+\multicolumn{6}{@{}l}{\emph{A. Screening for competing keys}}\\
 Family & Tasks & Pairs & Across & Both keys & Same files\\
 \midrule
 MMLU & 10 & 45 & 40 & 3 & 1\\
@@ -31,6 +33,7 @@ All & 45 & 139 & 124 & 3 & 1\\
 \par\medskip
 \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrr@{}}
 \toprule
+\multicolumn{5}{@{}l}{\emph{B. Overlapping screens of the 124 pairs across frameworks}}\\
 Decision & Pairs & Same & Differ & Open\\
 \midrule
 Include flagged items & 57 & 46 & 2 & 9\\
@@ -39,22 +42,22 @@ Choose between fields & 3 & 0 & 1 & 2\\
 Grade Plus programs & 6 & 0 & 6 & 0\\
 \bottomrule
 \end{tabular*}
-\caption{Retrospective comparisons. Above, Across counts cross-framework pairs. Both keys counts pairs with competing fields on both sides. Same files further requires identical data. Below, each row screens the same 124 pairs for one decision. Rows overlap. Open includes insufficient evidence and two cross-language comparisons. The first two rows compare inputs. The last two compare grades. For Plus, Differ means at least one changed verdict, including timeouts.}
+\caption{Retrospective screens of task pairs. Panel B reuses pairs from A and its rows overlap. Open marks proxy inputs or comparisons across languages.}
 \label{tab:task-funnel}
 \end{table}
 
-Three entries offer both keys: the Lighteval and EvalScope tasks on Redux (100 questions each) and lm-eval's Spanish Redux task. The Spanish task loads only abstract algebra. Five of the 11 source flags in that subject offer a replacement. Pairing the Spanish task with either English one compares different texts. The remaining pair loads the same files and credits different letters on all 100 questions.
+Three entries offer both keys. Lighteval and EvalScope each retain 100 such Redux questions. The third entry is lm-eval's Spanish Redux task. The Spanish task loads only abstract algebra. Five of the 11 source flags in that subject offer a replacement. Pairing the Spanish task with either English one compares different texts. The remaining pair loads the same files and credits different letters on all 100 questions.
 
-The other 121 pairs do not count as agreement, because at least one side showed no such choice. In those 42 entries the update removes questions (7), changes tests (15) or leaves a single current answer per question (13). Six load only original MMLU keys, and English lm-eval receives Redux with the flagged questions already removed. In the initial screen we read the task code against archived data files for 35 entries and against proxy data for four, ran the native grader for four and traced test assembly for two. One opportunity cannot support an estimate of prevalence. The ledger is \path{study/task_screen.csv}.
+In 121 of the 124 pairs at least one task lacked competing keys. Those pairs provide no evidence of agreement. Of the 42 entries without competing keys, seven involve removals, 15 involve test changes and 13 retain a single current answer per question. Six load only original MMLU keys, and English lm-eval receives Redux with the flagged questions already removed. In the initial screen we read the task code against archived data files for 35 entries and against proxy data for four, ran the native grader for four and traced test assembly for two. The ledger is \path{study/task_screen.csv}.
 
 \paragraph{Other decisions in the same inventory.}
-We then asked which pairs could reveal exclusions, in-place edits or differences in tests (Table~\ref{tab:task-funnel}, lower panel). For these checks we kept the 70 pairs targeting the same benchmark variant, separating translations, subsets and named successors. One pair can inform several decisions.
+We then asked which pairs could reveal exclusions, in-place edits or differences in tests (Table~\ref{tab:task-funnel}, lower panel). For these three additional screens we kept the 70 pairs targeting the same benchmark variant, separating translations, subsets and named successors. The first two rows compare input records. The last two compare grades, counting a pair as different if any verdict changes, including through a timeout on a Plus program.
 
 For inclusion we compared membership of the audited items in the input files. This covers 57 pairs after setting aside the 13 HumanEval pairs, whose update only adds tests. Nine pairs rely on proxy data. Of the other 48, two differ, both comparing English lm-eval's filtered Redux with a task retaining all 370 flags. The 46 matches include the two Redux graders that disagree about credit. Matching membership alone says nothing about later filtering.
 
 TruthfulQA is the only in-place update in this inventory. In nine pairs both inspected inputs still had the earlier state of all 31 records. Five pairs rely on a proxy. Agreement on these edits does not identify the revision used in a past run.
 
-We first traced test assembly for lm-eval and EvalScope on MBPP+. We subsequently compared grades on common programs for all three pairs on each Plus benchmark (Table~\ref{tab:plus-pairs}). Each pair differed on some programs. This is a broader criterion than selecting different tests. On HumanEval+, lm-eval and EvalScope ran identical scripts with different time limits. These comparisons do not enlarge the competing-key sample.
+We first traced test assembly for lm-eval and EvalScope on MBPP+. We subsequently compared grades on common programs for all three pairs on each Plus benchmark (Table~\ref{tab:plus-pairs}). Each pair differed on some programs. This is a broader criterion than selecting different tests. On HumanEval+, lm-eval and EvalScope ran identical scripts with different time limits. The competing-key screen still has just one pair on the same files.
 
 \paragraph{What we could check.}
 We reconstructed six named task pairs from the candidate search (Table~\ref{tab:second-case}) and three more from the other comparisons in this paper. We count a pair once per benchmark across revisions and response formats. The nine pairs in the supplement's \path{second_case_pairs.csv} give a lower bound on the comparisons we made.
@@ -73,7 +76,7 @@ Candidate & Why it does not qualify \\
 HLE & Evalchemy and AlphaDiana credit different answers on 89 questions, but they load different repositories (Appendix~\ref{app:hle}). Inspect Evals and gbench share a snapshot and both keep its original keys. \\
 BBH (ruin names) & One task drops two disputed items and another keeps them, loading different repositories with matching content. \\
 BBH (object counting) & We found no second grader that loads the corrected Platinum file. \\
-TruthfulQA MC1 & On \texttt{truthfulqa/truthful\_qa} (\texttt{741b827}), the lm-eval and Lighteval MC1 definitions select the same target on all 817 items. \\
+TruthfulQA MC1 & On \texttt{truthfulqa/truthful\_qa} (\texttt{741b8276}), the lm-eval and Lighteval MC1 definitions select the same target on all 817 items. \\
 GSM8K & The Platinum tasks reportedly read the same field, but we lack a pinned olmo-eval implementation to confirm a common load with lm-eval. \\
 HellaSwag & Tasks use the original labels. GoldenSwag is a filtered dataset. \\
 HumanEval, MBPP & These tasks run tests. MBPP+ graders differ in test selection, with no competing answer keys. \\

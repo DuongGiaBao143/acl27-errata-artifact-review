@@ -35,7 +35,7 @@ def test_no_forced_break_before_limitations():
 def test_two_column_review_pdf():
     text = subprocess.check_output(["pdftotext", "-l", "9", "-enc", "UTF-8",
                                     str(cs.HERE / "main.pdf"), "-"]).decode()
-    assert cs.limitations_page(text) <= 9
+    assert cs.limitations_page(text) == 9
 
 
 @pytest.mark.parametrize("prefix", ["", "630\n\n", "630 ", "630\r\n631\r\n"])

@@ -22,7 +22,20 @@ HERE = Path(__file__).resolve().parent
 CODE = next(p for p in (HERE / "code", HERE.parent / "artifact" / "code") if (p / "errata_lint.py").is_file())
 STUDY = HERE / "study"
 REPRO = HERE / "reproduce"
-OPTIONAL_LEDGER_FILES = ("adjudication_votes.csv", "model_vote_summary.json")
+
+
+def copy_study(destination):
+    """Use the same study inputs for mutation tests in the checkout and the kit."""
+    manifest = HERE / "manifest.json"
+    if not manifest.exists():
+        return shutil.copytree(STUDY, destination, dirs_exist_ok=True)
+    destination.mkdir(exist_ok=True)
+    for entry in json.loads(manifest.read_text(encoding="utf-8"))["files"]:
+        if entry["dst"].startswith("study/"):
+            target = destination / entry["dst"].removeprefix("study/")
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(HERE.parent / entry["src"], target)
+    return destination
 
 
 def find_archive():
@@ -31,6 +44,22 @@ def find_archive():
         if (cand / "results" / "errata_records_v3.jsonl").is_file():
             return cand
     return None
+
+
+def test_paper_contrasts():
+    raw = subprocess.check_output([sys.executable, str(REPRO / "review_checks.py")], cwd=HERE)
+    result = json.loads(raw)
+    assert result["accepted_set_sizes"] == {"2": 22, "3": 3, "4": 5}
+    for group, n, higher, diff, gap in (("original", 69, 59, 0.558, 22.5),
+                                       ("extension", 100, 73, 0.347, 10)):
+        panel = result[group]
+        assert panel["filtered_higher"] == higher
+        assert panel["filtered_minus_revised_pp"] == pytest.approx(diff, abs=0.0005)
+        assert panel["adjacent_published_score_gaps"]["common_items"]["median_hits"] == gap
+        assert panel["turnover"]["decisions"] == n * 5679
+        assert sum(b["n"] for b in panel["bands_by_full_published_accuracy_pct"].values()) == n
+    assert result["original"]["turnover"]["changed"] == 5680
+    assert result["qwen_hits"]["diagonal_net"] == -108
 
 
 def test_study_ledgers_contain_no_prose_or_masked_identities():
@@ -101,7 +130,6 @@ def test_study_ledgers_contain_no_prose_or_masked_identities():
 
 
 def test_evalscope_census_rejects_raw_arrow_replay(tmp_path, monkeypatch):
-    import shutil
     monkeypatch.syspath_prepend(str(REPRO))
     from verify_study import verify
     from evalscope_runtime import TASK, check_census
@@ -120,7 +148,7 @@ def test_evalscope_census_rejects_raw_arrow_replay(tmp_path, monkeypatch):
         bad.loc[task, field] = value
         with pytest.raises(ValueError, match="EvalScope"):
             check_census(bad, 100)
-    shutil.copytree(STUDY, tmp_path / "study", ignore=shutil.ignore_patterns(*OPTIONAL_LEDGER_FILES))
+    copy_study(tmp_path / "study")
     ledger.loc[task, fields] = old
     ledger.to_csv(tmp_path / "study" / "census_copies.csv", index=False)
     with pytest.raises(ValueError, match="EvalScope"):
@@ -169,10 +197,9 @@ def test_parent_invariants_reject_bad_task_metadata(monkeypatch, name, field, ba
 
 
 def test_parent_metadata_mutation_in_release(tmp_path, monkeypatch):
-    import shutil
     monkeypatch.syspath_prepend(str(REPRO))
     from verify_study import verify
-    shutil.copytree(STUDY, tmp_path / "study", ignore=shutil.ignore_patterns(*OPTIONAL_LEDGER_FILES))
+    copy_study(tmp_path / "study")
     ledger = pd.read_csv(STUDY / "census_copies.csv")
     fields = ["opportunity_items", "supported_removed_flags", "recovered_links"]
     ledger.loc[ledger["copy"].eq("lm-eval mmlu_redux (task)"), fields] = 9876
@@ -266,9 +293,7 @@ def test_followup_checks_reject_altered_counts(tmp_path, monkeypatch, name, colu
     monkeypatch.syspath_prepend(str(REPRO))
     from verify_study import verify
 
-    for path in STUDY.iterdir():
-        if path.name not in OPTIONAL_LEDGER_FILES:
-            (tmp_path / path.name).write_bytes(path.read_bytes())
+    copy_study(tmp_path)
     d = pd.read_csv(tmp_path / name)
     d.loc[row, column] += 1
     d.to_csv(tmp_path / name, index=False)
@@ -356,8 +381,7 @@ def test_verify_study_recomputes_paper_headlines(tmp_path):
     script = REPRO / "verify_study.py"
     assert script.is_file(), "missing reproduce/verify_study.py"
     out = tmp_path / "verified.json"
-    study = shutil.copytree(STUDY, tmp_path / "study", ignore=shutil.ignore_patterns(*OPTIONAL_LEDGER_FILES))
-    assert all(not (study / name).exists() for name in OPTIONAL_LEDGER_FILES)
+    study = copy_study(tmp_path / "study")
     assert {"virology", "full_mmlu_consensus"}.isdisjoint(json.loads((study / "rescoring_summary.json").read_bytes()))
     run = subprocess.run(
         [sys.executable, str(script), "--study-dir", str(study), "--json", str(out)],
@@ -371,6 +395,7 @@ def test_verify_study_recomputes_paper_headlines(tmp_path):
     assert got["sampled"]["total"]["net"] == 352
     assert got["redux_replay"]["aligned_native_rows"] == 17100
     assert len(got["redux_replay"]["mismatch_uids"]) == 10
+    assert got["redux_replay"]["lighteval_common_sha256"].startswith("b9866ffac9fe")
     assert got["redux_replay"]["evalscope_common_sha256"].startswith("8d6bd0485f81")
     b = got["translated_baselines"]
     main = b["original"]["primary"]["v1/frozen"]
@@ -442,14 +467,16 @@ def test_verify_study_recomputes_paper_headlines(tmp_path):
     assert got["census"]["evalscope_relabels_applied"] == 100
 
 
-def test_include_model_votes_requires_ledger(tmp_path, monkeypatch, capsys):
+def test_study_help_describes_the_offline_kit(monkeypatch, capsys):
     monkeypatch.syspath_prepend(str(REPRO))
     from verify_study import main
 
-    with pytest.raises(SystemExit) as missing:
-        main(["--include-model-votes", "--study-dir", str(tmp_path)])
-    assert missing.value.code == 2
-    assert "--include-model-votes requires" in capsys.readouterr().err
+    with pytest.raises(SystemExit) as help_exit:
+        main(["--help"])
+    assert help_exit.value.code == 0
+    help_text = capsys.readouterr().out
+    assert "--study-dir" in help_text and "--json" in help_text
+    assert "historical vote" not in help_text
 
 
 def _write_arrow(path, rows):

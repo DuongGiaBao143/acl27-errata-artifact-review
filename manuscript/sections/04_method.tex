@@ -4,33 +4,38 @@
 
 \subsection{What the grader counts and accepts}
 \label{sec:errata}
-A \emph{task} is a named evaluation configuration inside a framework. It selects a dataset, can filter rows and interprets their fields. For each source question $i$ and task $h$ at a fixed revision, we record the data revision loaded, whether $i$ enters the score, its ordered choices and the answers that earn credit. Two tasks that load identical records can therefore treat a correction differently. Conversely, two different files can implement the same filter.
+A \emph{task} is a named scoring configuration in a framework. It loads a particular revision of a dataset or copy. An \emph{archive} stores responses from one or more model configurations. We link source items to task inputs by stable item identifier, then check their text and ordered options.
 
-Let $S_h$ contain the included items and $A_{hi}$ the responses that earn credit on item $i$. For code, a program earns credit if it passes the tests $h$ requires. For model $m$ with response $p_{mi}$, the percentage score on a nonempty set $S$ is
+For task $h$, let $S_h$ be its native item set and $A_h=(A_{hi})_{i\in S_h}$ its sets of accepted responses. On a nonempty comparison set $S\subseteq S_h$, the score for fixed choices $p_{mi}$ from model $m$ with equal item weights is
 \begin{equation}
  a_m(S,A_h)=\frac{100}{|S|}\sum_{i\in S}
     \mathbf{1}\{p_{mi}\in A_{hi}\}.
 \label{eq:score}
 \end{equation}
-An absent item has no term in the sum and adds nothing to $|S|$. A rejected answer on a retained item adds one to $|S|$.
+An excluded item has no verdict. For raw responses $r_{mi}$ we specify an extractor $e_h$ and write $p_{mih}=e_h(r_{mi})$. An invalid choice $\bot$ earns zero on a retained item. For programs the tests, imports, timeout and execution environment define acceptance. We vary subject weights separately.
 
 \paragraph{Source records.}
-Redux reviewed 100 questions in each of 57 subjects. Of the 5,700 questions, 5,330 are marked \texttt{ok} and 370 are flagged. Among the flagged, 106 carry a wrong-key flag. Of these, 100 propose a different key, five lack a proposal and one repeats the published key. The other 270 flagged questions therefore have no single replacement. The dataset card describes the annotations as suggestions. We use \emph{replacement} for a change in the accepted answer, leaving the validity of the new answer open.
+Redux reviewed 100 questions in each of 57 subjects. Of the 5,700 questions, 5,330 are marked \texttt{ok} and 370 are flagged. Among the flagged, 106 carry a wrong-key flag. Of these, 100 propose a different key, five lack a proposal and one repeats the published key. Those six and the other 264 flags lack a distinct single replacement. The card calls the annotations suggestions \citep{reduxcard2024}. We use \emph{replacement} for a change in the accepted answer, leaving the validity of the new answer open.
 
 \subsection{Following the loaded data}
 \label{sec:lineage}
 
-We pin task code and identify the dataset each task actually reads. We align a Redux row by subject and index within its split, check the question hash and published key against the targets each task logs, and link it to a canonical MMLU identifier. A question string alone need not identify a unique row. For comparisons against the original prediction inputs we also check the ordered choices after normalising Unicode and whitespace.
+Our November--December 2026 audit pins Lighteval at \texttt{b97a6533}, EvalScope at \texttt{fb61a8dd} and lm-eval at \texttt{d6de8164}. We align a Redux row by subject and index within its split, check the question hash and published key against the targets each task logs, and link it to a canonical MMLU identifier. A question string alone need not identify a unique row. For comparisons against the original prediction inputs we also check the ordered choices after normalising Unicode and whitespace.
 
 \paragraph{A filter applied upstream.}
 The English lm-eval task loads \texttt{fxmarty}, a third-party copy on the Hugging Face Hub. We compare its rows with the source rows whose \texttt{error\_type} field is \texttt{ok}. The two sequences agree in length, subject, question text, ordered options and published key. The 370 flagged questions disappear before scoring. The answer fields of the retained rows do not record this exclusion.
 
 \paragraph{Two interpretations of the same record.}
-We first ran the pinned Lighteval and EvalScope pipelines on CPU with a predictor that always returned A. We report counts from this full loading path, because feeding raw records straight to an adapter gave different targets (Appendix~\ref{app:redux-grading}). EvalScope loads Redux from the ModelScope hub, and all 57 subject files matched their Hugging Face counterparts by hash.
+We first ran the pinned Lighteval and EvalScope pipelines on CPU with a predictor that always returned A. On five replacements the EvalScope adapter treated numeric zero as missing when given raw records. Its loader converted zero to the string \texttt{0}, restoring choice A (Appendix~\ref{app:redux-grading}). EvalScope loads Redux from the ModelScope hub, and all 57 subject files matched their Hugging Face counterparts by hash.
 
 Testing A alone leaves it unclear whether a grader accepts B or C. We therefore passed each choice A--D through each native scoring function on the items its task retained. We recorded a four-bit vector in that order, with one marking acceptance. For example, the opening question gives $1000$ in Lighteval and $0100$ in EvalScope. We checked every vector against source annotations and the first two tasks against their logged targets. For English lm-eval we checked its filters and exact-match scorer on the retained rows.
 
-To find which field decides, we then edited the original key and the proposed key in separate trials, reloaded the files and repeated the four-choice test.
+We edited each key field separately, reloaded the files and repeated the probes with unchanged prompts.
+
+\paragraph{Scope of the screen.}
+After finding the Redux case, we paired the 34 default and 11 update-specific entries in our inventory within each of seven families across six frameworks (Appendix~\ref{app:second-case}). Our initial checks compared task code with archived inputs for 35 entries and proxy data for four, ran native graders for four and traced test assembly for two. Of 139 pairs, 124 crossed frameworks. In 121 pairs at least one task lacked competing keys. Two paired an English task with Spanish abstract algebra. Only the remaining pair could test field choice on identical files.
+
+For other decisions we kept 70 same-variant pairs. The screens overlap. Of 57 input membership comparisons, 46 matched, two differed and nine relied on proxies. Of 14 comparisons for in-place edits, nine shared the earlier records and five relied on proxies. Input agreement leaves downstream filtering open. We later tested all six pairs of Plus tasks on programs (Section~\ref{sec:mbpp}).
 
 \begin{table*}[t]
 \centering\small
@@ -48,6 +53,6 @@ Flagged, original key and options & 219 & Published key & Published key & Exclud
 Items scored & & 5,700 & 5,700 & 5,330\\
 \bottomrule
 \end{tabular*}
-\caption{Where a published change takes effect. The rows partition all 5,700 items. The last four groups are defined by the action observed in EvalScope on flagged questions. For lm-eval EN we verified the upstream filter against the source rows.}
+\caption{Grading of all 5,700 Redux items. EvalScope's actions partition the flagged questions. English lm-eval inherits all 370 exclusions from its input copy.}
 \label{tab:units}
 \end{table*}

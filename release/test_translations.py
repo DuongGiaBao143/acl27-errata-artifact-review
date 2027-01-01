@@ -13,12 +13,12 @@ import verify_translations as vt
 
 def test_translation_counts():
     result = vt.verify()
-    assert result["written_by_number_of_flags"] == {0: 2333, 1: 16, 2: 3, 3: 2}
-    assert result["written_flagged"] == result["flagged_reference_matches"] == 21
-    assert result["flagged_source_items"] == 15
+    assert result["written_by_number_of_flags"] == {0: 2340, 1: 12, 2: 2}
+    assert result["written_flagged"] == result["flagged_reference_matches"] == 14
+    assert result["flagged_source_items"] == 12
     assert result["flagged_by_all"] == [
         ("okapi", "es", "virology/130"), ("okapi", "kn", "virology/64")]
-    for name, values in (("cli", (12, 58, 0, 1)), ("api", (6, 41, 0, 0)), ("gpt", (10, 56, 12, 1))):
+    for name, values in (("api", (6, 41, 0, 0)), ("gpt", (10, 56, 12, 1))):
         row = result["table"][name]
         assert (row["written_flags"], row["withheld_flags"],
                 row["missed_option"], row["missed_row"]) == values

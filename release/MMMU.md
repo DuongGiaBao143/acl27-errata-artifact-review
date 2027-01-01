@@ -1,6 +1,6 @@
 # MMMU validation and an external answer file
 
-This supplementary RQ1 check underlies Section 6 and Appendix B.13, Table 31. It sits outside both the inventory of 45 tasks and the nine historical comparisons. Redux exposes two competing fields in the same record. Here the competing key comes from a file distributed with one scoring script.
+This supplementary RQ1 check underlies Section 6 and Appendix B.13, Table 33. It sits outside both the inventory of 45 tasks and the nine historical comparisons. Redux exposes two competing fields in the same record. Here the competing key comes from a file distributed with one scoring script.
 
 ## Read the table offline
 

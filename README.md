@@ -31,6 +31,7 @@ The two rows use different comparison sets. **Do not add the effects.** In the s
 |---|---|---|
 | §5.1 · Which key controls credit? | Membership, accepted letters and field interventions | [Runtime audit](analyses/redux-runtime/README.md) · [Native probes](release/NATIVE.md) |
 | §§5.2–5.3 · How sensitive are the scores? | Fixed choices, subject omissions and a second panel of 100 models | [Score replay](release/SCORES.md) · [Panel checks](release/PANEL.md) |
+| §5.5 · Can readers recover the scoring rules? | 23 reports and a replay of 24 published error rates across 12 models | [Survey and replay](release/SURVEY.md) · [Evidence](release/study/redux_survey.csv) |
 | §6 · Which mechanisms differ? | An external answer file in MMMU and executable tests in MBPP+ and HumanEval+ | [MMMU](release/MMMU.md) · [Program tests](release/MBPP.md) · [Paired verdicts](release/study/plus_pairs.csv) |
 | Appendix B.4 · How broad is the evidence? | Of 124 cross-framework pairs screened, only one had competing keys on identical files | [Eligibility rules](release/SECOND_CASE.md) · [Task inventory](release/study/task_screen.csv) |
 | Appendix B.8 · Which translated edits warrant review? | At least one procedure flagged 21 of 2,354 written edits. Flags measure disagreement, not semantic accuracy. | [Method](release/COPIES.md) · [Recorded judgments](release/study/translation_checks.csv) |

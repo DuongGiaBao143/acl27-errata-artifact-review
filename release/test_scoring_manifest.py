@@ -153,3 +153,45 @@ def test_cross_file_checks_after_integrity_validation(isolated_kit, monkeypatch,
     monkeypatch.setitem(M.INPUT_DIGESTS, M.TRACE, hashlib.sha256(trace.read_bytes()).hexdigest())
     with pytest.raises(ValueError, match=error):
         M.build_manifest(isolated_kit)
+
+
+def test_compare_export_against_native_choice_columns(manifest, tmp_path):
+    files = manifest["datasets"]["redux"]["file_sha256"]
+    assert sum(k.endswith(".arrow") for k in files) == 57
+    assert len(files) == 58 and "README.md" in files
+    export = tmp_path / "manifest.json"
+    export.write_bytes(M.json_bytes(manifest))
+
+    def compare(*options):
+        return json.loads(subprocess.check_output(
+            [sys.executable, str(KIT / "reproduce/compare_masks.py"), str(export), *options]))
+
+    got = compare()
+    assert not got["left_only"] and not got["right_only"]
+    assert len(got["changed_inputs"]) == 21 and got["common_inputs"] == 5679
+    assert (got["changed_items"], got["changed_choices"]) == (130, 243)
+    assert got["left_sha256"].startswith("b9866ffac9fe")
+    assert got["right_sha256"].startswith("8d6bd0485f81")
+    assert got["changed_grades"]["elementary_mathematics/342"] == {"A": [1, 0], "B": [0, 1]}
+    # Reconstruct from the four recorded grades without using masks or policy groups.
+    with (KIT / M.TRACE).open(encoding="utf-8", newline="") as f:
+        rows = {(r["harness"], r["uid"]): r for r in csv.DictReader(f)}
+    expected = {}
+    for uid in manifest["items"]:
+        a, b = (rows[h, uid] for h in ("lighteval", "evalscope"))
+        if a["native_options_sha256"] == b["native_options_sha256"]:
+            for letter in "ABCD":
+                pair = [int(r["grade_" + letter]) for r in (a, b)]
+                if pair[0] != pair[1]:
+                    expected.setdefault(uid, {})[letter] = pair
+    assert got["changed_grades"] == expected
+    filtered = compare("--right", "lm_eval")
+    assert len(filtered["left_only"]) == 370 and filtered["common_inputs"] == 5330
+    assert not filtered["changed_grades"] and not filtered["changed_inputs"]
+    # Different question text must not be counted as a disagreement about a key.
+    altered = tmp_path / "other.json"
+    alternate = json.loads(export.read_bytes())
+    alternate["items"]["elementary_mathematics/342"]["question_sha256"] = "0" * 64
+    altered.write_bytes(M.json_bytes(alternate))
+    new = compare("--other", str(altered))
+    assert len(new["changed_inputs"]) == 22 and new["changed_choices"] == 241

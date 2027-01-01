@@ -1,0 +1,42 @@
+\begin{table*}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrlrll@{}}
+\toprule
+Paper & Page & Reported & Items & Which items count & Which key earns credit\\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Replayed from released responses} (1)}\\
+\citet{yue2026taught} & 52 & 9.3\% error & 5,406 & Unflagged items and 85 replacements & Each in turn\\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Settled by the text} (2)}\\
+\citet{tao2026latentcommbench} & 7 & 31.50\% & 5,659 & Drops no-answer items and missing keys & Proposed if supplied\\
+\citet{susanto2026accuracy} & 6 & 56.52\% & 92 & Unflagged accounting items & Published, undisputed\\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Settled with linked code} (4)}\\
+\citet{wu2026draftkv} & 8 & 78.04\% & 5,632 & Drops no-answer items and expert flags & Proposed, else published\\
+\citet{molfese2025right} & 16 & 71.4\% & 5,700$^b$ & All items & Published\\
+\citet{clavie2025readbench} & 3 & $-$0.85 (change) & --- & Up to 35 sampled per subject & Published\\
+\citet{faria2025sample} & 8 & 62.2\% & 3,000$^c$ & First 3,000 in subject order & Published\\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Insufficient evidence to establish both rules} (16)}\\
+\citet{lin2026hybridrecast} & 9 & 90.70\% & --- & Internal protocol & ---\\
+\citet{li2026jev} & 4 & 95.0\% & --- & --- & ---\\
+\citet{zhuang2026roleplaying} & 4 & 0.754 & --- & 30 subjects & ---\\
+\citet{zukowska2026stress} & 5 & 87\% & --- & Held-out items & ---\\
+\citet{chen2026selfevolve} & 7 & 73.3\% & 500$^a$ & 50 from each of ten subjects & ---\\
+\citet{rastogi2026aryabhata} & 11 & 92.92\% & 763 & School and college science and math & ---\\
+\citet{zhang2026domainpilot} & 9 & 71.8\% & --- & 57 subjects & ---\\
+\citet{zhang2026youtuvl} & 28 & 89.36\% & --- & --- & ---\\
+\citet{xie2025rmoa} & 7 & 71.80\% & --- & --- & ---\\
+\citet{zheng2026qlora} & 10 & 73.0\% & --- & --- & ---\\
+\citet{zhang2026turingllm} & 10 & 81.37\% & 5,330 & 57 subjects & ---\\
+\citet{wang2026continual} & 9 & 40.26\% & --- & Subjects other than law & ---\\
+\citet{leang2025comat} & 6 & 79.80\% & --- & Mathematics subjects & ---\\
+\citet{ranaldi2025quasar} & 5 & 90.2\% & 1,000 & Mathematics subjects & ---\\
+\citet{pinhanez2025nondeterminism} & 5 & 0.590 & --- & --- & ---\\
+\citet{parekh2026profil} & 5 & 0.624 & 500 & Held-out items, 57 subjects & ---\\
+\bottomrule
+\end{tabular*}
+\caption{One English Redux result from each of 23 papers, with its PDF page. Scores use different systems, subsets and units and should not be compared. A dash marks what we could not establish. $^a$Derived. $^b$Dataset size. $^c$From code.}
+\label{tab:survey}
+\end{table*}

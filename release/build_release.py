@@ -1,14 +1,16 @@
 #!/usr/bin/env python
-"""Build the code-only release ZIP from release/manifest.json.
+"""Build the reproducibility kit from release/manifest.json.
 
 Only files listed explicitly in the manifest are packed; nothing is discovered by walking directories.
 Every entry is checked against the manifest's deny lists (path parts, suffixes, content patterns) and the build
 fails instead of skipping. The ZIP is deterministic (fixed timestamps, sorted entries).
 
   python release/build_release.py --check            # validate only
-  python release/build_release.py --out dist/errata-lint-code.zip
+  python release/build_release.py --out dist/combined.zip
+  python release/build_release.py --split-dir dist
 """
 import argparse
+from contextlib import ExitStack
 import hashlib
 import json
 import re
@@ -45,6 +47,9 @@ def problems(manifest, repo=REPO):
             out.append(f"{dst}: duplicate destination")
         seen.add(dst.casefold())
         for label, path in (("src", src), ("dst", dst)):
+            if (Path(path).name.casefold().startswith("human_") or
+                    "human-validation" in path.casefold().split("/")):
+                out.append(f"{label} {path}: excluded pilot material")
             bad = deny_parts & {x.lower() for x in Path(path).parts[:-1]}
             if bad:
                 out.append(f"{label} {path}: denied path part {sorted(bad)}")
@@ -73,15 +78,32 @@ def problems(manifest, repo=REPO):
 
 
 def build(manifest, out_zip, repo=REPO):
+    """Build a single kit, retaining the original local verification interface."""
+    _write(manifest, Path(out_zip), None, repo)
+    return Path(out_zip)
+
+
+def split(manifest, directory, repo=REPO):
+    """Write disjoint archives that extract to the same checksummed tree."""
+    code = Path(directory) / "errata-lint-code.zip"
+    data = Path(directory) / "errata-lint-data.zip"
+    _write(manifest, code, data, repo)
+    return code, data
+
+
+def _write(manifest, out_zip, data_zip, repo):
     bad = problems(manifest, repo)
     if bad:
         raise SystemExit("release manifest rejected:\n  " + "\n  ".join(bad))
     prefix = manifest["name"] + "/"
     sums = []
-    out_zip = Path(out_zip)
     out_zip.parent.mkdir(parents=True, exist_ok=True)
-    with zipfile.ZipFile(out_zip, "w", zipfile.ZIP_DEFLATED) as z:
+    with ExitStack() as stack:
+        code = stack.enter_context(zipfile.ZipFile(out_zip, "w", zipfile.ZIP_DEFLATED))
+        ledgers = (stack.enter_context(zipfile.ZipFile(data_zip, "w", zipfile.ZIP_DEFLATED))
+                   if data_zip else code)
         for entry in sorted(manifest["files"], key=lambda e: e["dst"]):
+            z = ledgers if entry["dst"].startswith("study/") or entry["dst"] == "DATA_LICENSE.txt" else code
             data = (repo / entry["src"]).read_bytes().replace(b"\r\n", b"\n")
             info = zipfile.ZipInfo(prefix + entry["dst"], EPOCH)
             info.compress_type = zipfile.ZIP_DEFLATED
@@ -90,17 +112,22 @@ def build(manifest, out_zip, repo=REPO):
             sums.append(f"{hashlib.sha256(data).hexdigest()}  {entry['dst']}")
         info = zipfile.ZipInfo(prefix + "SHA256SUMS.txt", EPOCH)
         info.external_attr = 0o644 << 16
-        z.writestr(info, "\n".join(sums) + "\n")
-    return out_zip
+        code.writestr(info, "\n".join(sums) + "\n")
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--manifest", default=str(MANIFEST))
-    ap.add_argument("--out", help="output ZIP path")
-    ap.add_argument("--check", action="store_true", help="validate the manifest and exit")
+    g = ap.add_mutually_exclusive_group()
+    g.add_argument("--out", help="combined ZIP path")
+    g.add_argument("--split-dir", help="directory for the submission code and data ZIPs")
+    g.add_argument("--check", action="store_true", help="validate the manifest and exit")
     a = ap.parse_args(argv)
     manifest = load_manifest(a.manifest)
+    if a.split_dir:
+        for path in split(manifest, a.split_dir):
+            print(path)
+        return 0
     if a.check or not a.out:
         bad = problems(manifest)
         print("\n".join(bad) if bad else f"manifest ok: {len(manifest['files'])} files")

@@ -2,8 +2,6 @@
 
   python -m pytest analyses/patch-triage/test_patch_triage.py
 
-To rebuild from the private inputs and compare byte for byte, run this file with
-  --private --files <artifacts> --archive <snapshot>/artifact
 """
 import csv
 import hashlib
@@ -30,9 +28,7 @@ def read(path):
 SUMMARY = read(HERE / "results/policy_comparison_summary.csv")
 DETAIL = read(HERE / "results/policy_by_action_and_lang.csv")
 TAU = read(HERE / "results/threshold_062_vs_065.csv")
-FORMS = read(HERE / "results/human_policy_evaluation.csv")
 NUMBERS = json.loads((HERE / "results/triage_numbers.json").read_text(encoding="utf-8"))
-AUDIT = json.loads((HERE / "results/provenance_audit.json").read_text(encoding="utf-8"))
 LEDGER = [r for r in read(ROOT / "analyses/patch-precision/results/heldout_ledger.csv") if r["config"] in NATURAL]
 BASELINE = read(ROOT / "release/study/baseline_summary.csv")
 
@@ -199,72 +195,9 @@ def test_named_cases():
         assert c["gate@0.65"] == "AUTO/agree" and c["id"] == c["v1@0.65"]
 
 
-# ---------------------------------------------------------------- forms
-def test_form_table_matches_the_tracked_comparison():
-    tracked = {r["group"]: r for r in read(ROOT / "analyses/human-validation/results/comparison.csv")}
-    ours = {a: pick(FORMS, edits="v1_0.65_edits", action=a) for a in ("all", "drop", "relabel")}
-    for action, group in (("all", "W2_edits"), ("drop", "W2_drop"), ("relabel", "W2_relabel")):
-        a, b = ours[action], tracked[group]
-        assert [a["n_checked"], a["support"], a["changed_meaning"], a["wrong_key"]] == [
-            b["sample"], b["support"], b["changed_meaning"], b["wrong_key"]]
-        assert int(a["open"]) == int(b["split"]) + int(b["unclear"])
-    assert [ours["all"][k] for k in ("support_low_pct", "support_high_pct", "max_design_se_pp")] == [
-        tracked["W2_edits"][k] for k in ("weighted_support_pct", "if_all_open_support_pct", "max_design_se_pp")]
-
-
-def test_every_label_dependent_output_is_marked():
-    status = AUDIT["status"]
-    assert "non_independent" in status and "provenance_unresolved" in status
-    assert {r["evidence_status"] for r in FORMS} == {status} == {NUMBERS["recorded_labels"]["evidence_status"]}
-
-
-def test_auto_and_v1_share_one_form_result():
-    for action in ("all", "drop", "relabel"):
-        a, b = (dict(pick(FORMS, edits=e, action=action), edits="") for e in ("consensus_auto_edits", "v1_0.65_edits"))
-        assert a == b
-    join = NUMBERS["form_join"]
-    assert (join["pairs"], join["id_edits_the_shown_row"], join["id_edits_another_row"]) == (110, 110, 0)
-
-
-def test_provenance_counts_and_dates():
-    c = AUDIT["counts"]
-    assert (c["W2_pairs"], c["W5_items"], c["items"], c["ratings"], c["reviewer_slots"]) == (110, 28, 138, 276, 24)
-    assert (c["W2_edits"], c["W2_skip_candidates"]) == (83, 27)
-    agreement = {r["task"]: f"{r['agree']}/{r['paired_items']}"
-                 for r in read(ROOT / "analyses/human-validation/results/agreement.csv")}
-    assert AUDIT["agreement"]["archived_forms"] == agreement == {"W2": "103/110", "W5": "25/28"}
-    other = AUDIT["W5_strata"]["other_subjects"]
-    assert (other["checked"], other["of"], other["max_design_se_pp"]) == (6, 46, 19.25)
-    assert other["by_subject"] == dict(abstract_algebra=1, college_chemistry=2, electrical_engineering=1,
-                                       global_facts=1, public_relations=1)
-    times, register = AUDIT["file_times_utc+7"], AUDIT["register_dates"]
-    assert register["assigned"][1] < times["sample_and_key_written"][:10]  # the contradiction itself
-    assert sum(times["archived_forms_last_written"].values()) == 24
-    assert min(times["archived_forms_last_written"]) > times["blank_packets_written"]
-
-
-# ---------------------------------------------------------------- protocol and privacy
-def lower_bound(population, sample, supported):
-    """Smallest count K that a one-sided exact 5% test does not reject, as a share."""
-    for k in range(supported, population + 1):
-        tail = sum(comb(k, i) * comb(population - k, sample - i) for i in range(supported, sample + 1))
-        if 20 * tail > comb(population, sample):
-            return k / population
-
-
-def test_protocol_bounds():
-    text = (HERE / "protocol_v2_blind.md").read_text(encoding="utf-8")
-    for unsupported, expected in ((0, "98.09"), (1, "96.98"), (2, "96.00"), (3, "95.03"), (4, "94.14")):
-        assert f"{100 * lower_bound(2151, 150, 150 - unsupported):.2f}" == expected
-        assert f"| {unsupported} | {expected}% |" in text
-    assert lower_bound(2151, 273, 273) >= .99 > lower_bound(2151, 272, 272)
-    for frame in ("A_auto", "B_not_auto"):
-        assert NUMBERS["v2_frames"][frame]["sha256"] in text
-
-
 def test_outputs_hold_no_private_content():
     for path in [*(HERE / "results").iterdir(), HERE / "README.md", HERE / "protocol_v2_blind.md",
-                 HERE / "provenance.py", HERE / "build.py"]:
+                 HERE / "triage.py"]:
         text = path.read_text(encoding="utf-8")
         assert not re.search(r"\bR(0[1-9]|1\d|2[0-4])\b", text), f"Reviewer code in {path.name}"
         assert not re.search(r"\bE[0-9A-F]{7}\b", text), f"Form ID in {path.name}"
@@ -273,8 +206,4 @@ def test_outputs_hold_no_private_content():
 
 
 if __name__ == "__main__":
-    if "--private" in sys.argv:
-        import subprocess
-        sys.argv.remove("--private")
-        sys.exit(subprocess.call([sys.executable, str(HERE / "build.py"), "--check", *sys.argv[1:]]))
     sys.exit(pytest.main([__file__, "-q", "-p", "no:cacheprovider"]))

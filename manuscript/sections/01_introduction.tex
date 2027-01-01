@@ -1,8 +1,7 @@
-\maketitle
 \section{Introduction}
 \label{sec:intro}
 
-A model solves $12/18=x/9$ and chooses 6 (B). Does it earn a point? The published MMLU key is 4 (A) \citep{hendrycks2021mmlu}. MMLU-Redux~2.0 \citep{gema2025mmluredux}, a re-annotated sample of MMLU that we call Redux, records B in \texttt{correct\_answer} and keeps A in \texttt{answer}. The archived five-shot prediction of Yi-1.5-34B favours B. Figure~\ref{fig:example} shows three ways to score that choice.
+Yi-1.5-34B selected B in an archived five-shot run. Why would one grader award a point, another award zero and a third omit the question? The item asks for $x$ in $12/18=x/9$. The published MMLU key is 4 (A) \citep{hendrycks2021mmlu}. MMLU-Redux~2.0 \citep{gema2025mmluredux,reduxcard2024}, a re-annotated sample we call Redux, proposes 6 (B) while retaining A in the same record (Figure~\ref{fig:example}).
 
 \begin{figure}[t]
 \centering
@@ -18,51 +17,47 @@ $12/18=x/9$\quad Model selects B ($x=6$)\\
 \toprule
 & Lighteval & EvalScope & lm-eval EN\\
 \midrule
-Rule & Keep A & Accept B & Exclude\\
+Reads & \texttt{answer} & \texttt{correct\_answer} & Filtered copy\\
 Credit & $0$ & $1$ & ---\\
 Items counted & $1$ & $1$ & $0$\\
 \bottomrule
 \end{tabular*}
-\caption{Three ways to handle the same correction. An exclusion changes the denominator. The example applies each rule to one archived choice. Appendix~\ref{app:item-trace} traces the item to its source.}
+\caption{One archived choice on Redux row 78 (\texttt{elementary\_mathematics/342}, zero-based). The English (EN) task receives no row, so the dash denotes no verdict. Appendix~\ref{app:item-trace} traces the two fields.}
 \label{fig:example}
 \end{figure}
 
-Copies of a benchmark can inherit its errors \citep{volkov2026reimagenet,land2026irt}. \emph{Do the corrections travel as far?} Here the proposed answer B reached two evaluation frameworks, Lighteval \citep{habib2023lighteval} and EvalScope \citep{evalscope2025}, and only EvalScope gave it credit. The English Redux task in a third framework, lm-eval \citep{gao2024harness}, loaded a copy that omitted the question.
-
-Three decisions separate a published correction from a score. A task loads a data \emph{revision}, \emph{counts} some of its questions and \emph{credits} a set of answers for each. Pinning the revision leaves the other two open. We follow published changes through these decisions in seven benchmark families, four with error corrections and three with stricter successors. Our inventory covers 129 dataset copies and files and 45 evaluation tasks (Appendix~\ref{app:copies}).
+Copies can inherit a benchmark's errors \citep{volkov2026reimagenet,land2026irt}. Do the corrections travel as far? A score depends on the \emph{revision} a task loads, the \emph{items} it counts, the \emph{answers} it credits and how it \emph{weights} the resulting verdicts. A revision identifier settles only the first question.
 
 \textbf{RQ1. Where does a correction reach the grader?}
-We screened 45 tasks retrospectively. Of 124 cross-framework pairs within families, three retained questions with competing keys on both sides. Only one of the three used identical files. On Redux, Lighteval and EvalScope disagreed on all 100 replacements (Appendix~\ref{app:second-case}).
+Lighteval \citep{habib2023lighteval} and EvalScope \citep{evalscope2025} both received the proposed key; only EvalScope credited it. In \texttt{lm-evaluation-harness} (lm-eval, \citealp{gao2024harness}), the English task inherited an exclusion. Across 45 tasks in seven families (124 cross-framework pairs), three pairs retained competing keys and only this Redux pair read identical files.
 
 \textbf{RQ2. How much does the score change?}
-We hold the predictions of \NOLBModels{} models fixed, then change which Redux questions count and, separately, which answers earn credit. We repeat the analysis on 100 more models.
+We hold archived choices fixed and change item selection and answer acceptance separately. We repeat the comparison on a second panel of models using the same questions.
 
-We also compare three graders on MBPP+ and HumanEval+, and two revisions of MMLU-Pro. Outside the inventory, we trace a separate answer file (MMMU), a filter (HLE) and disputed questions (LoCoMo). Table~\ref{tab:decisions} summarises score changes. Our Redux manifest records which answers earn credit.
+\paragraph{Contributions.}
+We (i) identify which field controls credit by changing each field in isolation, (ii) measure selection and acceptance effects on two panels of 69 and 100 models, and (iii) release a scoring manifest that records exclusions and accepted choices by item. Table~\ref{tab:decisions} contrasts Redux with other mechanisms, including the choice of executable tests.
 
-\begin{table}[t]
-\centering\footnotesize
-\setlength{\tabcolsep}{2pt}
-\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}llrr@{}}
+\begin{table*}[t]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrr@{}}
 \toprule
-Change applied & Decision & Questions & $\Delta$ (pp)\\
+Benchmark & Change on fixed responses & Units & Items per unit & Mean & Median [min, max]\\
 \midrule
-\multicolumn{4}{@{}l}{\emph{Redux, 69 models (\S\ref{sec:results})}}\\
-Drop 370 flagged & Counts & 5,700$\to$5,330 & $+1.37$\\
-Replace 100 keys & Credits & 5,679 & $+0.61$\\
-Accept several on 30 & Credits & 5,679 & $+0.16$\\
-\multicolumn{4}{@{}l}{\emph{MBPP+, archives of programs (\S\ref{sec:res-x})}}\\
-Full suite, 3 Qwen & Credits & 378 & $-13.40$\\
-Full suite, 6 other & Credits & 378 & $-13.05$\\
-\multicolumn{4}{@{}l}{\emph{HLE, 42 configurations (\S\ref{sec:res-x})}}\\
-Keep Gold only & Counts & 2,158$\to$575 & $+4.80$\\
-Replace 89 keys & Credits & 2,158 & $+0.97$--$2.09$\\
-\multicolumn{4}{@{}l}{\emph{MMLU-Pro, one model per row (\S\ref{sec:res-x})}}\\
-14 later keys, GPT-4o & Revision & 12,032 & $+0.06$\\
-14 later keys, Gemini & Revision & 12,020 & $-0.01$\\
-\multicolumn{4}{@{}l}{\emph{LoCoMo, 10 configurations (\S\ref{sec:res-x})}}\\
-Drop 99 disputed & Counts & 1,540$\to$1,441 & $+2.83$\\
+Redux & Omit flagged questions & 69 models & $5{,}700\to5{,}330$ & $+1.37$ & $1.57\;[-0.31,2.13]$\\
+ & Change accepted answers & 69 models & 5,679 & $+0.77$ & $0.85\;[0.09,1.09]$\\
+\midrule
+MBPP+ & Full tests, common extraction & 3 Qwen archives & 378 & $-13.40$ & $-13.49\;[-14.02,-12.70]$\\
+ & Full tests, stored extraction & Same 3 archives & 378 & $-8.38$ & $-8.73\;[-12.17,-4.23]$\\
+ & Full tests, further programs & 6 archives & 378 & $-13.05$ & $-13.23\;[-15.61,-8.47]$\\
+\midrule
+HLE & Retain Gold questions & 42 configurations & $2{,}158\to575$ & $+4.80$ & $3.23\;[-0.18,21.20]$\\
+ & Replace 89 keys, saved letters & Same 42 & 2,158 & $+2.09$ & $2.22\;[1.20,2.69]$\\
+ & Replace 89 keys, Evalchemy & Same 42 & 2,158 & $+2.08$ & $2.22\;[1.16,2.69]$\\
+ & Replace 89 keys, AlphaDiana & Same 42 & 2,158 & $+0.97$ & $1.07\;[-0.05,2.27]$\\
+LoCoMo & Omit disputed questions & 10 configurations & $1{,}540\to1{,}441$ & $+2.83$ & $2.79\;[2.05,3.82]$\\
 \bottomrule
 \end{tabular*}
-\caption{Score changes on fixed responses. $\Delta$ is in percentage points, averaged over models, configurations or archives except for MMLU-Pro. \emph{Questions} is the scoring denominator, with an arrow where the change alters it. The 5,679 Redux questions exclude 21 whose options EvalScope rewrites. MBPP+ rows compare EvalScope's full suite with lm-eval's three tests. The HLE rows use separate subsets, and the range covers three ways of extracting the chosen letter. Gemini's archive lacks 12 records.}
+\caption{Changes in accuracy or pass rate in percentage points (pp). Each row compares rules on the same saved responses. Arrows mark changes in item count. MBPP+ compares the full suite with three assertions on identical programs within each row. The HLE filter excludes all 89 changed keys.}
 \label{tab:decisions}
-\end{table}
+\end{table*}

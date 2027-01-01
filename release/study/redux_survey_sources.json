@@ -1,0 +1,24 @@
+{
+  "repository": "https://github.com/liyu2195/taught-alike-graded-alike",
+  "revision": "51e24eca9c241f6c31b1e4c63c14c3753e48949f",
+  "base": "https://raw.githubusercontent.com/liyu2195/taught-alike-graded-alike/51e24eca9c241f6c31b1e4c63c14c3753e48949f/work/story/",
+  "files": {
+    "frontier/fable.jsonl": "cf34acdf9d2f75cbbff8d685241470ce760678a0cc4edcc3352c6535b6ef72dc",
+    "frontier/fable_r.jsonl": "2e594b9fff4211049e8ddec51854ccae8a6bd7e72657fd635747cb1620d052d8",
+    "frontier/g_argon.jsonl": "45dcb19444581baa8759f8d9427710779fe175ee3ab998981ff4398b2269fd05",
+    "frontier/g_carbon.jsonl": "273ccc2c3a49c09f267a199f6b306d0418dad8d6f18ef410b0aefff4c8aa3a85",
+    "frontier/g_flash38.jsonl": "74fbacb426d1457dba47b909c092d510b14f56aceb6ce6d1bc70cbe1abfc49e0",
+    "frontier/g_hydrogen.jsonl": "ff69ed92ba51c1c548f8b7feb3ad91834ea544c082428717b2db6768cf05e7d7",
+    "frontier/haiku.jsonl": "2f0b1e57c8c948e605450b359bf054d5021f0803ac75f223e9bc989bb7f40c1f",
+    "frontier/haiku_r.jsonl": "91f51a6eba648745b9ff1e9cefa58847edc662b317846a75ac13bad33b620eaf",
+    "frontier/o_astra.jsonl": "01797bacb872eecffd55ebebe9aadc6c25c90c2201782a9ad96bfa12dce9e96d",
+    "frontier/o_luna.jsonl": "59304b5d7aaa1f79061a71318eb6c494d192dc80b75938d4736f129377152ea7",
+    "frontier/o_sol.jsonl": "0cb141310921d775aefcacb5c1e3aad1108b5949dd39e3f2cdedb563d36eaef8",
+    "frontier/o_terra.jsonl": "420bf68d1be9827d6aefe92ed1f773868089da7c8b69d8cf32b5a6c7625ccdfe",
+    "frontier/opus.jsonl": "61e6db38ffa03ca4e6c293b84871b09a90ea52bcc6565c48fdc9b5e0c9517dba",
+    "frontier/opus_r.jsonl": "c23539c3d0caee298c3c50a4776c80bd0ca72faa2ea0113d5e66ea74fb034abd",
+    "frontier/sonnet.jsonl": "1d90be766069f9c51f27ecd0fcb91644d1a722e445c1df285f0f2f646ba2719f",
+    "frontier/sonnet_r.jsonl": "d505cbf950aaf619ee72a493b83c98e9a7daf68e1b63b7079184b41572a270af",
+    "mmlu_items_S.jsonl": "088ad8c12c8d279cf8b67c61214aca2d8ca7c53a9e2ccb984170560ecb901967"
+  }
+}

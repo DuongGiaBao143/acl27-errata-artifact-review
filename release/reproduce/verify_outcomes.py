@@ -15,6 +15,12 @@ def require(ok, msg):
         raise ValueError("Post-release audit: " + msg)
 
 
+def unique_index(frame, keys):
+    table = frame.set_index(keys)
+    require(table.index.is_unique, f"duplicate records for {keys}")
+    return table
+
+
 def counts(table):
     require(all(pd.api.types.is_integer_dtype(dtype) for dtype in table.dtypes)
             and table.ge(0).all().all(), "expected nonnegative integer counts")
@@ -46,7 +52,7 @@ def dated_gsm8k(study, entries):
     path = study / "dated_gsm8k.csv"
     digest = hashlib.sha256(path.read_text(encoding="utf-8").encode()).hexdigest()
     require(digest == "5294cb621de253508ed1da791b98a3e5a80ec99d7ed7aa521f4d0ffb8aa939f7", "GSM8K action ledger")
-    actions = pd.read_csv(path).set_index("copy", verify_integrity=True)
+    actions = unique_index(pd.read_csv(path), "copy")
     groups = entries.droplevel("family")
     require(set(actions.index) == set(groups.index), "GSM8K dated copies")
     counts(actions)
@@ -109,8 +115,8 @@ def sensitivity(study, other, dated, src):
 
 
 def verify_outcomes(study, post):
-    ref = post.set_index(INDEX, verify_integrity=True)
-    g, src = (pd.read_csv(study / name).set_index(INDEX, verify_integrity=True)
+    ref = unique_index(post, INDEX)
+    g, src = (unique_index(pd.read_csv(study / name), INDEX)
               for name in ("post_outcomes.csv", "post_sources.csv"))
     require(set(g.index) == set(src.index) == set(ref.index), "entry population")
     ref, src = ref.loc[g.index], src.loc[g.index]
@@ -141,7 +147,7 @@ def verify_outcomes(study, post):
                       "truthfulqa": [1, 0, 0, 0, 0, 0, 0, 1], "successors": [8, 0, 5, 0, 0, 0, 3, 0]},
             "entry counts")
     # Restrict the date comparison to copies with downloadable updates.
-    timing = pd.read_csv(study / "timing.csv").set_index(INDEX, verify_integrity=True)
+    timing = unique_index(pd.read_csv(study / "timing.csv"), INDEX)
     files = ref.loc[other.index]
     opportunity = files.post_opportunity_group
     downloadable = opportunity.eq("downloadable_release")
@@ -188,7 +194,7 @@ def verify_outcomes(study, post):
             and round(expected, 5) == 2.64532 and round(p_zero, 8) == 0.03966235, "Lite strata")
     # The archived control retention is averaged over configurations. Use the
     # majority-UID counts from the original, integer-valued contingency table.
-    retention = pd.read_csv(study / "lite_retention.csv").set_index("fix_action", verify_integrity=True)
+    retention = unique_index(pd.read_csv(study / "lite_retention.csv"), "fix_action")
     counts(retention)
     require(retention.T.to_dict("list") ==
             {"none": [5330, 5132], "drop": [273, 272], "relabel": [100, 100]}, "Lite IDs")
@@ -216,7 +222,7 @@ def redux_states(study):
             and list(stored.values()).count([100, 0, 0]) == 3, "Redux copy states")
 
     links = pd.read_csv(study / "redux_alignment.csv", dtype={"evalscope_mask": str})
-    keys = links[links.policy_group.eq("single_replacement")].set_index("uid", verify_integrity=True)
+    keys = unique_index(links[links.policy_group.eq("single_replacement")], "uid")
     original = keys.published_index.map(lambda i: "0" * i + "1" + "0" * (3-i))
     new = keys.evalscope_mask
     require(len(keys) == 100 and new.ne(original).all() and
@@ -224,7 +230,7 @@ def redux_states(study):
     traces = pd.read_csv(study / "native_acceptance_masks.csv", dtype={"actual_mask": str})
     graded = {}
     for harness, rows in traces.groupby("harness"):
-        trace = rows.set_index("uid", verify_integrity=True).reindex(keys.index)
+        trace = unique_index(rows, "uid").reindex(keys.index)
         kept = trace.included.eq(1)
         omitted = trace.included.eq(0) & trace.actual_mask.isna()
         old = kept & trace.actual_mask.eq(original)

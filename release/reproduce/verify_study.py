@@ -2,7 +2,6 @@
 """Verify the paper's headline audit tables and counts offline from the anonymized study/ ledgers.
 
 Checks census denominators, native grading decisions, rank swaps, and patch counts from the study ledgers.
-Use --include-model-votes to also report historical vote counts and the associated full-MMLU and virology analyses.
 """
 import argparse
 import json
@@ -36,9 +35,7 @@ from verify_tasks import verify_tasks
 from verify_baselines import verify_baselines
 from verify_grading import verify_grading
 from verify_redux import (
-    REPLACEMENT_KEYS_SHA256,
     linkage_sensitivity,
-    replacement_key_digest,
     verify_consumers,
     verify_model_sources,
     verify_native,
@@ -195,41 +192,7 @@ def check_actions(study_dir, demos):
     }
 
 
-def verify_model_votes(study_dir: Path, rescore: dict) -> dict:
-    """Report the archived model-vote analyses on explicit request."""
-    votes = pd.read_csv(study_dir / "adjudication_votes.csv", keep_default_na=False)
-    adjudication = {
-        "n_proposed_relabels": len(votes),
-        "joint_consensus": int((votes.haiku.eq("corrected") & votes.codex.eq("corrected")).sum()),
-        "upheld_after_tiebreak": int(votes.final.eq("corrected").sum()),
-        "both_rejected": int((votes.haiku.eq("original") & votes.codex.eq("original")).sum()),
-    }
-    keys = votes[["uid", "published", "corrected"]].itertuples(index=False, name=None)
-    if (replacement_key_digest(keys) != REPLACEMENT_KEYS_SHA256 or adjudication != {
-            "n_proposed_relabels": 100, "joint_consensus": 68,
-            "upheld_after_tiebreak": 79, "both_rejected": 12}):
-        raise ValueError("Historical model-vote roster or counts disagree")
-
-    historical = json.loads((study_dir / "model_vote_summary.json").read_text(encoding="utf-8"))
-    full_mmlu = {
-        "arithmetic_ceiling_pp": 100.0 * adjudication["joint_consensus"] / float(rescore["mmlu_total_items"]),
-        "relabel_max_pp": float(historical["full_mmlu_consensus"]["relabel_max_pp"]),
-        "clean_max_pp": float(historical["full_mmlu_consensus"]["clean_max_pp"]),
-    }
-    v = historical["virology"]
-    virology = {
-        "n_items": int(v["n_items"]),
-        "n_relabel": int(v["n_relabel"]),
-        "n_drop": int(v["n_drop"]),
-        "n_retained": int(v["n_retained"]),
-        "relabel_gain_pp": round(float(v["mean_gain_points"]["relabel_minus_orig"]), 1),
-        "drop_gain_pp": round(float(v["mean_gain_points"]["clean_minus_relabel"]), 1),
-        "total_gain_pp": round(float(v["mean_gain_points"]["clean_minus_orig"]), 1),
-    }
-    return {"adjudication": adjudication, "full_mmlu": full_mmlu, "virology": virology}
-
-
-def verify(study_dir: Path, *, include_model_votes: bool = False) -> dict:
+def verify(study_dir: Path) -> dict:
     copies = pd.read_csv(study_dir / "census_copies.csv")
     scores = pd.read_csv(study_dir / "runtime_model_scores.csv")
     rescore = json.loads((study_dir / "rescoring_summary.json").read_text(encoding="utf-8"))
@@ -416,8 +379,6 @@ def verify(study_dir: Path, *, include_model_votes: bool = False) -> dict:
     failed = [msg for ok, msg in checks if not ok]
     if failed:
         raise SystemExit("Verification failed: " + "; ".join(failed))
-    if include_model_votes:
-        out.update(verify_model_votes(study_dir, rescore))
     return out
 
 
@@ -425,15 +386,8 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--study-dir", default=str(DEFAULT_STUDY), help="Path to anonymized study/ directory")
     ap.add_argument("--json", help="Optional output path for verified JSON report")
-    ap.add_argument("--include-model-votes", action="store_true",
-                    help="Include legacy analyses using study/adjudication_votes.csv")
     args = ap.parse_args(argv)
-    study = Path(args.study_dir)
-    if args.include_model_votes:
-        for name in ("adjudication_votes.csv", "model_vote_summary.json"):
-            if not (study / name).is_file():
-                ap.error(f"--include-model-votes requires {study / name}")
-    result = verify(study, include_model_votes=args.include_model_votes)
+    result = verify(Path(args.study_dir))
     if args.json:
         Path(args.json).write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(result, indent=2))

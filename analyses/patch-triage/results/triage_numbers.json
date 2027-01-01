@@ -347,53 +347,6 @@
       "gate@0.62": "AUTO/agree"
     }
   ],
-  "form_join": {
-    "pairs": 110,
-    "by_gate": {
-      "AUTO": 83,
-      "REVIEW": 27
-    },
-    "id_edits_the_shown_row": 110,
-    "id_edits_another_row": 0,
-    "id_does_not_edit": 0,
-    "note": "The three id_ counts compare row indices only and use no rating."
-  },
-  "recorded_labels": {
-    "evidence_status": "revised_forms_non_independent;provenance_unresolved",
-    "three_flagged_yoruba_drops": {
-      "AUTO:support": 3
-    },
-    "changed_meaning": [
-      {
-        "gate": "AUTO",
-        "copy": "hi",
-        "action": "relabel",
-        "automated_verdict": "correct",
-        "count": 1
-      },
-      {
-        "gate": "AUTO",
-        "copy": "it",
-        "action": "drop",
-        "automated_verdict": "correct",
-        "count": 1
-      },
-      {
-        "gate": "AUTO",
-        "copy": "yo",
-        "action": "drop",
-        "automated_verdict": "unresolved",
-        "count": 1
-      },
-      {
-        "gate": "REVIEW",
-        "copy": "yo",
-        "action": "drop",
-        "automated_verdict": "skipped",
-        "count": 1
-      }
-    ]
-  },
   "v2_frames": {
     "A_auto": {
       "size": 2151,

@@ -150,10 +150,10 @@ def test_paired_contrasts_are_consistent():
 
 def test_tiers_and_digests():
     r, w = table("reproducibility_results"), table("reproducibility_withheld")
-    assert r.tier.value_counts().to_dict() == {1: 22, 3: 2}
-    assert r.basis.str.startswith("recomputed").sum() == 17
-    assert r.basis.eq("stored aggregate, read back").sum() == 5
-    assert len(w) == 12 and w.in_release_archive.all()
+    assert r.tier.value_counts().to_dict() == {1: 17}
+    assert r.basis.str.startswith("recomputed").sum() == 15
+    assert r.basis.eq("stored aggregate, read back").sum() == 2
+    assert len(w) == 9 and w.in_release_archive.all()
     sys.path.insert(0, str(ROOT / "release/reproduce"))
     from verify_baselines import PINS
     digest = w.set_index("public_aggregate").sha256_lf

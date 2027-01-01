@@ -1,0 +1,28 @@
+\begin{table}[tp]
+\centering\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Errors} & \multicolumn{2}{c}{Credit} & \multicolumn{2}{c}{Change (pp)}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Model & Pub. & Prop. & Gain & Loss & Replace & Omit\\
+\midrule
+Claude Haiku 5.5 & 554 & 504 & 63 & 13 & $+0.92$ & $+1.19$\\
+Claude Sonnet 5.5 & 370 & 321 & 63 & 14 & $+0.91$ & $+1.23$\\
+Claude Opus 5.5 & 231 & 183 & 64 & 16 & $+0.89$ & $+1.23$\\
+Claude Fable 5.2 & 169 & 137 & 55 & 23 & $+0.59$ & $+1.12$\\
+Gemini 4 Carbon & 266 & 219 & 63 & 16 & $+0.87$ & $+1.22$\\
+Gemini 4 Argon & 268 & 218 & 66 & 16 & $+0.92$ & $+1.22$\\
+Gemini 4 Hydrogen & 256 & 205 & 66 & 15 & $+0.94$ & $+1.24$\\
+Gemini 3.8 Flash & 276 & 232 & 60 & 16 & $+0.81$ & $+1.22$\\
+GPT-6.2 Astra & 257 & 208 & 64 & 15 & $+0.91$ & $+1.24$\\
+GPT-6.2 Sol & 269 & 222 & 62 & 15 & $+0.87$ & $+1.24$\\
+GPT-6.1 Terra & 331 & 291 & 58 & 18 & $+0.74$ & $+1.16$\\
+GPT-6 Luna & 739 & 699 & 53 & 13 & $+0.74$ & $+1.13$\\
+\midrule
+All twelve & & & 737 & 190 & $+0.84$ & $+1.20$\\
+\bottomrule
+\end{tabular*}
+\caption{Regrading the responses released by \citet{yue2026taught}. Errors are out of 5,406 under published and proposed keys. Omit drops the 85 items with a new key. The last row averages changes.}
+\label{tab:survey-replay}
+\end{table}

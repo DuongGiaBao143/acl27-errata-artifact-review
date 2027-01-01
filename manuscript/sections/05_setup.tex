@@ -3,29 +3,29 @@
 
 \subsection{Predictions held fixed}
 
-We started with a convenience list of 76 Open LLM Leaderboard v1 models \citep{beeching2023openllm}. Four lacked a qualifying run and three repositories were unavailable (Appendix~\ref{app:terms}). For the remaining \NOLBModels{}, we use archived five-shot MMLU outputs from 2023--24. We take the first maximum log likelihood in A--D order and weight items equally. The published keys reproduce archived subject accuracies.
+We started with a convenience list of 76 Open LLM Leaderboard v1 models \citep{beeching2023openllm}. Four lacked a qualifying run and three repositories were unavailable (Appendix~\ref{app:recover-panel}). For the remaining \NOLBModels{}, we use archived five-shot MMLU outputs from 2023--24. We take the first maximum log likelihood in A--D order and weight items equally. The published keys reproduce archived subject accuracies.
 
 We hold each choice fixed, because changing the prompt, decoding or parser could also change the response.
 
 \subsection{Two contrasts and a control}
 
 \paragraph{Selection.}
-Write $U$ for the full Redux set, $O$ for the unflagged subset and $P$ for the published keys. We compute
+Let $U$ contain all 5,700 items, $F$ the 370 flagged items and $O=U\setminus F$ the 5,330 unflagged items. Let $P$ accept the published key on each item. We compute
 \[
  \Delta^{\mathrm{filter}}_m=a_m(O,P)-a_m(U,P).
 \]
-This compares the English lm-eval filter with Lighteval's full item set. Every retained answer is graded alike. If $F=U\setminus O$, the change equals
+This compares the English lm-eval filter with Lighteval's full item set. Every retained answer is graded alike. Because the full score is the size-weighted mean on $O$ and $F$, the difference equals
 \[
  \frac{|F|}{|U|}\bigl[a_m(O,P)-a_m(F,P)\bigr].
 \]
 Thus filtering can raise or lower the reported score. Its effect depends on how well that model scored on omitted questions relative to retained ones.
 
 \paragraph{Answer acceptance.}
-On 21 questions that Redux marks as having no correct option, EvalScope writes the proposed text over the published option. An archived letter may then point to a different response. We remove those questions from both sides, leaving the common set $C$ of 5,679. For EvalScope targets $E$ the comparison is
+On 21 questions that Redux marks as having no correct option, EvalScope writes the proposed text over the published option. An archived letter may then point to a different response. We remove those questions from both sides, leaving 5,679 common items $C$ with $O\subset C\subset U$. For EvalScope targets $E$ the comparison is
 \[
  \Delta^{\mathrm{target}}_m=a_m(C,E)-a_m(C,P).
 \]
-We split this change into single replacements and multiple targets, and count the responses that gain and lose credit under each. For every model the net counts, as percentages of $|C|$, sum to $\Delta^{\mathrm{target}}_m$. Gains and losses also show how many decisions differ when the two directions cancel in the score.
+If $G_m$ responses gain credit and $L_m$ lose it, the change is $100(G_m-L_m)/5{,}679$ points. The number of changed verdicts is $G_m+L_m$. We count replacements and expanded answer sets separately because they affect disjoint items.
 
 \paragraph{Control.}
 All three tasks retain $O$ and assign its published targets. We require the same item-level verdict for each of the 69 predictions on each of these 5,330 questions. A difference would indicate a problem with the alignment or our reconstruction.
@@ -34,7 +34,7 @@ All three tasks retain $O$ and assign its published targets. We require the same
 We report mean signed and maximum absolute changes across models in percentage points. Among the $\binom{69}{2}=2{,}346$ model pairs, we count a reversal only when the unrounded score differences have opposite signs. These summaries describe the panel. We run no significance tests across models, which share questions and sometimes ancestry.
 
 \paragraph{Additional checks.}
-We bound the effect of the 21 rewrites by assigning them all zero or all one per model. Separately, we repeat both contrasts without the ten questions whose text or ordered options differ between canonical MMLU and Redux after normalising Unicode and whitespace. We also vary the subjects and models included (Appendix~\ref{app:panel}).
+Let $b_m$ be revised hits on $C$ minus published-key hits on $U$. With $t_m$ hits on the rewrites, the full-set change is $100(b_m+t_m)/5{,}700$, where $0\le t_m\le21$. Separately, we repeat both contrasts without the ten questions whose text or ordered options differ between canonical MMLU and Redux after normalising Unicode and whitespace. We also vary the subjects and models included (Appendix~\ref{app:panel}).
 
 \paragraph{Analysis history.}
-We began by tracing corrections across benchmark copies and added the scoring comparisons and all checks on them retrospectively.
+The scoring contrasts followed the copy audit. After seeing the original scores, we fixed a selection rule for the additional 100 models before scoring them (Appendix~\ref{app:recover-panel}).

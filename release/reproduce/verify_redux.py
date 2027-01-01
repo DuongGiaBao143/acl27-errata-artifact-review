@@ -58,6 +58,7 @@ def verify_replay_inputs(study):
         raise ValueError("Expected 5,700 distinct canonical items")
     mismatches = []
     scoring = hashlib.sha256()
+    published = hashlib.sha256()
     for row in sorted(rows, key=lambda r: (r["subject"], int(r["redux_idx"]))):
         different = row["canonical_normalized_input_sha256"] != row["redux_normalized_input_sha256"]
         if row["normalized_input_mismatch"] != str(int(different)):
@@ -65,13 +66,18 @@ def verify_replay_inputs(study):
         if different:
             mismatches.append(row)
         if row["rewritten_options"] == "0":
+            original = (row["uid"], row["question_sha256"], row["ordered_options_sha256"], row["lighteval_mask"])
+            published.update(("\t".join(original) + "\n").encode("utf-8"))
             fields = (row["uid"], row["question_sha256"], row["evalscope_options_sha256"], row["evalscope_mask"])
             scoring.update(("\t".join(fields) + "\n").encode("utf-8"))
     if Counter(r["policy_group"] for r in mismatches) != {"ok": 9, "published_flagged": 1}:
         raise ValueError("Unexpected mismatch cohort")
+    if published.hexdigest() != "b9866ffac9fecb6111b6d85f7fa5e5aa0b38a80faa37b5fd7e587d4142d6af28":
+        raise ValueError("Lighteval scoring inputs disagree with the paper")
     if scoring.hexdigest() != "8d6bd0485f81b4b046e75f07b7bd08917201a530ffc322a0b3d5ba88cd5c70d7":
         raise ValueError("EvalScope scoring inputs disagree with the paper")
     return {"aligned_native_rows": matched, "mismatch_uids": [r["uid"] for r in mismatches],
+            "lighteval_common_sha256": published.hexdigest(),
             "evalscope_common_sha256": scoring.hexdigest()}
 
 
@@ -188,7 +194,9 @@ def verify_native(study, scores):
 
 def verify_edges(copies):
     """Check the frozen parent roster separately from outcome arithmetic."""
-    table = copies.set_index(["family", "copy"], verify_integrity=True)
+    table = copies.set_index(["family", "copy"])
+    if not table.index.is_unique:
+        raise ValueError("Duplicate copy within a benchmark family")
     redux = "edinburgh-dawg/mmlu-redux-2.0"
     inputs = {
         "lighteval mmlu_redux_2 (task)": redux,

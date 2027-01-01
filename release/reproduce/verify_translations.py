@@ -9,7 +9,7 @@ from pathlib import Path
 import verify_writes
 
 STUDY = Path(__file__).resolve().parents[1] / "study"
-SHA256 = "230be606d5a0df9d8ed080c696e2bb98cb2363b8984377f1a6ae1b03b4b75e51"
+SHA256 = "733697ad3a44f20d7bf16d941949dab560184b33eb957da04a4d3818b0b7ee7d"
 
 
 def accepted(bits):
@@ -63,9 +63,10 @@ def summarize(checks, writes):
             if source["proposed_outcome"] != "correct":
                 raise ValueError("Control must originate from a reference match")
         totals[group] += 1
-        passed = {p: panel(r[p+"_hydrogen"], r[p+"_haiku"], r[p+"_neon"])
-                  for p in ("cli", "api")}
-        passed["gpt"] = accepted(r["api_gpt"])
+        passed = {
+            "api": panel(r["api_hydrogen"], r["api_haiku"], r["api_neon"]),
+            "gpt": accepted(r["api_gpt"]),
+        }
         for name, ok in passed.items():
             flags[name][group] += int(not ok)
         if group == "written":

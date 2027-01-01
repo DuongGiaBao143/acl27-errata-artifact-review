@@ -26,7 +26,7 @@ The verifier checks that the rows match the census, derives the pairs and reads 
 
 ### What else can the same pairs tell us?
 
-Run `python reproduce/verify_tasks.py --pairs` to list all 124 cross-framework pairs and the four decisions in Table 19. The summary is also in `task_pairs.mechanisms` in the offline report. We classified the mechanisms after seeing the results. Rows overlap and should never be pooled. A null entry is outside that screen. A pair marked unresolved lacks direct evidence.
+Run `python reproduce/verify_tasks.py --pairs` to list all 124 cross-framework pairs and the four decisions in Table 21. The summary is also in `task_pairs.mechanisms` in the offline report. We classified the mechanisms after seeing the results. Rows overlap and should never be pooled. A null entry is outside that screen. A pair marked unresolved lacks direct evidence.
 
 The manual mapping `VARIANTS` groups 70 pairs by named variant, keeping base versions separate from Plus, sanitised, translated, Platinum and Redux variants. Membership and revision status refer only to the inspected input records. A match here cannot establish identical runtime behaviour.
 
@@ -40,9 +40,9 @@ The manual mapping `VARIANTS` groups 70 pairs by named variant, keeping base ver
 - Membership excludes the 13 same-variant HumanEval pairs because the update only adds tests. For English Redux we compare the 370 inclusion flags in [the alignment](study/redux_alignment.csv). The two comparisons with the prefiltered task differ. For the other variants we inspect the applicable source records in [the census](study/census_copies.csv). The base versions retain the full audited scope within their split. MBPP+ inputs keep the 378 problems and omit the same 21 removed IDs. We checked the OpenCompass file's ID set against the v0.2.0 release separately. The public counts can check scope size only. We leave four GSM8K and five TruthfulQA pairs involving proxy data unresolved.
 - TruthfulQA is the in-place update in this inventory. We compare the state of the 31 recorded changes, including edits to retained records. All nine pairs with direct input evidence retain the earlier state. This does not compare exact repository revisions or historical cache contents. MMLU-Pro is outside the inventory.
 - Field selection retains the original screen above. Spanish–English comparisons cannot distinguish target selection on identical files.
-- For each Plus benchmark, we compare all three pairs of graders on the same archived programs. [Table 30 and the offline check](MBPP.md#three-graders-on-two-plus-benchmarks) use lm-eval, EvalScope and OpenCompass with a compatible EvalPlus engine. Each comparison contains at least one differing grade. The criterion is a verdict difference. HumanEval+ demonstrates that identical scripts can still yield different grades. Only the staged MBPP+ comparison isolates the effect of adding tests within EvalScope.
+- For each Plus benchmark, we compare all three pairs of graders on the same archived programs. [Table 32 and the offline check](MBPP.md#three-graders-on-two-plus-benchmarks) use lm-eval, EvalScope and OpenCompass with a compatible EvalPlus engine. Each comparison contains at least one differing grade. The criterion is a verdict difference. HumanEval+ demonstrates that identical scripts can still yield different grades. Only the staged MBPP+ comparison isolates the effect of adding tests within EvalScope.
 
-### Spanish task and source flags (Table 9)
+### Spanish task and source flags (Table 11)
 
 The [pinned task](https://github.com/EleutherAI/lm-evaluation-harness/blob/d6de81643928d653435c431bae19945d41d32520/lm_eval/tasks/mmlu-redux-spanish/mmlu-redux-2.0-spanish.yaml) requests the test split of abstract algebra alone. The source file is `configs/abstract_algebra/test.parquet` in `amias-mx/mmlu-redux-2.0-spanish` at `fd89d996` (SHA-256 `62e9bd72f29c2b0ccc033b986a5cf948032b0ad0aa44d095ad057bd6b2a6c745`). The 370 flags in the copy inventory count Redux source records across all 57 subjects.
 
